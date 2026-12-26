@@ -1,8 +1,8 @@
 # astra-lab
 
-六个可在本地运行的实验，涵盖调度优化、代码分析、区间推理、演示设计和创意作品评测。每个项目都提供源码、示例、测试与复现说明。
+九个可在本地运行的项目，包含三款离线游戏，以及调度优化、代码分析、区间推理、演示设计和创意作品评测实验。每个项目都提供源码、示例、测试与复现说明。
 
-Six local experiments in scheduling, code analysis, interval reasoning, presentation design and creative evaluation. Each project includes source, examples, tests and reproduction notes.
+Nine local projects include three offline games and experiments in scheduling, code analysis, interval reasoning, presentation design and creative evaluation. Each project includes source, examples, tests and reproduction notes.
 
 **[下载源码 ZIP](https://github.com/Bwly999/astra-lab/archive/refs/heads/main.zip) · [English guide](#english-guide)**
 
@@ -18,6 +18,9 @@ Six local experiments in scheduling, code analysis, interval reasoning, presenta
 | [PPT Visual Lab](projects/ppt-visual-lab/) | 用相同的合成数据盲选 20 款设计，再将选定的配色与主题带入六页可编辑演示稿。 | [设计竞技场](projects/ppt-visual-lab/arena/index.html) |
 | [Visual DNA](projects/visual-dna/README.zh-CN.md) | 从原创海报测量配色与留白，替换文案，比较 12 套风格和 6 种构图的适配效果。 | [设计工作台](projects/visual-dna/index.html) |
 | [Creative Benchmark](projects/creative-benchmark/README.zh-CN.md) | 数字正确，柱子的长度却多了 14%，评测程序能发现吗？打开参考图表，再看[负向对照](projects/creative-benchmark/docs/controls.md)。 | [潮位图示例](projects/creative-benchmark/examples/reference/tide/index.html) |
+| [宇宙垃圾场拍卖会](projects/galactic-salvage/) | 找到旧货上的铭牌，选择修复或保留原状，在 14 天内攒够摊位费和声望。 | [经营游戏](projects/galactic-salvage/dist/Galactic-Salvage.html) |
+| [失落未来](projects/lost-tomorrow/) | 转动六件三维遗物，串起 18 个观察点的线索，重写消失九百年的城市档案。 | [考古推理](projects/lost-tomorrow/dist/Lost-Tomorrow.html) |
+| [咒语工坊](projects/spellforge/) | 试试“重力反转”，再给蓝星加上透明属性，观察碰撞规则怎样变化。 | [物理沙盒](projects/spellforge/Spellforge.html) |
 
 ## 结果与边界
 
@@ -27,10 +30,13 @@ Six local experiments in scheduling, code analysis, interval reasoning, presenta
 - **演示设计**　[竞技场检查](projects/ppt-visual-lab/arena/proof/checks.json)覆盖 20 款设计和 8 种视口。三个 [Blender 场景](projects/ppt-visual-lab/blender/)可从脚本生成。六页 PPTX 有原生图表与表格，版式经 LibreOffice 检查，未在 Microsoft PowerPoint 实机验证。
 - **风格迁移**　[360 组排版压力测试和 288 组浏览器渲染检查](projects/visual-dna/docs/evaluation.md)使用受控样例。PPTX 导出保留可编辑文本框，图形合并为一张 PNG。
 - **创意作品评测**　10 个原创任务、30 个合成案例。自带参考作品通过 [378 项检查](projects/creative-benchmark/docs/evidence/calibration.json)，10 个负向对照触发 44 项失败。这些结果用于校验评测程序。没有测试模型或收集真人评分。Docker、Podman 与远程 CI 尚未验证。
+- **宇宙垃圾场拍卖会**　[验证记录](projects/galactic-salvage/docs/testing.md)包括 256 次经营模拟、1,460 次存档往返和 19 种视口。桌面与触屏模拟均完成 14 天经营。齿币仅在单机存档中使用，无真实交易或赌博。
+- **失落未来**　[无提示通关与布局检查](projects/lost-tomorrow/docs/TESTS.md)覆盖六道关联谜题、九种布局和禁用 WebGL 的运行方式。
+- **咒语工坊**　[33 项单元测试与 105 项浏览器检查](projects/spellforge/docs/TESTING.md)通过。12 道主线和 3 道隐藏挑战均取得金印。三款游戏的触屏测试都使用浏览器模拟，未在手机真机验证。
 
 ## English guide
 
-[Download the ZIP](https://github.com/Bwly999/astra-lab/archive/refs/heads/main.zip), extract it and open the linked HTML files locally. Keep the Visual DNA project directory together. The other five linked HTML demos are self-contained. Each project has its own build environment.
+[Download the ZIP](https://github.com/Bwly999/astra-lab/archive/refs/heads/main.zip), extract it and open the linked HTML files locally. Keep the Visual DNA project directory together. The other eight linked HTML demos are self-contained. Each project has its own build environment.
 
 | Project | Implementation and evidence | Scope |
 | --- | --- | --- |
@@ -40,12 +46,15 @@ Six local experiments in scheduling, code analysis, interval reasoning, presenta
 | [PPT Visual Lab](projects/ppt-visual-lab/) | [A slide compiler](projects/ppt-visual-lab/compiler/), [three Blender models](projects/ppt-visual-lab/blender/) and [20 designs](projects/ppt-visual-lab/arena/). The selected palette and theme carry into the six-slide deck. | The case is synthetic. Rendering was checked in LibreOffice. Desktop PowerPoint remains untested. |
 | [Visual DNA](projects/visual-dna/) | Extract a style recipe and reflow content. [Evaluation](projects/visual-dna/docs/evaluation.md) covers 360 stress cases and 288 rendered combinations. | The PowerPoint export uses editable text and one raster graphics layer. |
 | [Creative Benchmark](projects/creative-benchmark/) | Chromium checks 10 original commissions across 30 synthetic cases. The bundled references passed 378/378 checks. [Ten targeted changes](projects/creative-benchmark/docs/controls.md) triggered 44 failures. | These results calibrate the evaluator. No models or human ratings were involved. Docker, Podman and remote CI remain unverified. |
+| [Galactic Salvage](projects/galactic-salvage/) | Inspect, repair and sell salvage. [Tests](projects/galactic-salvage/docs/testing.md) cover 256 seasons, 1,460 save round trips and 19 viewports. | Both desktop and simulated touch runs completed 14 days. Currency stays in the local game. No real-money transactions or gambling. |
+| [Lost Tomorrow](projects/lost-tomorrow/) | Rotate six 3D relics and connect 18 clues across six puzzles. [Checks](projects/lost-tomorrow/docs/TESTS.md) include a hint-free run, nine layouts and a software renderer. | The story and puzzles are in Chinese. |
+| [Spellforge](projects/spellforge/) | Change gravity and collisions with Chinese or English spells. [33 unit tests and 105 browser checks](projects/spellforge/docs/TESTING.md) passed. All 15 challenges earned gold seals. | Touch checks for all three games used emulation. Physical phones remain untested. |
 
 ## 本地验证 · Reproduce locally
 
-在仓库根目录运行。以下快速检查使用 Node.js 20+ 和 Python 3.10+（Creative Benchmark 需要 3.11+），无需安装项目依赖。完整扫描、渲染和浏览器测试所需的依赖见各项目说明。
+在仓库根目录运行。以下快速检查使用 Node.js 20+（咒语工坊使用 22+）和 Python 3.10+（Creative Benchmark 需要 3.11+），无需安装项目依赖。完整扫描、渲染和浏览器测试所需的依赖见各项目说明。
 
-Run from the repository root with Node.js 20+ and Python 3.10+ (3.11+ for Creative Benchmark). These quick checks require no additional packages. See the project guides for the full scanner, browser and rendering suites.
+Run from the repository root with Node.js 20+ (22+ for Spellforge) and Python 3.10+ (3.11+ for Creative Benchmark). These quick checks require no additional packages. See the project guides for the full scanner, browser and rendering suites.
 
 ```sh
 (cd projects/algorithm-evolution && npm test && npm run check:evidence)
@@ -54,12 +63,15 @@ Run from the repository root with Node.js 20+ and Python 3.10+ (3.11+ for Creati
 (cd projects/ppt-visual-lab && python3 arena/build.py)
 (cd projects/visual-dna && npm test)
 (cd projects/creative-benchmark && python3 -m astra verify)
+(cd projects/galactic-salvage && python3 tools/build.py --check && python3 tests/package.py && node --test tests/engine.test.js)
+(cd projects/lost-tomorrow && python3 -X utf8 tests/edition.py && node tests/proof.cjs && node tests/kinematics.cjs)
+(cd projects/spellforge && npm test)
 ```
 
 [Atlas scanner setup](projects/codebase-atlas/README.md#generate-an-atlas) · [RIFT 复现](projects/rift/research/reproduce.md) · [PPT 完整构建](projects/ppt-visual-lab/README.md) · [Visual DNA browser tests](projects/visual-dna/README.md#verify-and-reproduce) · [Creative Benchmark calibration](projects/creative-benchmark/CONTRIBUTING.md#local-checks)
 
 ## 许可与来源 · Licenses and sources
 
-原创代码和合成示例使用 [MIT 许可](LICENSE)，各目录保留原有版权声明。第三方字体与公开数据沿用各自条款。
+原创代码和合成示例使用 [MIT 许可](LICENSE)，各目录保留原有版权声明。第三方代码、字体与公开数据沿用各自条款。游戏的字体、音效和依赖来源见[失落未来](projects/lost-tomorrow/README.md)与[咒语工坊](projects/spellforge/THIRD_PARTY.md)。
 
-Original code and synthetic examples use the [MIT License](LICENSE). Preserve each project's notices. The [arena font subsets](projects/ppt-visual-lab/arena/src/OFL.txt) and [Inter](projects/visual-dna/assets/OFL.txt) use the SIL Open Font License. RIFT includes a small [NASA GISTEMP v4 data extract](projects/rift/research/transfer.md) with separate attribution.
+Original code and synthetic examples use the [MIT License](LICENSE). Preserve each project's notices. The [arena font subsets](projects/ppt-visual-lab/arena/src/OFL.txt) and [Inter](projects/visual-dna/assets/OFL.txt) use the SIL Open Font License. RIFT includes a small [NASA GISTEMP v4 data extract](projects/rift/research/transfer.md) with separate attribution. See the [Lost Tomorrow font license](projects/lost-tomorrow/assets/fonts/OFL.txt) and [Spellforge notices](projects/spellforge/THIRD_PARTY.md) for the game assets and libraries.

@@ -1,0 +1,22 @@
+{
+  "name": "astra-spellforge",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "An offline kinetic diorama. Cast a grammar of small spells in Chinese or English.",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "art": "blender -t 2 --background --factory-startup --python-exit-code 1 --python art/forge.py",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "python3 tests/play.py",
+    "format": "prettier --no-semi --single-quote --print-width 104 --write src/*.js src/style.css tools/*.mjs tests/*.mjs"
+  },
+  "dependencies": {
+    "fflate": "0.8.2",
+    "three": "0.174.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.5",
+    "prettier": "3.5.3"
+  }
+}

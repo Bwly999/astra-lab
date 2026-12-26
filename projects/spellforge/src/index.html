@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'none'; media-src data:; base-uri 'none'; object-src 'none'; form-action 'none'">
+<meta name="theme-color" content="#101a35">
+<title>咒语工坊 · SPELLFORGE</title>
+<style>/*STYLES*/</style>
+</head>
+<body>
+<main id="game">
+<canvas id="sky"></canvas>
+<canvas id="gl"></canvas>
+<canvas id="fx" role="img" aria-label="可拖动旋转的悬浮星庭"></canvas>
+<div id="veil"></div>
+<div id="top">
+  <div class="brand">
+    <svg class="crest" viewBox="0 0 60 60" fill="none" aria-hidden="true">
+      <g stroke="currentColor" stroke-width="1.4">
+        <path d="M30 2 50 30 30 57 10 30Z"/>
+        <path d="M19 11a21 21 0 1 0 22 0 M11 39 2 30l9-9 M49 39l9-9-9-9"/>
+        <path d="M30 12Q33 27 44 30Q33 33 30 48Q27 33 16 30Q27 27 30 12Z" fill="currentColor"/>
+      </g>
+      <circle cx="30" cy="30" r="3" fill="#562e2a"/>
+      <g fill="currentColor"><circle cx="30" cy="3.5" r="2.6"/><circle cx="30" cy="56" r="2.6"/><circle cx="15" cy="10" r="1.5"/><circle cx="45" cy="10" r="1.5"/></g>
+    </svg>
+    <div><div class="wordmark">SPELLFORGE</div><div class="cn">咒语工坊</div></div>
+  </div>
+  <nav aria-label="游戏">
+    <button id="map" class="capsule"><i data-icon="map"></i>星图</button>
+    <button id="free" class="capsule"><i data-icon="infinite"></i><span>自由沙盒</span></button>
+    <button class="round" id="mute" aria-label="关闭音效" title="音效"><i data-icon="sound"></i></button>
+    <button class="round" id="options" aria-label="设置与玩法" title="设置与玩法"><i data-icon="menu"></i></button>
+  </nav>
+</div>
+<section id="mission" aria-live="polite">
+  <div class="chapter"><span id="chapter"></span><b></b></div>
+  <div class="target-title">
+    <h1 id="title"></h1>
+    <div id="pins" aria-label="星环"></div>
+    <button id="hint" title="提示" aria-label="查看提示"><i data-icon="bulb"></i></button>
+  </div>
+  <div id="goal"></div>
+  <div id="victory" hidden>
+    <span id="result"></span>
+    <button id="next" class="gold"><span>下一庭</span><i data-icon="next"></i></button>
+  </div>
+</section>
+<div id="ticker" role="status"></div>
+<div id="guide">
+  <button class="mini" id="center" title="复位镜头" aria-label="复位镜头"><i data-icon="compass"></i></button>
+  <button id="help" aria-label="操作说明"><span>拖动环视 · 滚轮缩放</span><span>点选星灵，滑动抛出</span></button>
+</div>
+<div id="tools">
+  <button id="undo" class="round" aria-label="撤回" title="撤回上一次施法或抛掷"><i data-icon="undo"></i></button>
+  <button id="reset" class="round" aria-label="重来" title="重来"><i data-icon="reset"></i></button>
+  <button id="share" class="round" aria-label="分享星笺" title="分享与回放"><i data-icon="share"></i></button>
+</div>
+<div id="dock">
+  <div id="float">
+    <div id="tray" hidden></div>
+    <div id="parse" hidden></div>
+    <div id="toast" role="status" hidden></div>
+  </div>
+  <div id="quicks" aria-label="轻触即施放"></div>
+  <div id="composer">
+    <button id="book" aria-label="咒典" title="翻开咒典"><i data-icon="book"></i><span>咒典</span></button>
+    <input id="spell" type="text" placeholder="写下咒语，用 + 组合…" maxlength="180" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" aria-label="写下咒语" aria-describedby="parse">
+    <button id="clear" aria-label="清空咒语" hidden><i data-icon="close"></i></button>
+    <button id="cast" class="gold"><i data-icon="spark"></i>施法</button>
+  </div>
+  <div id="under">
+    <button id="pause" aria-label="暂停模拟" title="暂停或继续"><i data-icon="pause"></i></button>
+    <button id="state" aria-label="查看生效规则"><span id="gravity"></span><b></b><span id="tempo"></span><b></b><span id="moves"></span><i data-icon="up"></i></button>
+  </div>
+</div>
+<div id="sheet" hidden>
+  <section id="panel" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+    <header><div><div class="chapter" id="sheet-sub"></div><h2 id="sheet-title"></h2></div>
+      <button id="close" class="round" aria-label="关闭"><i data-icon="close"></i></button>
+    </header>
+    <div id="paper"></div>
+    <div id="panel-foot" hidden></div>
+  </section>
+</div>
+<div id="loading"><b>✧</b><span>星庭苏醒中</span></div>
+</main>
+<script>/*BUNDLE*/</script>
+<!--LICENSES-->
+</body></html>
