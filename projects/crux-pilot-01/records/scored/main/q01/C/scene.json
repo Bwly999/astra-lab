@@ -1,0 +1,659 @@
+{
+  "schema": "scene/1",
+  "slides": [
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "fill": "00655E",
+          "h": 3.5,
+          "kind": "rect",
+          "w": 19,
+          "x": 32,
+          "y": 16
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00655E",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 12,
+          "text": "Library service director",
+          "w": 600,
+          "x": 59,
+          "y": 9
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 33.2,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "title"
+          ],
+          "size": 26,
+          "text": "Delays at the mobile desk need a targeted response",
+          "w": 896,
+          "x": 32,
+          "y": 28
+        },
+        {
+          "fill": "E3F3ED",
+          "h": 37.0,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 67.2
+        },
+        {
+          "fill": "00655E",
+          "h": 37.0,
+          "kind": "rect",
+          "w": 83,
+          "x": 32,
+          "y": 67.2
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 17.6,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 13,
+          "text": "Decision",
+          "w": 77,
+          "x": 35,
+          "y": 77.9
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 23.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "decision"
+          ],
+          "size": 17.5,
+          "text": "Cover the mobile desk for 14 days before changing the schedule for all book holds.",
+          "w": 787,
+          "x": 128,
+          "y": 75.2
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3E5666",
+          "font": "Lato",
+          "h": 15.799999999999999,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "Moss County Library · Weekly register · Week 20",
+          "w": 810,
+          "x": 32,
+          "y": 515.2
+        },
+        {
+          "fill": "FFF3DB",
+          "h": 30.2,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 477.00000000000006
+        },
+        {
+          "fill": "75460C",
+          "h": 30.2,
+          "kind": "rect",
+          "w": 3,
+          "x": 32,
+          "y": 477.00000000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "75460C",
+          "font": "Lato",
+          "h": 17.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 12.5,
+          "text": "Limits",
+          "w": 74,
+          "x": 43,
+          "y": 484.6000000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 18.2,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "caveat"
+          ],
+          "size": 13.5,
+          "text": "101 records have no closing time. The median excludes them, and site shares use only assigned records.",
+          "w": 794,
+          "x": 122,
+          "y": 484.00000000000006
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3E5666",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 12,
+          "text": "Evidence for the decision",
+          "w": 265,
+          "x": 663,
+          "y": 9
+        },
+        {
+          "fill": "102E42",
+          "h": 162.50000000000003,
+          "kind": "rect",
+          "w": 342,
+          "x": 32,
+          "y": 116.2
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 21.8,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v81.name"
+          ],
+          "size": 16.5,
+          "text": "Backlog at the mobile desk",
+          "w": 271.56140625,
+          "x": 47,
+          "y": 159.65000000000003
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "9CF2D8",
+          "font": "Lato",
+          "h": 15.799999999999999,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 11.5,
+          "text": "Alert",
+          "w": 30.438593750000003,
+          "x": 328.56140625,
+          "y": 162.65000000000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9CF2D8",
+          "font": "Lato",
+          "h": 32.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v81.value"
+          ],
+          "size": 25,
+          "text": "36%",
+          "w": 208.4,
+          "x": 47,
+          "y": 182.45000000000005
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v81.comparison"
+          ],
+          "size": 14.5,
+          "text": "+11 pp",
+          "w": 93.6,
+          "x": 265.4,
+          "y": 188.75000000000006
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "DFEEF3",
+          "font": "Lato",
+          "h": 18.8,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v81.note"
+          ],
+          "size": 14,
+          "text": "Share of all open cases with a recorded location.",
+          "w": 312,
+          "x": 47,
+          "y": 217.45000000000005
+        },
+        {
+          "fill": "FDF0E9",
+          "h": 179.30000000000004,
+          "kind": "rect",
+          "w": 342,
+          "x": 32,
+          "y": 286.70000000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 21.8,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v29.name"
+          ],
+          "size": 16.5,
+          "text": "Unfinished records",
+          "w": 271.56140625,
+          "x": 47,
+          "y": 330.1500000000001
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "973C28",
+          "font": "Lato",
+          "h": 15.799999999999999,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 11.5,
+          "text": "Alert",
+          "w": 30.438593750000003,
+          "x": 328.56140625,
+          "y": 333.1500000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "973C28",
+          "font": "Lato",
+          "h": 32.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v29.value"
+          ],
+          "size": 25,
+          "text": "101",
+          "w": 200.07429687500002,
+          "x": 47,
+          "y": 352.9500000000001
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v29.comparison"
+          ],
+          "size": 14.5,
+          "text": "No prior count",
+          "w": 101.925703125,
+          "x": 257.074296875,
+          "y": 359.2500000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3E5666",
+          "font": "Lato",
+          "h": 35.6,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v29.note"
+          ],
+          "size": 14,
+          "text": "An import changed the timestamp field halfway\nthrough the reporting period.",
+          "w": 312,
+          "x": 47,
+          "y": 387.9500000000001
+        },
+        {
+          "fill": "EFF4F7",
+          "h": 23,
+          "kind": "rect",
+          "w": 536,
+          "x": 392,
+          "y": 116.2
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3E5666",
+          "font": "Lato",
+          "h": 16.1,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 11.75,
+          "text": "Other indicators",
+          "w": 218.33,
+          "x": 401,
+          "y": 120.65
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3E5666",
+          "font": "Lato",
+          "h": 16.1,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 11.75,
+          "text": "Value",
+          "w": 117.32,
+          "x": 626.33,
+          "y": 120.65
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3E5666",
+          "font": "Lato",
+          "h": 16.1,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 11.75,
+          "text": "Comparison",
+          "w": 167.34999999999997,
+          "x": 750.6500000000001,
+          "y": 120.65
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v87.name"
+          ],
+          "size": 14.5,
+          "text": "Temporary coverage",
+          "w": 218.33,
+          "x": 401,
+          "y": 175.86666666666667
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00655E",
+          "font": "Lato",
+          "h": 21.2,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v87.value"
+          ],
+          "size": 16,
+          "text": "$910",
+          "w": 117.32,
+          "x": 626.33,
+          "y": 174.96666666666667
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 18.8,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v87.comparison"
+          ],
+          "size": 14,
+          "text": "Per week",
+          "w": 167.34999999999997,
+          "x": 750.6500000000001,
+          "y": 176.16666666666666
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3E5666",
+          "font": "Lato",
+          "h": 18.2,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v87.note"
+          ],
+          "size": 13.5,
+          "text": "Estimate covers wages and handoff time only.",
+          "w": 518,
+          "x": 401,
+          "y": 196.16666666666666
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DD",
+          "weight": 0.8,
+          "x": 392,
+          "x2": 928,
+          "y": 248.13333333333335,
+          "y2": 248.13333333333335
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v33.name"
+          ],
+          "size": 14.5,
+          "text": "Median wait",
+          "w": 218.33,
+          "x": 401,
+          "y": 284.8
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00655E",
+          "font": "Lato",
+          "h": 21.2,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v33.value"
+          ],
+          "size": 16,
+          "text": "58 min",
+          "w": 117.32,
+          "x": 626.33,
+          "y": 283.90000000000003
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 18.8,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v33.comparison"
+          ],
+          "size": 14,
+          "text": "+17 min",
+          "w": 167.34999999999997,
+          "x": 750.6500000000001,
+          "y": 285.1
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3E5666",
+          "font": "Lato",
+          "h": 18.2,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v33.note"
+          ],
+          "size": 13.5,
+          "text": "From intake to first response for completed cases.",
+          "w": 518,
+          "x": 401,
+          "y": 305.1
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DD",
+          "weight": 0.8,
+          "x": 392,
+          "x2": 928,
+          "y": 357.0666666666667,
+          "y2": 357.0666666666667
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v75.name"
+          ],
+          "size": 14.5,
+          "text": "Incoming book holds",
+          "w": 218.33,
+          "x": 401,
+          "y": 393.73333333333335
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 21.2,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v75.value"
+          ],
+          "size": 16,
+          "text": "16,475",
+          "w": 117.32,
+          "x": 626.33,
+          "y": 392.83333333333337
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 18.8,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v75.comparison"
+          ],
+          "size": 14,
+          "text": "−2.4%",
+          "w": 167.34999999999997,
+          "x": 750.6500000000001,
+          "y": 394.03333333333336
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3E5666",
+          "font": "Lato",
+          "h": 18.2,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "v75.note"
+          ],
+          "size": 13.5,
+          "text": "Counted on arrival, including cases still open.",
+          "w": 518,
+          "x": 401,
+          "y": 414.03333333333336
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DD",
+          "weight": 0.8,
+          "x": 392,
+          "x2": 928,
+          "y": 466.0000000000001,
+          "y2": 466.0000000000001
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3E5666",
+          "font": "Lato",
+          "h": 15.799999999999999,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 11.5,
+          "text": "1 / 1",
+          "w": 70,
+          "x": 858,
+          "y": 515.2
+        }
+      ]
+    }
+  ]
+}

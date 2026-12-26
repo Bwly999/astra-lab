@@ -1,0 +1,766 @@
+{
+  "schema": "scene/1",
+  "slides": [
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "fill": "00645C",
+          "h": 12.5,
+          "kind": "rect",
+          "w": 4,
+          "x": 32,
+          "y": 12.5
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12.5,
+          "text": "Product growth review",
+          "w": 618,
+          "x": 42,
+          "y": 11
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 15.17,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12,
+          "text": "Decision evidence",
+          "w": 265,
+          "x": 663,
+          "y": 11.29
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 33.73,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "title"
+          ],
+          "size": 28,
+          "text": "More trials, less evidence of retention",
+          "w": 896,
+          "x": 32,
+          "y": 27.5
+        },
+        {
+          "fill": "12344A",
+          "h": 37.88,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 68.98
+        },
+        {
+          "kind": "line",
+          "stroke": "538091",
+          "weight": 1.0,
+          "x": 122,
+          "x2": 122,
+          "y": 76.97999999999999,
+          "y2": 98.85999999999999
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "B0EDDF",
+          "font": "Lato",
+          "h": 15.17,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12,
+          "text": "DECISION",
+          "w": 86,
+          "x": 34,
+          "y": 80.96
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 22.13,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "decision"
+          ],
+          "size": 18,
+          "text": "Keep the invitation pilot at its current size until the new cohort reaches day 30.",
+          "w": 781,
+          "x": 135,
+          "y": 77.48
+        },
+        {
+          "fill": "FFF1E2",
+          "h": 32.24,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 474.42
+        },
+        {
+          "fill": "CB672A",
+          "h": 32.24,
+          "kind": "rect",
+          "w": 3,
+          "x": 32,
+          "y": 474.42
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "894108",
+          "font": "Lato",
+          "h": 15.17,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12,
+          "text": "SCOPE",
+          "w": 86,
+          "x": 34,
+          "y": 483.58
+        },
+        {
+          "kind": "line",
+          "stroke": "DDBFA1",
+          "weight": 1.0,
+          "x": 122,
+          "x2": 122,
+          "y": 481.41999999999996,
+          "y2": 499.65999999999997
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 17.49,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "caveat"
+          ],
+          "size": 14,
+          "text": "Cohorts use first sign-up, not first payment. Small segments are suppressed below 20 accounts.",
+          "w": 781,
+          "x": 135,
+          "y": 482.42
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 11.5,
+          "text": "Source",
+          "w": 50,
+          "x": 32,
+          "y": 515.66
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "Willow Studio · Cohort extract · 18 June",
+          "w": 763,
+          "x": 81,
+          "y": 515.66
+        },
+        {
+          "fill": "FAF4EF",
+          "h": 121.86,
+          "kind": "rect",
+          "w": 441.0,
+          "x": 32.0,
+          "y": 119.86
+        },
+        {
+          "fill": "A13E1B",
+          "h": 121.86,
+          "kind": "rect",
+          "w": 3.5,
+          "x": 32.0,
+          "y": 119.86
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 20.97,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m4.name"
+          ],
+          "size": 17.0,
+          "text": "Day 30 retention",
+          "w": 339.749,
+          "x": 49.0,
+          "y": 135.53
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "Pending",
+          "w": 68.251,
+          "x": 390.749,
+          "y": 137.85
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 30.25,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m4.value"
+          ],
+          "size": 25,
+          "text": "Not mature",
+          "w": 133.072,
+          "x": 49.0,
+          "y": 157.92
+        },
+        {
+          "kind": "line",
+          "stroke": "BDAFA4",
+          "weight": 1.0,
+          "x": 194.0720837064995,
+          "x2": 194.0720837064995,
+          "y": 164.42,
+          "y2": 181.42
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 20.39,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m4.comparison"
+          ],
+          "size": 16.5,
+          "text": "No estimate",
+          "w": 246.928,
+          "x": 208.072,
+          "y": 164.1
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 36.05,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m4.note"
+          ],
+          "size": 15,
+          "text": "The first invited account is still five days short of\nthe observation window.",
+          "w": 408.0,
+          "x": 49.0,
+          "y": 190.92
+        },
+        {
+          "fill": "FAF4EF",
+          "h": 121.86,
+          "kind": "rect",
+          "w": 441.0,
+          "x": 487.0,
+          "y": 119.86
+        },
+        {
+          "fill": "A13E1B",
+          "h": 121.86,
+          "kind": "rect",
+          "w": 3.5,
+          "x": 487.0,
+          "y": 119.86
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 20.97,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m3.name"
+          ],
+          "size": 17.0,
+          "text": "Converted by day 7",
+          "w": 347.818,
+          "x": 504.0,
+          "y": 135.53
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "145575",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "Subset",
+          "w": 60.182,
+          "x": 853.818,
+          "y": 137.85
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 30.25,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m3.value"
+          ],
+          "size": 25,
+          "text": "18.3%",
+          "w": 71.643,
+          "x": 504.0,
+          "y": 157.92
+        },
+        {
+          "kind": "line",
+          "stroke": "BDAFA4",
+          "weight": 1.0,
+          "x": 587.6433537775076,
+          "x2": 587.6433537775076,
+          "y": 164.42,
+          "y2": 181.42
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 20.39,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m3.comparison"
+          ],
+          "size": 16.5,
+          "text": "−2.4 pp",
+          "w": 308.357,
+          "x": 601.643,
+          "y": 164.1
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m3.note"
+          ],
+          "size": 15,
+          "text": "The comparison uses matured accounts only.",
+          "w": 408.0,
+          "x": 504.0,
+          "y": 190.92
+        },
+        {
+          "fill": "EFF4F6",
+          "h": 28.8,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 252.72
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "Measure",
+          "w": 190.7,
+          "x": 42,
+          "y": 259.58
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "Reading",
+          "w": 134.6,
+          "x": 249.7,
+          "y": 259.58
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "Comparison",
+          "w": 96.6,
+          "x": 401.3,
+          "y": 259.58
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "Basis & context",
+          "w": 403.1,
+          "x": 514.9,
+          "y": 259.58
+        },
+        {
+          "kind": "line",
+          "stroke": "9DB3BC",
+          "weight": 0.85,
+          "x": 32,
+          "x2": 928,
+          "y": 281.52,
+          "y2": 281.52
+        },
+        {
+          "fill": "F3F9F8",
+          "h": 69.977,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 281.97
+        },
+        {
+          "fill": "00645C",
+          "h": 69.977,
+          "kind": "rect",
+          "w": 3,
+          "x": 32,
+          "y": 281.97
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.23,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m2.name"
+          ],
+          "size": 15.5,
+          "text": "Activation within 24 hours",
+          "w": 190.7,
+          "x": 42,
+          "y": 307.968
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 20.68,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m2.value"
+          ],
+          "size": 16.75,
+          "text": "64.2%",
+          "w": 134.6,
+          "x": 249.7,
+          "y": 307.243
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m2.comparison"
+          ],
+          "size": 15,
+          "text": "+3.1 pp",
+          "w": 96.6,
+          "x": 401.3,
+          "y": 308.258
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 36.05,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m2.note"
+          ],
+          "size": 15,
+          "text": "Activation requires one saved project and one\ninvited teammate.",
+          "w": 403.1,
+          "x": 514.9,
+          "y": 299.558
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.7,
+          "x": 32,
+          "x2": 928,
+          "y": 352.39666666666665,
+          "y2": 352.39666666666665
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.23,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m1.name"
+          ],
+          "size": 15.5,
+          "text": "New trials",
+          "w": 190.7,
+          "x": 42,
+          "y": 371.16
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 20.68,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m1.value"
+          ],
+          "size": 16.75,
+          "text": "3,180",
+          "w": 134.6,
+          "x": 249.7,
+          "y": 370.435
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m1.comparison"
+          ],
+          "size": 15,
+          "text": "+28% vs May",
+          "w": 96.6,
+          "x": 401.3,
+          "y": 371.45
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m1.note"
+          ],
+          "size": 15,
+          "text": "Partner invitations accounted for most of the increase.",
+          "w": 403.1,
+          "x": 514.9,
+          "y": 371.45
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.7,
+          "x": 32,
+          "x2": 928,
+          "y": 407.9033333333333,
+          "y2": 407.9033333333333
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.23,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m5.name"
+          ],
+          "size": 15.5,
+          "text": "Education referrals",
+          "w": 190.7,
+          "x": 42,
+          "y": 426.672
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 20.68,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m5.value"
+          ],
+          "size": 16.75,
+          "text": "<20",
+          "w": 61.987,
+          "x": 249.7,
+          "y": 425.947
+        },
+        {
+          "fill": "FFF1E2",
+          "h": 19.44,
+          "kind": "rect",
+          "w": 64.613,
+          "x": 286.843,
+          "y": 425.942
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 15.17,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12,
+          "text": "Withheld",
+          "w": 64.613,
+          "x": 286.843,
+          "y": 428.702
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m5.comparison"
+          ],
+          "size": 15,
+          "text": "Suppressed",
+          "w": 96.6,
+          "x": 401.3,
+          "y": 426.962
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "m5.note"
+          ],
+          "size": 15,
+          "text": "Excluded from segment ranking to protect small groups.",
+          "w": 403.1,
+          "x": 514.9,
+          "y": 426.962
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.7,
+          "x": 32,
+          "x2": 928,
+          "y": 463.41999999999996,
+          "y2": 463.41999999999996
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "brief/1",
+  "kind": "evidence",
+  "language": "en",
+  "title": "More trials, less evidence of retention",
+  "audience": "Product growth review",
+  "task": "Separate observed conversion from unobserved outcomes before deciding on a launch.",
+  "decision": "Keep the invitation pilot at its current size until the new cohort reaches day 30.",
+  "caveat": "Cohorts use first sign-up, not first payment. Small segments are suppressed below 20 accounts.",
+  "source": "Willow Studio · Cohort extract · 18 June",
+  "metrics": [
+    {
+      "id": "m1",
+      "name": "New trials",
+      "value": "3,180",
+      "comparison": "+28% vs May",
+      "note": "Partner invitations accounted for most of the increase.",
+      "priority": "normal"
+    },
+    {
+      "id": "m2",
+      "name": "Activation within 24 hours",
+      "value": "64.2%",
+      "comparison": "+3.1 pp",
+      "note": "Activation requires one saved project and one invited teammate.",
+      "priority": "focus"
+    },
+    {
+      "id": "m3",
+      "name": "Converted by day 7",
+      "value": "18.3%",
+      "comparison": "−2.4 pp",
+      "note": "The comparison uses matured accounts only.",
+      "priority": "alert"
+    },
+    {
+      "id": "m4",
+      "name": "Day 30 retention",
+      "value": "Not mature",
+      "comparison": "No estimate",
+      "note": "The first invited account is still five days short of the observation window.",
+      "priority": "alert"
+    },
+    {
+      "id": "m5",
+      "name": "Education referrals",
+      "value": "<20",
+      "comparison": "Suppressed",
+      "note": "Excluded from segment ranking to protect small groups.",
+      "priority": "normal"
+    }
+  ]
+}

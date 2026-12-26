@@ -1,0 +1,85 @@
+{
+  "audience": "Municipal finance committee",
+  "caveat": "Intervals describe measurement uncertainty. The cost model excludes road closures, and savings assume the leak is repaired before August.",
+  "decision": "Authorize a $42k survey of the north loop. Defer the replacement decision until the night test.",
+  "kind": "evidence",
+  "language": "en",
+  "metrics": [
+    {
+      "comparison": "+0.2 ML/d",
+      "id": "m1",
+      "name": "Water supplied",
+      "note": "Weather-adjusted daily mean.",
+      "priority": "normal",
+      "value": "7.8 ML/d"
+    },
+    {
+      "comparison": "+2.1 pp",
+      "id": "m2",
+      "name": "Unbilled share",
+      "note": "Includes fire-service draws and meter error.",
+      "priority": "focus",
+      "value": "14.6%"
+    },
+    {
+      "comparison": "±0.13 ML/d",
+      "id": "m3",
+      "name": "North loop loss",
+      "note": "Estimated from a pair of pressure zones sharing a bypass valve.",
+      "priority": "alert",
+      "value": "0.49 ML/d"
+    },
+    {
+      "comparison": "±0.07 ML/d",
+      "id": "m4",
+      "name": "South loop loss",
+      "note": "Within the seasonal band.",
+      "priority": "normal",
+      "value": "0.11 ML/d"
+    },
+    {
+      "comparison": "+1 year",
+      "id": "m5",
+      "name": "Oldest main",
+      "note": "The oldest section lies under a freight road.",
+      "priority": "normal",
+      "value": "71 years"
+    },
+    {
+      "comparison": "Valid 14 days",
+      "id": "m6",
+      "name": "Survey quote",
+      "note": "Includes night access and reinstatement.",
+      "priority": "focus",
+      "value": "$42,000"
+    },
+    {
+      "comparison": "Class 4",
+      "id": "m7",
+      "name": "Repair range",
+      "note": "No trench design has been approved.",
+      "priority": "normal",
+      "value": "$0.8–1.4m"
+    },
+    {
+      "comparison": "−$14k revision",
+      "id": "m8",
+      "name": "Expected annual saving",
+      "note": "Lower pumping prices changed the estimate.",
+      "priority": "normal",
+      "value": "$96k"
+    },
+    {
+      "comparison": "Model only",
+      "id": "m9",
+      "name": "Avoided call-outs",
+      "note": "No savings are booked in the current year.",
+      "priority": "normal",
+      "value": "3–5 / year"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "Ridge Water · Provisional network review · FY26 Q2",
+  "task": "Decide whether to release the initial investigation budget, keeping estimates distinct from actuals.",
+  "title": "A leak in the north loop needs a closer look"
+}

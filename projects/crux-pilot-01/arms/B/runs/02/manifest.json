@@ -1,0 +1,43 @@
+{
+  "call": 2,
+  "cases": [
+    "03_water",
+    "07_orientation"
+  ],
+  "commit": "c5630e26d6fd5e34833df900c37624acc652cd5d",
+  "elapsed_s": 274.74,
+  "elapsed_to_submission_s": 271.693,
+  "ended": "2026-12-26T05:21:35.488+00:00",
+  "final": false,
+  "over_budget": false,
+  "source_sha256": "7ded1a17cc2b574c3a365b04140696c7d6321a8ed9923bcde068dede943fd0e9",
+  "started": "2026-12-26T05:21:32.438+00:00",
+  "summary": {
+    "cases": 2,
+    "completed": 2,
+    "edit_probes": 2,
+    "editable": 90,
+    "issues": {
+      "box_overflow": 0,
+      "check_extra_numbers": 0,
+      "collisions": 0,
+      "critical_missing": 0,
+      "invisible": 0,
+      "low_contrast": 0,
+      "missing": 0,
+      "objects_outside": 0,
+      "pdf_unmatched": 0,
+      "slide_clipped": 0,
+      "split": 0,
+      "under_11pt": 0,
+      "unverified_refs": 0
+    },
+    "pages": 2,
+    "required": 90,
+    "severe": 0,
+    "total_s": 3.041,
+    "visible": 90
+  },
+  "tag": "A 行内联结：按口径排序，动作、条件和去向同排",
+  "wall_to_submission_s": 271.693
+}

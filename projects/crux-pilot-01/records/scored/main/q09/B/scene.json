@@ -1,0 +1,1156 @@
+{
+  "schema": "scene/1",
+  "slides": [
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 31.75,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "title"
+          ],
+          "size": 25,
+          "text": "The summer recording forecast is over budget",
+          "w": 764,
+          "x": 32,
+          "y": 12.0
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Festival producers",
+          "w": 110,
+          "x": 818,
+          "y": 19.735
+        },
+        {
+          "fill": "112F40",
+          "h": 43.61,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 50.75
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9FF1D9",
+          "font": "Lato",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "DECISION",
+          "w": 82,
+          "x": 45,
+          "y": 65.1175
+        },
+        {
+          "kind": "line",
+          "stroke": "5D8187",
+          "weight": 1,
+          "x": 126,
+          "x2": 126,
+          "y": 60.75,
+          "y2": 84.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 24.61,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "decision"
+          ],
+          "size": 19,
+          "text": "Hold new commitments. Ask for a revised studio hire quote before signing.",
+          "w": 771,
+          "x": 141,
+          "y": 61.25
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "Civic Sound · Cost review · Version 5",
+          "w": 611,
+          "x": 32,
+          "y": 516.315
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "Evidence & limits",
+          "w": 209,
+          "x": 658,
+          "y": 516.315
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 33.66,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 473.6550000000001
+        },
+        {
+          "fill": "9A391A",
+          "h": 33.66,
+          "kind": "rect",
+          "w": 3.5,
+          "x": 32,
+          "y": 473.6550000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "LIMITS",
+          "w": 91,
+          "x": 45,
+          "y": 483.3450000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "caveat"
+          ],
+          "size": 14,
+          "text": "The forecast includes tax but excludes possible rebates. Unconfirmed savings must not be booked against the funding gap.",
+          "w": 771,
+          "x": 141,
+          "y": 482.1550000000001
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 127.54620000000003,
+          "kind": "rect",
+          "w": 441.0,
+          "x": 32.0,
+          "y": 107.36
+        },
+        {
+          "fill": "9A391A",
+          "h": 2,
+          "kind": "rect",
+          "w": 441.0,
+          "x": 32.0,
+          "y": 107.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v58.name"
+          ],
+          "size": 15.5,
+          "text": "Studio hire quote",
+          "w": 301.0,
+          "x": 47.0,
+          "y": 123.62780000000001
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "Quote",
+          "w": 102,
+          "x": 356.0,
+          "y": 125.4128
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 31.154999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v58.value"
+          ],
+          "size": 24.5,
+          "text": "+14%",
+          "w": 208.91,
+          "x": 47.0,
+          "y": 158.34060000000002
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 1.3,
+          "x": 259.90999999999997,
+          "x2": 259.90999999999997,
+          "y": 160.34060000000002,
+          "y2": 185.49560000000002
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v58.comparison"
+          ],
+          "size": 14.5,
+          "text": "Since tender",
+          "w": 190.09,
+          "x": 270.90999999999997,
+          "y": 164.2906
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "20394A",
+          "font": "Lato",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v58.note"
+          ],
+          "size": 12.5,
+          "text": "The rate expires before the next scheduled approval meeting.",
+          "w": 411.0,
+          "x": 47.0,
+          "y": 203.76340000000005
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 127.54620000000003,
+          "kind": "rect",
+          "w": 441.0,
+          "x": 487.0,
+          "y": 107.36
+        },
+        {
+          "fill": "9A391A",
+          "h": 2,
+          "kind": "rect",
+          "w": 441.0,
+          "x": 487.0,
+          "y": 107.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v79.name"
+          ],
+          "size": 15.5,
+          "text": "Headroom",
+          "w": 411.0,
+          "x": 502.0,
+          "y": 123.62780000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 31.154999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v79.value"
+          ],
+          "size": 24.5,
+          "text": "−$15,100",
+          "w": 208.91,
+          "x": 502.0,
+          "y": 158.34060000000002
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 1.3,
+          "x": 714.91,
+          "x2": 714.91,
+          "y": 160.34060000000002,
+          "y2": 185.49560000000002
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v79.comparison"
+          ],
+          "size": 14.5,
+          "text": "Against budget",
+          "w": 190.09,
+          "x": 725.91,
+          "y": 164.2906
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "20394A",
+          "font": "Lato",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v79.note"
+          ],
+          "size": 12.5,
+          "text": "Negative means a funding shortfall.",
+          "w": 411.0,
+          "x": 502.0,
+          "y": 203.76340000000005
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "Type",
+          "w": 86,
+          "x": 36,
+          "y": 245.5637
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "Measure",
+          "w": 135,
+          "x": 137,
+          "y": 245.5637
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "Reading",
+          "w": 88,
+          "x": 282,
+          "y": 245.5637
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "Reference",
+          "w": 100,
+          "x": 380,
+          "y": 245.5637
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "Notes and scope",
+          "w": 428,
+          "x": 490,
+          "y": 245.5637
+        },
+        {
+          "kind": "line",
+          "stroke": "3D5969",
+          "weight": 1,
+          "x": 32,
+          "x2": 928,
+          "y": 264.9062,
+          "y2": 264.9062
+        },
+        {
+          "fill": "F1EEF9",
+          "h": 47.78720000000002,
+          "kind": "rect",
+          "w": 95,
+          "x": 32,
+          "y": 265.6062
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "5C4586",
+          "font": "Lato",
+          "h": 29.369999999999997,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "Ranges &\nestimates",
+          "w": 86,
+          "x": 36,
+          "y": 275.81480000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v52.name"
+          ],
+          "size": 12.0,
+          "text": "Forecast at completion",
+          "w": 135,
+          "x": 137,
+          "y": 270.06300000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "5C4586",
+          "font": "Lato",
+          "h": 18.064999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v52.value"
+          ],
+          "size": 13.5,
+          "text": "$210,100",
+          "w": 88,
+          "x": 282,
+          "y": 269.1705
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v52.comparison"
+          ],
+          "size": 12.0,
+          "text": "Tax included",
+          "w": 100,
+          "x": 380,
+          "y": 270.06300000000005
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v52.note"
+          ],
+          "size": 12.0,
+          "text": "Based on the latest quotes for all suppliers.",
+          "w": 428,
+          "x": 490,
+          "y": 270.06300000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 289.49980000000005,
+          "y2": 289.49980000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v87.name"
+          ],
+          "size": 12.0,
+          "text": "Release lead time",
+          "w": 135,
+          "x": 137,
+          "y": 294.6566000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "5C4586",
+          "font": "Lato",
+          "h": 18.064999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v87.value"
+          ],
+          "size": 13.5,
+          "text": "5–8 days",
+          "w": 88,
+          "x": 282,
+          "y": 293.76410000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v87.comparison"
+          ],
+          "size": 12.0,
+          "text": "Working days",
+          "w": 100,
+          "x": 380,
+          "y": 294.6566000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v87.note"
+          ],
+          "size": 12.0,
+          "text": "Requires both signatories.",
+          "w": 428,
+          "x": 490,
+          "y": 294.6566000000001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 314.0934000000001,
+          "y2": 314.0934000000001
+        },
+        {
+          "fill": "F1F5F7",
+          "h": 121.56800000000004,
+          "kind": "rect",
+          "w": 95,
+          "x": 32,
+          "y": 314.7934000000001
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "Context",
+          "w": 86,
+          "x": 36,
+          "y": 368.1399000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v89.name"
+          ],
+          "size": 12.0,
+          "text": "Potential rebate",
+          "w": 135,
+          "x": 137,
+          "y": 319.2502000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.064999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v89.value"
+          ],
+          "size": 13.5,
+          "text": "Unconfirmed",
+          "w": 88,
+          "x": 282,
+          "y": 318.3577000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v89.comparison"
+          ],
+          "size": 12.0,
+          "text": "Excluded",
+          "w": 100,
+          "x": 380,
+          "y": 319.2502000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v89.note"
+          ],
+          "size": 12.0,
+          "text": "Awaiting written confirmation.",
+          "w": 428,
+          "x": 490,
+          "y": 319.2502000000001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 338.6870000000001,
+          "y2": 338.6870000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v83.name"
+          ],
+          "size": 12.0,
+          "text": "Approved budget",
+          "w": 135,
+          "x": 137,
+          "y": 343.84380000000016
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.064999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v83.value"
+          ],
+          "size": 13.5,
+          "text": "$195,000",
+          "w": 88,
+          "x": 282,
+          "y": 342.9513000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v83.comparison"
+          ],
+          "size": 12.0,
+          "text": "Fixed",
+          "w": 100,
+          "x": 380,
+          "y": 343.84380000000016
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v83.note"
+          ],
+          "size": 12.0,
+          "text": "Includes the initial reserve.",
+          "w": 428,
+          "x": 490,
+          "y": 343.84380000000016
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 363.28060000000016,
+          "y2": 363.28060000000016
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v32.name"
+          ],
+          "size": 12.0,
+          "text": "Disputed invoices",
+          "w": 135,
+          "x": 137,
+          "y": 368.4374000000002
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.064999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v32.value"
+          ],
+          "size": 13.5,
+          "text": "0",
+          "w": 88,
+          "x": 282,
+          "y": 367.54490000000015
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v32.comparison"
+          ],
+          "size": 12.0,
+          "text": "No change",
+          "w": 100,
+          "x": 380,
+          "y": 368.4374000000002
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v32.note"
+          ],
+          "size": 12.0,
+          "text": "All previous exceptions are closed.",
+          "w": 428,
+          "x": 490,
+          "y": 368.4374000000002
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 387.8742000000002,
+          "y2": 387.8742000000002
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v88.name"
+          ],
+          "size": 12.0,
+          "text": "Paid to date",
+          "w": 135,
+          "x": 137,
+          "y": 393.03100000000023
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.064999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v88.value"
+          ],
+          "size": 13.5,
+          "text": "$48,750",
+          "w": 88,
+          "x": 282,
+          "y": 392.1385000000002
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v88.comparison"
+          ],
+          "size": 12.0,
+          "text": "Cleared",
+          "w": 100,
+          "x": 380,
+          "y": 393.03100000000023
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v88.note"
+          ],
+          "size": 12.0,
+          "text": "Invoice dates are used for the cut-off.",
+          "w": 428,
+          "x": 490,
+          "y": 393.03100000000023
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 412.46780000000024,
+          "y2": 412.46780000000024
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v35.name"
+          ],
+          "size": 12.0,
+          "text": "Reserve used",
+          "w": 135,
+          "x": 137,
+          "y": 417.62460000000027
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.064999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v35.value"
+          ],
+          "size": 13.5,
+          "text": "82%",
+          "w": 88,
+          "x": 282,
+          "y": 416.73210000000023
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v35.comparison"
+          ],
+          "size": 12.0,
+          "text": "Of original",
+          "w": 100,
+          "x": 380,
+          "y": 417.62460000000027
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v35.note"
+          ],
+          "size": 12.0,
+          "text": "Internal transfers consume reserve without changing the approved total.",
+          "w": 428,
+          "x": 490,
+          "y": 417.62460000000027
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 437.0614000000003,
+          "y2": 437.0614000000003
+        },
+        {
+          "fill": "E6F5F0",
+          "h": 23.19360000000001,
+          "kind": "rect",
+          "w": 95,
+          "x": 32,
+          "y": 437.76140000000026
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "Quote",
+          "w": 86,
+          "x": 36,
+          "y": 441.9207000000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v16.name"
+          ],
+          "size": 12.0,
+          "text": "Quote uncertainty",
+          "w": 135,
+          "x": 137,
+          "y": 442.2182000000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 18.064999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v16.value"
+          ],
+          "size": 13.5,
+          "text": "±3.5%",
+          "w": 88,
+          "x": 282,
+          "y": 441.32570000000027
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v16.comparison"
+          ],
+          "size": 12.0,
+          "text": "Indicative",
+          "w": 100,
+          "x": 380,
+          "y": 442.2182000000003
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v16.note"
+          ],
+          "size": 12.0,
+          "text": "Excludes changes to the scope.",
+          "w": 428,
+          "x": 490,
+          "y": 442.2182000000003
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 461.6550000000003,
+          "y2": 461.6550000000003
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "1 / 1",
+          "w": 54,
+          "x": 874,
+          "y": 516.315
+        }
+      ]
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 # astra-lab
 
-十个可在本地运行的项目，包含三款离线游戏，以及调度优化、代码分析、区间推理、演示设计、图形编程和创意作品评测实验。每个项目都提供源码、示例、测试与复现说明。
+十一个可在本地运行的项目，包含三款离线游戏，以及调度优化、代码分析、区间推理、演示设计、图形编程、创意作品评测和开发方法实验。每个项目都提供源码、示例、测试与复现说明。
 
-Ten local projects include three offline games and experiments in scheduling, code analysis, interval reasoning, presentation design, graphics programming and creative evaluation. Each project includes source, examples, tests and reproduction notes.
+Eleven local projects include three offline games and experiments in scheduling, code analysis, interval reasoning, presentation design, graphics programming, creative evaluation and development methods. Each project includes source, examples, tests and reproduction notes.
 
 **[下载源码 ZIP](https://github.com/Bwly999/astra-lab/archive/refs/heads/main.zip) · [English guide](#english-guide)**
 
@@ -22,6 +22,7 @@ Ten local projects include three offline games and experiments in scheduling, co
 | [失落未来](projects/lost-tomorrow/) | 转动六件三维遗物，串起 18 个观察点的线索，重写消失九百年的城市档案。 | [考古推理](projects/lost-tomorrow/dist/Lost-Tomorrow.html) |
 | [咒语工坊](projects/spellforge/) | 试试“重力反转”，再给蓝星加上透明属性，观察碰撞规则怎样变化。 | [物理沙盒](projects/spellforge/Spellforge.html) |
 | [Fold 视觉压缩实验室](projects/visual-compression-lab/) | 把 D01 中的等候时间从 18 改为 22，观察柱形和结论一起更新，再导出可编辑的 PowerPoint。 | [离线工作台](projects/visual-compression-lab/lab.html) |
+| [CRUX Pilot 01](projects/crux-pilot-01/) | 先看 Q04 的两份可编辑简报，判断哪份更容易核对分母和缺失值。再查[逐题评分](projects/crux-pilot-01/analysis/grades.csv)。 | [10 页研究报告](projects/crux-pilot-01/docs/CRUX-Pilot-01.pdf) |
 
 ## 结果与边界
 
@@ -35,6 +36,7 @@ Ten local projects include three offline games and experiments in scheduling, co
 - **失落未来**　[无提示通关与布局检查](projects/lost-tomorrow/docs/TESTS.md)覆盖六道关联谜题、九种布局和禁用 WebGL 的运行方式。
 - **咒语工坊**　[33 项单元测试与 105 项浏览器检查](projects/spellforge/docs/TESTING.md)通过。12 道主线和 3 道隐藏挑战均取得金印。三款游戏的触屏测试都使用浏览器模拟，未在手机真机验证。
 - **视觉压缩**　[12 个留出任务](projects/visual-compression-lab/results/summary.json)生成相同的有序图元与 SVG。按 `o200k_base` 估算，逐图元 JSON、自动提取重复模式、JSX 风格标签和 Fold 的输出分别为 28,779、10,576、2,330 和 1,769 个 token。每次计入任务与指南后，标签和 Fold 的总数分别为 8,484 和 8,331，差距缩至 **1.8%**。[研究报告](projects/visual-compression-lab/docs/Fold-Research.pdf)只统计程序与输入文本长度。未做独立模型试写、模型内部推理测量、真人评测或 PowerPoint 实机验证。
+- **开发方法**　[CRUX 的独立模型盲评](projects/crux-pilot-01/docs/EVIDENCE.md)覆盖 16 题 × 4 个版本，共 64 次评分，真人评分为 0。BASE、A、B、C 的平均档位依次为 2.8125、4.7500、4.1875、4.3125。三组对 BASE 均为 16 胜 0 平 0 负。每组只开发一次，每题只有一位模型评审。直接给目标的 A 组也自发探索了三种机制，无法据此认定强制多路线更优。另 8 题只做机械验收。[独立复跑](projects/crux-pilot-01/provenance/replay.jsonl)的 96 份正式成品及 122 张页面图一致。
 
 ## English guide
 
@@ -52,12 +54,13 @@ Ten local projects include three offline games and experiments in scheduling, co
 | [Lost Tomorrow](projects/lost-tomorrow/) | Rotate six 3D relics and connect 18 clues across six puzzles. [Checks](projects/lost-tomorrow/docs/TESTS.md) include a hint-free run, nine layouts and a software renderer. | The story and puzzles are in Chinese. |
 | [Spellforge](projects/spellforge/) | Change gravity and collisions with Chinese or English spells. [33 unit tests and 105 browser checks](projects/spellforge/docs/TESTING.md) passed. All 15 challenges earned gold seals. | Touch checks for all three games used emulation. Physical phones remain untested. |
 | [Fold](projects/visual-compression-lab/docs/english.md) | Across 12 held-out tasks with identical SVG, estimated output lengths were 28,779 tokens for JSON, 10,576 for inferred repeats, 2,330 for JSX-style tags and 1,769 for Fold. [Adding each task and guide](projects/visual-compression-lab/REPORT.md) reduced Fold’s advantage over tags to 1.8%. | These estimates measure text length. Independent model trials, internal reasoning, human evaluation and desktop PowerPoint remain untested. |
+| [CRUX Pilot 01](projects/crux-pilot-01/) | Four independent model judges gave [64 blind ratings](projects/crux-pilot-01/analysis/grades.csv) across 16 tasks. Mean grades for BASE, A, B and C were 2.8125, 4.7500, 4.1875 and 4.3125. Each variant beat BASE on all 16 tasks. Replays matched 96 decks and 122 PNGs including the ungraded stress set. | One development run per arm, one judge per task and no human ratings. Goal-only A also explored three mechanisms. The pilot cannot establish an advantage for mandating multiple approaches. |
 
 ## 本地验证 · Reproduce locally
 
-在仓库根目录运行。以下快速检查使用 Node.js 20+（咒语工坊与 Fold 使用 22+）和 Python 3.10+（Creative Benchmark 需要 3.11+），无需安装项目依赖。完整扫描、渲染和浏览器测试所需的依赖见各项目说明。
+在仓库根目录运行。以下快速检查使用 Node.js 20+（咒语工坊与 Fold 使用 22+）和 Python 3.10+（Creative Benchmark 需要 3.11+，CRUX 使用 3.12），无需安装项目依赖。完整扫描、渲染和浏览器测试所需的依赖见各项目说明。
 
-Run from the repository root with Node.js 20+ (22+ for Spellforge and Fold) and Python 3.10+ (3.11+ for Creative Benchmark). These quick checks require no additional packages. See the project guides for the full scanner, browser and rendering suites.
+Run from the repository root with Node.js 20+ (22+ for Spellforge and Fold) and Python 3.10+ (3.11+ for Creative Benchmark, 3.12 for CRUX). These quick checks require no additional packages. See the project guides for the full scanner, browser and rendering suites.
 
 ```sh
 (cd projects/algorithm-evolution && npm test && npm run check:evidence)
@@ -70,9 +73,12 @@ Run from the repository root with Node.js 20+ (22+ for Spellforge and Fold) and 
 (cd projects/lost-tomorrow && python3 -X utf8 tests/edition.py && node tests/proof.cjs && node tests/kinematics.cjs)
 (cd projects/spellforge && npm test)
 (cd projects/visual-compression-lab && node tools/build.mjs && npm test)
+(cd projects/crux-pilot-01 && python3 -B restore.py && python3 -B reproduce.py verify && python3 -B supplement.py)
 ```
 
-[Atlas scanner setup](projects/codebase-atlas/README.md#generate-an-atlas) · [RIFT 复现](projects/rift/research/reproduce.md) · [PPT 完整构建](projects/ppt-visual-lab/README.md) · [Visual DNA browser tests](projects/visual-dna/README.md#verify-and-reproduce) · [Creative Benchmark calibration](projects/creative-benchmark/CONTRIBUTING.md#local-checks) · [Fold reproduction](projects/visual-compression-lab/docs/reproduction.md)
+[Atlas scanner setup](projects/codebase-atlas/README.md#generate-an-atlas) · [RIFT 复现](projects/rift/research/reproduce.md) · [PPT 完整构建](projects/ppt-visual-lab/README.md) · [Visual DNA browser tests](projects/visual-dna/README.md#verify-and-reproduce) · [Creative Benchmark calibration](projects/creative-benchmark/CONTRIBUTING.md#local-checks) · [Fold reproduction](projects/visual-compression-lab/docs/reproduction.md) · [CRUX 离线图册与复算](projects/crux-pilot-01/README.md#从解压目录复现)
+
+CRUX 首次检查会从本地证据包还原原始文件，保留已有文件。The first CRUX check restores missing files from local evidence bundles and leaves existing files intact.
 
 ## 许可与来源 · Licenses and sources
 

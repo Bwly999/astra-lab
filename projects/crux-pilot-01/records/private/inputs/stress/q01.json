@@ -1,0 +1,109 @@
+{
+  "audience": "生产一线领班",
+  "caveat": "25 条记录缺少办结时间，计算中位数时已排除。各区域占比的分母仅包含已分配的记录。 复核范围不含截止后收到的修订记录，引用时请保留版本号。",
+  "decision": "先在装配区加派人手试行 14 天，再考虑调整全部定制订单的排班。",
+  "kind": "evidence",
+  "language": "zh",
+  "metrics": [
+    {
+      "comparison": "增加 12 个百分点",
+      "id": "v29",
+      "name": "装配区积压占比",
+      "note": "仅计算可以确认所属区域的未办结记录。",
+      "priority": "alert",
+      "value": "32%"
+    },
+    {
+      "comparison": "隐藏精确值",
+      "id": "v51",
+      "name": "重复登记",
+      "note": "小样本组不展示精确数量。",
+      "priority": "normal",
+      "value": "<10"
+    },
+    {
+      "comparison": "−4.5%",
+      "id": "v75",
+      "name": "新增定制订单",
+      "note": "按进入队列的时间统计，包括尚未办结的记录。",
+      "priority": "normal",
+      "value": "15,957"
+    },
+    {
+      "comparison": "每周",
+      "id": "v38",
+      "name": "临时增援成本",
+      "note": "估算只包括工资和交接时间。",
+      "priority": "focus",
+      "value": "¥710"
+    },
+    {
+      "comparison": "增加 13 分钟",
+      "id": "v48",
+      "name": "等待时间中位数",
+      "note": "从登记到首次响应，仅含已完成记录。",
+      "priority": "focus",
+      "value": "115 分钟"
+    },
+    {
+      "comparison": "统计截止时点",
+      "id": "v43",
+      "name": "尚未分配",
+      "note": "不计入区域占比。",
+      "priority": "normal",
+      "value": "2"
+    },
+    {
+      "comparison": "时点值",
+      "id": "v46",
+      "name": "质量复核等待中",
+      "note": "数据取自另一条队列，其中可能包含时间字段完整的记录。",
+      "priority": "normal",
+      "value": "25"
+    },
+    {
+      "comparison": "±2 个百分点",
+      "id": "v74",
+      "name": "周末占比",
+      "note": "按轮换抽样估计。",
+      "priority": "normal",
+      "value": "11%"
+    },
+    {
+      "comparison": "无历史口径",
+      "id": "v11",
+      "name": "结束时间缺失",
+      "note": "统计期内导入系统更换了时间字段，无法按旧口径比较。",
+      "priority": "alert",
+      "value": "25"
+    },
+    {
+      "comparison": "下降 0.3 个百分点",
+      "id": "v12",
+      "name": "超过截止时间到达",
+      "note": "该区域刚刚更改接收时段，解读这一指标时应同时查看新的排班表。",
+      "priority": "focus",
+      "value": "5.1%"
+    },
+    {
+      "comparison": "暂无估算",
+      "id": "v81",
+      "name": "首次复核",
+      "note": "复核人员尚未完成一个完整工作周。",
+      "priority": "normal",
+      "value": "待定"
+    },
+    {
+      "comparison": "持平",
+      "id": "v68",
+      "name": "升级处理",
+      "note": "没有正式转交记录。",
+      "priority": "normal",
+      "value": "0"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "小河工坊 · 周台账 · 第 30 周 · GIYJZX001XB0NS4C29J74YAL9G2S",
+  "task": "判断是否值得调整班次，同时交代比较数据的局限。",
+  "title": "装配区的定制订单积压需要定点处理"
+}

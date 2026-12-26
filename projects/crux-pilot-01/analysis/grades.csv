@@ -1,0 +1,17 @@
+case,family,subtype_exploratory,language,panel,base,A,B,C
+q01,evidence,service,en,panel1,3,5,4,4
+q02,evidence,budget,en,panel2,3,5,4,4
+q03,process,no_return,en,panel3,3,5,4,5
+q04,evidence,service,zh,panel4,3,5,4,4
+q05,process,no_return,en,panel1,3,5,4,5
+q06,evidence,service,en,panel2,3,5,4,4
+q07,process,return,en,panel3,2,4,5,4
+q08,evidence,service,en,panel4,3,5,4,4
+q09,evidence,budget,en,panel1,3,5,4,4
+q10,process,return,zh,panel2,3,5,4,4
+q11,evidence,budget,zh,panel3,3,5,4,5
+q12,process,return,zh,panel4,3,4,5,4
+q13,process,no_return,en,panel1,2,4,4,5
+q14,process,return,en,panel2,2,4,5,4
+q15,evidence,budget,en,panel3,3,5,4,4
+q16,process,no_return,en,panel4,3,5,4,5

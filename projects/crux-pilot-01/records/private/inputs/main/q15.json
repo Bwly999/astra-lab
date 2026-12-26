@@ -1,0 +1,61 @@
+{
+  "audience": "Tour finance committee",
+  "caveat": "The forecast includes tax but excludes possible rebates. Unconfirmed savings must not be booked against the funding gap.",
+  "decision": "Hold new commitments. Ask for a revised sets and props quote before signing.",
+  "kind": "evidence",
+  "language": "en",
+  "metrics": [
+    {
+      "comparison": "Fixed",
+      "id": "v32",
+      "name": "Approved budget",
+      "note": "Includes the initial reserve.",
+      "priority": "normal",
+      "value": "$90,000"
+    },
+    {
+      "comparison": "Excluded",
+      "id": "v88",
+      "name": "Potential rebate",
+      "note": "Awaiting written confirmation.",
+      "priority": "focus",
+      "value": "Unconfirmed"
+    },
+    {
+      "comparison": "Tax included",
+      "id": "v82",
+      "name": "Forecast at completion",
+      "note": "Based on the latest quotes for all suppliers.",
+      "priority": "focus",
+      "value": "$103,000"
+    },
+    {
+      "comparison": "Against budget",
+      "id": "v64",
+      "name": "Headroom",
+      "note": "Negative means a funding shortfall.",
+      "priority": "alert",
+      "value": "−$13,000"
+    },
+    {
+      "comparison": "Since tender",
+      "id": "v17",
+      "name": "Sets and props quote",
+      "note": "The rate expires before the next scheduled approval meeting.",
+      "priority": "alert",
+      "value": "+15%"
+    },
+    {
+      "comparison": "Cleared",
+      "id": "v25",
+      "name": "Paid to date",
+      "note": "Invoice dates are used for the cut-off.",
+      "priority": "normal",
+      "value": "$23,400"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "June Theatre · Cost review · Version 3",
+  "task": "Decide whether to sign a new agreement. Separate actual costs, exposure and uncertain offsets.",
+  "title": "The touring set forecast is over budget"
+}

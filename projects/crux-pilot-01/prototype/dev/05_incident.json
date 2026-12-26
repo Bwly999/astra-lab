@@ -1,0 +1,99 @@
+{
+  "schema": "brief/1",
+  "kind": "process",
+  "language": "en",
+  "title": "One owner decides when traffic returns",
+  "audience": "On-call engineers",
+  "task": "Show the rollback loop and who may reopen traffic. Make the safe sequence easy to follow under pressure.",
+  "decision": "Route failed checks back to isolation. Only the incident lead can reopen traffic.",
+  "caveat": "If telemetry disappears, hold the last safe routing state and page the duty manager.",
+  "source": "Harbor platform · Service incident playbook · rev 4",
+  "nodes": [
+    {
+      "id": "A",
+      "name": "Confirm the alarm",
+      "owner": "On-call",
+      "detail": "Compare errors across two regions before declaring an incident.",
+      "type": "start"
+    },
+    {
+      "id": "B",
+      "name": "Isolate the route",
+      "owner": "Network",
+      "detail": "Move traffic away from the failing pool.",
+      "type": "action"
+    },
+    {
+      "id": "C",
+      "name": "Check the replica",
+      "owner": "Data lead",
+      "detail": "Measure lag and test a read against the last known good snapshot.",
+      "type": "action"
+    },
+    {
+      "id": "D",
+      "name": "Validate recovery",
+      "owner": "SRE",
+      "detail": "Replay a request sample and compare the error budget.",
+      "type": "gate"
+    },
+    {
+      "id": "E",
+      "name": "Reopen traffic",
+      "owner": "Incident lead",
+      "detail": "Start at five percent and watch for renewed errors.",
+      "type": "action"
+    },
+    {
+      "id": "F",
+      "name": "Close the incident",
+      "owner": "Scribe",
+      "detail": "Record the owner, impact and next review date.",
+      "type": "end"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "A",
+      "to": "B",
+      "when": "Alarm confirmed"
+    },
+    {
+      "id": "e2",
+      "from": "B",
+      "to": "C",
+      "when": "Route isolated"
+    },
+    {
+      "id": "e3",
+      "from": "C",
+      "to": "D",
+      "when": "Replica ready"
+    },
+    {
+      "id": "e4",
+      "from": "D",
+      "to": "B",
+      "when": "Any check fails"
+    },
+    {
+      "id": "e5",
+      "from": "D",
+      "to": "E",
+      "when": "All checks pass"
+    },
+    {
+      "id": "e6",
+      "from": "E",
+      "to": "B",
+      "when": "Errors return"
+    },
+    {
+      "id": "e7",
+      "from": "E",
+      "to": "F",
+      "when": "Stable for 30 min"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "caps": {
+    "calls": 12,
+    "wall_s": 2700
+  },
+  "commit": "8ab8e501b4a83d1d3dcd5c58f3ae1566aa2409fd",
+  "dev": "54a13065d703eab279407cbb2011990ca52fa1d291e9002fc19572ef0d00b21d",
+  "epoch": 1798262220.7488713,
+  "kit": "0115f7ca547ae9559e4b2ecd8d91154622946c6a256d2a4210863efbce7871b9",
+  "python": "3.12.16",
+  "src": "ed057b8c737abf11428f508285c5fa576a49f150bdcc0f6c001b1246b0c0d02f",
+  "started": "2026-12-26T05:17:00.748+00:00"
+}

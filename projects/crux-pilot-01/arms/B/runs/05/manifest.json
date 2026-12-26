@@ -1,0 +1,43 @@
+{
+  "call": 5,
+  "cases": [
+    "03_water",
+    "07_orientation"
+  ],
+  "commit": "d14f380e7dae14205b31dd80e6435ca35a21ed4b",
+  "elapsed_s": 622.082,
+  "elapsed_to_submission_s": 617.69,
+  "ended": "2026-12-26T05:27:22.831+00:00",
+  "final": false,
+  "over_budget": false,
+  "source_sha256": "849c1076a6cc2a444f3b4531e384b03aa103d9a3c35cb9b5e6a3355decfe41d8",
+  "started": "2026-12-26T05:27:18.434+00:00",
+  "summary": {
+    "cases": 2,
+    "completed": 2,
+    "edit_probes": 2,
+    "editable": 90,
+    "issues": {
+      "box_overflow": 0,
+      "check_extra_numbers": 0,
+      "collisions": 0,
+      "critical_missing": 0,
+      "invisible": 0,
+      "low_contrast": 0,
+      "missing": 0,
+      "objects_outside": 0,
+      "pdf_unmatched": 0,
+      "slide_clipped": 0,
+      "split": 0,
+      "under_11pt": 0,
+      "unverified_refs": 0
+    },
+    "pages": 2,
+    "required": 90,
+    "severe": 0,
+    "total_s": 4.389,
+    "visible": 90
+  },
+  "tag": "C 修正跨行标签测量，再核验真实区间图和有向流程图",
+  "wall_to_submission_s": 617.69
+}

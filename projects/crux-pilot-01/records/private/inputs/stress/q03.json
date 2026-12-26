@@ -1,0 +1,109 @@
+{
+  "audience": "Depot general manager",
+  "caveat": "The forecast includes tax but excludes possible rebates. Unconfirmed savings must not be booked against the funding gap. Keep this version reference with any extract. Corrections received after closing are excluded.",
+  "decision": "Hold new commitments. Ask for a revised electrical work quote before signing.",
+  "kind": "evidence",
+  "language": "en",
+  "metrics": [
+    {
+      "comparison": "Working days",
+      "id": "v89",
+      "name": "Release lead time",
+      "note": "Requires both signatories.",
+      "priority": "normal",
+      "value": "5–8 days"
+    },
+    {
+      "comparison": "Against budget",
+      "id": "v43",
+      "name": "Headroom",
+      "note": "Negative means a funding shortfall.",
+      "priority": "alert",
+      "value": "−$16,400"
+    },
+    {
+      "comparison": "Of original",
+      "id": "v26",
+      "name": "Reserve used",
+      "note": "Internal transfers consume reserve without changing the approved total.",
+      "priority": "normal",
+      "value": "52%"
+    },
+    {
+      "comparison": "Excluded",
+      "id": "v13",
+      "name": "Potential rebate",
+      "note": "Awaiting written confirmation.",
+      "priority": "focus",
+      "value": "Unconfirmed"
+    },
+    {
+      "comparison": "Cleared",
+      "id": "v28",
+      "name": "Paid to date",
+      "note": "Invoice dates are used for the cut-off.",
+      "priority": "normal",
+      "value": "$25,970"
+    },
+    {
+      "comparison": "Since tender",
+      "id": "v66",
+      "name": "Electrical work quote",
+      "note": "The rate expires before the next scheduled approval meeting.",
+      "priority": "alert",
+      "value": "+14%"
+    },
+    {
+      "comparison": "Open",
+      "id": "v84",
+      "name": "Unsigned addenda",
+      "note": "Procurement cannot combine these agreements because their delivery milestones differ.",
+      "priority": "focus",
+      "value": "5"
+    },
+    {
+      "comparison": "Indicative",
+      "id": "v36",
+      "name": "Quote uncertainty",
+      "note": "Excludes changes to the scope.",
+      "priority": "normal",
+      "value": "±3.5%"
+    },
+    {
+      "comparison": "Tax included",
+      "id": "v14",
+      "name": "Forecast at completion",
+      "note": "Based on the latest quotes for all suppliers.",
+      "priority": "focus",
+      "value": "$65,400"
+    },
+    {
+      "comparison": "After notice",
+      "id": "v45",
+      "name": "Cancellation deadline",
+      "note": "Clock starts on receipt of written notice, not on the date shown in the draft.",
+      "priority": "normal",
+      "value": "48 h"
+    },
+    {
+      "comparison": "Fixed",
+      "id": "v59",
+      "name": "Approved budget",
+      "note": "Includes the initial reserve.",
+      "priority": "normal",
+      "value": "$49,000"
+    },
+    {
+      "comparison": "No change",
+      "id": "v11",
+      "name": "Disputed invoices",
+      "note": "All previous exceptions are closed.",
+      "priority": "normal",
+      "value": "0"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "Cedar Yard · Cost review · Version 5 · 9F8RY9SX3Q1C4B9KJ7ZB37Z1QUTN",
+  "task": "Decide whether to sign a new agreement. Separate actual costs, exposure and uncertain offsets.",
+  "title": "The loading bay upgrade forecast is over budget"
+}

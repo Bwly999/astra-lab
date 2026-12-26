@@ -1,0 +1,21 @@
+{
+  "case": "03_water",
+  "edit_probe": false,
+  "editable": 0,
+  "error": "ValueError: Composer exit 1. File \"<run>/src/surface.py\", line 134, in label\n    while size > floor and self.length(s, size, bold) > w*.965:\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<run>/src/surface.py\", line 130, in length\n    return width(s, self.font, bold, size)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<run>/src/surface.py\", line 45, in width\n    return face(family, bold, size).getlength(text) / 4\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$SITE_PACKAGES/PIL/ImageFont.py\", line 407, in getlength\n    return self.font.getlength(text, mode, direction, features, language) / 64\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: raqm_layout() failed.\n",
+  "input_sha256": "bc4f865c3a1e06c0c82912c4ab91b535356f00407f56de95cc2b911f0a32d0b2",
+  "issue_counts": {},
+  "kind": "evidence",
+  "language": "en",
+  "pages": 0,
+  "reasons": [
+    "failed_compose"
+  ],
+  "required": 40,
+  "severe": true,
+  "source_sha256": "56147cba36810d21256246c9167cc58f98f25512a1187e39aa956f19f3157b8a",
+  "status": "error",
+  "total_s": 0.1723,
+  "visible": 0,
+  "visible_rate": 0.0
+}

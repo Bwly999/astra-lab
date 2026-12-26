@@ -1,0 +1,1302 @@
+{
+  "schema": "scene/1",
+  "slides": [
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 31.75,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "title"
+          ],
+          "size": 25,
+          "text": "装配区的定制订单积压需要定点处理",
+          "w": 764,
+          "x": 32,
+          "y": 12.0
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "生产一线领班",
+          "w": 110,
+          "x": 818,
+          "y": 19.735
+        },
+        {
+          "fill": "112F40",
+          "h": 43.61,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 50.75
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9FF1D9",
+          "font": "Noto Sans CJK SC",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "行动决定",
+          "w": 82,
+          "x": 45,
+          "y": 65.1175
+        },
+        {
+          "kind": "line",
+          "stroke": "5D8187",
+          "weight": 1,
+          "x": 126,
+          "x2": 126,
+          "y": 60.75,
+          "y2": 84.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 24.61,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "decision"
+          ],
+          "size": 19,
+          "text": "先在装配区加派人手试行 14 天，再考虑调整全部定制订单的排班。",
+          "w": 771,
+          "x": 141,
+          "y": 61.25
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "小河工坊 · 周台账 · 第 30 周 · GIYJZX001XB0NS4C29J74YAL9G2S",
+          "w": 611,
+          "x": 32,
+          "y": 516.315
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "决策依据与口径",
+          "w": 209,
+          "x": 658,
+          "y": 516.315
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 50.32,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 456.99500000000006
+        },
+        {
+          "fill": "9A391A",
+          "h": 50.32,
+          "kind": "rect",
+          "w": 3.5,
+          "x": 32,
+          "y": 456.99500000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "口径限制",
+          "w": 91,
+          "x": 45,
+          "y": 475.01500000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 35.32,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "caveat"
+          ],
+          "size": 14,
+          "text": "25 条记录缺少办结时间，计算中位数时已排除。各区域占比的分母仅包含已分配的记录。\n复核范围不含截止后收到的修订记录，引用时请保留版本号。",
+          "w": 771,
+          "x": 141,
+          "y": 465.49500000000006
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "类别",
+          "w": 86,
+          "x": 36,
+          "y": 111.0175
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "指标",
+          "w": 135,
+          "x": 137,
+          "y": 111.0175
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "数值或状态",
+          "w": 88,
+          "x": 282,
+          "y": 111.0175
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "比较与基准",
+          "w": 106.95644531250001,
+          "x": 380,
+          "y": 111.0175
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "说明与口径",
+          "w": 421.0435546875,
+          "x": 496.9564453125,
+          "y": 111.0175
+        },
+        {
+          "kind": "line",
+          "stroke": "3D5969",
+          "weight": 1,
+          "x": 32,
+          "x2": 928,
+          "y": 130.36,
+          "y2": 130.36
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 51.039166666666674,
+          "kind": "rect",
+          "w": 95,
+          "x": 32,
+          "y": 131.06
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "重点核查",
+          "w": 86,
+          "x": 36,
+          "y": 149.14208333333335
+        },
+        {
+          "fill": "9A391A",
+          "h": 20.219583333333336,
+          "kind": "rect",
+          "w": 3,
+          "x": 127,
+          "y": 133.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v29.name"
+          ],
+          "size": 13,
+          "text": "装配区积压占比",
+          "w": 135,
+          "x": 137,
+          "y": 135.7347916666667
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v29.value"
+          ],
+          "size": 14.5,
+          "text": "32%",
+          "w": 88,
+          "x": 282,
+          "y": 134.84229166666668
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v29.comparison"
+          ],
+          "size": 13,
+          "text": "增加 12 个百分点",
+          "w": 106.95644531250001,
+          "x": 380,
+          "y": 135.7347916666667
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v29.note"
+          ],
+          "size": 13,
+          "text": "仅计算可以确认所属区域的未办结记录。",
+          "w": 421.0435546875,
+          "x": 496.9564453125,
+          "y": 135.7347916666667
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 156.57958333333335,
+          "y2": 156.57958333333335
+        },
+        {
+          "fill": "9A391A",
+          "h": 20.219583333333336,
+          "kind": "rect",
+          "w": 3,
+          "x": 127,
+          "y": 159.57958333333335
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v11.name"
+          ],
+          "size": 13,
+          "text": "结束时间缺失",
+          "w": 135,
+          "x": 137,
+          "y": 161.95437500000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v11.value"
+          ],
+          "size": 14.5,
+          "text": "25",
+          "w": 88,
+          "x": 282,
+          "y": 161.06187500000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v11.comparison"
+          ],
+          "size": 13,
+          "text": "无历史口径",
+          "w": 106.95644531250001,
+          "x": 380,
+          "y": 161.95437500000003
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v11.note"
+          ],
+          "size": 13,
+          "text": "统计期内导入系统更换了时间字段，无法按旧口径比较。",
+          "w": 421.0435546875,
+          "x": 496.9564453125,
+          "y": 161.95437500000003
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 182.79916666666668,
+          "y2": 182.79916666666668
+        },
+        {
+          "fill": "E6F5F0",
+          "h": 77.25875,
+          "kind": "rect",
+          "w": 95,
+          "x": 32,
+          "y": 183.49916666666667
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "统计口径",
+          "w": 86,
+          "x": 36,
+          "y": 214.69104166666668
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v48.name"
+          ],
+          "size": 13,
+          "text": "等待时间中位数",
+          "w": 135,
+          "x": 137,
+          "y": 188.17395833333336
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v48.value"
+          ],
+          "size": 14.5,
+          "text": "115 分钟",
+          "w": 88,
+          "x": 282,
+          "y": 187.28145833333335
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v48.comparison"
+          ],
+          "size": 13,
+          "text": "增加 13 分钟",
+          "w": 106.95644531250001,
+          "x": 380,
+          "y": 188.17395833333336
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v48.note"
+          ],
+          "size": 13,
+          "text": "从登记到首次响应，仅含已完成记录。",
+          "w": 421.0435546875,
+          "x": 496.9564453125,
+          "y": 188.17395833333336
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 209.01875,
+          "y2": 209.01875
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v74.name"
+          ],
+          "size": 13,
+          "text": "周末占比",
+          "w": 135,
+          "x": 137,
+          "y": 214.3935416666667
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v74.value"
+          ],
+          "size": 14.5,
+          "text": "11%",
+          "w": 88,
+          "x": 282,
+          "y": 213.50104166666668
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v74.comparison"
+          ],
+          "size": 13,
+          "text": "±2 个百分点",
+          "w": 106.95644531250001,
+          "x": 380,
+          "y": 214.3935416666667
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v74.note"
+          ],
+          "size": 13,
+          "text": "按轮换抽样估计。",
+          "w": 421.0435546875,
+          "x": 496.9564453125,
+          "y": 214.3935416666667
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 235.23833333333334,
+          "y2": 235.23833333333334
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v43.name"
+          ],
+          "size": 13,
+          "text": "尚未分配",
+          "w": 135,
+          "x": 137,
+          "y": 240.61312500000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v43.value"
+          ],
+          "size": 14.5,
+          "text": "2",
+          "w": 88,
+          "x": 282,
+          "y": 239.720625
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v43.comparison"
+          ],
+          "size": 13,
+          "text": "统计截止时点",
+          "w": 106.95644531250001,
+          "x": 380,
+          "y": 240.61312500000003
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v43.note"
+          ],
+          "size": 13,
+          "text": "不计入区域占比。",
+          "w": 421.0435546875,
+          "x": 496.9564453125,
+          "y": 240.61312500000003
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 261.4579166666667,
+          "y2": 261.4579166666667
+        },
+        {
+          "fill": "F1F5F7",
+          "h": 129.69791666666666,
+          "kind": "rect",
+          "w": 95,
+          "x": 32,
+          "y": 262.15791666666667
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "补充依据",
+          "w": 86,
+          "x": 36,
+          "y": 319.56937500000004
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v38.name"
+          ],
+          "size": 13,
+          "text": "临时增援成本",
+          "w": 135,
+          "x": 137,
+          "y": 266.83270833333336
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v38.value"
+          ],
+          "size": 14.5,
+          "text": "¥710",
+          "w": 88,
+          "x": 282,
+          "y": 265.9402083333333
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v38.comparison"
+          ],
+          "size": 13,
+          "text": "每周",
+          "w": 106.95644531250001,
+          "x": 380,
+          "y": 266.83270833333336
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v38.note"
+          ],
+          "size": 13,
+          "text": "估算只包括工资和交接时间。",
+          "w": 421.0435546875,
+          "x": 496.9564453125,
+          "y": 266.83270833333336
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 287.6775,
+          "y2": 287.6775
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v12.name"
+          ],
+          "size": 13,
+          "text": "超过截止时间到达",
+          "w": 135,
+          "x": 137,
+          "y": 293.0522916666667
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v12.value"
+          ],
+          "size": 14.5,
+          "text": "5.1%",
+          "w": 88,
+          "x": 282,
+          "y": 292.15979166666665
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v12.comparison"
+          ],
+          "size": 13,
+          "text": "下降 0.3 个百分点",
+          "w": 106.95644531250001,
+          "x": 380,
+          "y": 293.0522916666667
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v12.note"
+          ],
+          "size": 13,
+          "text": "该区域刚刚更改接收时段，解读这一指标时应同时查看新的排班表。",
+          "w": 421.0435546875,
+          "x": 496.9564453125,
+          "y": 293.0522916666667
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 313.89708333333334,
+          "y2": 313.89708333333334
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v75.name"
+          ],
+          "size": 13,
+          "text": "新增定制订单",
+          "w": 135,
+          "x": 137,
+          "y": 319.271875
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v75.value"
+          ],
+          "size": 14.5,
+          "text": "15,957",
+          "w": 88,
+          "x": 282,
+          "y": 318.379375
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v75.comparison"
+          ],
+          "size": 13,
+          "text": "−4.5%",
+          "w": 106.95644531250001,
+          "x": 380,
+          "y": 319.271875
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v75.note"
+          ],
+          "size": 13,
+          "text": "按进入队列的时间统计，包括尚未办结的记录。",
+          "w": 421.0435546875,
+          "x": 496.9564453125,
+          "y": 319.271875
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 340.1166666666667,
+          "y2": 340.1166666666667
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v68.name"
+          ],
+          "size": 13,
+          "text": "升级处理",
+          "w": 135,
+          "x": 137,
+          "y": 345.49145833333336
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v68.value"
+          ],
+          "size": 14.5,
+          "text": "0",
+          "w": 88,
+          "x": 282,
+          "y": 344.5989583333333
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v68.comparison"
+          ],
+          "size": 13,
+          "text": "持平",
+          "w": 106.95644531250001,
+          "x": 380,
+          "y": 345.49145833333336
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v68.note"
+          ],
+          "size": 13,
+          "text": "没有正式转交记录。",
+          "w": 421.0435546875,
+          "x": 496.9564453125,
+          "y": 345.49145833333336
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 366.33625,
+          "y2": 366.33625
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v46.name"
+          ],
+          "size": 13,
+          "text": "质量复核等待中",
+          "w": 135,
+          "x": 137,
+          "y": 371.7110416666667
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v46.value"
+          ],
+          "size": 14.5,
+          "text": "25",
+          "w": 88,
+          "x": 282,
+          "y": 370.81854166666665
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v46.comparison"
+          ],
+          "size": 13,
+          "text": "时点值",
+          "w": 106.95644531250001,
+          "x": 380,
+          "y": 371.7110416666667
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v46.note"
+          ],
+          "size": 13,
+          "text": "数据取自另一条队列，其中可能包含时间字段完整的记录。",
+          "w": 421.0435546875,
+          "x": 496.9564453125,
+          "y": 371.7110416666667
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 392.55583333333334,
+          "y2": 392.55583333333334
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 51.039166666666674,
+          "kind": "rect",
+          "w": 95,
+          "x": 32,
+          "y": 393.2558333333333
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "数据限制",
+          "w": 86,
+          "x": 36,
+          "y": 411.3379166666667
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v81.name"
+          ],
+          "size": 13,
+          "text": "首次复核",
+          "w": 135,
+          "x": 137,
+          "y": 397.930625
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v81.value"
+          ],
+          "size": 14.5,
+          "text": "待定",
+          "w": 88,
+          "x": 282,
+          "y": 397.03812500000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v81.comparison"
+          ],
+          "size": 13,
+          "text": "暂无估算",
+          "w": 106.95644531250001,
+          "x": 380,
+          "y": 397.930625
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v81.note"
+          ],
+          "size": 13,
+          "text": "复核人员尚未完成一个完整工作周。",
+          "w": 421.0435546875,
+          "x": 496.9564453125,
+          "y": 397.930625
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 418.7754166666667,
+          "y2": 418.7754166666667
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v51.name"
+          ],
+          "size": 13,
+          "text": "重复登记",
+          "w": 135,
+          "x": 137,
+          "y": 424.15020833333335
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v51.value"
+          ],
+          "size": 14.5,
+          "text": "<10",
+          "w": 88,
+          "x": 282,
+          "y": 423.2577083333333
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v51.comparison"
+          ],
+          "size": 13,
+          "text": "隐藏精确值",
+          "w": 106.95644531250001,
+          "x": 380,
+          "y": 424.15020833333335
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "v51.note"
+          ],
+          "size": 13,
+          "text": "小样本组不展示精确数量。",
+          "w": 421.0435546875,
+          "x": 496.9564453125,
+          "y": 424.15020833333335
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 444.995,
+          "y2": 444.995
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "1 / 1",
+          "w": 54,
+          "x": 874,
+          "y": 516.315
+        }
+      ]
+    }
+  ]
+}

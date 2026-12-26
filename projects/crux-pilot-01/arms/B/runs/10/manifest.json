@@ -1,0 +1,43 @@
+{
+  "call": 10,
+  "cases": [
+    "03_water",
+    "07_orientation"
+  ],
+  "commit": "bcde964aada020c70113e0187d8490905766badc",
+  "elapsed_s": 1970.508,
+  "elapsed_to_submission_s": 1963.139,
+  "ended": "2026-12-26T05:49:51.257+00:00",
+  "final": false,
+  "over_budget": false,
+  "source_sha256": "3811d259f0ce1919f3d95f62c007d7746fc4cc59076f994cd5ade26080114ba3",
+  "started": "2026-12-26T05:49:43.883+00:00",
+  "summary": {
+    "cases": 2,
+    "completed": 2,
+    "edit_probes": 2,
+    "editable": 90,
+    "issues": {
+      "box_overflow": 0,
+      "check_extra_numbers": 0,
+      "collisions": 0,
+      "critical_missing": 0,
+      "invisible": 0,
+      "low_contrast": 0,
+      "missing": 0,
+      "objects_outside": 0,
+      "pdf_unmatched": 0,
+      "slide_clipped": 0,
+      "split": 0,
+      "under_11pt": 0,
+      "unverified_refs": 0
+    },
+    "pages": 4,
+    "required": 90,
+    "severe": 0,
+    "total_s": 7.352,
+    "visible": 90
+  },
+  "tag": "A 的高密度备用排版实测：整行说明与多出口",
+  "wall_to_submission_s": 1963.139
+}

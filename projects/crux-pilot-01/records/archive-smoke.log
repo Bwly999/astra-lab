@@ -1,0 +1,8 @@
+Started 2026-12-26T05:14:55.486+00:00 · 8 public briefs
+
+03_water             ok    1p  visible 40/40   1.38s  
+07_orientation       ok    1p  visible 50/50   1.30s  
+{"cases": 2, "completed": 2, "severe": 0, "required": 90, "visible": 90, "editable": 90, "pages": 2, "edit_probes": 2, "total_s": 2.687, "issues": {"box_overflow": 0, "check_extra_numbers": 0, "collisions": 0, "critical_missing": 0, "invisible": 0, "low_contrast": 0, "missing": 0, "objects_outside": 0, "pdf_unmatched": 0, "slide_clipped": 0, "split": 0, "under_11pt": 0, "unverified_refs": 0}}
+Saved runs/01 · elapsed 2.979 s 
+
+Scene, PNG and PPTX match both reference cases exactly.

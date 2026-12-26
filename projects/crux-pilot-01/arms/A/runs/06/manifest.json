@@ -1,0 +1,45 @@
+{
+  "call": 6,
+  "cases": [
+    "01_quay",
+    "02_trial",
+    "03_water",
+    "04_coldchain"
+  ],
+  "commit": "8ab8e501b4a83d1d3dcd5c58f3ae1566aa2409fd",
+  "elapsed_s": 1166.502,
+  "elapsed_to_submission_s": 1159.323,
+  "ended": "2026-12-26T05:36:29.189+00:00",
+  "final": false,
+  "over_budget": false,
+  "source_sha256": "29c56fb1149ce88d9b56f32c693294f2521c6caf5cba1a50d2144b8487f92f90",
+  "started": "2026-12-26T05:36:22.001+00:00",
+  "summary": {
+    "cases": 4,
+    "completed": 4,
+    "edit_probes": 4,
+    "editable": 124,
+    "issues": {
+      "box_overflow": 0,
+      "check_extra_numbers": 0,
+      "collisions": 0,
+      "critical_missing": 0,
+      "invisible": 0,
+      "low_contrast": 0,
+      "missing": 0,
+      "objects_outside": 0,
+      "pdf_unmatched": 0,
+      "slide_clipped": 0,
+      "split": 0,
+      "under_11pt": 0,
+      "unverified_refs": 0
+    },
+    "pages": 4,
+    "required": 124,
+    "severe": 0,
+    "total_s": 7.166,
+    "visible": 124
+  },
+  "tag": "数据页语义复核：区分观测缺口、样本、估算与金额，并补充单位说明",
+  "wall_to_submission_s": 1159.323
+}

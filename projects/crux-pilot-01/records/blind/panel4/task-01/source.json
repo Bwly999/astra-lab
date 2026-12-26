@@ -1,0 +1,77 @@
+{
+  "audience": "城市运维值班经理",
+  "caveat": "76 条记录缺少办结时间，计算中位数时已排除。各区域占比的分母仅包含已分配的记录。",
+  "decision": "先在东区加派人手试行 21 天，再考虑调整全部调度工单的排班。",
+  "kind": "evidence",
+  "language": "zh",
+  "metrics": [
+    {
+      "comparison": "无历史口径",
+      "id": "v28",
+      "name": "结束时间缺失",
+      "note": "统计期内导入系统更换了时间字段，无法按旧口径比较。",
+      "priority": "alert",
+      "value": "76"
+    },
+    {
+      "comparison": "−7.0%",
+      "id": "v80",
+      "name": "新增调度工单",
+      "note": "按进入队列的时间统计，包括尚未办结的记录。",
+      "priority": "normal",
+      "value": "13,948"
+    },
+    {
+      "comparison": "隐藏精确值",
+      "id": "v41",
+      "name": "重复登记",
+      "note": "小样本组不展示精确数量。",
+      "priority": "normal",
+      "value": "<10"
+    },
+    {
+      "comparison": "增加 11 个百分点",
+      "id": "v45",
+      "name": "东区积压占比",
+      "note": "仅计算可以确认所属区域的未办结记录。",
+      "priority": "alert",
+      "value": "45%"
+    },
+    {
+      "comparison": "每周",
+      "id": "v40",
+      "name": "临时增援成本",
+      "note": "估算只包括工资和交接时间。",
+      "priority": "focus",
+      "value": "¥750"
+    },
+    {
+      "comparison": "持平",
+      "id": "v84",
+      "name": "升级处理",
+      "note": "没有正式转交记录。",
+      "priority": "normal",
+      "value": "0"
+    },
+    {
+      "comparison": "增加 16 分钟",
+      "id": "v97",
+      "name": "等待时间中位数",
+      "note": "从登记到首次响应，仅含已完成记录。",
+      "priority": "focus",
+      "value": "27 分钟"
+    },
+    {
+      "comparison": "±2 个百分点",
+      "id": "v78",
+      "name": "周末占比",
+      "note": "按轮换抽样估计。",
+      "priority": "normal",
+      "value": "20%"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "岚山单车 · 周台账 · 第 18 周",
+  "task": "判断是否值得调整班次，同时交代比较数据的局限。",
+  "title": "东区的调度工单积压需要定点处理"
+}

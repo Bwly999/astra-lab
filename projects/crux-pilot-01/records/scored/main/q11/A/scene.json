@@ -1,0 +1,983 @@
+{
+  "schema": "scene/1",
+  "slides": [
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "fill": "00645C",
+          "h": 13.125,
+          "kind": "rect",
+          "w": 4,
+          "x": 32,
+          "y": 12.5
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Noto Sans CJK SC",
+          "h": 16.375,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [],
+          "size": 12.5,
+          "text": "经营预算委员会",
+          "w": 618,
+          "x": 42,
+          "y": 11
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 33.73,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "title"
+          ],
+          "size": 28,
+          "text": "书展布置的预计开支已超预算",
+          "w": 896,
+          "x": 32,
+          "y": 28.125
+        },
+        {
+          "fill": "12344A",
+          "h": 38.78,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 69.605
+        },
+        {
+          "kind": "line",
+          "stroke": "538091",
+          "weight": 1.0,
+          "x": 114,
+          "x2": 114,
+          "y": 77.60499999999999,
+          "y2": 100.38499999999999
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "B0EDDF",
+          "font": "Noto Sans CJK SC",
+          "h": 15.77,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [],
+          "size": 12,
+          "text": "决策",
+          "w": 78,
+          "x": 34,
+          "y": 81.735
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 23.03,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "decision"
+          ],
+          "size": 18,
+          "text": "暂停新增承诺。签署前请供应商重新提交场地租赁报价。",
+          "w": 789,
+          "x": 127,
+          "y": 78.105
+        },
+        {
+          "fill": "FFF1E2",
+          "h": 32.94,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 473.145
+        },
+        {
+          "fill": "CB672A",
+          "h": 32.94,
+          "kind": "rect",
+          "w": 3,
+          "x": 32,
+          "y": 473.145
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "894108",
+          "font": "Noto Sans CJK SC",
+          "h": 15.77,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [],
+          "size": 12,
+          "text": "解读限制",
+          "w": 78,
+          "x": 34,
+          "y": 482.355
+        },
+        {
+          "kind": "line",
+          "stroke": "DDBFA1",
+          "weight": 1.0,
+          "x": 114,
+          "x2": 114,
+          "y": 480.14500000000004,
+          "y2": 499.08500000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 18.19,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "caveat"
+          ],
+          "size": 14,
+          "text": "预测含税，未计入可能的返还。未经确认的节省不能用于冲抵资金缺口。",
+          "w": 789,
+          "x": 127,
+          "y": 481.145
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Noto Sans CJK SC",
+          "h": 15.165,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [],
+          "size": 11.5,
+          "text": "来源",
+          "w": 50,
+          "x": 32,
+          "y": 515.085
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Noto Sans CJK SC",
+          "h": 15.165,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "远山书局 · 成本复核 · 第 5 版",
+          "w": 763,
+          "x": 81,
+          "y": 515.085
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00645C",
+          "font": "Noto Sans CJK SC",
+          "h": 15.165,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [],
+          "size": 11.5,
+          "text": "重点关注",
+          "w": 47.902,
+          "x": 880.098,
+          "y": 11.605
+        },
+        {
+          "fill": "00645C",
+          "h": 11,
+          "kind": "rect",
+          "w": 3.5,
+          "x": 870.098,
+          "y": 13.062
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Noto Sans CJK SC",
+          "h": 15.165,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [],
+          "size": 11.5,
+          "text": "优先核查",
+          "w": 47.902,
+          "x": 802.197,
+          "y": 11.605
+        },
+        {
+          "fill": "A13E1B",
+          "h": 11,
+          "kind": "rect",
+          "w": 3.5,
+          "x": 792.197,
+          "y": 13.062
+        },
+        {
+          "fill": "FAF4EF",
+          "h": 104.155,
+          "kind": "rect",
+          "w": 441.0,
+          "x": 32.0,
+          "y": 121.385
+        },
+        {
+          "fill": "A13E1B",
+          "h": 104.155,
+          "kind": "rect",
+          "w": 3.5,
+          "x": 32.0,
+          "y": 121.385
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 21.215,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v27.name"
+          ],
+          "size": 16.5,
+          "text": "场地租赁报价",
+          "w": 408.0,
+          "x": 49.0,
+          "y": 136.385
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Noto Sans CJK SC",
+          "h": 30.895,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v27.value"
+          ],
+          "size": 24.5,
+          "text": "+22%",
+          "w": 69.351,
+          "x": 49.0,
+          "y": 158.35
+        },
+        {
+          "kind": "line",
+          "stroke": "BDAFA4",
+          "weight": 1.0,
+          "x": 130.35138058149948,
+          "x2": 130.35138058149948,
+          "y": 165.17249999999999,
+          "y2": 182.17249999999999
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 20.61,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v27.comparison"
+          ],
+          "size": 16.0,
+          "text": "相对招标时",
+          "w": 310.649,
+          "x": 144.351,
+          "y": 164.742
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Noto Sans CJK SC",
+          "h": 18.795,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v27.note"
+          ],
+          "size": 14.5,
+          "text": "该报价在下一次例行审批会之前到期。",
+          "w": 408.0,
+          "x": 49.0,
+          "y": 191.995
+        },
+        {
+          "fill": "FAF4EF",
+          "h": 104.155,
+          "kind": "rect",
+          "w": 441.0,
+          "x": 487.0,
+          "y": 121.385
+        },
+        {
+          "fill": "A13E1B",
+          "h": 104.155,
+          "kind": "rect",
+          "w": 3.5,
+          "x": 487.0,
+          "y": 121.385
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 21.215,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v33.name"
+          ],
+          "size": 16.5,
+          "text": "可用余量",
+          "w": 408.0,
+          "x": 504.0,
+          "y": 136.385
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Noto Sans CJK SC",
+          "h": 30.895,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v33.value"
+          ],
+          "size": 24.5,
+          "text": "−¥2,600",
+          "w": 97.734,
+          "x": 504.0,
+          "y": 158.35
+        },
+        {
+          "kind": "line",
+          "stroke": "BDAFA4",
+          "weight": 1.0,
+          "x": 613.7341650940378,
+          "x2": 613.7341650940378,
+          "y": 165.17249999999999,
+          "y2": 182.17249999999999
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 20.61,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v33.comparison"
+          ],
+          "size": 16.0,
+          "text": "相对已批预算",
+          "w": 282.266,
+          "x": 627.734,
+          "y": 164.742
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Noto Sans CJK SC",
+          "h": 18.795,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v33.note"
+          ],
+          "size": 14.5,
+          "text": "负值代表资金缺口。",
+          "w": 408.0,
+          "x": 504.0,
+          "y": 191.995
+        },
+        {
+          "fill": "EFF4F6",
+          "h": 27.84,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 236.54
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 16.98,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [],
+          "size": 13,
+          "text": "指标",
+          "w": 182,
+          "x": 42,
+          "y": 242.595
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 16.98,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [],
+          "size": 13,
+          "text": "数值",
+          "w": 119.7,
+          "x": 241,
+          "y": 242.595
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 16.98,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [],
+          "size": 13,
+          "text": "比较口径",
+          "w": 146,
+          "x": 377.7,
+          "y": 242.595
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 16.98,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [],
+          "size": 13,
+          "text": "口径与说明",
+          "w": 377.3,
+          "x": 540.7,
+          "y": 242.595
+        },
+        {
+          "kind": "line",
+          "stroke": "9DB3BC",
+          "weight": 0.85,
+          "x": 32,
+          "x2": 928,
+          "y": 264.38,
+          "y2": 264.38
+        },
+        {
+          "fill": "F3F9F8",
+          "h": 38.52,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 264.83
+        },
+        {
+          "fill": "00645C",
+          "h": 38.52,
+          "kind": "rect",
+          "w": 3,
+          "x": 32,
+          "y": 264.83
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v37.name"
+          ],
+          "size": 15.0,
+          "text": "完工预测",
+          "w": 182,
+          "x": 42,
+          "y": 275.015
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Noto Sans CJK SC",
+          "h": 20.308,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v37.value"
+          ],
+          "size": 15.75,
+          "text": "¥101,600",
+          "w": 74.316,
+          "x": 241,
+          "y": 274.561
+        },
+        {
+          "fill": "F3EFF9",
+          "h": 19.44,
+          "kind": "rect",
+          "w": 37.384,
+          "x": 323.316,
+          "y": 274.37
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "664089",
+          "font": "Noto Sans CJK SC",
+          "h": 15.77,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [],
+          "size": 12,
+          "text": "估算",
+          "w": 37.384,
+          "x": 323.316,
+          "y": 276.83
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 18.795,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v37.comparison"
+          ],
+          "size": 14.5,
+          "text": "含税",
+          "w": 146,
+          "x": 377.7,
+          "y": 275.317
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Noto Sans CJK SC",
+          "h": 18.795,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v37.note"
+          ],
+          "size": 14.5,
+          "text": "按各供应商最近一次有效报价计算。",
+          "w": 377.3,
+          "x": 540.7,
+          "y": 275.317
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.7,
+          "x": 32,
+          "x2": 928,
+          "y": 303.7995,
+          "y2": 303.7995
+        },
+        {
+          "fill": "F3F9F8",
+          "h": 38.742,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 304.25
+        },
+        {
+          "fill": "00645C",
+          "h": 38.742,
+          "kind": "rect",
+          "w": 3,
+          "x": 32,
+          "y": 304.25
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v41.name"
+          ],
+          "size": 15.0,
+          "text": "可能返还",
+          "w": 182,
+          "x": 42,
+          "y": 314.546
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Noto Sans CJK SC",
+          "h": 20.912,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v41.value"
+          ],
+          "size": 16.25,
+          "text": "未确认",
+          "w": 119.7,
+          "x": 241,
+          "y": 313.789
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 18.795,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v41.comparison"
+          ],
+          "size": 14.5,
+          "text": "未计入",
+          "w": 146,
+          "x": 377.7,
+          "y": 314.848
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Noto Sans CJK SC",
+          "h": 18.795,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v41.note"
+          ],
+          "size": 14.5,
+          "text": "尚待书面确认。",
+          "w": 377.3,
+          "x": 540.7,
+          "y": 314.848
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.7,
+          "x": 32,
+          "x2": 928,
+          "y": 343.4415,
+          "y2": 343.4415
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v11.name"
+          ],
+          "size": 15.0,
+          "text": "已批预算",
+          "w": 182,
+          "x": 42,
+          "y": 354.188
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 20.912,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v11.value"
+          ],
+          "size": 16.25,
+          "text": "¥99,000",
+          "w": 119.7,
+          "x": 241,
+          "y": 353.431
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 18.795,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v11.comparison"
+          ],
+          "size": 14.5,
+          "text": "已锁定",
+          "w": 146,
+          "x": 377.7,
+          "y": 354.49
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Noto Sans CJK SC",
+          "h": 18.795,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v11.note"
+          ],
+          "size": 14.5,
+          "text": "包含原始预备金。",
+          "w": 377.3,
+          "x": 540.7,
+          "y": 354.49
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.7,
+          "x": 32,
+          "x2": 928,
+          "y": 383.0835,
+          "y2": 383.0835
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v57.name"
+          ],
+          "size": 15.0,
+          "text": "已支付",
+          "w": 182,
+          "x": 42,
+          "y": 393.718
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.703,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v57.value"
+          ],
+          "size": 15.25,
+          "text": "¥30,690",
+          "w": 62.034,
+          "x": 241,
+          "y": 393.567
+        },
+        {
+          "fill": "EFF4F6",
+          "h": 19.44,
+          "kind": "rect",
+          "w": 49.666,
+          "x": 311.034,
+          "y": 393.073
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "145575",
+          "font": "Noto Sans CJK SC",
+          "h": 15.77,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [],
+          "size": 12,
+          "text": "已支付",
+          "w": 49.666,
+          "x": 311.034,
+          "y": 395.533
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 18.795,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v57.comparison"
+          ],
+          "size": 14.5,
+          "text": "已结算",
+          "w": 146,
+          "x": 377.7,
+          "y": 394.021
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Noto Sans CJK SC",
+          "h": 18.795,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v57.note"
+          ],
+          "size": 14.5,
+          "text": "截止日期按发票日期计算。",
+          "w": 377.3,
+          "x": 540.7,
+          "y": 394.021
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.7,
+          "x": 32,
+          "x2": 928,
+          "y": 422.50300000000004,
+          "y2": 422.50300000000004
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v87.name"
+          ],
+          "size": 15.0,
+          "text": "拨款时间",
+          "w": 182,
+          "x": 42,
+          "y": 433.249
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 20.912,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v87.value"
+          ],
+          "size": 16.25,
+          "text": "5–8 天",
+          "w": 74.316,
+          "x": 241,
+          "y": 432.493
+        },
+        {
+          "fill": "F3EFF9",
+          "h": 19.44,
+          "kind": "rect",
+          "w": 37.384,
+          "x": 309.015,
+          "y": 432.604
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "664089",
+          "font": "Noto Sans CJK SC",
+          "h": 15.77,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [],
+          "size": 12,
+          "text": "区间",
+          "w": 37.384,
+          "x": 309.015,
+          "y": 435.064
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 18.795,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v87.comparison"
+          ],
+          "size": 14.5,
+          "text": "工作日",
+          "w": 146,
+          "x": 377.7,
+          "y": 433.552
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Noto Sans CJK SC",
+          "h": 18.795,
+          "kind": "text",
+          "leading": 1.21,
+          "refs": [
+            "v87.note"
+          ],
+          "size": 14.5,
+          "text": "须两位负责人共同签字。",
+          "w": 377.3,
+          "x": 540.7,
+          "y": 433.552
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.7,
+          "x": 32,
+          "x2": 928,
+          "y": 462.14500000000004,
+          "y2": 462.14500000000004
+        }
+      ]
+    }
+  ]
+}

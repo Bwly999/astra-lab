@@ -1,0 +1,157 @@
+{
+  "audience": "Volunteer coordinators",
+  "caveat": "After 48 hours with no response, alert the entry desk. A missed deadline never counts as approval. Keep unresolved requests open during a transfer of ownership and preserve all previous review stamps.",
+  "decision": "Head referee signs after the assigned review. Use the specialist route for exceptions.",
+  "edges": [
+    {
+      "from": "A5",
+      "id": "route73",
+      "to": "X7",
+      "when": "Terms reviewed"
+    },
+    {
+      "from": "R3",
+      "id": "route13",
+      "to": "Q3",
+      "when": "Delivery failed"
+    },
+    {
+      "from": "R3",
+      "id": "route55",
+      "to": "H8",
+      "when": "Receipt recorded"
+    },
+    {
+      "from": "L3",
+      "id": "route40",
+      "to": "M1",
+      "when": "New version filed"
+    },
+    {
+      "from": "Q3",
+      "id": "route71",
+      "to": "R3",
+      "when": "Notice sent"
+    },
+    {
+      "from": "X7",
+      "id": "route66",
+      "to": "L3",
+      "when": "Correction required"
+    },
+    {
+      "from": "P6",
+      "id": "route27",
+      "to": "M1",
+      "when": "Record created"
+    },
+    {
+      "from": "G3",
+      "id": "route79",
+      "to": "X7",
+      "when": "Record checked"
+    },
+    {
+      "from": "M1",
+      "id": "route35",
+      "to": "A5",
+      "when": "Exception flagged"
+    },
+    {
+      "from": "E4",
+      "id": "route83",
+      "to": "P6",
+      "when": "File submitted"
+    },
+    {
+      "from": "M1",
+      "id": "route19",
+      "to": "G3",
+      "when": "Standard request"
+    },
+    {
+      "from": "X7",
+      "id": "route70",
+      "to": "Q3",
+      "when": "Signed"
+    }
+  ],
+  "kind": "process",
+  "language": "en",
+  "nodes": [
+    {
+      "detail": "Record capacity constraints and any special terms.",
+      "id": "A5",
+      "name": "Check feasibility",
+      "owner": "Fixture lead",
+      "type": "action"
+    },
+    {
+      "detail": "Use the delivery event recorded by the service. A queued message does not count as received.",
+      "id": "R3",
+      "name": "Confirm receipt",
+      "owner": "Entry desk",
+      "type": "gate"
+    },
+    {
+      "detail": "Attach the form and a dated supporting document.",
+      "id": "E4",
+      "name": "Prepare the file",
+      "owner": "Applicant",
+      "type": "start"
+    },
+    {
+      "detail": "Open one record for the tournament entry request.",
+      "id": "P6",
+      "name": "Register the request",
+      "owner": "Entry desk",
+      "type": "action"
+    },
+    {
+      "detail": "Keep the original reference and increment its version.",
+      "id": "L3",
+      "name": "Correct the request",
+      "owner": "Applicant",
+      "type": "action"
+    },
+    {
+      "detail": "Keep the signed version and the delivery record together.",
+      "id": "H8",
+      "name": "Archive the record",
+      "owner": "Records team",
+      "type": "end"
+    },
+    {
+      "detail": "Verify the chosen route and its outcome.",
+      "id": "X7",
+      "name": "Review and sign",
+      "owner": "Head referee",
+      "type": "gate"
+    },
+    {
+      "detail": "Select one route based on the exception flag.",
+      "id": "M1",
+      "name": "Assign the review",
+      "owner": "Entry desk",
+      "type": "gate"
+    },
+    {
+      "detail": "Send the signed record and the next deadline.",
+      "id": "Q3",
+      "name": "Notify the applicant",
+      "owner": "Entry desk",
+      "type": "action"
+    },
+    {
+      "detail": "Confirm the names and the effective date.",
+      "id": "G3",
+      "name": "Check the record",
+      "owner": "Entry desk",
+      "type": "action"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "Tide Arena · Operating guide · Revision 15",
+  "task": "Show who can approve the request, which reviews are required, and how to handle an exception.",
+  "title": "How a tournament entry request reaches sign-off"
+}

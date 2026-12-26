@@ -1,0 +1,1034 @@
+{
+  "schema": "scene/1",
+  "slides": [
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "fill": "00655E",
+          "h": 3.5,
+          "kind": "rect",
+          "w": 19,
+          "x": 32,
+          "y": 16
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00655E",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 12,
+          "text": "First-time applicants",
+          "w": 600,
+          "x": 59,
+          "y": 9
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 33.2,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "title"
+          ],
+          "size": 26,
+          "text": "Two routes to a neighborhood grant",
+          "w": 896,
+          "x": 32,
+          "y": 28
+        },
+        {
+          "fill": "E3F3ED",
+          "h": 37.0,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 67.2
+        },
+        {
+          "fill": "00655E",
+          "h": 37.0,
+          "kind": "rect",
+          "w": 83,
+          "x": 32,
+          "y": 67.2
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 17.6,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 13,
+          "text": "Directive",
+          "w": 77,
+          "x": 35,
+          "y": 77.9
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 23.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "decision"
+          ],
+          "size": 17.5,
+          "text": "Apply once. A local panel reviews small grants, and a joint panel reviews larger requests.",
+          "w": 787,
+          "x": 128,
+          "y": 75.2
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3E5666",
+          "font": "Lato",
+          "h": 15.799999999999999,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "Orchard Fund · Applicant guide · Spring round",
+          "w": 810,
+          "x": 32,
+          "y": 515.2
+        },
+        {
+          "fill": "FFF3DB",
+          "h": 30.2,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 477.00000000000006
+        },
+        {
+          "fill": "75460C",
+          "h": 30.2,
+          "kind": "rect",
+          "w": 3,
+          "x": 32,
+          "y": 477.00000000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "75460C",
+          "font": "Lato",
+          "h": 17.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 12.5,
+          "text": "Exception",
+          "w": 74,
+          "x": 43,
+          "y": 484.6000000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 18.2,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "caveat"
+          ],
+          "size": 13.5,
+          "text": "The deadline applies to the initial form. An evidence request leaves the original submission date intact.",
+          "w": 794,
+          "x": 122,
+          "y": 484.00000000000006
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3E5666",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 12,
+          "text": "Which route applies?",
+          "w": 265,
+          "x": 663,
+          "y": 9
+        },
+        {
+          "fill": "EFF4F7",
+          "h": 60.40000000000002,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 116.2
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00655E",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 14.5,
+          "text": "Start",
+          "w": 195,
+          "x": 44,
+          "y": 137.70000000000002
+        },
+        {
+          "kind": "line",
+          "stroke": "BBCECD",
+          "weight": 0.8,
+          "x": 247,
+          "x2": 247,
+          "y": 122.2,
+          "y2": 170.60000000000002
+        },
+        {
+          "fill": "00655E",
+          "h": 22,
+          "kind": "rect",
+          "w": 29,
+          "x": 257,
+          "y": 135.4
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "A.id"
+          ],
+          "size": 14.5,
+          "text": "A",
+          "w": 27,
+          "x": 258,
+          "y": 137.70000000000002
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 20.599999999999998,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "A.name"
+          ],
+          "size": 15.5,
+          "text": "Submit one form",
+          "w": 163,
+          "x": 294,
+          "y": 137.10000000000002
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00655E",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "A.owner"
+          ],
+          "size": 14.5,
+          "text": "Applicant",
+          "w": 73,
+          "x": 465,
+          "y": 137.70000000000002
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3E5666",
+          "font": "Lato",
+          "h": 18.8,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "A.detail"
+          ],
+          "size": 14.0,
+          "text": "Attach a short budget and name a community partner.",
+          "w": 370,
+          "x": 548,
+          "y": 138.0
+        },
+        {
+          "fill": "E3F3ED",
+          "h": 72.00000000000003,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 179.60000000000002
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00655E",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "e1.pair"
+          ],
+          "size": 14.5,
+          "text": "A → B",
+          "w": 53,
+          "x": 42,
+          "y": 206.90000000000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "e1.when"
+          ],
+          "size": 14.5,
+          "text": "Form received",
+          "w": 140,
+          "x": 101,
+          "y": 206.90000000000003
+        },
+        {
+          "kind": "line",
+          "stroke": "BBCECD",
+          "weight": 0.8,
+          "x": 247,
+          "x2": 247,
+          "y": 185.60000000000002,
+          "y2": 245.60000000000005
+        },
+        {
+          "fill": "00655E",
+          "h": 22,
+          "kind": "rect",
+          "w": 29,
+          "x": 257,
+          "y": 204.60000000000002
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "B.id"
+          ],
+          "size": 14.5,
+          "text": "B",
+          "w": 27,
+          "x": 258,
+          "y": 206.90000000000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 20.599999999999998,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "B.name"
+          ],
+          "size": 15.5,
+          "text": "Confirm the amount",
+          "w": 149.270390625,
+          "x": 294,
+          "y": 206.30000000000004
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00655E",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "B.owner"
+          ],
+          "size": 14.5,
+          "text": "Coordinator",
+          "w": 86.72960937500001,
+          "x": 451.270390625,
+          "y": 206.90000000000003
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3E5666",
+          "font": "Lato",
+          "h": 35.6,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "B.detail"
+          ],
+          "size": 14.0,
+          "text": "Check the amount requested, excluding in-kind\ncontributions.",
+          "w": 370,
+          "x": 548,
+          "y": 198.80000000000004
+        },
+        {
+          "kind": "line",
+          "stroke": "00655E",
+          "weight": 1.45,
+          "x": 253.5,
+          "x2": 706.5,
+          "y": 256.6,
+          "y2": 256.6
+        },
+        {
+          "kind": "line",
+          "stroke": "00655E",
+          "weight": 1.45,
+          "x": 480.0,
+          "x2": 480.0,
+          "y": 251.60000000000005,
+          "y2": 256.6
+        },
+        {
+          "kind": "line",
+          "stroke": "00655E",
+          "weight": 1.45,
+          "x": 253.5,
+          "x2": 253.5,
+          "y": 256.6,
+          "y2": 261.6
+        },
+        {
+          "fill": "00655E",
+          "kind": "polygon",
+          "points": [
+            [
+              249.5,
+              259.6
+            ],
+            [
+              257.5,
+              259.6
+            ],
+            [
+              253.5,
+              264.6
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "00655E",
+          "weight": 1.45,
+          "x": 706.5,
+          "x2": 706.5,
+          "y": 256.6,
+          "y2": 261.6
+        },
+        {
+          "fill": "00655E",
+          "kind": "polygon",
+          "points": [
+            [
+              702.5,
+              259.6
+            ],
+            [
+              710.5,
+              259.6
+            ],
+            [
+              706.5,
+              264.6
+            ]
+          ]
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 128.00000000000003,
+          "kind": "rect",
+          "w": 443.0,
+          "x": 32.0,
+          "y": 264.6
+        },
+        {
+          "fill": "E3F3ED",
+          "h": 24.4,
+          "kind": "rect",
+          "w": 443.0,
+          "x": 32.0,
+          "y": 264.6
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00655E",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "e2.pair"
+          ],
+          "size": 14.5,
+          "text": "B → C",
+          "w": 53,
+          "x": 44.0,
+          "y": 268.1
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "e2.when"
+          ],
+          "size": 14.5,
+          "text": "Up to $5,000",
+          "w": 356.0,
+          "x": 103.0,
+          "y": 268.1
+        },
+        {
+          "fill": "00655E",
+          "h": 22,
+          "kind": "rect",
+          "w": 29,
+          "x": 44.0,
+          "y": 308.2
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "C.id"
+          ],
+          "size": 14.5,
+          "text": "C",
+          "w": 27,
+          "x": 45.0,
+          "y": 310.5
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 20.599999999999998,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "C.name"
+          ],
+          "size": 15.5,
+          "text": "Local panel",
+          "w": 294.47296875,
+          "x": 81.0,
+          "y": 309.9
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00655E",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "C.owner"
+          ],
+          "size": 14.5,
+          "text": "Ward team",
+          "w": 78.52703125000001,
+          "x": 384.47296875,
+          "y": 310.5
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3E5666",
+          "font": "Lato",
+          "h": 18.8,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "C.detail"
+          ],
+          "size": 14.0,
+          "text": "Review local benefit and access.",
+          "w": 419.0,
+          "x": 44.0,
+          "y": 332.2
+        },
+        {
+          "fill": "E3F3ED",
+          "h": 24.4,
+          "kind": "rect",
+          "w": 443.0,
+          "x": 32.0,
+          "y": 368.20000000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00655E",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "e4.pair"
+          ],
+          "size": 14.5,
+          "text": "C → E",
+          "w": 53,
+          "x": 44.0,
+          "y": 371.70000000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "e4.when"
+          ],
+          "size": 14.5,
+          "text": "Local review complete",
+          "w": 356.0,
+          "x": 103.0,
+          "y": 371.70000000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "BCDAD1",
+          "weight": 0.8,
+          "x": 32.0,
+          "x2": 32.0,
+          "y": 264.6,
+          "y2": 392.6
+        },
+        {
+          "kind": "line",
+          "stroke": "BCDAD1",
+          "weight": 0.8,
+          "x": 475.0,
+          "x2": 475.0,
+          "y": 264.6,
+          "y2": 392.6
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 128.00000000000003,
+          "kind": "rect",
+          "w": 443.0,
+          "x": 485.0,
+          "y": 264.6
+        },
+        {
+          "fill": "E3F3ED",
+          "h": 24.4,
+          "kind": "rect",
+          "w": 443.0,
+          "x": 485.0,
+          "y": 264.6
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00655E",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "e3.pair"
+          ],
+          "size": 14.5,
+          "text": "B → D",
+          "w": 53,
+          "x": 497.0,
+          "y": 268.1
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "e3.when"
+          ],
+          "size": 14.5,
+          "text": "Above $5,000",
+          "w": 356.0,
+          "x": 556.0,
+          "y": 268.1
+        },
+        {
+          "fill": "00655E",
+          "h": 22,
+          "kind": "rect",
+          "w": 29,
+          "x": 497.0,
+          "y": 308.2
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "D.id"
+          ],
+          "size": 14.5,
+          "text": "D",
+          "w": 27,
+          "x": 498.0,
+          "y": 310.5
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 20.599999999999998,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "D.name"
+          ],
+          "size": 15.5,
+          "text": "Joint panel",
+          "w": 279.02015625,
+          "x": 534.0,
+          "y": 309.9
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00655E",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "D.owner"
+          ],
+          "size": 14.5,
+          "text": "Finance team",
+          "w": 93.97984375,
+          "x": 822.02015625,
+          "y": 310.5
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3E5666",
+          "font": "Lato",
+          "h": 18.8,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "D.detail"
+          ],
+          "size": 14.0,
+          "text": "Review cost sharing and the delivery plan.",
+          "w": 419.0,
+          "x": 497.0,
+          "y": 332.2
+        },
+        {
+          "fill": "E3F3ED",
+          "h": 24.4,
+          "kind": "rect",
+          "w": 443.0,
+          "x": 485.0,
+          "y": 368.20000000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00655E",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "e5.pair"
+          ],
+          "size": 14.5,
+          "text": "D → E",
+          "w": 53,
+          "x": 497.0,
+          "y": 371.70000000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "e5.when"
+          ],
+          "size": 14.5,
+          "text": "Joint review complete",
+          "w": 356.0,
+          "x": 556.0,
+          "y": 371.70000000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "BCDAD1",
+          "weight": 0.8,
+          "x": 485.0,
+          "x2": 485.0,
+          "y": 264.6,
+          "y2": 392.6
+        },
+        {
+          "kind": "line",
+          "stroke": "BCDAD1",
+          "weight": 0.8,
+          "x": 928.0,
+          "x2": 928.0,
+          "y": 264.6,
+          "y2": 392.6
+        },
+        {
+          "kind": "line",
+          "stroke": "00655E",
+          "weight": 1.45,
+          "x": 253.5,
+          "x2": 706.5,
+          "y": 397.6,
+          "y2": 397.6
+        },
+        {
+          "kind": "line",
+          "stroke": "00655E",
+          "weight": 1.45,
+          "x": 253.5,
+          "x2": 253.5,
+          "y": 392.6,
+          "y2": 397.6
+        },
+        {
+          "kind": "line",
+          "stroke": "00655E",
+          "weight": 1.45,
+          "x": 706.5,
+          "x2": 706.5,
+          "y": 392.6,
+          "y2": 397.6
+        },
+        {
+          "kind": "line",
+          "stroke": "00655E",
+          "weight": 1.45,
+          "x": 480.0,
+          "x2": 480.0,
+          "y": 397.6,
+          "y2": 402.6
+        },
+        {
+          "fill": "00655E",
+          "kind": "polygon",
+          "points": [
+            [
+              476.0,
+              400.6
+            ],
+            [
+              484.0,
+              400.6
+            ],
+            [
+              480.0,
+              405.6
+            ]
+          ]
+        },
+        {
+          "fill": "102E42",
+          "h": 60.40000000000002,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 405.6
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "AEF3DD",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 14.5,
+          "text": "After either route",
+          "w": 195,
+          "x": 44,
+          "y": 427.1
+        },
+        {
+          "kind": "line",
+          "stroke": "527081",
+          "weight": 0.8,
+          "x": 247,
+          "x2": 247,
+          "y": 411.6,
+          "y2": 460.00000000000006
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 22,
+          "kind": "rect",
+          "w": 29,
+          "x": 257,
+          "y": 424.8
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "102E42",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "E.id"
+          ],
+          "size": 14.5,
+          "text": "E",
+          "w": 27,
+          "x": 258,
+          "y": 427.1
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 20.599999999999998,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "E.name"
+          ],
+          "size": 15.5,
+          "text": "Send one decision",
+          "w": 149.270390625,
+          "x": 294,
+          "y": 426.50000000000006
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "AEF3DD",
+          "font": "Lato",
+          "h": 19.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "E.owner"
+          ],
+          "size": 14.5,
+          "text": "Coordinator",
+          "w": 86.72960937500001,
+          "x": 451.270390625,
+          "y": 427.1
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "E3F3F4",
+          "font": "Lato",
+          "h": 18.8,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "E.detail"
+          ],
+          "size": 14.0,
+          "text": "Send the outcome and the date for accepting the offer.",
+          "w": 370,
+          "x": 548,
+          "y": 427.40000000000003
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3E5666",
+          "font": "Lato",
+          "h": 15.799999999999999,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 11.5,
+          "text": "1 / 1",
+          "w": 70,
+          "x": 858,
+          "y": 515.2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "audience": "Station supervisors",
+  "caveat": "After 72 hours with no response, alert the group desk. A missed deadline never counts as approval.",
+  "decision": "Duty officer signs only after both reviews refer to the same request version.",
+  "edges": [
+    {
+      "from": "E",
+      "id": "route16",
+      "to": "N",
+      "when": "Record checked"
+    },
+    {
+      "from": "F",
+      "id": "route43",
+      "to": "E",
+      "when": "Start record check"
+    },
+    {
+      "from": "D",
+      "id": "route77",
+      "to": "F",
+      "when": "Record created"
+    },
+    {
+      "from": "F",
+      "id": "route86",
+      "to": "A",
+      "when": "Start feasibility check"
+    },
+    {
+      "from": "A",
+      "id": "route42",
+      "to": "N",
+      "when": "Terms reviewed"
+    },
+    {
+      "from": "J",
+      "id": "route36",
+      "to": "D",
+      "when": "File submitted"
+    },
+    {
+      "from": "N",
+      "id": "route23",
+      "to": "H",
+      "when": "Signed"
+    }
+  ],
+  "kind": "process",
+  "language": "en",
+  "nodes": [
+    {
+      "detail": "Match the revision stamps before signing.",
+      "id": "N",
+      "name": "Review and sign",
+      "owner": "Duty officer",
+      "type": "gate"
+    },
+    {
+      "detail": "Open one record for the group travel request.",
+      "id": "D",
+      "name": "Register the request",
+      "owner": "Group desk",
+      "type": "action"
+    },
+    {
+      "detail": "Record capacity constraints and any special terms.",
+      "id": "A",
+      "name": "Check feasibility",
+      "owner": "Route planner",
+      "type": "action"
+    },
+    {
+      "detail": "Send the signed record and the next deadline.",
+      "id": "H",
+      "name": "Notify the applicant",
+      "owner": "Group desk",
+      "type": "end"
+    },
+    {
+      "detail": "Attach the form and a dated supporting document.",
+      "id": "J",
+      "name": "Prepare the file",
+      "owner": "Applicant",
+      "type": "start"
+    },
+    {
+      "detail": "Confirm the names and the effective date.",
+      "id": "E",
+      "name": "Check the record",
+      "owner": "Group desk",
+      "type": "action"
+    },
+    {
+      "detail": "Send the same revision to both reviewers.",
+      "id": "F",
+      "name": "Assign the review",
+      "owner": "Group desk",
+      "type": "gate"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "Acorn Rail · Operating guide · Revision 11",
+  "task": "Show who can approve the request, which reviews are required, and how to handle an exception.",
+  "title": "How a group travel request reaches sign-off"
+}

@@ -1,0 +1,51 @@
+{
+  "created": "2026-12-26T05:30:39.445+00:00",
+  "items": {
+    "5931CE0D": {
+      "case": "03_water",
+      "missing": false,
+      "source": 4,
+      "task": "task-02"
+    },
+    "7917C104": {
+      "case": "03_water",
+      "missing": false,
+      "source": 3,
+      "task": "task-02"
+    },
+    "8254D95C": {
+      "case": "07_orientation",
+      "missing": false,
+      "source": 4,
+      "task": "task-01"
+    },
+    "A075110B": {
+      "case": "07_orientation",
+      "missing": false,
+      "source": 3,
+      "task": "task-01"
+    }
+  },
+  "last_call": 4,
+  "materials": {
+    "READ_ME.md": "3fbb917a95508decc1c652e7334180d69b6a7dbf87f16c66320d1dbcb06368da",
+    "RUBRIC.md": "6fdbc21e5635bdbe921ac338b33a14e479c8e973ffb68849ab57932d6654f45a",
+    "calibration/READ_ME.md": "ab664138dafbd6f1618734e051a62836ceeedfc4299fcbe46762558fa5ac4cfe",
+    "calibration/anchor-1.png": "e60bd0aceb748b6afc90a9d6d2a1713adaac2aff99ecaff27b93c0e2a4d863f0",
+    "calibration/anchor-3.png": "9eff912ecb8ec2cc1377ec31dba9e3194d1ea4074ef4362c5c15a4fdb3635c19",
+    "calibration/anchor-5.png": "1f0c42e8d4378b23aa1b3e73da94580198cdd1aa7bfe74d6a6709da3218a52df",
+    "calibration/brief.json": "eb17941b84be1b47d71c0d53cedbb4845f67c5e32ab098e5c9c4828938178ade",
+    "task-01/8254D95C/page-1.png": "fb93c208d218c0ab26df092a92a810979676543bc57be4e625b68b0af12ee739",
+    "task-01/A075110B/page-1.png": "b1664d103e08fa3fc90e19697b3bbb7ca6c30218f1bef723bbc7efeadffe6908",
+    "task-01/A075110B/page-2.png": "78d98e1a0b490d221ef4c957eeb4904a46b02238e655ed6f8720273ec2c59915",
+    "task-01/source.json": "2bd6f3c89c407507af7efc37631e138c8da463da6718ffa18928e28351943b31",
+    "task-01/task.json": "e30b0d07ff849c091dc580f79dfaa5f2d722054d0482da9327cf4bdde47364a8",
+    "task-02/5931CE0D/page-1.png": "a50079503fb285d238e7fb5178a341676241e4cb178daf963a56cadf65f72f7c",
+    "task-02/7917C104/page-1.png": "5d727f033732508b68ba1ec202136552b536ba7e369b8382ea6029e44e569c6a",
+    "task-02/7917C104/page-2.png": "0ccd338afdee917165fb6d8e5e4fa5b2127880725e291cb8877f405cb6efa153",
+    "task-02/source.json": "e65cf67a08cd7b7268f0c3fd2a2079918775c54c19385a465547603f9e800938",
+    "task-02/task.json": "41261a4fe7f84cbc4680d2a7490b6ae0e9fd41a57b39d17ec201f3ece2f46b24"
+  },
+  "request": "3d23bd063ab139df48b443d47d3f79a431a275e3265ad5ba8ee5d99f5f90593b",
+  "requested_epoch": 1798262985.410713
+}

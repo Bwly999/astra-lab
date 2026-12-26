@@ -1,0 +1,106 @@
+{
+  "audience": "Regional newsrooms",
+  "caveat": "After 24 hours with no response, alert the news desk. A missed deadline never counts as approval.",
+  "decision": "Publisher signs only after both reviews refer to the same request version.",
+  "edges": [
+    {
+      "from": "M",
+      "id": "route68",
+      "to": "X",
+      "when": "Record created"
+    },
+    {
+      "from": "P",
+      "id": "route17",
+      "to": "M",
+      "when": "File submitted"
+    },
+    {
+      "from": "X",
+      "id": "route12",
+      "to": "J",
+      "when": "Start feasibility check"
+    },
+    {
+      "from": "U",
+      "id": "route20",
+      "to": "E",
+      "when": "Signed"
+    },
+    {
+      "from": "X",
+      "id": "route90",
+      "to": "R",
+      "when": "Start record check"
+    },
+    {
+      "from": "R",
+      "id": "route86",
+      "to": "U",
+      "when": "Record checked"
+    },
+    {
+      "from": "J",
+      "id": "route95",
+      "to": "U",
+      "when": "Terms reviewed"
+    }
+  ],
+  "kind": "process",
+  "language": "en",
+  "nodes": [
+    {
+      "detail": "Attach the form and a dated supporting document.",
+      "id": "P",
+      "name": "Prepare the file",
+      "owner": "Applicant",
+      "type": "start"
+    },
+    {
+      "detail": "Match the revision stamps before signing.",
+      "id": "U",
+      "name": "Review and sign",
+      "owner": "Publisher",
+      "type": "gate"
+    },
+    {
+      "detail": "Send the same revision to both reviewers.",
+      "id": "X",
+      "name": "Assign the review",
+      "owner": "News desk",
+      "type": "gate"
+    },
+    {
+      "detail": "Confirm the names and the effective date.",
+      "id": "R",
+      "name": "Check the record",
+      "owner": "News desk",
+      "type": "action"
+    },
+    {
+      "detail": "Record capacity constraints and any special terms.",
+      "id": "J",
+      "name": "Check feasibility",
+      "owner": "Copy editor",
+      "type": "action"
+    },
+    {
+      "detail": "Send the signed record and the next deadline.",
+      "id": "E",
+      "name": "Notify the applicant",
+      "owner": "News desk",
+      "type": "end"
+    },
+    {
+      "detail": "Open one record for the syndication request.",
+      "id": "M",
+      "name": "Register the request",
+      "owner": "News desk",
+      "type": "action"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "Lightbox News · Operating guide · Revision 3",
+  "task": "Show who can approve the request, which reviews are required, and how to handle an exception.",
+  "title": "How a syndication request reaches sign-off"
+}

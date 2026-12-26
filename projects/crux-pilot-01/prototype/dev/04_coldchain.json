@@ -1,0 +1,61 @@
+{
+  "schema": "brief/1",
+  "kind": "evidence",
+  "language": "zh",
+  "title": "跨城冷链的异常集中在夜间中转",
+  "audience": "区域运营负责人",
+  "task": "解释异常和样本口径的差异，决定下周是否增加复核班次。",
+  "decision": "先给北站增派一名夜班复核员，连续观察七天后再决定是否推广。",
+  "caveat": "周三有两台记录仪离线。离线时段未计入温度达标率，不能把缺失记录当作合格。",
+  "source": "松江配送中心 · 第 23 周抽验 · 8 条线路",
+  "metrics": [
+    {
+      "id": "m1",
+      "name": "在途箱数",
+      "value": "12,608 箱",
+      "comparison": "环比 +6.2%",
+      "note": "新增订单主要来自跨城线路。",
+      "priority": "normal"
+    },
+    {
+      "id": "m2",
+      "name": "全网温度达标率",
+      "value": "98.1%",
+      "comparison": "下降 0.4 个百分点",
+      "note": "仅统计温度记录完整的运输箱。",
+      "priority": "focus"
+    },
+    {
+      "id": "m3",
+      "name": "北站夜间超温",
+      "value": "37 次",
+      "comparison": "增加 19 次",
+      "note": "其中 29 次发生在卸货后等待交接的半小时内。",
+      "priority": "alert"
+    },
+    {
+      "id": "m4",
+      "name": "南站夜间超温",
+      "value": "4 次",
+      "comparison": "减少 2 次",
+      "note": "交接窗口没有变化。",
+      "priority": "normal"
+    },
+    {
+      "id": "m5",
+      "name": "缺失记录",
+      "value": "146 箱",
+      "comparison": "暂不可比",
+      "note": "上周采用不同的离线判定规则。",
+      "priority": "alert"
+    },
+    {
+      "id": "m6",
+      "name": "预计新增成本",
+      "value": "¥3,200",
+      "comparison": "每周上限",
+      "note": "预算包含轮班津贴，不含临时工培训。",
+      "priority": "focus"
+    }
+  ]
+}

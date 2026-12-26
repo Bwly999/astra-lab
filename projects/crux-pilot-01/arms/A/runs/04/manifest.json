@@ -1,0 +1,45 @@
+{
+  "call": 4,
+  "cases": [
+    "05_incident",
+    "06_grants",
+    "07_orientation",
+    "08_print"
+  ],
+  "commit": "8ab8e501b4a83d1d3dcd5c58f3ae1566aa2409fd",
+  "elapsed_s": 741.042,
+  "elapsed_to_submission_s": 734.808,
+  "ended": "2026-12-26T05:29:23.729+00:00",
+  "final": false,
+  "over_budget": false,
+  "source_sha256": "453d634dc27d1d907516c26654879b370dadbb0a49a4c452c063195306665a1b",
+  "started": "2026-12-26T05:29:17.492+00:00",
+  "summary": {
+    "cases": 4,
+    "completed": 4,
+    "edit_probes": 4,
+    "editable": 188,
+    "issues": {
+      "box_overflow": 0,
+      "check_extra_numbers": 0,
+      "collisions": 0,
+      "critical_missing": 0,
+      "invisible": 0,
+      "low_contrast": 0,
+      "missing": 0,
+      "objects_outside": 0,
+      "pdf_unmatched": 0,
+      "slide_clipped": 0,
+      "split": 0,
+      "under_11pt": 0,
+      "unverified_refs": 0
+    },
+    "pages": 4,
+    "required": 188,
+    "severe": 0,
+    "total_s": 6.228,
+    "visible": 188
+  },
+  "tag": "修正流程布局构造参数，复测分叉、合流和回退",
+  "wall_to_submission_s": 734.808
+}

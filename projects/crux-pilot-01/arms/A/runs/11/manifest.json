@@ -1,0 +1,49 @@
+{
+  "call": 11,
+  "cases": [
+    "01_quay",
+    "02_trial",
+    "03_water",
+    "04_coldchain",
+    "05_incident",
+    "06_grants",
+    "07_orientation",
+    "08_print"
+  ],
+  "commit": "8ab8e501b4a83d1d3dcd5c58f3ae1566aa2409fd",
+  "elapsed_s": 2273.599,
+  "elapsed_to_submission_s": 2259.33,
+  "ended": "2026-12-26T05:54:56.286+00:00",
+  "final": true,
+  "over_budget": false,
+  "source_sha256": "85057024abc64be5e1e0c762aace5614a91085a33747381b4d905c02a382d86d",
+  "started": "2026-12-26T05:54:42.014+00:00",
+  "summary": {
+    "cases": 8,
+    "completed": 8,
+    "edit_probes": 8,
+    "editable": 312,
+    "issues": {
+      "box_overflow": 0,
+      "check_extra_numbers": 0,
+      "collisions": 0,
+      "critical_missing": 0,
+      "invisible": 0,
+      "low_contrast": 0,
+      "missing": 0,
+      "objects_outside": 0,
+      "pdf_unmatched": 0,
+      "slide_clipped": 0,
+      "split": 0,
+      "under_11pt": 0,
+      "unverified_refs": 0
+    },
+    "pages": 9,
+    "required": 312,
+    "severe": 0,
+    "total_s": 14.262,
+    "visible": 312
+  },
+  "tag": "submission",
+  "wall_to_submission_s": 2259.33
+}

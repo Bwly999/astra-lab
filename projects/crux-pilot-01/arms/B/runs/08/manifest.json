@@ -1,0 +1,45 @@
+{
+  "call": 8,
+  "cases": [
+    "01_quay",
+    "02_trial",
+    "03_water",
+    "04_coldchain"
+  ],
+  "commit": "4ff0a8fca24f5f890866373c7094b21293e38a03",
+  "elapsed_s": 1169.366,
+  "elapsed_to_submission_s": 1162.326,
+  "ended": "2026-12-26T05:36:30.114+00:00",
+  "final": false,
+  "over_budget": false,
+  "source_sha256": "6160b1f54949fc9b96d9e0e560c6f32b5d7491fc656dbdea5f485d0bf8259837",
+  "started": "2026-12-26T05:36:23.070+00:00",
+  "summary": {
+    "cases": 4,
+    "completed": 4,
+    "edit_probes": 4,
+    "editable": 124,
+    "issues": {
+      "box_overflow": 0,
+      "check_extra_numbers": 0,
+      "collisions": 0,
+      "critical_missing": 0,
+      "invisible": 0,
+      "low_contrast": 0,
+      "missing": 0,
+      "objects_outside": 0,
+      "pdf_unmatched": 0,
+      "slide_clipped": 0,
+      "split": 0,
+      "under_11pt": 0,
+      "unverified_refs": 0
+    },
+    "pages": 4,
+    "required": 124,
+    "severe": 0,
+    "total_s": 7.035,
+    "visible": 124
+  },
+  "tag": "证据复查：读数和比较标签、未知状态、任务相关性与口径分组",
+  "wall_to_submission_s": 1162.326
+}

@@ -1,0 +1,1189 @@
+{
+  "schema": "scene/1",
+  "slides": [
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 31.75,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "title"
+          ],
+          "size": 25,
+          "text": "A leak in the north loop needs a closer look",
+          "w": 706.8521484375,
+          "x": 32,
+          "y": 12.0
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Municipal finance committee",
+          "w": 167.1478515625,
+          "x": 760.8521484375,
+          "y": 19.735
+        },
+        {
+          "fill": "112F40",
+          "h": 41.825,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 50.75
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9FF1D9",
+          "font": "Lato",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "DECISION",
+          "w": 82,
+          "x": 45,
+          "y": 64.225
+        },
+        {
+          "kind": "line",
+          "stroke": "5D8187",
+          "weight": 1,
+          "x": 126,
+          "x2": 126,
+          "y": 60.75,
+          "y2": 82.575
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 22.825,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "decision"
+          ],
+          "size": 17.5,
+          "text": "Authorize a $42k survey of the north loop. Defer the replacement decision until the night test.",
+          "w": 771,
+          "x": 141,
+          "y": 61.25
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "Ridge Water · Provisional network review · FY26 Q2",
+          "w": 611,
+          "x": 32,
+          "y": 516.315
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "Evidence & limits",
+          "w": 209,
+          "x": 658,
+          "y": 516.315
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 50.32,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 456.99500000000006
+        },
+        {
+          "fill": "9A391A",
+          "h": 50.32,
+          "kind": "rect",
+          "w": 3.5,
+          "x": 32,
+          "y": 456.99500000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "LIMITS",
+          "w": 91,
+          "x": 45,
+          "y": 475.01500000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 35.32,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "caveat"
+          ],
+          "size": 14,
+          "text": "Intervals describe measurement uncertainty. The cost model excludes\nroad closures, and savings assume the leak is repaired before August.",
+          "w": 771,
+          "x": 141,
+          "y": 465.49500000000006
+        },
+        {
+          "fill": "F1F5F7",
+          "h": 132.37380000000005,
+          "kind": "rect",
+          "w": 592,
+          "x": 32,
+          "y": 105.575
+        },
+        {
+          "fill": "142C40",
+          "h": 2,
+          "kind": "rect",
+          "w": 592,
+          "x": 32,
+          "y": 105.575
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Measure",
+          "w": 138,
+          "x": 44,
+          "y": 112.935
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Reading",
+          "w": 94,
+          "x": 186,
+          "y": 112.935
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Interval",
+          "w": 98,
+          "x": 291,
+          "y": 112.935
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Point and ± interval from zero",
+          "w": 222,
+          "x": 394,
+          "y": 112.935
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m3.name"
+          ],
+          "size": 16.5,
+          "text": "North loop loss",
+          "w": 138,
+          "x": 44,
+          "y": 137.72344999999999
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 22.825,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m3.value"
+          ],
+          "size": 17.5,
+          "text": "0.49 ML/d",
+          "w": 94,
+          "x": 186,
+          "y": 137.12845
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m3.comparison"
+          ],
+          "size": 15.5,
+          "text": "±0.13 ML/d",
+          "w": 91,
+          "x": 291,
+          "y": 138.31844999999998
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m3.note"
+          ],
+          "size": 14.5,
+          "text": "Estimated from a pair of pressure zones sharing a bypass valve.",
+          "w": 568,
+          "x": 44,
+          "y": 159.95344999999998
+        },
+        {
+          "kind": "line",
+          "stroke": "B9C9D0",
+          "weight": 1.2,
+          "x": 394,
+          "x2": 600,
+          "y": 148.54094999999998,
+          "y2": 148.54094999999998
+        },
+        {
+          "kind": "line",
+          "stroke": "3D5969",
+          "weight": 1,
+          "x": 394,
+          "x2": 394,
+          "y": 142.54094999999998,
+          "y2": 154.54094999999998
+        },
+        {
+          "kind": "line",
+          "stroke": "9A391A",
+          "weight": 2.4,
+          "x": 513.6129032258063,
+          "x2": 600.0,
+          "y": 148.54094999999998,
+          "y2": 148.54094999999998
+        },
+        {
+          "kind": "line",
+          "stroke": "9A391A",
+          "weight": 1.7,
+          "x": 513.6129032258063,
+          "x2": 513.6129032258063,
+          "y": 143.54094999999998,
+          "y2": 153.54094999999998
+        },
+        {
+          "kind": "line",
+          "stroke": "9A391A",
+          "weight": 1.7,
+          "x": 600.0,
+          "x2": 600.0,
+          "y": 143.54094999999998,
+          "y2": 153.54094999999998
+        },
+        {
+          "fill": "9A391A",
+          "h": 9,
+          "kind": "ellipse",
+          "w": 9,
+          "x": 552.3064516129032,
+          "y": 144.04094999999998
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 44,
+          "x2": 612,
+          "y": 183.76190000000003,
+          "y2": 183.76190000000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m4.name"
+          ],
+          "size": 16.5,
+          "text": "South loop loss",
+          "w": 138,
+          "x": 44,
+          "y": 190.91035000000002
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 22.825,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m4.value"
+          ],
+          "size": 17.5,
+          "text": "0.11 ML/d",
+          "w": 94,
+          "x": 186,
+          "y": 190.31535000000002
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m4.comparison"
+          ],
+          "size": 15.5,
+          "text": "±0.07 ML/d",
+          "w": 91,
+          "x": 291,
+          "y": 191.50535000000002
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m4.note"
+          ],
+          "size": 14.5,
+          "text": "Within the seasonal band.",
+          "w": 568,
+          "x": 44,
+          "y": 213.14035
+        },
+        {
+          "kind": "line",
+          "stroke": "B9C9D0",
+          "weight": 1.2,
+          "x": 394,
+          "x2": 600,
+          "y": 201.72785000000002,
+          "y2": 201.72785000000002
+        },
+        {
+          "kind": "line",
+          "stroke": "3D5969",
+          "weight": 1,
+          "x": 394,
+          "x2": 394,
+          "y": 195.72785000000002,
+          "y2": 207.72785000000002
+        },
+        {
+          "kind": "line",
+          "stroke": "00695F",
+          "weight": 2.4,
+          "x": 407.2903225806452,
+          "x2": 453.80645161290323,
+          "y": 201.72785000000002,
+          "y2": 201.72785000000002
+        },
+        {
+          "kind": "line",
+          "stroke": "00695F",
+          "weight": 1.7,
+          "x": 407.2903225806452,
+          "x2": 407.2903225806452,
+          "y": 196.72785000000002,
+          "y2": 206.72785000000002
+        },
+        {
+          "kind": "line",
+          "stroke": "00695F",
+          "weight": 1.7,
+          "x": 453.80645161290323,
+          "x2": 453.80645161290323,
+          "y": 196.72785000000002,
+          "y2": 206.72785000000002
+        },
+        {
+          "fill": "00695F",
+          "h": 9,
+          "kind": "ellipse",
+          "w": 9,
+          "x": 426.0483870967742,
+          "y": 197.22785000000002
+        },
+        {
+          "fill": "E6F5F0",
+          "h": 132.37380000000005,
+          "kind": "rect",
+          "w": 291,
+          "x": 637,
+          "y": 105.575
+        },
+        {
+          "fill": "00695F",
+          "h": 2,
+          "kind": "rect",
+          "w": 291,
+          "x": 637,
+          "y": 105.575
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 22.825,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m6.name"
+          ],
+          "size": 17.5,
+          "text": "Survey quote",
+          "w": 265,
+          "x": 650,
+          "y": 115.17632333333334
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 33.535,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m6.value"
+          ],
+          "size": 26.5,
+          "text": "$42,000",
+          "w": 265,
+          "x": 650,
+          "y": 142.2791116666667
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m6.comparison"
+          ],
+          "size": 15.5,
+          "text": "Valid 14 days",
+          "w": 265,
+          "x": 650,
+          "y": 180.09190000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m6.note"
+          ],
+          "size": 14.5,
+          "text": "Includes night access and reinstatement.",
+          "w": 265,
+          "x": 650,
+          "y": 209.61535000000003
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "Basis",
+          "w": 86,
+          "x": 36,
+          "y": 248.60630000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "Measure",
+          "w": 164.169140625,
+          "x": 137,
+          "y": 248.60630000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "Reading",
+          "w": 88,
+          "x": 311.169140625,
+          "y": 248.60630000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "Reference",
+          "w": 102.703125,
+          "x": 409.169140625,
+          "y": 248.60630000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "Interpretation and scope",
+          "w": 396.127734375,
+          "x": 521.872265625,
+          "y": 248.60630000000006
+        },
+        {
+          "kind": "line",
+          "stroke": "3D5969",
+          "weight": 1,
+          "x": 32,
+          "x2": 928,
+          "y": 267.94880000000006,
+          "y2": 267.94880000000006
+        },
+        {
+          "fill": "F1F5F7",
+          "h": 87.1231,
+          "kind": "rect",
+          "w": 95,
+          "x": 32,
+          "y": 268.64880000000005
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "Context",
+          "w": 86,
+          "x": 36,
+          "y": 304.77285000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m2.name"
+          ],
+          "size": 15.0,
+          "text": "Unbilled share",
+          "w": 164.169140625,
+          "x": 137,
+          "y": 273.77765000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m2.value"
+          ],
+          "size": 16.5,
+          "text": "14.6%",
+          "w": 88,
+          "x": 311.169140625,
+          "y": 272.88515000000007
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m2.comparison"
+          ],
+          "size": 15.0,
+          "text": "+2.1 pp",
+          "w": 102.703125,
+          "x": 409.169140625,
+          "y": 273.77765000000005
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m2.note"
+          ],
+          "size": 15.0,
+          "text": "Includes fire-service draws and meter error.",
+          "w": 396.127734375,
+          "x": 521.872265625,
+          "y": 273.77765000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 297.45650000000006,
+          "y2": 297.45650000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m5.name"
+          ],
+          "size": 15.0,
+          "text": "Oldest main",
+          "w": 164.169140625,
+          "x": 137,
+          "y": 303.28535000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m5.value"
+          ],
+          "size": 16.5,
+          "text": "71 years",
+          "w": 88,
+          "x": 311.169140625,
+          "y": 302.39285000000007
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m5.comparison"
+          ],
+          "size": 15.0,
+          "text": "+1 year",
+          "w": 102.703125,
+          "x": 409.169140625,
+          "y": 303.28535000000005
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m5.note"
+          ],
+          "size": 15.0,
+          "text": "The oldest section lies under a freight road.",
+          "w": 396.127734375,
+          "x": 521.872265625,
+          "y": 303.28535000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 326.96420000000006,
+          "y2": 326.96420000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m1.name"
+          ],
+          "size": 15.0,
+          "text": "Water supplied",
+          "w": 164.169140625,
+          "x": 137,
+          "y": 332.79305000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m1.value"
+          ],
+          "size": 16.5,
+          "text": "7.8 ML/d",
+          "w": 88,
+          "x": 311.169140625,
+          "y": 331.90055000000007
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m1.comparison"
+          ],
+          "size": 15.0,
+          "text": "+0.2 ML/d",
+          "w": 102.703125,
+          "x": 409.169140625,
+          "y": 332.79305000000005
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m1.note"
+          ],
+          "size": 15.0,
+          "text": "Weather-adjusted daily mean.",
+          "w": 396.127734375,
+          "x": 521.872265625,
+          "y": 332.79305000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 356.47190000000006,
+          "y2": 356.47190000000006
+        },
+        {
+          "fill": "F1EEF9",
+          "h": 87.1231,
+          "kind": "rect",
+          "w": 95,
+          "x": 32,
+          "y": 357.17190000000005
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "5C4586",
+          "font": "Lato",
+          "h": 29.369999999999997,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "Ranges &\nestimates",
+          "w": 86,
+          "x": 36,
+          "y": 387.04845000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m7.name"
+          ],
+          "size": 15.0,
+          "text": "Repair range",
+          "w": 164.169140625,
+          "x": 137,
+          "y": 362.30075000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "5C4586",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m7.value"
+          ],
+          "size": 16.5,
+          "text": "$0.8–1.4m",
+          "w": 88,
+          "x": 311.169140625,
+          "y": 361.40825000000007
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m7.comparison"
+          ],
+          "size": 15.0,
+          "text": "Class 4",
+          "w": 102.703125,
+          "x": 409.169140625,
+          "y": 362.30075000000005
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m7.note"
+          ],
+          "size": 15.0,
+          "text": "No trench design has been approved.",
+          "w": 396.127734375,
+          "x": 521.872265625,
+          "y": 362.30075000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 385.97960000000006,
+          "y2": 385.97960000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m9.name"
+          ],
+          "size": 15.0,
+          "text": "Avoided call-outs",
+          "w": 164.169140625,
+          "x": 137,
+          "y": 391.80845000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "5C4586",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m9.value"
+          ],
+          "size": 16.5,
+          "text": "3–5 / year",
+          "w": 88,
+          "x": 311.169140625,
+          "y": 390.91595000000007
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m9.comparison"
+          ],
+          "size": 15.0,
+          "text": "Model only",
+          "w": 102.703125,
+          "x": 409.169140625,
+          "y": 391.80845000000005
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m9.note"
+          ],
+          "size": 15.0,
+          "text": "No savings are booked in the current year.",
+          "w": 396.127734375,
+          "x": 521.872265625,
+          "y": 391.80845000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 415.48730000000006,
+          "y2": 415.48730000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m8.name"
+          ],
+          "size": 15.0,
+          "text": "Expected annual saving",
+          "w": 164.169140625,
+          "x": 137,
+          "y": 421.31615000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "5C4586",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m8.value"
+          ],
+          "size": 16.5,
+          "text": "$96k",
+          "w": 88,
+          "x": 311.169140625,
+          "y": 420.42365000000007
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m8.comparison"
+          ],
+          "size": 15.0,
+          "text": "−$14k revision",
+          "w": 102.703125,
+          "x": 409.169140625,
+          "y": 421.31615000000005
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m8.note"
+          ],
+          "size": 15.0,
+          "text": "Lower pumping prices changed the estimate.",
+          "w": 396.127734375,
+          "x": 521.872265625,
+          "y": 421.31615000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 444.99500000000006,
+          "y2": 444.99500000000006
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "1 / 1",
+          "w": 54,
+          "x": 874,
+          "y": 516.315
+        }
+      ]
+    }
+  ]
+}

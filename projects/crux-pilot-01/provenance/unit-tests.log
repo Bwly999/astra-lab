@@ -1,0 +1,23 @@
+test_all_source_is_parseable (test_harness.Controls.test_all_source_is_parseable) ... ok
+test_budget (test_harness.Controls.test_budget) ... ok
+test_cannot_overwrite (test_harness.Controls.test_cannot_overwrite) ... ok
+test_empty_ratings_have_no_score (test_harness.Controls.test_empty_ratings_have_no_score) ... ok
+test_identical_task_constraints (test_harness.Controls.test_identical_task_constraints) ... ok
+test_public_baseline_artifacts_and_packet (test_harness.Controls.test_public_baseline_artifacts_and_packet) ... ok
+test_review_inputs_forbidden (test_harness.Controls.test_review_inputs_forbidden) ... ok
+test_seals_precede_randomness (test_harness.Controls.test_seals_precede_randomness) ... ok
+test_bad_source_cannot_be_linked (test_judge.Contract.test_bad_source_cannot_be_linked) ... ok
+test_broken_composer_counts_as_loss (test_judge.Contract.test_broken_composer_counts_as_loss) ... ok
+test_data_schema_and_precommitment (test_judge.Contract.test_data_schema_and_precommitment) ... ok
+test_invalid_scene_rejected (test_judge.Contract.test_invalid_scene_rejected) ... ok
+test_multiplicity_and_units (test_judge.Contract.test_multiplicity_and_units) ... ok
+test_cover_detected (test_judge.Visual.test_cover_detected) ... ok
+test_extra_number (test_judge.Visual.test_extra_number) ... ok
+test_geometry (test_judge.Visual.test_geometry) ... ok
+test_incorrect_or_missing_fields (test_judge.Visual.test_incorrect_or_missing_fields) ... ok
+test_native_and_replay (test_judge.Visual.test_native_and_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 21.007s
+
+OK

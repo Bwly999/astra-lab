@@ -1,0 +1,2314 @@
+{
+  "schema": "scene/1",
+  "slides": [
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "fill": "00645C",
+          "h": 12.5,
+          "kind": "rect",
+          "w": 4,
+          "x": 28,
+          "y": 9.5
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12.5,
+          "text": "Editors and print-production leads",
+          "w": 626,
+          "x": 38,
+          "y": 8
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 30.25,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "title"
+          ],
+          "size": 25,
+          "text": "A correction can reopen the print proof",
+          "w": 904,
+          "x": 28,
+          "y": 23.5
+        },
+        {
+          "fill": "12344A",
+          "h": 32.56,
+          "kind": "rect",
+          "w": 904,
+          "x": 28,
+          "y": 58.5
+        },
+        {
+          "kind": "line",
+          "stroke": "538091",
+          "weight": 1.0,
+          "x": 113,
+          "x2": 113,
+          "y": 66.5,
+          "y2": 83.06
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "B0EDDF",
+          "font": "Lato",
+          "h": 15.17,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12,
+          "text": "DECISION",
+          "w": 81,
+          "x": 30,
+          "y": 67.82
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 19.81,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "decision"
+          ],
+          "size": 16,
+          "text": "Lock the edition only after both approvals. A late correction must pass through proofing again.",
+          "w": 794,
+          "x": 126,
+          "y": 65.5
+        },
+        {
+          "fill": "FFF1E2",
+          "h": 28.08,
+          "kind": "rect",
+          "w": 904,
+          "x": 28,
+          "y": 483.58
+        },
+        {
+          "fill": "CB672A",
+          "h": 28.08,
+          "kind": "rect",
+          "w": 3,
+          "x": 28,
+          "y": 483.58
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "894108",
+          "font": "Lato",
+          "h": 15.17,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12,
+          "text": "CAUTION",
+          "w": 81,
+          "x": 30,
+          "y": 490.66
+        },
+        {
+          "kind": "line",
+          "stroke": "DDBFA1",
+          "weight": 1.0,
+          "x": 113,
+          "x2": 113,
+          "y": 490.58,
+          "y2": 504.65999999999997
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "caveat"
+          ],
+          "size": 13,
+          "text": "After the printer accepts the job, an erratum requires a separate issue. Do not silently replace the archived proof.",
+          "w": 794,
+          "x": 126,
+          "y": 490.08
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 11.5,
+          "text": "Source",
+          "w": 50,
+          "x": 28,
+          "y": 518.66
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "Elm Review · Production desk · Edition control 2.1",
+          "w": 771,
+          "x": 77,
+          "y": 518.66
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 11.5,
+          "text": "Return path",
+          "w": 63.904,
+          "x": 868.096,
+          "y": 8.58
+        },
+        {
+          "kind": "line",
+          "stroke": "A13E1B",
+          "weight": 1.7,
+          "x": 859.0959914958099,
+          "x2": 859.0959914958099,
+          "y": 19.25,
+          "y2": 12.25
+        },
+        {
+          "kind": "line",
+          "stroke": "A13E1B",
+          "weight": 1.7,
+          "x": 859.0959914958099,
+          "x2": 849.3959914958099,
+          "y": 12.25,
+          "y2": 12.25
+        },
+        {
+          "fill": "A13E1B",
+          "kind": "polygon",
+          "points": [
+            [
+              845.0959914958099,
+              12.25
+            ],
+            [
+              850.0959914958099,
+              9.2
+            ],
+            [
+              850.0959914958099,
+              15.3
+            ]
+          ]
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 11.5,
+          "text": "Decision point",
+          "w": 76.488,
+          "x": 745.608,
+          "y": 8.58
+        },
+        {
+          "fill": "00645C",
+          "kind": "polygon",
+          "points": [
+            [
+              726.6079956179631,
+              9.25
+            ],
+            [
+              736.6079956179631,
+              9.25
+            ],
+            [
+              739.6079956179631,
+              15.25
+            ],
+            [
+              736.6079956179631,
+              21.25
+            ],
+            [
+              726.6079956179631,
+              21.25
+            ],
+            [
+              723.6079956179631,
+              15.25
+            ]
+          ]
+        },
+        {
+          "fill": "EFF4F6",
+          "h": 24.576,
+          "kind": "rect",
+          "w": 904,
+          "x": 28,
+          "y": 101.06
+        },
+        {
+          "fill": "DDEEEB",
+          "h": 24.576,
+          "kind": "rect",
+          "w": 376.28,
+          "x": 555.72,
+          "y": 101.06
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 15.576,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12.35,
+          "text": "Flow",
+          "w": 104.0,
+          "x": 28,
+          "y": 106.185
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 15.576,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12.35,
+          "text": "Step & owner",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 106.185
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 15.576,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12.35,
+          "text": "Instructions",
+          "w": 243.105,
+          "x": 308.865,
+          "y": 106.185
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.576,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12.35,
+          "text": "When",
+          "w": 164.031,
+          "x": 564.97,
+          "y": 106.185
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.576,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12.35,
+          "text": "Route",
+          "w": 40.119,
+          "x": 736.001,
+          "y": 106.185
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.576,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12.35,
+          "text": "Next step",
+          "w": 138.88,
+          "x": 786.12,
+          "y": 106.185
+        },
+        {
+          "kind": "line",
+          "stroke": "9BB5BB",
+          "weight": 0.8,
+          "x": 28,
+          "x2": 932,
+          "y": 125.6365,
+          "y2": 125.6365
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 17.2,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "A.name"
+          ],
+          "size": 13.75,
+          "text": "Accept the manuscript",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 129.867
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "A.owner"
+          ],
+          "size": 12.5,
+          "text": "Editor",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 146.817
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 30.83,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "A.detail"
+          ],
+          "size": 12.75,
+          "text": "Record the final word count and\nthe print deadline.",
+          "w": 243.105,
+          "x": 308.865,
+          "y": 130.802
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e1.when"
+          ],
+          "size": 13.0,
+          "text": "Art list available",
+          "w": 161.031,
+          "x": 564.97,
+          "y": 128.074
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e1.pair"
+          ],
+          "size": 13.0,
+          "text": "A → B",
+          "w": 40.119,
+          "x": 736.001,
+          "y": 128.074
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.04,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "B.name"
+          ],
+          "size": 12.75,
+          "text": "Clear illustrations",
+          "w": 136.88,
+          "x": 786.12,
+          "y": 128.219
+        },
+        {
+          "kind": "line",
+          "stroke": "C3D7D5",
+          "weight": 0.65,
+          "x": 555.720193930222,
+          "x2": 932,
+          "y": 145.59225,
+          "y2": 145.59225
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e2.when"
+          ],
+          "size": 13.0,
+          "text": "Text received",
+          "w": 161.031,
+          "x": 564.97,
+          "y": 148.03
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e2.pair"
+          ],
+          "size": 13.0,
+          "text": "A → C",
+          "w": 40.119,
+          "x": 736.001,
+          "y": 148.03
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.04,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "C.name"
+          ],
+          "size": 12.75,
+          "text": "Copy edit",
+          "w": 136.88,
+          "x": 786.12,
+          "y": 148.175
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 132.0,
+          "x2": 932,
+          "y": 165.548,
+          "y2": 165.548
+        },
+        {
+          "fill": "F8FAFB",
+          "h": 37.301,
+          "kind": "rect",
+          "w": 800.0,
+          "x": 132.0,
+          "y": 165.998
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 17.2,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "B.name"
+          ],
+          "size": 13.75,
+          "text": "Clear illustrations",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 168.924
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "B.owner"
+          ],
+          "size": 12.5,
+          "text": "Rights desk",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 185.874
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 30.83,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "B.detail"
+          ],
+          "size": 12.75,
+          "text": "Check territory restrictions and\ncredit lines.",
+          "w": 243.105,
+          "x": 308.865,
+          "y": 169.859
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e3.when"
+          ],
+          "size": 13.0,
+          "text": "Rights cleared",
+          "w": 161.031,
+          "x": 564.97,
+          "y": 177.109
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e3.pair"
+          ],
+          "size": 13.0,
+          "text": "B → D",
+          "w": 40.119,
+          "x": 736.001,
+          "y": 177.109
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.04,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "D.name"
+          ],
+          "size": 12.75,
+          "text": "Build the proof",
+          "w": 136.88,
+          "x": 786.12,
+          "y": 177.254
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 132.0,
+          "x2": 932,
+          "y": 203.7495,
+          "y2": 203.7495
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 17.2,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "C.name"
+          ],
+          "size": 13.75,
+          "text": "Copy edit",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 207.125
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "C.owner"
+          ],
+          "size": 12.5,
+          "text": "Copy desk",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 224.075
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 30.83,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "C.detail"
+          ],
+          "size": 12.75,
+          "text": "Resolve author queries and\nnormalize citations.",
+          "w": 243.105,
+          "x": 308.865,
+          "y": 208.06
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e4.when"
+          ],
+          "size": 13.0,
+          "text": "Copy ready",
+          "w": 161.031,
+          "x": 564.97,
+          "y": 215.31
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e4.pair"
+          ],
+          "size": 13.0,
+          "text": "C → D",
+          "w": 40.119,
+          "x": 736.001,
+          "y": 215.31
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.04,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "D.name"
+          ],
+          "size": 12.75,
+          "text": "Build the proof",
+          "w": 136.88,
+          "x": 786.12,
+          "y": 215.455
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 132.0,
+          "x2": 932,
+          "y": 241.95100000000002,
+          "y2": 241.95100000000002
+        },
+        {
+          "fill": "F8FAFB",
+          "h": 39.011,
+          "kind": "rect",
+          "w": 800.0,
+          "x": 132.0,
+          "y": 242.401
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 17.2,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "D.name"
+          ],
+          "size": 13.75,
+          "text": "Build the proof",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 246.182
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "D.owner"
+          ],
+          "size": 12.5,
+          "text": "Designer",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 263.132
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 30.83,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "D.detail"
+          ],
+          "size": 12.75,
+          "text": "Combine text with cleared artwork\nand assign folios.",
+          "w": 243.105,
+          "x": 308.865,
+          "y": 247.117
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e5.when"
+          ],
+          "size": 13.0,
+          "text": "Print proof exported",
+          "w": 161.031,
+          "x": 564.97,
+          "y": 244.389
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e5.pair"
+          ],
+          "size": 13.0,
+          "text": "D → E",
+          "w": 40.119,
+          "x": 736.001,
+          "y": 244.389
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.04,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "E.name"
+          ],
+          "size": 12.75,
+          "text": "Check print quality",
+          "w": 136.88,
+          "x": 786.12,
+          "y": 244.534
+        },
+        {
+          "kind": "line",
+          "stroke": "C3D7D5",
+          "weight": 0.65,
+          "x": 555.720193930222,
+          "x2": 932,
+          "y": 261.90675000000005,
+          "y2": 261.90675000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e6.when"
+          ],
+          "size": 13.0,
+          "text": "Reading proof exported",
+          "w": 161.031,
+          "x": 564.97,
+          "y": 264.345
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e6.pair"
+          ],
+          "size": 13.0,
+          "text": "D → F",
+          "w": 40.119,
+          "x": 736.001,
+          "y": 264.345
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.04,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "F.name"
+          ],
+          "size": 12.75,
+          "text": "Approve the wording",
+          "w": 136.88,
+          "x": 786.12,
+          "y": 264.49
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 132.0,
+          "x2": 932,
+          "y": 281.8625,
+          "y2": 281.8625
+        },
+        {
+          "fill": "EDF7F5",
+          "h": 37.301,
+          "kind": "rect",
+          "w": 800.0,
+          "x": 132.0,
+          "y": 282.312
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 17.2,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "E.name"
+          ],
+          "size": 13.75,
+          "text": "Check print quality",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 285.238
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "E.owner"
+          ],
+          "size": 12.5,
+          "text": "Production",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 302.188
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 30.83,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "E.detail"
+          ],
+          "size": 12.75,
+          "text": "Inspect trim, bleed, overprint and\nthe final color profile.",
+          "w": 243.105,
+          "x": 308.865,
+          "y": 286.173
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e7.when"
+          ],
+          "size": 13.0,
+          "text": "Print pass",
+          "w": 161.031,
+          "x": 564.97,
+          "y": 293.423
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e7.pair"
+          ],
+          "size": 13.0,
+          "text": "E → G",
+          "w": 40.119,
+          "x": 736.001,
+          "y": 293.423
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.04,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "G.name"
+          ],
+          "size": 12.75,
+          "text": "Lock the edition",
+          "w": 136.88,
+          "x": 786.12,
+          "y": 293.568
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 132.0,
+          "x2": 932,
+          "y": 320.064,
+          "y2": 320.064
+        },
+        {
+          "fill": "EDF7F5",
+          "h": 37.301,
+          "kind": "rect",
+          "w": 800.0,
+          "x": 132.0,
+          "y": 320.514
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 17.2,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "F.name"
+          ],
+          "size": 13.75,
+          "text": "Approve the wording",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 323.44
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "F.owner"
+          ],
+          "size": 12.5,
+          "text": "Editor",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 340.39
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 30.83,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "F.detail"
+          ],
+          "size": 12.75,
+          "text": "Read the proof against the\nauthor-approved corrections.",
+          "w": 243.105,
+          "x": 308.865,
+          "y": 324.375
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e8.when"
+          ],
+          "size": 13.0,
+          "text": "Editorial pass",
+          "w": 161.031,
+          "x": 564.97,
+          "y": 331.625
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e8.pair"
+          ],
+          "size": 13.0,
+          "text": "F → G",
+          "w": 40.119,
+          "x": 736.001,
+          "y": 331.625
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.04,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "G.name"
+          ],
+          "size": 12.75,
+          "text": "Lock the edition",
+          "w": 136.88,
+          "x": 786.12,
+          "y": 331.77
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 132.0,
+          "x2": 932,
+          "y": 358.26550000000003,
+          "y2": 358.26550000000003
+        },
+        {
+          "fill": "EDF7F5",
+          "h": 39.011,
+          "kind": "rect",
+          "w": 800.0,
+          "x": 132.0,
+          "y": 358.716
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 17.2,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "G.name"
+          ],
+          "size": 13.75,
+          "text": "Lock the edition",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 362.496
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "G.owner"
+          ],
+          "size": 12.5,
+          "text": "Publisher",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 379.446
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 30.83,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "G.detail"
+          ],
+          "size": 12.75,
+          "text": "Check that both approval records\nrefer to the same revision.",
+          "w": 243.105,
+          "x": 308.865,
+          "y": 363.431
+        },
+        {
+          "fill": "FFF1E2",
+          "h": 19.056,
+          "kind": "rect",
+          "w": 375.83,
+          "x": 556.17,
+          "y": 358.716
+        },
+        {
+          "fill": "C4622B",
+          "h": 19.056,
+          "kind": "rect",
+          "w": 2.6,
+          "x": 556.17,
+          "y": 358.716
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e9.when"
+          ],
+          "size": 13.0,
+          "text": "Late correction",
+          "w": 161.031,
+          "x": 564.97,
+          "y": 360.703
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e9.pair"
+          ],
+          "size": 13.0,
+          "text": "G → D",
+          "w": 40.119,
+          "x": 736.001,
+          "y": 360.703
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 16.04,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "D.name"
+          ],
+          "size": 12.75,
+          "text": "Build the proof",
+          "w": 136.88,
+          "x": 786.12,
+          "y": 360.848
+        },
+        {
+          "kind": "line",
+          "stroke": "C3D7D5",
+          "weight": 0.65,
+          "x": 555.720193930222,
+          "x2": 932,
+          "y": 378.22125000000005,
+          "y2": 378.22125000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e10.when"
+          ],
+          "size": 13.0,
+          "text": "Both approvals match",
+          "w": 161.031,
+          "x": 564.97,
+          "y": 380.659
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e10.pair"
+          ],
+          "size": 13.0,
+          "text": "G → H",
+          "w": 40.119,
+          "x": 736.001,
+          "y": 380.659
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.04,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "H.name"
+          ],
+          "size": 12.75,
+          "text": "Release the job",
+          "w": 136.88,
+          "x": 786.12,
+          "y": 380.804
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 132.0,
+          "x2": 932,
+          "y": 398.177,
+          "y2": 398.177
+        },
+        {
+          "fill": "F8FAFB",
+          "h": 37.301,
+          "kind": "rect",
+          "w": 800.0,
+          "x": 132.0,
+          "y": 398.627
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 17.2,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "H.name"
+          ],
+          "size": 13.75,
+          "text": "Release the job",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 401.553
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "H.owner"
+          ],
+          "size": 12.5,
+          "text": "Print lead",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 418.503
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.04,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "H.detail"
+          ],
+          "size": 12.75,
+          "text": "Confirm delivery of the signed master file.",
+          "w": 243.105,
+          "x": 308.865,
+          "y": 409.883
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e11.when"
+          ],
+          "size": 13.0,
+          "text": "Printer confirms receipt",
+          "w": 161.031,
+          "x": 564.97,
+          "y": 409.738
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "e11.pair"
+          ],
+          "size": 13.0,
+          "text": "H → J",
+          "w": 40.119,
+          "x": 736.001,
+          "y": 409.738
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.04,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "J.name"
+          ],
+          "size": 12.75,
+          "text": "Archive the proof",
+          "w": 136.88,
+          "x": 786.12,
+          "y": 409.883
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 132.0,
+          "x2": 932,
+          "y": 436.37850000000003,
+          "y2": 436.37850000000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 17.2,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "J.name"
+          ],
+          "size": 13.75,
+          "text": "Archive the proof",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 439.754
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "J.owner"
+          ],
+          "size": 12.5,
+          "text": "Librarian",
+          "w": 161.865,
+          "x": 137.0,
+          "y": 456.704
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 30.83,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "J.detail"
+          ],
+          "size": 12.75,
+          "text": "Retain the exact file accepted by\nthe printer.",
+          "w": 243.105,
+          "x": 308.865,
+          "y": 440.689
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13.0,
+          "text": "End of process",
+          "w": 364.03,
+          "x": 564.97,
+          "y": 447.939
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 132.0,
+          "x2": 932,
+          "y": 474.58000000000004,
+          "y2": 474.58000000000004
+        },
+        {
+          "kind": "line",
+          "stroke": "B1CBCB",
+          "weight": 0.8,
+          "x": 555.720193930222,
+          "x2": 555.720193930222,
+          "y": 125.6365,
+          "y2": 474.58000000000004
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 28,
+          "x2": 132.0,
+          "y": 474.58000000000004,
+          "y2": 474.58000000000004
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 87.0,
+          "x2": 63.5,
+          "y": 145.59225,
+          "y2": 145.59225
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 63.5,
+          "x2": 63.5,
+          "y": 145.59225,
+          "y2": 168.64875
+        },
+        {
+          "fill": "377771",
+          "kind": "polygon",
+          "points": [
+            [
+              63.5,
+              173.04875
+            ],
+            [
+              60.389,
+              167.94875000000002
+            ],
+            [
+              66.611,
+              167.94875000000002
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 87.0,
+          "x2": 110.5,
+          "y": 145.59225,
+          "y2": 145.59225
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 110.5,
+          "x2": 110.5,
+          "y": 145.59225,
+          "y2": 206.85025000000002
+        },
+        {
+          "fill": "377771",
+          "kind": "polygon",
+          "points": [
+            [
+              110.5,
+              211.25025000000002
+            ],
+            [
+              107.389,
+              206.15025000000003
+            ],
+            [
+              113.611,
+              206.15025000000003
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 63.5,
+          "x2": 63.5,
+          "y": 184.64875,
+          "y2": 254.87175000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 63.5,
+          "x2": 71.10000000000001,
+          "y": 254.87175000000005,
+          "y2": 254.87175000000005
+        },
+        {
+          "fill": "377771",
+          "kind": "polygon",
+          "points": [
+            [
+              75.5,
+              254.87175000000005
+            ],
+            [
+              70.4,
+              257.98275000000007
+            ],
+            [
+              70.4,
+              251.76075000000006
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 110.5,
+          "x2": 110.5,
+          "y": 222.85025000000002,
+          "y2": 256.90675000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 110.5,
+          "x2": 102.89999999999999,
+          "y": 256.90675000000005,
+          "y2": 256.90675000000005
+        },
+        {
+          "fill": "377771",
+          "kind": "polygon",
+          "points": [
+            [
+              98.5,
+              256.90675000000005
+            ],
+            [
+              103.6,
+              253.79575000000006
+            ],
+            [
+              103.6,
+              260.01775000000004
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 87.0,
+          "x2": 63.5,
+          "y": 268.94175000000007,
+          "y2": 268.94175000000007
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 63.5,
+          "x2": 63.5,
+          "y": 268.94175000000007,
+          "y2": 284.96324999999996
+        },
+        {
+          "fill": "377771",
+          "kind": "polygon",
+          "points": [
+            [
+              63.5,
+              289.36325
+            ],
+            [
+              60.389,
+              284.26324999999997
+            ],
+            [
+              66.611,
+              284.26324999999997
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 87.0,
+          "x2": 110.5,
+          "y": 266.90675000000005,
+          "y2": 266.90675000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 110.5,
+          "x2": 110.5,
+          "y": 266.90675000000005,
+          "y2": 323.16474999999997
+        },
+        {
+          "fill": "377771",
+          "kind": "polygon",
+          "points": [
+            [
+              110.5,
+              327.56475
+            ],
+            [
+              107.389,
+              322.46475
+            ],
+            [
+              113.611,
+              322.46475
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 63.5,
+          "x2": 63.5,
+          "y": 300.96325,
+          "y2": 373.22125000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 63.5,
+          "x2": 71.95714285714287,
+          "y": 373.22125000000005,
+          "y2": 373.22125000000005
+        },
+        {
+          "fill": "377771",
+          "kind": "polygon",
+          "points": [
+            [
+              76.35714285714286,
+              373.22125000000005
+            ],
+            [
+              71.25714285714287,
+              376.33225000000004
+            ],
+            [
+              71.25714285714287,
+              370.11025000000006
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 110.5,
+          "x2": 110.5,
+          "y": 339.16475,
+          "y2": 378.22125000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 110.5,
+          "x2": 104.89999999999999,
+          "y": 378.22125000000005,
+          "y2": 378.22125000000005
+        },
+        {
+          "fill": "377771",
+          "kind": "polygon",
+          "points": [
+            [
+              100.5,
+              378.22125000000005
+            ],
+            [
+              105.6,
+              375.11025000000006
+            ],
+            [
+              105.6,
+              381.33225000000004
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "A13E1B",
+          "weight": 1.9,
+          "x": 87.0,
+          "x2": 36.0,
+          "y": 383.22125000000005,
+          "y2": 383.22125000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "A13E1B",
+          "weight": 1.9,
+          "x": 36.0,
+          "x2": 36.0,
+          "y": 383.22125000000005,
+          "y2": 261.90675000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "A13E1B",
+          "weight": 1.9,
+          "x": 36.0,
+          "x2": 71.10000000000001,
+          "y": 261.90675000000005,
+          "y2": 261.90675000000005
+        },
+        {
+          "fill": "A13E1B",
+          "kind": "polygon",
+          "points": [
+            [
+              75.5,
+              261.90675000000005
+            ],
+            [
+              70.4,
+              265.01775000000004
+            ],
+            [
+              70.4,
+              258.79575000000006
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 87.0,
+          "x2": 87.0,
+          "y": 378.22125000000005,
+          "y2": 401.27774999999997
+        },
+        {
+          "fill": "377771",
+          "kind": "polygon",
+          "points": [
+            [
+              87.0,
+              405.67775
+            ],
+            [
+              83.889,
+              400.57775
+            ],
+            [
+              90.111,
+              400.57775
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 87.0,
+          "x2": 87.0,
+          "y": 417.27775,
+          "y2": 439.47925
+        },
+        {
+          "fill": "377771",
+          "kind": "polygon",
+          "points": [
+            [
+              87.0,
+              443.87925
+            ],
+            [
+              83.889,
+              438.77925
+            ],
+            [
+              90.111,
+              438.77925
+            ]
+          ]
+        },
+        {
+          "fill": "12344A",
+          "h": 21.0,
+          "kind": "ellipse",
+          "stroke": "12344A",
+          "w": 21.0,
+          "weight": 1.35,
+          "x": 76.5,
+          "y": 135.092
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "A.id"
+          ],
+          "size": 12.5,
+          "text": "A",
+          "w": 21.0,
+          "x": 76.5,
+          "y": 138.142
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 21.0,
+          "kind": "roundRect",
+          "stroke": "448782",
+          "w": 21.0,
+          "weight": 1.35,
+          "x": 53.0,
+          "y": 174.149
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "B.id"
+          ],
+          "size": 12.5,
+          "text": "B",
+          "w": 21.0,
+          "x": 53.0,
+          "y": 177.199
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 21.0,
+          "kind": "roundRect",
+          "stroke": "448782",
+          "w": 21.0,
+          "weight": 1.35,
+          "x": 100.0,
+          "y": 212.35
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "C.id"
+          ],
+          "size": 12.5,
+          "text": "C",
+          "w": 21.0,
+          "x": 100.0,
+          "y": 215.4
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 21.0,
+          "kind": "roundRect",
+          "stroke": "448782",
+          "w": 21.0,
+          "weight": 1.35,
+          "x": 76.5,
+          "y": 251.407
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "D.id"
+          ],
+          "size": 12.5,
+          "text": "D",
+          "w": 21.0,
+          "x": 76.5,
+          "y": 254.457
+        },
+        {
+          "fill": "00645C",
+          "kind": "polygon",
+          "points": [
+            [
+              57.0,
+              290.46325
+            ],
+            [
+              70.0,
+              290.46325
+            ],
+            [
+              76.0,
+              300.96325
+            ],
+            [
+              70.0,
+              311.46325
+            ],
+            [
+              57.0,
+              311.46325
+            ],
+            [
+              51.0,
+              300.96325
+            ]
+          ]
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "E.id"
+          ],
+          "size": 12.5,
+          "text": "E",
+          "w": 21.0,
+          "x": 53.0,
+          "y": 293.513
+        },
+        {
+          "fill": "00645C",
+          "kind": "polygon",
+          "points": [
+            [
+              104.0,
+              328.66475
+            ],
+            [
+              117.0,
+              328.66475
+            ],
+            [
+              123.0,
+              339.16475
+            ],
+            [
+              117.0,
+              349.66475
+            ],
+            [
+              104.0,
+              349.66475
+            ],
+            [
+              98.0,
+              339.16475
+            ]
+          ]
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "F.id"
+          ],
+          "size": 12.5,
+          "text": "F",
+          "w": 21.0,
+          "x": 100.0,
+          "y": 331.715
+        },
+        {
+          "fill": "00645C",
+          "kind": "polygon",
+          "points": [
+            [
+              80.5,
+              367.72125000000005
+            ],
+            [
+              93.5,
+              367.72125000000005
+            ],
+            [
+              99.5,
+              378.22125000000005
+            ],
+            [
+              93.5,
+              388.72125000000005
+            ],
+            [
+              80.5,
+              388.72125000000005
+            ],
+            [
+              74.5,
+              378.22125000000005
+            ]
+          ]
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "G.id"
+          ],
+          "size": 12.5,
+          "text": "G",
+          "w": 21.0,
+          "x": 76.5,
+          "y": 370.771
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 21.0,
+          "kind": "roundRect",
+          "stroke": "448782",
+          "w": 21.0,
+          "weight": 1.35,
+          "x": 76.5,
+          "y": 406.778
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "H.id"
+          ],
+          "size": 12.5,
+          "text": "H",
+          "w": 21.0,
+          "x": 76.5,
+          "y": 409.828
+        },
+        {
+          "fill": "12344A",
+          "h": 21.0,
+          "kind": "ellipse",
+          "stroke": "12344A",
+          "w": 21.0,
+          "weight": 1.35,
+          "x": 76.5,
+          "y": 444.979
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "J.id"
+          ],
+          "size": 12.5,
+          "text": "J",
+          "w": 21.0,
+          "x": 76.5,
+          "y": 448.029
+        }
+      ]
+    }
+  ]
+}

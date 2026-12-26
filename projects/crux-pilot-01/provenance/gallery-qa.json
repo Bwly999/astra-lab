@@ -1,0 +1,40 @@
+{
+  "frames": 122,
+  "original_png_bytes": true,
+  "html_sha256": "231c812b969b4eb4c04bb8a2479f370995b4cb48fb756d10b41239adfb3dbaa4",
+  "viewports": [
+    {
+      "width": 320,
+      "height": 700,
+      "overflow": 0,
+      "js_errors": [],
+      "external_requests": [],
+      "all_cases": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "js_errors": [],
+      "external_requests": [],
+      "all_cases": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "js_errors": [],
+      "external_requests": [],
+      "all_cases": true
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "overflow": 0,
+      "js_errors": [],
+      "external_requests": [],
+      "all_cases": true
+    }
+  ],
+  "engine": "131.0.6778.0"
+}

@@ -1,0 +1,44 @@
+{
+  "call": 10,
+  "cases": [
+    "01_quay",
+    "03_water",
+    "04_coldchain"
+  ],
+  "commit": "8ab8e501b4a83d1d3dcd5c58f3ae1566aa2409fd",
+  "elapsed_s": 2295.213,
+  "elapsed_to_submission_s": 2292.269,
+  "ended": "2026-12-26T05:58:24.858+00:00",
+  "final": false,
+  "over_budget": false,
+  "source_sha256": "1c6ba46a55cda7a0e22d441cfe0c536567be4161bd9d416e723d74b4903754c9",
+  "started": "2026-12-26T05:58:21.908+00:00",
+  "summary": {
+    "cases": 3,
+    "completed": 1,
+    "edit_probes": 1,
+    "editable": 32,
+    "issues": {
+      "box_overflow": 0,
+      "check_extra_numbers": 0,
+      "collisions": 0,
+      "critical_missing": 0,
+      "invisible": 0,
+      "low_contrast": 0,
+      "missing": 0,
+      "objects_outside": 0,
+      "pdf_unmatched": 0,
+      "slide_clipped": 0,
+      "split": 0,
+      "under_11pt": 0,
+      "unverified_refs": 0
+    },
+    "pages": 2,
+    "required": 100,
+    "severe": 2,
+    "total_s": 2.94,
+    "visible": 32
+  },
+  "tag": "容量试验：优先将告警和决策金额保留首页，复核页不拆分入账限定",
+  "wall_to_submission_s": 2475.349
+}

@@ -1,0 +1,65 @@
+{
+  "sha256": "9fab39938a7352877c80e31f44537946585a45215b4b62eddb2fc3756a80e694",
+  "results": [
+    {
+      "page": 1,
+      "title": "何时该换一条路线？",
+      "muPDF_title_dark_coverage": 0.17115,
+      "pdfium_title_dark_coverage": 0.17172
+    },
+    {
+      "page": 2,
+      "title": "给出的要求，和实际采取的做法",
+      "muPDF_title_dark_coverage": 0.15603,
+      "pdfium_title_dark_coverage": 0.15531
+    },
+    {
+      "page": 3,
+      "title": "相对起点全胜，组间比较各有输赢",
+      "muPDF_title_dark_coverage": 0.16788,
+      "pdfium_title_dark_coverage": 0.16752
+    },
+    {
+      "page": 4,
+      "title": "数据题拉开差距，流程题各有强项",
+      "muPDF_title_dark_coverage": 0.17928,
+      "pdfium_title_dark_coverage": 0.17985
+    },
+    {
+      "page": 5,
+      "title": "45% 的积压，分母包括哪些工单？\n城市运维值班经理需要判断是否先在东区增援 21 天。除了工单占比，还要弄清 76 条缺时记录如何影响",
+      "muPDF_title_dark_coverage": 0.12226,
+      "pdfium_title_dark_coverage": 0.12313
+    },
+    {
+      "page": 6,
+      "title": "借展退件后，下一步由谁接手？\n展览专员必须确认两项审核针对同一版本。要求补正时要保留原编号，重新提交后回到分配步骤。超过",
+      "muPDF_title_dark_coverage": 0.11172,
+      "pdfium_title_dark_coverage": 0.1111
+    },
+    {
+      "page": 7,
+      "title": "只完成一项审核，出版人能签字吗？\n新闻编辑部需要让两位审核人检查同一版本。只有两路齐备，出版人才可签字。24 小时未收到回复只触",
+      "muPDF_title_dark_coverage": 0.12731,
+      "pdfium_title_dark_coverage": 0.12838
+    },
+    {
+      "page": 8,
+      "title": "一次独立反馈，改变了哪项决定？",
+      "muPDF_title_dark_coverage": 0.14106,
+      "pdfium_title_dark_coverage": 0.1412
+    },
+    {
+      "page": 9,
+      "title": "自动检查全通过，阅读体验仍有差距",
+      "muPDF_title_dark_coverage": 0.17855,
+      "pdfium_title_dark_coverage": 0.17908
+    },
+    {
+      "page": 10,
+      "title": "把下一次比较放在关键决策点",
+      "muPDF_title_dark_coverage": 0.13675,
+      "pdfium_title_dark_coverage": 0.13721
+    }
+  ]
+}

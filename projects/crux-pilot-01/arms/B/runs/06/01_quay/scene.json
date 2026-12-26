@@ -1,0 +1,844 @@
+{
+  "schema": "scene/1",
+  "slides": [
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 31.75,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "title"
+          ],
+          "size": 25,
+          "text": "Night shifts are absorbing the delay",
+          "w": 733.8896484375,
+          "x": 32,
+          "y": 12.0
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Port operations director",
+          "w": 140.1103515625,
+          "x": 787.8896484375,
+          "y": 19.735
+        },
+        {
+          "fill": "112F40",
+          "h": 43.61,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 50.75
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9FF1D9",
+          "font": "Lato",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "DECISION",
+          "w": 82,
+          "x": 45,
+          "y": 65.1175
+        },
+        {
+          "kind": "line",
+          "stroke": "5D8187",
+          "weight": 1,
+          "x": 126,
+          "x2": 126,
+          "y": 60.75,
+          "y2": 84.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 24.61,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "decision"
+          ],
+          "size": 19,
+          "text": "Move one relief crew to the east quay after 22:00. Keep the weekend roster unchanged.",
+          "w": 771,
+          "x": 141,
+          "y": 61.25
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "North Quay · Shift log, 6–12 May · 42 shifts",
+          "w": 611,
+          "x": 32,
+          "y": 516.315
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "Evidence & limits",
+          "w": 209,
+          "x": 658,
+          "y": 516.315
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 33.66,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 473.6550000000001
+        },
+        {
+          "fill": "9A391A",
+          "h": 33.66,
+          "kind": "rect",
+          "w": 3.5,
+          "x": 32,
+          "y": 473.6550000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "LIMITS",
+          "w": 91,
+          "x": 45,
+          "y": 483.3450000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "caveat"
+          ],
+          "size": 14,
+          "text": "The gate camera was offline for two hours on Tuesday. Queue times exclude that window.",
+          "w": 771,
+          "x": 141,
+          "y": 482.1550000000001
+        },
+        {
+          "fill": "F1F5F7",
+          "h": 145.26095,
+          "kind": "rect",
+          "w": 592,
+          "x": 32,
+          "y": 107.36
+        },
+        {
+          "fill": "142C40",
+          "h": 2,
+          "kind": "rect",
+          "w": 592,
+          "x": 32,
+          "y": 107.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "Direct comparison",
+          "w": 323,
+          "x": 44,
+          "y": 114.4225
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "From zero · min",
+          "w": 237,
+          "x": 375,
+          "y": 114.72
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.04,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m2.name"
+          ],
+          "size": 16,
+          "text": "East quay dwell",
+          "w": 138,
+          "x": 44,
+          "y": 143.32523750000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 22.23,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m2.value"
+          ],
+          "size": 17,
+          "text": "47 min",
+          "w": 94,
+          "x": 186,
+          "y": 142.73023750000002
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m2.comparison"
+          ],
+          "size": 15,
+          "text": "+16 min",
+          "w": 91,
+          "x": 291,
+          "y": 143.9202375
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m2.note"
+          ],
+          "size": 14,
+          "text": "Three cranes shared one signal team on four nights.",
+          "w": 568,
+          "x": 44,
+          "y": 164.9602375
+        },
+        {
+          "kind": "line",
+          "stroke": "B9C9D0",
+          "weight": 1.2,
+          "x": 394,
+          "x2": 600,
+          "y": 153.84523750000002,
+          "y2": 153.84523750000002
+        },
+        {
+          "kind": "line",
+          "stroke": "3D5969",
+          "weight": 1,
+          "x": 394,
+          "x2": 394,
+          "y": 147.84523750000002,
+          "y2": 159.84523750000002
+        },
+        {
+          "fill": "9A391A",
+          "h": 8,
+          "kind": "rect",
+          "w": 206.0,
+          "x": 394,
+          "y": 149.84523750000002
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 44,
+          "x2": 612,
+          "y": 191.990475,
+          "y2": 191.990475
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.04,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m3.name"
+          ],
+          "size": 16,
+          "text": "West quay dwell",
+          "w": 138,
+          "x": 44,
+          "y": 202.9557125
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 22.23,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m3.value"
+          ],
+          "size": 17,
+          "text": "23 min",
+          "w": 94,
+          "x": 186,
+          "y": 202.3607125
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m3.comparison"
+          ],
+          "size": 15,
+          "text": "−2 min",
+          "w": 91,
+          "x": 291,
+          "y": 203.5507125
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m3.note"
+          ],
+          "size": 14,
+          "text": "The revised handoff held through peak arrivals.",
+          "w": 568,
+          "x": 44,
+          "y": 224.5907125
+        },
+        {
+          "kind": "line",
+          "stroke": "B9C9D0",
+          "weight": 1.2,
+          "x": 394,
+          "x2": 600,
+          "y": 213.47571250000001,
+          "y2": 213.47571250000001
+        },
+        {
+          "kind": "line",
+          "stroke": "3D5969",
+          "weight": 1,
+          "x": 394,
+          "x2": 394,
+          "y": 207.47571250000001,
+          "y2": 219.47571250000001
+        },
+        {
+          "fill": "00695F",
+          "h": 8,
+          "kind": "rect",
+          "w": 100.80851063829789,
+          "x": 394,
+          "y": 209.47571250000001
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 145.26095,
+          "kind": "rect",
+          "w": 291,
+          "x": 637,
+          "y": 107.36
+        },
+        {
+          "fill": "9A391A",
+          "h": 2,
+          "kind": "rect",
+          "w": 291,
+          "x": 637,
+          "y": 107.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 22.23,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m4.name"
+          ],
+          "size": 17,
+          "text": "Missed rail slots",
+          "w": 265,
+          "x": 650,
+          "y": 116.65953916666666
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 32.94,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m4.value"
+          ],
+          "size": 26,
+          "text": "11",
+          "w": 265,
+          "x": 650,
+          "y": 142.97000708333331
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m4.comparison"
+          ],
+          "size": 15,
+          "text": "+7",
+          "w": 265,
+          "x": 650,
+          "y": 179.99047499999998
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 35.32,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m4.note"
+          ],
+          "size": 14,
+          "text": "Eight misses followed a late east-quay\nrelease.",
+          "w": 265,
+          "x": 650,
+          "y": 208.57071249999998
+        },
+        {
+          "fill": "F1F5F7",
+          "h": 198.0340500000001,
+          "kind": "rect",
+          "w": 95,
+          "x": 32,
+          "y": 262.62095
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "Context",
+          "w": 84,
+          "x": 38,
+          "y": 354.70047500000004
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m6.name"
+          ],
+          "size": 14.5,
+          "text": "Gate p95",
+          "w": 165,
+          "x": 138,
+          "y": 278.87270625
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.04,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m6.value"
+          ],
+          "size": 16.0,
+          "text": "38 min",
+          "w": 103,
+          "x": 312,
+          "y": 277.98020625
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m6.comparison"
+          ],
+          "size": 14.5,
+          "text": "−4 min",
+          "w": 121,
+          "x": 428,
+          "y": 278.87270625
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m6.note"
+          ],
+          "size": 14.5,
+          "text": "Recorded intervals only. See camera outage below.",
+          "w": 366,
+          "x": 557,
+          "y": 278.87270625
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 131,
+          "x2": 928,
+          "y": 312.37946250000005,
+          "y2": 312.37946250000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m7.name"
+          ],
+          "size": 14.5,
+          "text": "Overtime premium",
+          "w": 165,
+          "x": 138,
+          "y": 328.6312187500001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.04,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m7.value"
+          ],
+          "size": 16.0,
+          "text": "$8,950",
+          "w": 103,
+          "x": 312,
+          "y": 327.73871875000003
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m7.comparison"
+          ],
+          "size": 14.5,
+          "text": "+12.1%",
+          "w": 121,
+          "x": 428,
+          "y": 328.6312187500001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m7.note"
+          ],
+          "size": 14.5,
+          "text": "Premium excludes the proposed relief crew.",
+          "w": 366,
+          "x": 557,
+          "y": 328.6312187500001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 131,
+          "x2": 928,
+          "y": 362.1379750000001,
+          "y2": 362.1379750000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m5.name"
+          ],
+          "size": 14.5,
+          "text": "Damage claims",
+          "w": 165,
+          "x": 138,
+          "y": 378.3897312500001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.04,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m5.value"
+          ],
+          "size": 16.0,
+          "text": "0",
+          "w": 103,
+          "x": 312,
+          "y": 377.4972312500001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m5.comparison"
+          ],
+          "size": 14.5,
+          "text": "No change",
+          "w": 121,
+          "x": 428,
+          "y": 378.3897312500001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m5.note"
+          ],
+          "size": 14.5,
+          "text": "No open claims at the cut-off.",
+          "w": 366,
+          "x": 557,
+          "y": 378.3897312500001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 131,
+          "x2": 928,
+          "y": 411.89648750000015,
+          "y2": 411.89648750000015
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m1.name"
+          ],
+          "size": 14.5,
+          "text": "Inbound loads",
+          "w": 165,
+          "x": 138,
+          "y": 428.1482437500002
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.04,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m1.value"
+          ],
+          "size": 16.0,
+          "text": "18,420",
+          "w": 103,
+          "x": 312,
+          "y": 427.25574375000014
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m1.comparison"
+          ],
+          "size": 14.5,
+          "text": "+4.8% WoW",
+          "w": 121,
+          "x": 428,
+          "y": 428.1482437500002
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m1.note"
+          ],
+          "size": 14.5,
+          "text": "Most of the extra loads arrived before midnight.",
+          "w": 366,
+          "x": 557,
+          "y": 428.1482437500002
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 131,
+          "x2": 928,
+          "y": 461.6550000000002,
+          "y2": 461.6550000000002
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "1 / 1",
+          "w": 54,
+          "x": 874,
+          "y": 516.315
+        }
+      ]
+    }
+  ]
+}

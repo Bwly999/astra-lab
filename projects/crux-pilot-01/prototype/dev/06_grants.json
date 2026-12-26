@@ -1,0 +1,80 @@
+{
+  "schema": "brief/1",
+  "kind": "process",
+  "language": "en",
+  "title": "Two routes to a neighborhood grant",
+  "audience": "First-time applicants",
+  "task": "Help applicants find the right review path and avoid resubmitting a complete application.",
+  "decision": "Apply once. A local panel reviews small grants, and a joint panel reviews larger requests.",
+  "caveat": "The deadline applies to the initial form. An evidence request leaves the original submission date intact.",
+  "source": "Orchard Fund · Applicant guide · Spring round",
+  "nodes": [
+    {
+      "id": "A",
+      "name": "Submit one form",
+      "owner": "Applicant",
+      "detail": "Attach a short budget and name a community partner.",
+      "type": "start"
+    },
+    {
+      "id": "B",
+      "name": "Confirm the amount",
+      "owner": "Coordinator",
+      "detail": "Check the amount requested, excluding in-kind contributions.",
+      "type": "gate"
+    },
+    {
+      "id": "C",
+      "name": "Local panel",
+      "owner": "Ward team",
+      "detail": "Review local benefit and access.",
+      "type": "action"
+    },
+    {
+      "id": "D",
+      "name": "Joint panel",
+      "owner": "Finance team",
+      "detail": "Review cost sharing and the delivery plan.",
+      "type": "action"
+    },
+    {
+      "id": "E",
+      "name": "Send one decision",
+      "owner": "Coordinator",
+      "detail": "Send the outcome and the date for accepting the offer.",
+      "type": "end"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "A",
+      "to": "B",
+      "when": "Form received"
+    },
+    {
+      "id": "e2",
+      "from": "B",
+      "to": "C",
+      "when": "Up to $5,000"
+    },
+    {
+      "id": "e3",
+      "from": "B",
+      "to": "D",
+      "when": "Above $5,000"
+    },
+    {
+      "id": "e4",
+      "from": "C",
+      "to": "E",
+      "when": "Local review complete"
+    },
+    {
+      "id": "e5",
+      "from": "D",
+      "to": "E",
+      "when": "Joint review complete"
+    }
+  ]
+}

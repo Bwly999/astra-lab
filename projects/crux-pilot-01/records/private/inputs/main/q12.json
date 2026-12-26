@@ -1,0 +1,125 @@
+{
+  "audience": "展览专员",
+  "caveat": "超过 72 小时未收到回复时通知藏品组。超时不代表通过审批。",
+  "decision": "两项审核都指向同一版本的申请时，馆长才能签字。",
+  "edges": [
+    {
+      "from": "H",
+      "id": "route52",
+      "to": "X",
+      "when": "资料已提交"
+    },
+    {
+      "from": "T",
+      "id": "route93",
+      "to": "R",
+      "when": "新版已提交"
+    },
+    {
+      "from": "K",
+      "id": "route26",
+      "to": "T",
+      "when": "需补正"
+    },
+    {
+      "from": "X",
+      "id": "route94",
+      "to": "R",
+      "when": "档案建立"
+    },
+    {
+      "from": "V",
+      "id": "route63",
+      "to": "K",
+      "when": "资料已确认"
+    },
+    {
+      "from": "P",
+      "id": "route37",
+      "to": "K",
+      "when": "条款已复核"
+    },
+    {
+      "from": "R",
+      "id": "route59",
+      "to": "P",
+      "when": "开始可行性检查"
+    },
+    {
+      "from": "K",
+      "id": "route42",
+      "to": "M",
+      "when": "签字完成"
+    },
+    {
+      "from": "R",
+      "id": "route33",
+      "to": "V",
+      "when": "开始资料核对"
+    }
+  ],
+  "kind": "process",
+  "language": "zh",
+  "nodes": [
+    {
+      "detail": "附上申请表和注明日期的证明文件。",
+      "id": "H",
+      "name": "准备文档",
+      "owner": "申请人",
+      "type": "start"
+    },
+    {
+      "detail": "为本次跨馆借展申请建立唯一档案。",
+      "id": "X",
+      "name": "登记申请",
+      "owner": "藏品组",
+      "type": "action"
+    },
+    {
+      "detail": "将同一版本同时发给两名审核人。",
+      "id": "R",
+      "name": "分配审核",
+      "owner": "藏品组",
+      "type": "gate"
+    },
+    {
+      "detail": "确认申请人姓名及生效日期。",
+      "id": "V",
+      "name": "核对资料",
+      "owner": "藏品组",
+      "type": "action"
+    },
+    {
+      "detail": "记录容量限制和全部特殊条款。",
+      "id": "P",
+      "name": "检查可行性",
+      "owner": "运输组",
+      "type": "action"
+    },
+    {
+      "detail": "签字前核对两份审核的版本戳。",
+      "id": "K",
+      "name": "复核签字",
+      "owner": "馆长",
+      "type": "gate"
+    },
+    {
+      "detail": "保留原编号并更新版本。",
+      "id": "T",
+      "name": "补正申请",
+      "owner": "申请人",
+      "type": "action"
+    },
+    {
+      "detail": "发送签署记录及下一次截止日期。",
+      "id": "M",
+      "name": "通知申请人",
+      "owner": "藏品组",
+      "type": "end"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "北窗美术馆 · 操作手册 · 第 14 版",
+  "task": "说明谁可以批准申请、需要完成哪些审核，以及例外情形该怎样处理。",
+  "title": "跨馆借展申请如何完成审批"
+}

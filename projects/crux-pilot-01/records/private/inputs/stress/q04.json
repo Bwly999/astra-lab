@@ -1,0 +1,157 @@
+{
+  "audience": "Department leads",
+  "caveat": "After 24 hours with no response, alert the program office. A missed deadline never counts as approval. Keep unresolved requests open during a transfer of ownership and preserve all previous review stamps.",
+  "decision": "Faculty lead signs after the assigned review. Use the specialist route for exceptions.",
+  "edges": [
+    {
+      "from": "P8",
+      "id": "route36",
+      "to": "B8",
+      "when": "File submitted"
+    },
+    {
+      "from": "B8",
+      "id": "route48",
+      "to": "N6",
+      "when": "Record created"
+    },
+    {
+      "from": "N6",
+      "id": "route78",
+      "to": "D9",
+      "when": "Standard request"
+    },
+    {
+      "from": "C9",
+      "id": "route29",
+      "to": "N6",
+      "when": "New version filed"
+    },
+    {
+      "from": "Q4",
+      "id": "route57",
+      "to": "H1",
+      "when": "Delivery failed"
+    },
+    {
+      "from": "Q4",
+      "id": "route26",
+      "to": "U6",
+      "when": "Receipt recorded"
+    },
+    {
+      "from": "E5",
+      "id": "route20",
+      "to": "C9",
+      "when": "Correction required"
+    },
+    {
+      "from": "N6",
+      "id": "route32",
+      "to": "A9",
+      "when": "Exception flagged"
+    },
+    {
+      "from": "H1",
+      "id": "route31",
+      "to": "Q4",
+      "when": "Notice sent"
+    },
+    {
+      "from": "E5",
+      "id": "route68",
+      "to": "H1",
+      "when": "Signed"
+    },
+    {
+      "from": "D9",
+      "id": "route50",
+      "to": "E5",
+      "when": "Record checked"
+    },
+    {
+      "from": "A9",
+      "id": "route21",
+      "to": "E5",
+      "when": "Terms reviewed"
+    }
+  ],
+  "kind": "process",
+  "language": "en",
+  "nodes": [
+    {
+      "detail": "Open one record for the research travel request.",
+      "id": "B8",
+      "name": "Register the request",
+      "owner": "Program office",
+      "type": "action"
+    },
+    {
+      "detail": "Keep the signed version and the delivery record together.",
+      "id": "U6",
+      "name": "Archive the record",
+      "owner": "Records team",
+      "type": "end"
+    },
+    {
+      "detail": "Select one route based on the exception flag.",
+      "id": "N6",
+      "name": "Assign the review",
+      "owner": "Program office",
+      "type": "gate"
+    },
+    {
+      "detail": "Use the delivery event recorded by the service. A queued message does not count as received.",
+      "id": "Q4",
+      "name": "Confirm receipt",
+      "owner": "Program office",
+      "type": "gate"
+    },
+    {
+      "detail": "Verify the chosen route and its outcome.",
+      "id": "E5",
+      "name": "Review and sign",
+      "owner": "Faculty lead",
+      "type": "gate"
+    },
+    {
+      "detail": "Record capacity constraints and any special terms.",
+      "id": "A9",
+      "name": "Check feasibility",
+      "owner": "Trip planner",
+      "type": "action"
+    },
+    {
+      "detail": "Confirm the names and the effective date.",
+      "id": "D9",
+      "name": "Check the record",
+      "owner": "Program office",
+      "type": "action"
+    },
+    {
+      "detail": "Attach the form and a dated supporting document.",
+      "id": "P8",
+      "name": "Prepare the file",
+      "owner": "Applicant",
+      "type": "start"
+    },
+    {
+      "detail": "Send the signed record and the next deadline.",
+      "id": "H1",
+      "name": "Notify the applicant",
+      "owner": "Program office",
+      "type": "action"
+    },
+    {
+      "detail": "Keep the original reference and increment its version.",
+      "id": "C9",
+      "name": "Correct the request",
+      "owner": "Applicant",
+      "type": "action"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "Nettle Campus · Operating guide · Revision 5",
+  "task": "Show who can approve the request, which reviews are required, and how to handle an exception.",
+  "title": "How a research travel request reaches sign-off"
+}

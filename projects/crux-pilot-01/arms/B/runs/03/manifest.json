@@ -1,0 +1,43 @@
+{
+  "call": 3,
+  "cases": [
+    "03_water",
+    "07_orientation"
+  ],
+  "commit": "5a9072092ffcebf35f305d9a2294fa89fe490308",
+  "elapsed_s": 383.43,
+  "elapsed_to_submission_s": 379.688,
+  "ended": "2026-12-26T05:23:24.179+00:00",
+  "final": false,
+  "over_budget": false,
+  "source_sha256": "02b00b7b3ddb9f4324ac84e6cc8be5470b1d458bb7d8365c4ff0630daafb9349",
+  "started": "2026-12-26T05:23:20.434+00:00",
+  "summary": {
+    "cases": 2,
+    "completed": 2,
+    "edit_probes": 2,
+    "editable": 90,
+    "issues": {
+      "box_overflow": 0,
+      "check_extra_numbers": 0,
+      "collisions": 0,
+      "critical_missing": 0,
+      "invisible": 0,
+      "low_contrast": 0,
+      "missing": 0,
+      "objects_outside": 0,
+      "pdf_unmatched": 0,
+      "slide_clipped": 0,
+      "split": 0,
+      "under_11pt": 0,
+      "unverified_refs": 0
+    },
+    "pages": 4,
+    "required": 90,
+    "severe": 0,
+    "total_s": 3.737,
+    "visible": 90
+  },
+  "tag": "B 分层披露：首屏决策证据或分支判读，次屏复核",
+  "wall_to_submission_s": 379.688
+}

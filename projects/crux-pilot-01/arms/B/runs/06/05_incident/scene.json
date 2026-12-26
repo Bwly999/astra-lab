@@ -1,0 +1,1248 @@
+{
+  "schema": "scene/1",
+  "slides": [
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 31.75,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "title"
+          ],
+          "size": 25,
+          "text": "One owner decides when traffic returns",
+          "w": 764,
+          "x": 32,
+          "y": 12.0
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "On-call engineers",
+          "w": 110,
+          "x": 818,
+          "y": 19.735
+        },
+        {
+          "fill": "112F40",
+          "h": 43.61,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 50.75
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9FF1D9",
+          "font": "Lato",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "DECISION",
+          "w": 82,
+          "x": 45,
+          "y": 65.1175
+        },
+        {
+          "kind": "line",
+          "stroke": "5D8187",
+          "weight": 1,
+          "x": 126,
+          "x2": 126,
+          "y": 60.75,
+          "y2": 84.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 24.61,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "decision"
+          ],
+          "size": 19,
+          "text": "Route failed checks back to isolation. Only the incident lead can reopen traffic.",
+          "w": 771,
+          "x": 141,
+          "y": 61.25
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "Harbor platform · Service incident playbook · rev 4",
+          "w": 611,
+          "x": 32,
+          "y": 516.315
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "Steps & handoffs",
+          "w": 209,
+          "x": 658,
+          "y": 516.315
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 33.66,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 473.6550000000001
+        },
+        {
+          "fill": "9A391A",
+          "h": 33.66,
+          "kind": "rect",
+          "w": 3.5,
+          "x": 32,
+          "y": 473.6550000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "EXCEPTION",
+          "w": 91,
+          "x": 45,
+          "y": 483.3450000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "caveat"
+          ],
+          "size": 14,
+          "text": "If telemetry disappears, hold the last safe routing state and page the duty manager.",
+          "w": 771,
+          "x": 141,
+          "y": 482.1550000000001
+        },
+        {
+          "fill": "F1F5F7",
+          "h": 25,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 107.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Step & instructions",
+          "w": 270,
+          "x": 40,
+          "y": 112.72
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Owner",
+          "w": 149,
+          "x": 342,
+          "y": 112.72
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "When",
+          "w": 162,
+          "x": 513,
+          "y": 112.72
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Route",
+          "w": 75,
+          "x": 680,
+          "y": 112.72
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Next step",
+          "w": 160,
+          "x": 763,
+          "y": 112.72
+        },
+        {
+          "kind": "line",
+          "stroke": "3D5969",
+          "weight": 1,
+          "x": 32,
+          "x2": 928,
+          "y": 132.36,
+          "y2": 132.36
+        },
+        {
+          "fill": "00695F",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 151.01708333333335
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "A.id"
+          ],
+          "size": 14,
+          "text": "A",
+          "w": 32,
+          "x": 37,
+          "y": 156.68708333333336
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "A.name"
+          ],
+          "size": 16.5,
+          "text": "Confirm the alarm",
+          "w": 322,
+          "x": 79,
+          "y": 136.84958333333336
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "A.owner"
+          ],
+          "size": 15,
+          "text": "On-call",
+          "w": 78,
+          "x": 412,
+          "y": 137.74208333333337
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 37.699999999999996,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "A.detail"
+          ],
+          "size": 15,
+          "text": "Compare errors across two regions before declaring an\nincident.",
+          "w": 411,
+          "x": 79,
+          "y": 157.48458333333335
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 136.36,
+          "y2": 193.67416666666668
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e1.when"
+          ],
+          "size": 15,
+          "text": "Alarm confirmed",
+          "w": 162,
+          "x": 513,
+          "y": 156.09208333333336
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e1.pair"
+          ],
+          "size": 15.5,
+          "text": "A → B",
+          "w": 75,
+          "x": 680,
+          "y": 155.79458333333335
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "B.name"
+          ],
+          "size": 15,
+          "text": "Isolate the route",
+          "w": 160,
+          "x": 763,
+          "y": 156.09208333333336
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 197.67416666666668,
+          "y2": 197.67416666666668
+        },
+        {
+          "fill": "3D5969",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 216.33125
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "C.id"
+          ],
+          "size": 14,
+          "text": "C",
+          "w": 32,
+          "x": 37,
+          "y": 222.00125000000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "C.name"
+          ],
+          "size": 16.5,
+          "text": "Check the replica",
+          "w": 322,
+          "x": 79,
+          "y": 202.16375000000002
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "C.owner"
+          ],
+          "size": 15,
+          "text": "Data lead",
+          "w": 78,
+          "x": 412,
+          "y": 203.05625000000003
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 37.699999999999996,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "C.detail"
+          ],
+          "size": 15,
+          "text": "Measure lag and test a read against the last known good\nsnapshot.",
+          "w": 411,
+          "x": 79,
+          "y": 222.79875
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 201.67416666666668,
+          "y2": 258.98833333333334
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e3.when"
+          ],
+          "size": 15,
+          "text": "Replica ready",
+          "w": 162,
+          "x": 513,
+          "y": 221.40625000000003
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e3.pair"
+          ],
+          "size": 15.5,
+          "text": "C → D",
+          "w": 75,
+          "x": 680,
+          "y": 221.10875000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "D.name"
+          ],
+          "size": 15,
+          "text": "Validate recovery",
+          "w": 160,
+          "x": 763,
+          "y": 221.40625000000003
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 262.98833333333334,
+          "y2": 262.98833333333334
+        },
+        {
+          "fill": "F8F6FC",
+          "h": 51.869166666666686,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 262.98833333333334
+        },
+        {
+          "fill": "5C4586",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 274.9229166666667
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "D.id"
+          ],
+          "size": 14,
+          "text": "D",
+          "w": 32,
+          "x": 37,
+          "y": 280.59291666666667
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "D.name"
+          ],
+          "size": 16.5,
+          "text": "Validate recovery",
+          "w": 322,
+          "x": 79,
+          "y": 269.6804166666667
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "5C4586",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "D.owner"
+          ],
+          "size": 15,
+          "text": "SRE",
+          "w": 78,
+          "x": 412,
+          "y": 270.5729166666667
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "D.detail"
+          ],
+          "size": 15,
+          "text": "Replay a request sample and compare the error budget.",
+          "w": 411,
+          "x": 79,
+          "y": 290.3154166666667
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 266.98833333333334,
+          "y2": 310.8575
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e5.when"
+          ],
+          "size": 15,
+          "text": "All checks pass",
+          "w": 162,
+          "x": 513,
+          "y": 267.03062500000004
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e5.pair"
+          ],
+          "size": 15.5,
+          "text": "D → E",
+          "w": 75,
+          "x": 680,
+          "y": 266.73312500000003
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "E.name"
+          ],
+          "size": 15,
+          "text": "Reopen traffic",
+          "w": 160,
+          "x": 763,
+          "y": 267.03062500000004
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 507,
+          "x2": 928,
+          "y": 288.9229166666667,
+          "y2": 288.9229166666667
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e4.when"
+          ],
+          "size": 15,
+          "text": "Any check fails",
+          "w": 162,
+          "x": 513,
+          "y": 292.9652083333334
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e4.pair"
+          ],
+          "size": 15.5,
+          "text": "D → B",
+          "w": 75,
+          "x": 680,
+          "y": 292.6677083333334
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "B.name"
+          ],
+          "size": 15,
+          "text": "Isolate the route",
+          "w": 160,
+          "x": 763,
+          "y": 292.9652083333334
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 314.8575,
+          "y2": 314.8575
+        },
+        {
+          "fill": "3D5969",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 326.7920833333334
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "E.id"
+          ],
+          "size": 14,
+          "text": "E",
+          "w": 32,
+          "x": 37,
+          "y": 332.46208333333334
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "E.name"
+          ],
+          "size": 16.5,
+          "text": "Reopen traffic",
+          "w": 308.9248046875,
+          "x": 79,
+          "y": 321.5495833333334
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "E.owner"
+          ],
+          "size": 15,
+          "text": "Incident lead",
+          "w": 91.0751953125,
+          "x": 398.9248046875,
+          "y": 322.44208333333336
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "E.detail"
+          ],
+          "size": 15,
+          "text": "Start at five percent and watch for renewed errors.",
+          "w": 411,
+          "x": 79,
+          "y": 342.18458333333336
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 318.8575,
+          "y2": 362.7266666666667
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e6.when"
+          ],
+          "size": 15,
+          "text": "Errors return",
+          "w": 162,
+          "x": 513,
+          "y": 318.8997916666667
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e6.pair"
+          ],
+          "size": 15.5,
+          "text": "E → B",
+          "w": 75,
+          "x": 680,
+          "y": 318.6022916666667
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "B.name"
+          ],
+          "size": 15,
+          "text": "Isolate the route",
+          "w": 160,
+          "x": 763,
+          "y": 318.8997916666667
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 507,
+          "x2": 928,
+          "y": 340.7920833333334,
+          "y2": 340.7920833333334
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e7.when"
+          ],
+          "size": 15,
+          "text": "Stable for 30 min",
+          "w": 162,
+          "x": 513,
+          "y": 344.8343750000001
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e7.pair"
+          ],
+          "size": 15.5,
+          "text": "E → F",
+          "w": 75,
+          "x": 680,
+          "y": 344.53687500000007
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "F.name"
+          ],
+          "size": 15,
+          "text": "Close the incident",
+          "w": 160,
+          "x": 763,
+          "y": 344.8343750000001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 366.7266666666667,
+          "y2": 366.7266666666667
+        },
+        {
+          "fill": "3D5969",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 376.45875
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "B.id"
+          ],
+          "size": 14,
+          "text": "B",
+          "w": 32,
+          "x": 37,
+          "y": 382.12875
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "B.name"
+          ],
+          "size": 16.5,
+          "text": "Isolate the route",
+          "w": 322,
+          "x": 79,
+          "y": 371.21625000000006
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "B.owner"
+          ],
+          "size": 15,
+          "text": "Network",
+          "w": 78,
+          "x": 412,
+          "y": 372.10875000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "B.detail"
+          ],
+          "size": 15,
+          "text": "Move traffic away from the failing pool.",
+          "w": 411,
+          "x": 79,
+          "y": 391.85125000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 370.7266666666667,
+          "y2": 410.1908333333334
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 45.464166666666685,
+          "kind": "rect",
+          "w": 422,
+          "x": 506,
+          "y": 367.7266666666667
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e2.when"
+          ],
+          "size": 15,
+          "text": "Route isolated",
+          "w": 162,
+          "x": 513,
+          "y": 381.53375000000005
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e2.pair"
+          ],
+          "size": 15.5,
+          "text": "B → C",
+          "w": 75,
+          "x": 680,
+          "y": 381.23625000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "C.name"
+          ],
+          "size": 15,
+          "text": "Check the replica",
+          "w": 160,
+          "x": 763,
+          "y": 381.53375000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 414.1908333333334,
+          "y2": 414.1908333333334
+        },
+        {
+          "fill": "00695F",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 423.9229166666667
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "F.id"
+          ],
+          "size": 14,
+          "text": "F",
+          "w": 32,
+          "x": 37,
+          "y": 429.5929166666667
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "F.name"
+          ],
+          "size": 16.5,
+          "text": "Close the incident",
+          "w": 322,
+          "x": 79,
+          "y": 418.68041666666676
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "F.owner"
+          ],
+          "size": 15,
+          "text": "Scribe",
+          "w": 78,
+          "x": 412,
+          "y": 419.57291666666674
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "F.detail"
+          ],
+          "size": 15,
+          "text": "Record the owner, impact and next review date.",
+          "w": 411,
+          "x": 79,
+          "y": 439.31541666666675
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 418.1908333333334,
+          "y2": 457.6550000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 13,
+          "text": "End of path",
+          "w": 390,
+          "x": 513,
+          "y": 430.18791666666675
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 461.6550000000001,
+          "y2": 461.6550000000001
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "1 / 1",
+          "w": 54,
+          "x": 874,
+          "y": 516.315
+        }
+      ]
+    }
+  ]
+}

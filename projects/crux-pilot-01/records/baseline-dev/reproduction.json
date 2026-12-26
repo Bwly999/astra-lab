@@ -1,0 +1,42 @@
+{
+  "cases": [
+    "01_quay",
+    "02_trial",
+    "03_water",
+    "04_coldchain",
+    "05_incident",
+    "06_grants",
+    "07_orientation",
+    "08_print"
+  ],
+  "exact_scene_pptx_png_replay": true,
+  "prototype_git": "8ab8e501b4a83d1d3dcd5c58f3ae1566aa2409fd",
+  "source_sha256": "ed057b8c737abf11428f508285c5fa576a49f150bdcc0f6c001b1246b0c0d02f",
+  "summary": {
+    "cases": 8,
+    "completed": 8,
+    "edit_probes": 8,
+    "editable": 312,
+    "issues": {
+      "box_overflow": 0,
+      "check_extra_numbers": 0,
+      "collisions": 0,
+      "critical_missing": 0,
+      "invisible": 0,
+      "low_contrast": 0,
+      "missing": 0,
+      "objects_outside": 0,
+      "pdf_unmatched": 0,
+      "slide_clipped": 0,
+      "split": 0,
+      "under_11pt": 0,
+      "unverified_refs": 0
+    },
+    "pages": 9,
+    "required": 312,
+    "severe": 0,
+    "total_s": 12.879,
+    "visible": 312
+  },
+  "verified": "2026-12-26T05:13:20.202+00:00"
+}

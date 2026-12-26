@@ -1,0 +1,5 @@
+python-pptx==1.0.2
+PyMuPDF==1.26.6
+Pillow==13.0.0
+numpy==2.3.5
+lxml==6.1.1

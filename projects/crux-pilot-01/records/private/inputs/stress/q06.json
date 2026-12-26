@@ -1,0 +1,101 @@
+{
+  "audience": "Public archive managers",
+  "caveat": "25 records have no closing time. The median excludes them, and site shares use only assigned records. Keep this version reference with any extract. Corrections received after closing are excluded.",
+  "decision": "Cover the map room for 21 days before changing the schedule for all scan requests.",
+  "kind": "evidence",
+  "language": "en",
+  "metrics": [
+    {
+      "comparison": "Per week",
+      "id": "v21",
+      "name": "Temporary coverage",
+      "note": "Estimate covers wages and handoff time only.",
+      "priority": "focus",
+      "value": "$580"
+    },
+    {
+      "comparison": "−0.3 pp",
+      "id": "v37",
+      "name": "Late arrivals",
+      "note": "The site changed its intake window. Interpret this measure alongside the new schedule.",
+      "priority": "focus",
+      "value": "4.9%"
+    },
+    {
+      "comparison": "At cut-off",
+      "id": "v71",
+      "name": "Cases awaiting allocation",
+      "note": "Excluded from location shares.",
+      "priority": "normal",
+      "value": "2"
+    },
+    {
+      "comparison": "+6.4%",
+      "id": "v94",
+      "name": "Incoming scan requests",
+      "note": "Counted on arrival, including cases still open.",
+      "priority": "normal",
+      "value": "19,644"
+    },
+    {
+      "comparison": "No estimate",
+      "id": "v66",
+      "name": "First review",
+      "note": "The reviewer has not completed a full week.",
+      "priority": "normal",
+      "value": "Pending"
+    },
+    {
+      "comparison": "No prior count",
+      "id": "v85",
+      "name": "Unfinished records",
+      "note": "An import changed the timestamp field halfway through the reporting period.",
+      "priority": "alert",
+      "value": "25"
+    },
+    {
+      "comparison": "+9 pp",
+      "id": "v63",
+      "name": "Backlog at the map room",
+      "note": "Share of all open cases with a recorded location.",
+      "priority": "alert",
+      "value": "48%"
+    },
+    {
+      "comparison": "Unchanged",
+      "id": "v47",
+      "name": "Escalations",
+      "note": "No formal referrals were logged.",
+      "priority": "normal",
+      "value": "0"
+    },
+    {
+      "comparison": "±2 pp",
+      "id": "v64",
+      "name": "Weekend share",
+      "note": "Estimated from a rotating sample.",
+      "priority": "normal",
+      "value": "24%"
+    },
+    {
+      "comparison": "Suppressed",
+      "id": "v68",
+      "name": "Repeat cases",
+      "note": "Small groups are withheld.",
+      "priority": "normal",
+      "value": "<10"
+    },
+    {
+      "comparison": "+21 min",
+      "id": "v40",
+      "name": "Median wait",
+      "note": "From intake to first response for completed cases.",
+      "priority": "focus",
+      "value": "58 min"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "Bell Archive · Weekly register · Week 29 · E29NRGIXPNRW2EMQ4R4QS8NF6YS8",
+  "task": "Decide whether a temporary staffing change is justified. Show the limits of the comparison.",
+  "title": "Delays at the map room need a targeted response"
+}

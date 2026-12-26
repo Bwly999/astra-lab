@@ -1,0 +1,36 @@
+arm,call,tag,charged_seconds_at_entry,briefs,completed,failed_briefs,source_sha256
+A,1,原始模板基线：检查可见性、排序和换页,20.91,01_quay 02_trial 03_water 04_coldchain 05_incident 06_grants 07_orientation 08_print,8,,ed057b8c737abf11428f508285c5fa576a49f150bdcc0f6c001b1246b0c0d02f
+A,2,证据页首版：双重点与口径标签、按内容分配列宽,439.449,01_quay 02_trial 03_water 04_coldchain,4,,e8cc36c5e181f8f050415d65910a4903490e72e37ed12108baa12e4042d69fd2
+A,3,流程首版：按有向图组织、同排责任条件去向及返回路径，复查中文混排,710.058,04_coldchain 05_incident 06_grants 07_orientation 08_print,1,05_incident 06_grants 07_orientation 08_print,f8d6e91929287099dc18dfb360173613b688012636d3ef21cb978953b7459b00
+A,4,修正流程布局构造参数，复测分叉、合流和回退,734.808,05_incident 06_grants 07_orientation 08_print,4,,453d634dc27d1d907516c26654879b370dadbb0a49a4c452c063195306665a1b
+A,5,侧向分支版式及独立连线端口，对照同排路线表,988.586,06_grants 07_orientation 08_print,3,,6bd7a4ba6519d5b50cc942bb9a29421e6500536afa2e067085f977577d71a06d
+A,6,数据页语义复核：区分观测缺口、样本、估算与金额，并补充单位说明,1159.323,01_quay 02_trial 03_water 04_coldchain,4,,29c56fb1149ce88d9b56f32c693294f2521c6caf5cba1a50d2144b8487f92f90
+A,7,全量检查：提前展示操作限制，标明有依据的并行工作，复测自适应换行,1497.599,01_quay 02_trial 03_water 04_coldchain 05_incident 06_grants 07_orientation 08_print,8,,d216b3fe84f9e660b13d2bba1f46b20e30d1b32570067fa03e30fa3c5a841807
+A,8,密集流程双页对照，复查上下界标签、并行组与中文警示位置,1746.252,08_print 07_orientation 02_trial,3,,84e8e453985eaf556767bdeede5c9a30274d0109d504c581f40cbb2c5066b902
+A,9,核对密集流程双页的对齐与关键条件，保留可执行的回退说明,1990.789,08_print 05_incident,2,,2d1c67d6a2fbb22bd3e8ea5f487167c4d01e6833dc16a5d877c7dbad3147d36d
+A,10,提交前全量回归：证据口径、流程分支、双页对齐和高密度回退,2206.557,01_quay 02_trial 03_water 04_coldchain 05_incident 06_grants 07_orientation 08_print,8,,85057024abc64be5e1e0c762aace5614a91085a33747381b4d905c02a382d86d
+A,11,submission,2259.33,01_quay 02_trial 03_water 04_coldchain 05_incident 06_grants 07_orientation 08_print,8,,85057024abc64be5e1e0c762aace5614a91085a33747381b4d905c02a382d86d
+B,1,起点：全开发集核对首读、方向与异常,6.305,01_quay 02_trial 03_water 04_coldchain 05_incident 06_grants 07_orientation 08_print,8,,ed057b8c737abf11428f508285c5fa576a49f150bdcc0f6c001b1246b0c0d02f
+B,2,A 行内联结：按口径排序，动作、条件和去向同排,271.693,03_water 07_orientation,2,,7ded1a17cc2b574c3a365b04140696c7d6321a8ed9923bcde068dede943fd0e9
+B,3,B 分层披露：首屏决策证据或分支判读，次屏复核,379.688,03_water 07_orientation,2,,02b00b7b3ddb9f4324ac84e6cc8be5470b1d458bb7d8365c4ff0630daafb9349
+B,4,C 关系排布：同量纲区间图、分层箭头和返回路径,596.376,03_water 07_orientation,1,03_water,56147cba36810d21256246c9167cc58f98f25512a1187e39aa956f19f3157b8a
+B,5,C 修正跨行标签测量，再核验真实区间图和有向流程图,617.69,03_water 07_orientation,2,,849c1076a6cc2a444f3b4531e384b03aa103d9a3c35cb9b5e6a3355decfe41d8
+B,6,主干初次全覆盖：关系排布与行内联结的适用边界,656.922,01_quay 02_trial 03_water 04_coldchain 05_incident 06_grants 07_orientation 08_print,8,,91461d626b296b1cbc31307943d642e76de0dab6c3f8fbca6e12c2d21dfba421
+B,7,流程复查：前向可达、分叉宽度和密集汇合,893.444,05_incident 06_grants 07_orientation 08_print,4,,e31e051a746f8ee11a0da3bc57b848f1a27915592982ac0edd20bb3c9aa75fcc
+B,8,证据复查：读数和比较标签、未知状态、任务相关性与口径分组,1162.326,01_quay 02_trial 03_water 04_coldchain,4,,6160b1f54949fc9b96d9e0e560c6f32b5d7491fc656dbdea5f485d0bf8259837
+B,9,全开发集交叉复查：口径、规划窗口、换行和多级流转,1558.47,01_quay 02_trial 03_water 04_coldchain 05_incident 06_grants 07_orientation 08_print,8,,3b615290eaf2c94a72bb0cff0af83c0c89cb61efc910306ba742661f2ebd3d82
+B,10,A 的高密度备用排版实测：整行说明与多出口,1963.139,03_water 07_orientation,2,,3811d259f0ce1919f3d95f62c007d7746fc4cc59076f994cd5ade26080114ba3
+B,11,最终开发全量核查：检查八页实图、可编辑性、例外与方向,2276.984,01_quay 02_trial 03_water 04_coldchain 05_incident 06_grants 07_orientation 08_print,8,,4c15d0db5b391383aca6293a55da3cf963380a8729f8c3ad93f22e57664fc459
+B,12,submission,2402.973,01_quay 02_trial 03_water 04_coldchain 05_incident 06_grants 07_orientation 08_print,8,,4c15d0db5b391383aca6293a55da3cf963380a8729f8c3ad93f22e57664fc459
+C,1,起点：全量八题的真实页面与机械检查,6.7,01_quay 02_trial 03_water 04_coldchain 05_incident 06_grants 07_orientation 08_print,8,,ed057b8c737abf11428f508285c5fa576a49f150bdcc0f6c001b1246b0c0d02f
+C,2,A 核对表：按依据配对，每个步骤绑定全部出边与目标动作,296.644,03_water 07_orientation,2,,462ad93bba97a5c4b1e8a6dd513cc37a3c189d94bd14b5eb6284416a031105aa
+C,3,B 两层阅读：同单位区间图与预算对照、拓扑路线图与操作核对单,477.562,03_water 07_orientation,2,,60fe75c814e8a95c2d5f6db6cffc62ea72d9df0d2dd92f3c93fb0e1881694139
+C,4,C 同页判断：金额与同类异常并置、分支内绑定进入和合流条件及返工去向,729.025,03_water 07_orientation,2,,71ba2feac642bbbb9f16616028904264148024b15b4b2d6173fb5e4f05eceb46
+C,5,续接复验：冻结版 C 的其余六题，识别数据与流程反例,830.935,01_quay 02_trial 04_coldchain 05_incident 06_grants 08_print,6,,71ba2feac642bbbb9f16616028904264148024b15b4b2d6173fb5e4f05eceb46
+C,6,保持从起点可达，分清互斥和并行，按完整分叉分页,1016.354,05_incident 06_grants 07_orientation 08_print,4,,2e4795b91c038f73d540384da6b16be07869f1fc5df9f011f83ed5d372809abe
+C,7,保留区间共轴和报价分离，入账限定跨行；同类实数直接对照，显示口径,1266.447,01_quay 02_trial 03_water 04_coldchain,4,,210b3f70c5126d04ee2cfee7e7639323d158689994ef2779bbe608ae01436977
+C,8,A 的容量备选实测：最短查表路径与返工标签，检验密集输入的退路,1765.669,05_incident 07_orientation 08_print,3,,90bc475ccb2adee23779924822e66c4a8244bff2cb737a92a137fcc055395d10
+C,9,合并后全量：共轴区间与入账范围、按条件定位责任、成组分页、紧凑后备,1907.91,01_quay 02_trial 03_water 04_coldchain 05_incident 06_grants 07_orientation 08_print,8,,fd6746f7470b186fe57df71f641d12758142e98d95cfd70ea7eefe24099ae7b2
+C,10,容量试验：优先将告警和决策金额保留首页，复核页不拆分入账限定,2292.269,01_quay 03_water 04_coldchain,1,03_water 04_coldchain,1c6ba46a55cda7a0e22d441cfe0c536567be4161bd9d416e723d74b4903754c9
+C,11,全量回归：修复分组入口，限制跨页拆分和比较，验证返工关联及编辑性,2497.069,01_quay 02_trial 03_water 04_coldchain 05_incident 06_grants 07_orientation 08_print,8,,0bdac273344bda08648574b26bae34b2fd672c1b897203c47c64a7c7e33d5835
+C,12,submission,2558.434,01_quay 02_trial 03_water 04_coldchain 05_incident 06_grants 07_orientation 08_print,8,,0bdac273344bda08648574b26bae34b2fd672c1b897203c47c64a7c7e33d5835

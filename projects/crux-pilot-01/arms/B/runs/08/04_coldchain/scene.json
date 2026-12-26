@@ -1,0 +1,927 @@
+{
+  "schema": "scene/1",
+  "slides": [
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 31.75,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "title"
+          ],
+          "size": 25,
+          "text": "跨城冷链的异常集中在夜间中转",
+          "w": 764,
+          "x": 32,
+          "y": 12.0
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "区域运营负责人",
+          "w": 110,
+          "x": 818,
+          "y": 19.735
+        },
+        {
+          "fill": "112F40",
+          "h": 43.61,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 50.75
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9FF1D9",
+          "font": "Noto Sans CJK SC",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "行动决定",
+          "w": 82,
+          "x": 45,
+          "y": 65.1175
+        },
+        {
+          "kind": "line",
+          "stroke": "5D8187",
+          "weight": 1,
+          "x": 126,
+          "x2": 126,
+          "y": 60.75,
+          "y2": 84.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 24.61,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "decision"
+          ],
+          "size": 19,
+          "text": "先给北站增派一名夜班复核员，连续观察七天后再决定是否推广。",
+          "w": 771,
+          "x": 141,
+          "y": 61.25
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "松江配送中心 · 第 23 周抽验 · 8 条线路",
+          "w": 611,
+          "x": 32,
+          "y": 516.315
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "决策依据与口径",
+          "w": 209,
+          "x": 658,
+          "y": 516.315
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 33.66,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 473.6550000000001
+        },
+        {
+          "fill": "9A391A",
+          "h": 33.66,
+          "kind": "rect",
+          "w": 3.5,
+          "x": 32,
+          "y": 473.6550000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "口径限制",
+          "w": 91,
+          "x": 45,
+          "y": 483.3450000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "caveat"
+          ],
+          "size": 14,
+          "text": "周三有两台记录仪离线。离线时段未计入温度达标率，不能把缺失记录当作合格。",
+          "w": 771,
+          "x": 141,
+          "y": 482.1550000000001
+        },
+        {
+          "fill": "F1F5F7",
+          "h": 152.34685000000002,
+          "kind": "rect",
+          "w": 592,
+          "x": 32,
+          "y": 107.36
+        },
+        {
+          "fill": "142C40",
+          "h": 2,
+          "kind": "rect",
+          "w": 592,
+          "x": 32,
+          "y": 107.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "指标",
+          "w": 138,
+          "x": 44,
+          "y": 114.72
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "读数",
+          "w": 94,
+          "x": 186,
+          "y": 114.72
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "比较",
+          "w": 98,
+          "x": 291,
+          "y": 114.72
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "柱长表示读数，零起点",
+          "w": 222,
+          "x": 394,
+          "y": 114.72
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m3.name"
+          ],
+          "size": 16.5,
+          "text": "北站夜间超温",
+          "w": 138,
+          "x": 44,
+          "y": 144.50171250000002
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 22.825,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m3.value"
+          ],
+          "size": 17.5,
+          "text": "37 次",
+          "w": 94,
+          "x": 186,
+          "y": 143.90671250000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m3.comparison"
+          ],
+          "size": 15.5,
+          "text": "增加 19 次",
+          "w": 91,
+          "x": 291,
+          "y": 145.09671250000002
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m3.note"
+          ],
+          "size": 14.5,
+          "text": "其中 29 次发生在卸货后等待交接的半小时内。",
+          "w": 568,
+          "x": 44,
+          "y": 166.73171250000001
+        },
+        {
+          "kind": "line",
+          "stroke": "B9C9D0",
+          "weight": 1.2,
+          "x": 394,
+          "x2": 600,
+          "y": 155.31921250000002,
+          "y2": 155.31921250000002
+        },
+        {
+          "kind": "line",
+          "stroke": "3D5969",
+          "weight": 1,
+          "x": 394,
+          "x2": 394,
+          "y": 149.31921250000002,
+          "y2": 161.31921250000002
+        },
+        {
+          "fill": "9A391A",
+          "h": 8,
+          "kind": "rect",
+          "w": 206.0,
+          "x": 394,
+          "y": 151.31921250000002
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 44,
+          "x2": 612,
+          "y": 195.53342500000002,
+          "y2": 195.53342500000002
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m4.name"
+          ],
+          "size": 16.5,
+          "text": "南站夜间超温",
+          "w": 138,
+          "x": 44,
+          "y": 207.67513750000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 22.825,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m4.value"
+          ],
+          "size": 17.5,
+          "text": "4 次",
+          "w": 94,
+          "x": 186,
+          "y": 207.08013750000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m4.comparison"
+          ],
+          "size": 15.5,
+          "text": "减少 2 次",
+          "w": 91,
+          "x": 291,
+          "y": 208.27013750000003
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m4.note"
+          ],
+          "size": 14.5,
+          "text": "交接窗口没有变化。",
+          "w": 568,
+          "x": 44,
+          "y": 229.90513750000002
+        },
+        {
+          "kind": "line",
+          "stroke": "B9C9D0",
+          "weight": 1.2,
+          "x": 394,
+          "x2": 600,
+          "y": 218.49263750000003,
+          "y2": 218.49263750000003
+        },
+        {
+          "kind": "line",
+          "stroke": "3D5969",
+          "weight": 1,
+          "x": 394,
+          "x2": 394,
+          "y": 212.49263750000003,
+          "y2": 224.49263750000003
+        },
+        {
+          "fill": "00695F",
+          "h": 8,
+          "kind": "rect",
+          "w": 22.27027027027026,
+          "x": 394,
+          "y": 214.49263750000003
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 152.34685000000002,
+          "kind": "rect",
+          "w": 291,
+          "x": 637,
+          "y": 107.36
+        },
+        {
+          "fill": "9A391A",
+          "h": 2,
+          "kind": "rect",
+          "w": 291,
+          "x": 637,
+          "y": 107.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 22.825,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m5.name"
+          ],
+          "size": 17.5,
+          "text": "缺失记录",
+          "w": 265,
+          "x": 650,
+          "y": 121.28881750000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 33.535,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m5.value"
+          ],
+          "size": 26.5,
+          "text": "146 箱",
+          "w": 265,
+          "x": 650,
+          "y": 151.22112125
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m5.comparison"
+          ],
+          "size": 15.5,
+          "text": "暂不可比",
+          "w": 265,
+          "x": 650,
+          "y": 191.863425
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m5.note"
+          ],
+          "size": 14.5,
+          "text": "上周采用不同的离线判定规则。",
+          "w": 265,
+          "x": 650,
+          "y": 226.38013750000002
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "类别",
+          "w": 86,
+          "x": 36,
+          "y": 270.36435000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "指标",
+          "w": 135,
+          "x": 137,
+          "y": 270.36435000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "数值或状态",
+          "w": 88,
+          "x": 282,
+          "y": 270.36435000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "比较与口径",
+          "w": 123.416015625,
+          "x": 380,
+          "y": 270.36435000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "说明与口径",
+          "w": 404.583984375,
+          "x": 513.416015625,
+          "y": 270.36435000000006
+        },
+        {
+          "kind": "line",
+          "stroke": "3D5969",
+          "weight": 1,
+          "x": 32,
+          "x2": 928,
+          "y": 289.70685000000003,
+          "y2": 289.70685000000003
+        },
+        {
+          "fill": "F1EEF9",
+          "h": 55.91605000000002,
+          "kind": "rect",
+          "w": 95,
+          "x": 32,
+          "y": 290.40685
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "5C4586",
+          "font": "Noto Sans CJK SC",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "预测",
+          "w": 86,
+          "x": 36,
+          "y": 310.92737500000004
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m6.name"
+          ],
+          "size": 15.0,
+          "text": "预计新增成本",
+          "w": 135,
+          "x": 137,
+          "y": 309.43987500000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "5C4586",
+          "font": "Noto Sans CJK SC",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m6.value"
+          ],
+          "size": 16.5,
+          "text": "¥3,200",
+          "w": 88,
+          "x": 282,
+          "y": 308.54737500000005
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m6.comparison"
+          ],
+          "size": 15.0,
+          "text": "每周上限",
+          "w": 123.416015625,
+          "x": 380,
+          "y": 309.43987500000003
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m6.note"
+          ],
+          "size": 15.0,
+          "text": "预算包含轮班津贴，不含临时工培训。",
+          "w": 404.583984375,
+          "x": 513.416015625,
+          "y": 309.43987500000003
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 347.02290000000005,
+          "y2": 347.02290000000005
+        },
+        {
+          "fill": "E6F5F0",
+          "h": 55.91605000000002,
+          "kind": "rect",
+          "w": 95,
+          "x": 32,
+          "y": 347.72290000000004
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "统计范围",
+          "w": 86,
+          "x": 36,
+          "y": 368.24342500000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m2.name"
+          ],
+          "size": 15.0,
+          "text": "全网温度达标率",
+          "w": 135,
+          "x": 137,
+          "y": 366.75592500000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m2.value"
+          ],
+          "size": 16.5,
+          "text": "98.1%",
+          "w": 88,
+          "x": 282,
+          "y": 365.86342500000006
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m2.comparison"
+          ],
+          "size": 15.0,
+          "text": "下降 0.4 个百分点",
+          "w": 123.416015625,
+          "x": 380,
+          "y": 366.75592500000005
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m2.note"
+          ],
+          "size": 15.0,
+          "text": "仅统计温度记录完整的运输箱。",
+          "w": 404.583984375,
+          "x": 513.416015625,
+          "y": 366.75592500000005
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 404.33895000000007,
+          "y2": 404.33895000000007
+        },
+        {
+          "fill": "F1F5F7",
+          "h": 55.91605000000002,
+          "kind": "rect",
+          "w": 95,
+          "x": 32,
+          "y": 405.03895000000006
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "补充依据",
+          "w": 86,
+          "x": 36,
+          "y": 425.5594750000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m1.name"
+          ],
+          "size": 15.0,
+          "text": "在途箱数",
+          "w": 135,
+          "x": 137,
+          "y": 424.07197500000007
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m1.value"
+          ],
+          "size": 16.5,
+          "text": "12,608 箱",
+          "w": 88,
+          "x": 282,
+          "y": 423.1794750000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m1.comparison"
+          ],
+          "size": 15.0,
+          "text": "环比 +6.2%",
+          "w": 123.416015625,
+          "x": 380,
+          "y": 424.07197500000007
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "m1.note"
+          ],
+          "size": 15.0,
+          "text": "新增订单主要来自跨城线路。",
+          "w": 404.583984375,
+          "x": 513.416015625,
+          "y": 424.07197500000007
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 127,
+          "x2": 928,
+          "y": 461.6550000000001,
+          "y2": 461.6550000000001
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "1 / 1",
+          "w": 54,
+          "x": 874,
+          "y": 516.315
+        }
+      ]
+    }
+  ]
+}

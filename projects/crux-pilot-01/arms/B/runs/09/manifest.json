@@ -1,0 +1,49 @@
+{
+  "call": 9,
+  "cases": [
+    "01_quay",
+    "02_trial",
+    "03_water",
+    "04_coldchain",
+    "05_incident",
+    "06_grants",
+    "07_orientation",
+    "08_print"
+  ],
+  "commit": "5a5e41fd5d938c52c1ce027faa184e7bec519943",
+  "elapsed_s": 1587.425,
+  "elapsed_to_submission_s": 1558.47,
+  "ended": "2026-12-26T05:43:28.173+00:00",
+  "final": false,
+  "over_budget": false,
+  "source_sha256": "3b615290eaf2c94a72bb0cff0af83c0c89cb61efc910306ba742661f2ebd3d82",
+  "started": "2026-12-26T05:42:59.215+00:00",
+  "summary": {
+    "cases": 8,
+    "completed": 8,
+    "edit_probes": 8,
+    "editable": 312,
+    "issues": {
+      "box_overflow": 0,
+      "check_extra_numbers": 0,
+      "collisions": 0,
+      "critical_missing": 0,
+      "invisible": 0,
+      "low_contrast": 0,
+      "missing": 0,
+      "objects_outside": 0,
+      "pdf_unmatched": 0,
+      "slide_clipped": 0,
+      "split": 0,
+      "under_11pt": 0,
+      "unverified_refs": 0
+    },
+    "pages": 8,
+    "required": 312,
+    "severe": 0,
+    "total_s": 28.947,
+    "visible": 312
+  },
+  "tag": "全开发集交叉复查：口径、规划窗口、换行和多级流转",
+  "wall_to_submission_s": 1558.47
+}

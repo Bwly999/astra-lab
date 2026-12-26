@@ -1,0 +1,1406 @@
+{
+  "schema": "scene/1",
+  "slides": [
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 31.75,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "title"
+          ],
+          "size": 25,
+          "text": "新站点上线前，谁来签字放行",
+          "w": 756.6,
+          "x": 32,
+          "y": 12.0
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "区域交付与培训主管",
+          "w": 117.4,
+          "x": 810.6,
+          "y": 19.735
+        },
+        {
+          "fill": "112F40",
+          "h": 43.61,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 50.75
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9FF1D9",
+          "font": "Noto Sans CJK SC",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "行动决定",
+          "w": 82,
+          "x": 45,
+          "y": 65.1175
+        },
+        {
+          "kind": "line",
+          "stroke": "5D8187",
+          "weight": 1,
+          "x": 126,
+          "x2": 126,
+          "y": 60.75,
+          "y2": 84.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 24.61,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "decision"
+          ],
+          "size": 19,
+          "text": "设备和人员两项验收都通过后，区域经理才能签字放行。",
+          "w": 771,
+          "x": 141,
+          "y": 61.25
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "云桥服务 · 新站点上线手册 · 第 3 版",
+          "w": 611,
+          "x": 32,
+          "y": 516.315
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "流转与责任人",
+          "w": 209,
+          "x": 658,
+          "y": 516.315
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 33.66,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 473.6550000000001
+        },
+        {
+          "fill": "9A391A",
+          "h": 33.66,
+          "kind": "rect",
+          "w": 3.5,
+          "x": 32,
+          "y": 473.6550000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "安全要求",
+          "w": 91,
+          "x": 45,
+          "y": 483.3450000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "caveat"
+          ],
+          "size": 14,
+          "text": "试运行期间若发生安全事件，立即暂停作业，按应急手册处理。",
+          "w": 771,
+          "x": 141,
+          "y": 482.1550000000001
+        },
+        {
+          "fill": "E6F5F0",
+          "h": 151.58750000000003,
+          "kind": "rect",
+          "w": 171.57622739018086,
+          "x": 32,
+          "y": 107.36
+        },
+        {
+          "fill": "00695F",
+          "h": 22,
+          "kind": "rect",
+          "w": 28,
+          "x": 41,
+          "y": 140.18875000000003
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "A.id"
+          ],
+          "size": 15,
+          "text": "A",
+          "w": 28,
+          "x": 41,
+          "y": 142.26375000000002
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "A.owner"
+          ],
+          "size": 14.5,
+          "text": "项目经理",
+          "w": 119.57622739018086,
+          "x": 75.0,
+          "y": 142.56125000000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 22.23,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "A.name"
+          ],
+          "size": 17,
+          "text": "确认上线范围",
+          "w": 153.57622739018086,
+          "x": 41,
+          "y": 166.18875000000003
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 37.699999999999996,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "A.detail"
+          ],
+          "size": 15,
+          "text": "核对站点清单、培训\n名额和试运行日期。",
+          "w": 153.57622739018086,
+          "x": 41,
+          "y": 190.41875000000002
+        },
+        {
+          "fill": "F1F5F7",
+          "h": 71.79375000000002,
+          "kind": "rect",
+          "w": 320.8475452196382,
+          "x": 319.57622739018086,
+          "y": 107.36
+        },
+        {
+          "fill": "00695F",
+          "h": 22,
+          "kind": "rect",
+          "w": 28,
+          "x": 328.57622739018086,
+          "y": 121.33187500000001
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "B.id"
+          ],
+          "size": 15,
+          "text": "B",
+          "w": 28,
+          "x": 328.57622739018086,
+          "y": 123.40687500000001
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "B.owner"
+          ],
+          "size": 14.5,
+          "text": "工程组",
+          "w": 47.675000000000004,
+          "x": 583.7487726098191,
+          "y": 123.70437500000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 21.04,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "B.name"
+          ],
+          "size": 16,
+          "text": "完成设备安装",
+          "w": 213.1725452196382,
+          "x": 362.57622739018086,
+          "y": 122.81187500000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "B.detail"
+          ],
+          "size": 15,
+          "text": "记录序列号，拍照留存并检查备用电源。",
+          "w": 302.8475452196382,
+          "x": 328.57622739018086,
+          "y": 147.33187500000003
+        },
+        {
+          "fill": "F1F5F7",
+          "h": 71.79375000000002,
+          "kind": "rect",
+          "w": 320.8475452196382,
+          "x": 319.57622739018086,
+          "y": 187.15375
+        },
+        {
+          "fill": "00695F",
+          "h": 22,
+          "kind": "rect",
+          "w": 28,
+          "x": 328.57622739018086,
+          "y": 201.125625
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "C.id"
+          ],
+          "size": 15,
+          "text": "C",
+          "w": 28,
+          "x": 328.57622739018086,
+          "y": 203.200625
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "C.owner"
+          ],
+          "size": 14.5,
+          "text": "培训组",
+          "w": 47.675000000000004,
+          "x": 583.7487726098191,
+          "y": 203.49812500000002
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 21.04,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "C.name"
+          ],
+          "size": 16,
+          "text": "完成岗位培训",
+          "w": 213.1725452196382,
+          "x": 362.57622739018086,
+          "y": 202.605625
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "C.detail"
+          ],
+          "size": 15,
+          "text": "安排夜班和日班人员分别练习交接。",
+          "w": 302.8475452196382,
+          "x": 328.57622739018086,
+          "y": 227.125625
+        },
+        {
+          "fill": "112F40",
+          "h": 151.58750000000003,
+          "kind": "rect",
+          "w": 171.57622739018086,
+          "x": 756.423772609819,
+          "y": 107.36
+        },
+        {
+          "fill": "9FF1D9",
+          "h": 22,
+          "kind": "rect",
+          "w": 28,
+          "x": 765.423772609819,
+          "y": 140.18875000000003
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "112F40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "D.id"
+          ],
+          "size": 15,
+          "text": "D",
+          "w": 28,
+          "x": 765.423772609819,
+          "y": 142.26375000000002
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "9FF1D9",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "D.owner"
+          ],
+          "size": 14.5,
+          "text": "质控组",
+          "w": 119.57622739018086,
+          "x": 799.423772609819,
+          "y": 142.56125000000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 22.23,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "D.name"
+          ],
+          "size": 17,
+          "text": "现场联合验收",
+          "w": 153.57622739018086,
+          "x": 765.423772609819,
+          "y": 166.18875000000003
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "DFEFEE",
+          "font": "Noto Sans CJK SC",
+          "h": 37.699999999999996,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "D.detail"
+          ],
+          "size": 15,
+          "text": "合并设备报告和实\n操记录，逐项核对。",
+          "w": 153.57622739018086,
+          "x": 765.423772609819,
+          "y": 190.41875000000002
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e1.when"
+          ],
+          "size": 15,
+          "text": "设备到场",
+          "w": 108,
+          "x": 207.57622739018086,
+          "y": 119.704375
+        },
+        {
+          "kind": "line",
+          "stroke": "00695F",
+          "weight": 1.6,
+          "x": 203.57622739018086,
+          "x2": 311.57622739018086,
+          "y": 143.554375,
+          "y2": 143.554375
+        },
+        {
+          "fill": "00695F",
+          "kind": "polygon",
+          "points": [
+            [
+              310.57622739018086,
+              139.554375
+            ],
+            [
+              318.57622739018086,
+              143.554375
+            ],
+            [
+              310.57622739018086,
+              147.554375
+            ]
+          ]
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e1.pair"
+          ],
+          "size": 14.5,
+          "text": "A → B",
+          "w": 108,
+          "x": 207.57622739018086,
+          "y": 147.554375
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e2.when"
+          ],
+          "size": 15,
+          "text": "学员名单确认",
+          "w": 108,
+          "x": 207.57622739018086,
+          "y": 199.49812500000004
+        },
+        {
+          "kind": "line",
+          "stroke": "00695F",
+          "weight": 1.6,
+          "x": 203.57622739018086,
+          "x2": 311.57622739018086,
+          "y": 223.34812500000004,
+          "y2": 223.34812500000004
+        },
+        {
+          "fill": "00695F",
+          "kind": "polygon",
+          "points": [
+            [
+              310.57622739018086,
+              219.34812500000004
+            ],
+            [
+              318.57622739018086,
+              223.34812500000004
+            ],
+            [
+              310.57622739018086,
+              227.34812500000004
+            ]
+          ]
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e2.pair"
+          ],
+          "size": 14.5,
+          "text": "A → C",
+          "w": 108,
+          "x": 207.57622739018086,
+          "y": 227.34812500000004
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e3.when"
+          ],
+          "size": 15,
+          "text": "设备报告齐全",
+          "w": 108,
+          "x": 644.423772609819,
+          "y": 119.704375
+        },
+        {
+          "kind": "line",
+          "stroke": "00695F",
+          "weight": 1.6,
+          "x": 640.423772609819,
+          "x2": 748.423772609819,
+          "y": 143.554375,
+          "y2": 143.554375
+        },
+        {
+          "fill": "00695F",
+          "kind": "polygon",
+          "points": [
+            [
+              747.423772609819,
+              139.554375
+            ],
+            [
+              755.423772609819,
+              143.554375
+            ],
+            [
+              747.423772609819,
+              147.554375
+            ]
+          ]
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e3.pair"
+          ],
+          "size": 14.5,
+          "text": "B → D",
+          "w": 108,
+          "x": 644.423772609819,
+          "y": 147.554375
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e4.when"
+          ],
+          "size": 15,
+          "text": "实操记录齐全",
+          "w": 108,
+          "x": 644.423772609819,
+          "y": 199.49812500000004
+        },
+        {
+          "kind": "line",
+          "stroke": "00695F",
+          "weight": 1.6,
+          "x": 640.423772609819,
+          "x2": 748.423772609819,
+          "y": 223.34812500000004,
+          "y2": 223.34812500000004
+        },
+        {
+          "fill": "00695F",
+          "kind": "polygon",
+          "points": [
+            [
+              747.423772609819,
+              219.34812500000004
+            ],
+            [
+              755.423772609819,
+              223.34812500000004
+            ],
+            [
+              747.423772609819,
+              227.34812500000004
+            ]
+          ]
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e4.pair"
+          ],
+          "size": 14.5,
+          "text": "C → D",
+          "w": 108,
+          "x": 644.423772609819,
+          "y": 227.34812500000004
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 1,
+          "x": 32,
+          "x2": 928,
+          "y": 265.44750000000005,
+          "y2": 265.44750000000005
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 129.81750000000005,
+          "kind": "rect",
+          "stroke": "00695F",
+          "w": 122,
+          "weight": 1.2,
+          "x": 32,
+          "y": 271.94750000000005
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "D.id"
+          ],
+          "size": 15,
+          "text": "承接 D",
+          "w": 108,
+          "x": 39,
+          "y": 314.41125000000005
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 21.04,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "D.name"
+          ],
+          "size": 16,
+          "text": "现场联合验收",
+          "w": 108,
+          "x": 39,
+          "y": 340.2612500000001
+        },
+        {
+          "fill": "112F40",
+          "h": 129.81750000000005,
+          "kind": "rect",
+          "w": 162.0,
+          "x": 250,
+          "y": 271.94750000000005
+        },
+        {
+          "fill": "9FF1D9",
+          "h": 22,
+          "kind": "rect",
+          "w": 28,
+          "x": 259,
+          "y": 293.89125000000007
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "112F40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "E.id"
+          ],
+          "size": 15,
+          "text": "E",
+          "w": 28,
+          "x": 259,
+          "y": 295.96625000000006
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "9FF1D9",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "E.owner"
+          ],
+          "size": 14.5,
+          "text": "区域经理",
+          "w": 110.0,
+          "x": 293.0,
+          "y": 296.2637500000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 22.23,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "E.name"
+          ],
+          "size": 17,
+          "text": "签字放行",
+          "w": 144.0,
+          "x": 259,
+          "y": 319.89125000000007
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "DFEFEE",
+          "font": "Noto Sans CJK SC",
+          "h": 37.699999999999996,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "E.detail"
+          ],
+          "size": 15,
+          "text": "核实未关闭问题\n为零，批准试运行。",
+          "w": 144.0,
+          "x": 259,
+          "y": 344.1212500000001
+        },
+        {
+          "fill": "F1F5F7",
+          "h": 129.81750000000005,
+          "kind": "rect",
+          "w": 162.0,
+          "x": 508.0,
+          "y": 271.94750000000005
+        },
+        {
+          "fill": "00695F",
+          "h": 22,
+          "kind": "rect",
+          "w": 28,
+          "x": 517.0,
+          "y": 293.89125000000007
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "F.id"
+          ],
+          "size": 15,
+          "text": "F",
+          "w": 28,
+          "x": 517.0,
+          "y": 295.96625000000006
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "F.owner"
+          ],
+          "size": 14.5,
+          "text": "站点主管",
+          "w": 110.0,
+          "x": 551.0,
+          "y": 296.2637500000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 22.23,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "F.name"
+          ],
+          "size": 17,
+          "text": "开放试运行",
+          "w": 144.0,
+          "x": 517.0,
+          "y": 319.89125000000007
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 37.699999999999996,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "F.detail"
+          ],
+          "size": 15,
+          "text": "按一半产能排班\n并登记所有异常。",
+          "w": 144.0,
+          "x": 517.0,
+          "y": 344.1212500000001
+        },
+        {
+          "fill": "E6F5F0",
+          "h": 129.81750000000005,
+          "kind": "rect",
+          "w": 162.0,
+          "x": 766.0,
+          "y": 271.94750000000005
+        },
+        {
+          "fill": "00695F",
+          "h": 22,
+          "kind": "rect",
+          "w": 28,
+          "x": 775.0,
+          "y": 293.89125000000007
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "G.id"
+          ],
+          "size": 15,
+          "text": "G",
+          "w": 28,
+          "x": 775.0,
+          "y": 295.96625000000006
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "G.owner"
+          ],
+          "size": 14.5,
+          "text": "项目经理",
+          "w": 110.0,
+          "x": 809.0,
+          "y": 296.2637500000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 22.23,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "G.name"
+          ],
+          "size": 17,
+          "text": "复盘首周",
+          "w": 144.0,
+          "x": 775.0,
+          "y": 319.89125000000007
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 37.699999999999996,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "G.detail"
+          ],
+          "size": 15,
+          "text": "根据异常记录决定\n能否转入常规排班。",
+          "w": 144.0,
+          "x": 775.0,
+          "y": 344.1212500000001
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e7.when"
+          ],
+          "size": 15,
+          "text": "两项都通过",
+          "w": 88,
+          "x": 158,
+          "y": 313.30375000000004
+        },
+        {
+          "kind": "line",
+          "stroke": "00695F",
+          "weight": 1.6,
+          "x": 154,
+          "x2": 242,
+          "y": 337.15375000000006,
+          "y2": 337.15375000000006
+        },
+        {
+          "fill": "00695F",
+          "kind": "polygon",
+          "points": [
+            [
+              241,
+              333.15375000000006
+            ],
+            [
+              249,
+              337.15375000000006
+            ],
+            [
+              241,
+              341.15375000000006
+            ]
+          ]
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e7.pair"
+          ],
+          "size": 14.5,
+          "text": "D → E",
+          "w": 88,
+          "x": 158,
+          "y": 341.15375000000006
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e8.when"
+          ],
+          "size": 15,
+          "text": "签字完成",
+          "w": 88,
+          "x": 416.0,
+          "y": 313.30375000000004
+        },
+        {
+          "kind": "line",
+          "stroke": "00695F",
+          "weight": 1.6,
+          "x": 412.0,
+          "x2": 500.0,
+          "y": 337.15375000000006,
+          "y2": 337.15375000000006
+        },
+        {
+          "fill": "00695F",
+          "kind": "polygon",
+          "points": [
+            [
+              499.0,
+              333.15375000000006
+            ],
+            [
+              507.0,
+              337.15375000000006
+            ],
+            [
+              499.0,
+              341.15375000000006
+            ]
+          ]
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e8.pair"
+          ],
+          "size": 14.5,
+          "text": "E → F",
+          "w": 88,
+          "x": 416.0,
+          "y": 341.15375000000006
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e9.when"
+          ],
+          "size": 14,
+          "text": "试运行满七天",
+          "w": 88,
+          "x": 674.0,
+          "y": 313.89875
+        },
+        {
+          "kind": "line",
+          "stroke": "00695F",
+          "weight": 1.6,
+          "x": 670.0,
+          "x2": 758.0,
+          "y": 336.55875000000003,
+          "y2": 336.55875000000003
+        },
+        {
+          "fill": "00695F",
+          "kind": "polygon",
+          "points": [
+            [
+              757.0,
+              332.55875000000003
+            ],
+            [
+              765.0,
+              336.55875000000003
+            ],
+            [
+              757.0,
+              340.55875000000003
+            ]
+          ]
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.255,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e9.pair"
+          ],
+          "size": 14.5,
+          "text": "F → G",
+          "w": 88,
+          "x": 674.0,
+          "y": 340.55875000000003
+        },
+        {
+          "fill": "9A391A",
+          "h": 50.89,
+          "kind": "rect",
+          "w": 84,
+          "x": 32,
+          "y": 410.7650000000001
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "返回路径",
+          "w": 78,
+          "x": 35,
+          "y": 428.7725000000001
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 50.89,
+          "kind": "rect",
+          "w": 406.0,
+          "x": 116,
+          "y": 410.7650000000001
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 21.04,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e5.pair"
+          ],
+          "size": 16,
+          "text": "D → B",
+          "w": 81,
+          "x": 120,
+          "y": 426.6900000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 21.04,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e5.when"
+          ],
+          "size": 16,
+          "text": "设备不合格",
+          "w": 306.0,
+          "x": 205,
+          "y": 417.2650000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "B.name",
+            "B.owner"
+          ],
+          "size": 15,
+          "text": "完成设备安装 · 工程组",
+          "w": 306.0,
+          "x": 205,
+          "y": 437.3050000000001
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 50.89,
+          "kind": "rect",
+          "w": 406.0,
+          "x": 522.0,
+          "y": 410.7650000000001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 1,
+          "x": 522.0,
+          "x2": 522.0,
+          "y": 417.7650000000001,
+          "y2": 454.6550000000001
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 21.04,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e6.pair"
+          ],
+          "size": 16,
+          "text": "D → C",
+          "w": 81,
+          "x": 526.0,
+          "y": 426.6900000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 21.04,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "e6.when"
+          ],
+          "size": 16,
+          "text": "人员未达标",
+          "w": 306.0,
+          "x": 611.0,
+          "y": 417.2650000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "C.name",
+            "C.owner"
+          ],
+          "size": 15,
+          "text": "完成岗位培训 · 培训组",
+          "w": 306.0,
+          "x": 611.0,
+          "y": 437.3050000000001
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "1 / 1",
+          "w": 54,
+          "x": 874,
+          "y": 516.315
+        }
+      ]
+    }
+  ]
+}

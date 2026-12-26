@@ -1,0 +1,43 @@
+{
+  "call": 4,
+  "cases": [
+    "03_water",
+    "07_orientation"
+  ],
+  "commit": "e354032594e43a2a4f6a6c5305e493c639150842",
+  "elapsed_s": 598.258,
+  "elapsed_to_submission_s": 596.376,
+  "ended": "2026-12-26T05:26:59.007+00:00",
+  "final": false,
+  "over_budget": false,
+  "source_sha256": "56147cba36810d21256246c9167cc58f98f25512a1187e39aa956f19f3157b8a",
+  "started": "2026-12-26T05:26:57.121+00:00",
+  "summary": {
+    "cases": 2,
+    "completed": 1,
+    "edit_probes": 1,
+    "editable": 50,
+    "issues": {
+      "box_overflow": 0,
+      "check_extra_numbers": 0,
+      "collisions": 0,
+      "critical_missing": 0,
+      "invisible": 0,
+      "low_contrast": 0,
+      "missing": 0,
+      "objects_outside": 0,
+      "pdf_unmatched": 0,
+      "slide_clipped": 0,
+      "split": 0,
+      "under_11pt": 0,
+      "unverified_refs": 0
+    },
+    "pages": 1,
+    "required": 90,
+    "severe": 1,
+    "total_s": 1.878,
+    "visible": 50
+  },
+  "tag": "C 关系排布：同量纲区间图、分层箭头和返回路径",
+  "wall_to_submission_s": 596.376
+}

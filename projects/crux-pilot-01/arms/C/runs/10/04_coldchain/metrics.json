@@ -1,0 +1,21 @@
+{
+  "case": "04_coldchain",
+  "edit_probe": false,
+  "editable": 0,
+  "error": "ValueError: Composer exit 1. 9, in compose\n    return Paths(case).make()\n           ^^^^^^^^^^^^^^^^^^\n  File \"<run>/src/layout.py\", line 247, in make\n    (self.evidence if self.c['kind']==\"evidence\" else self.process)()\n  File \"<run>/src/paths.py\", line 216, in evidence\n    lead,groups,hit,twin = select(self.c)\n                           ^^^^^^^^^^^^^^\n  File \"<run>/src/paths.py\", line 46, in select\n    return selected,grouped(rest),hit,twin\n                    ^^^^^^^^^^^^^\n  File \"<run>/src/paths.py\", line 55, in grouped\n    group.sort(key=lambda m: ({\"Range\":0,\"Estimate\":1,\"Model\":2}[basis(m,False)],\n  File \"<run>/src/paths.py\", line 56, in <lambda>\n    -relevance(case,m),m[\"name\"]))\n               ^^^^\nNameError: name 'case' is not defined. Did you mean: 'False'?\n",
+  "input_sha256": "1e7de9c023d8c4ba1e0e3de49f7c106fd2a5cf3527d0c773c224868e1ea4650c",
+  "issue_counts": {},
+  "kind": "evidence",
+  "language": "zh",
+  "pages": 0,
+  "reasons": [
+    "failed_compose"
+  ],
+  "required": 28,
+  "severe": true,
+  "source_sha256": "1c6ba46a55cda7a0e22d441cfe0c536567be4161bd9d416e723d74b4903754c9",
+  "status": "error",
+  "total_s": 0.1813,
+  "visible": 0,
+  "visible_rate": 0.0
+}

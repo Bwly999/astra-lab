@@ -1,0 +1,3329 @@
+{
+  "schema": "scene/1",
+  "slides": [
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "fill": "00645C",
+          "h": 12.5,
+          "kind": "rect",
+          "w": 4,
+          "x": 28,
+          "y": 9.5
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12.5,
+          "text": "Volunteer coordinators",
+          "w": 626,
+          "x": 38,
+          "y": 8
+        },
+        {
+          "fill": "00645C",
+          "h": 18,
+          "kind": "rect",
+          "w": 117.38,
+          "x": 814.62,
+          "y": 6.25
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.17,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12,
+          "text": "Routes & handoffs",
+          "w": 117.38,
+          "x": 814.62,
+          "y": 8.29
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 30.25,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "title"
+          ],
+          "size": 25,
+          "text": "How a tournament entry request reaches sign-off",
+          "w": 904,
+          "x": 28,
+          "y": 23.5
+        },
+        {
+          "fill": "12344A",
+          "h": 32.56,
+          "kind": "rect",
+          "w": 904,
+          "x": 28,
+          "y": 58.5
+        },
+        {
+          "kind": "line",
+          "stroke": "538091",
+          "weight": 1.0,
+          "x": 113,
+          "x2": 113,
+          "y": 66.5,
+          "y2": 83.06
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "B0EDDF",
+          "font": "Lato",
+          "h": 15.17,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12,
+          "text": "DECISION",
+          "w": 81,
+          "x": 30,
+          "y": 67.82
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 19.81,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "decision"
+          ],
+          "size": 16,
+          "text": "Head referee signs after the assigned review. Use the specialist route for exceptions.",
+          "w": 794,
+          "x": 126,
+          "y": 65.5
+        },
+        {
+          "fill": "FFF1E2",
+          "h": 43.16,
+          "kind": "rect",
+          "w": 904,
+          "x": 28,
+          "y": 93.06
+        },
+        {
+          "fill": "CB672A",
+          "h": 43.16,
+          "kind": "rect",
+          "w": 3,
+          "x": 28,
+          "y": 93.06
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "894108",
+          "font": "Lato",
+          "h": 15.17,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12,
+          "text": "CAUTION",
+          "w": 81,
+          "x": 30,
+          "y": 107.68
+        },
+        {
+          "kind": "line",
+          "stroke": "DDBFA1",
+          "weight": 1.0,
+          "x": 113,
+          "x2": 113,
+          "y": 100.06,
+          "y2": 129.22
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 31.41,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "caveat"
+          ],
+          "size": 13,
+          "text": "After 48 hours with no response, alert the entry desk. A missed deadline never counts as approval.\nKeep unresolved requests open during a transfer of ownership and preserve all previous review stamps.",
+          "w": 794,
+          "x": 126,
+          "y": 99.56
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 11.5,
+          "text": "Source",
+          "w": 50,
+          "x": 28,
+          "y": 518.66
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "Tide Arena · Operating guide · Revision 15",
+          "w": 771,
+          "x": 77,
+          "y": 518.66
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 11.5,
+          "text": "1 / 2",
+          "w": 70,
+          "x": 862,
+          "y": 518.66
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 11.5,
+          "text": "Return path",
+          "w": 63.904,
+          "x": 741.716,
+          "y": 8.58
+        },
+        {
+          "kind": "line",
+          "stroke": "A13E1B",
+          "weight": 1.7,
+          "x": 732.7157098619818,
+          "x2": 732.7157098619818,
+          "y": 19.25,
+          "y2": 12.25
+        },
+        {
+          "kind": "line",
+          "stroke": "A13E1B",
+          "weight": 1.7,
+          "x": 732.7157098619818,
+          "x2": 723.0157098619818,
+          "y": 12.25,
+          "y2": 12.25
+        },
+        {
+          "fill": "A13E1B",
+          "kind": "polygon",
+          "points": [
+            [
+              718.7157098619818,
+              12.25
+            ],
+            [
+              723.7157098619818,
+              9.2
+            ],
+            [
+              723.7157098619818,
+              15.3
+            ]
+          ]
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 11.5,
+          "text": "Decision point",
+          "w": 76.488,
+          "x": 619.228,
+          "y": 8.58
+        },
+        {
+          "fill": "00645C",
+          "kind": "polygon",
+          "points": [
+            [
+              600.2277139841351,
+              9.25
+            ],
+            [
+              610.2277139841351,
+              9.25
+            ],
+            [
+              613.2277139841351,
+              15.25
+            ],
+            [
+              610.2277139841351,
+              21.25
+            ],
+            [
+              600.2277139841351,
+              21.25
+            ],
+            [
+              597.2277139841351,
+              15.25
+            ]
+          ]
+        },
+        {
+          "fill": "EFF4F6",
+          "h": 25.87,
+          "kind": "rect",
+          "w": 904,
+          "x": 28,
+          "y": 145.22
+        },
+        {
+          "fill": "DDEEEB",
+          "h": 25.87,
+          "kind": "rect",
+          "w": 471.653,
+          "x": 460.347,
+          "y": 145.22
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "ID",
+          "w": 50.138,
+          "x": 28,
+          "y": 150.615
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "Step",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 150.615
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "Owner",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 150.615
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "When",
+          "w": 193.537,
+          "x": 469.597,
+          "y": 150.615
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "Route",
+          "w": 65.331,
+          "x": 670.134,
+          "y": 150.615
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "Next step",
+          "w": 179.535,
+          "x": 745.465,
+          "y": 150.615
+        },
+        {
+          "kind": "line",
+          "stroke": "9BB5BB",
+          "weight": 0.8,
+          "x": 28,
+          "x2": 932,
+          "y": 171.09,
+          "y2": 171.09
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "E4.name"
+          ],
+          "size": 15.75,
+          "text": "Prepare the file",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 176.464
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "E4.owner"
+          ],
+          "size": 14.5,
+          "text": "Applicant",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 177.189
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route83.when"
+          ],
+          "size": 15.0,
+          "text": "File submitted",
+          "w": 190.537,
+          "x": 469.597,
+          "y": 176.899
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route83.pair"
+          ],
+          "size": 15.0,
+          "text": "E4 → P6",
+          "w": 65.331,
+          "x": 670.134,
+          "y": 176.899
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "P6.name"
+          ],
+          "size": 14.75,
+          "text": "Register the request",
+          "w": 177.535,
+          "x": 745.465,
+          "y": 177.043
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 200.107,
+          "y2": 200.107
+        },
+        {
+          "fill": "F8FAFB",
+          "h": 28.117,
+          "kind": "rect",
+          "w": 853.862,
+          "x": 78.138,
+          "y": 200.557
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "L3.name"
+          ],
+          "size": 15.75,
+          "text": "Correct the request",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 205.481
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "L3.owner"
+          ],
+          "size": 14.5,
+          "text": "Applicant",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 206.206
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route40.when"
+          ],
+          "size": 15.0,
+          "text": "New version filed",
+          "w": 190.537,
+          "x": 469.597,
+          "y": 205.916
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route40.pair"
+          ],
+          "size": 15.0,
+          "text": "L3 → M1",
+          "w": 65.331,
+          "x": 670.134,
+          "y": 205.916
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "M1.name"
+          ],
+          "size": 14.75,
+          "text": "Assign the review",
+          "w": 177.535,
+          "x": 745.465,
+          "y": 206.06
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 229.124,
+          "y2": 229.124
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "P6.name"
+          ],
+          "size": 15.75,
+          "text": "Register the request",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 234.498
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "P6.owner"
+          ],
+          "size": 14.5,
+          "text": "Entry desk",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 235.222
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route27.when"
+          ],
+          "size": 15.0,
+          "text": "Record created",
+          "w": 190.537,
+          "x": 469.597,
+          "y": 234.933
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route27.pair"
+          ],
+          "size": 15.0,
+          "text": "P6 → M1",
+          "w": 65.331,
+          "x": 670.134,
+          "y": 234.933
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "M1.name"
+          ],
+          "size": 14.75,
+          "text": "Assign the review",
+          "w": 177.535,
+          "x": 745.465,
+          "y": 235.077
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 258.14099999999996,
+          "y2": 258.14099999999996
+        },
+        {
+          "fill": "EDF7F5",
+          "h": 43.917,
+          "kind": "rect",
+          "w": 853.862,
+          "x": 78.138,
+          "y": 258.591
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "M1.name"
+          ],
+          "size": 15.75,
+          "text": "Assign the review",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 262.544
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "M1.owner"
+          ],
+          "size": 14.5,
+          "text": "Entry desk",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 263.269
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 17.49,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "M1.detail"
+          ],
+          "size": 14.0,
+          "text": "Select one route based on the exception flag.",
+          "w": 369.208,
+          "x": 83.138,
+          "y": 282.314
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route35.when"
+          ],
+          "size": 15.0,
+          "text": "Exception flagged",
+          "w": 190.537,
+          "x": 469.597,
+          "y": 260.645
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route35.pair"
+          ],
+          "size": 15.0,
+          "text": "M1 → A5",
+          "w": 65.331,
+          "x": 670.134,
+          "y": 260.645
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "A5.name"
+          ],
+          "size": 14.75,
+          "text": "Check feasibility",
+          "w": 177.535,
+          "x": 745.465,
+          "y": 260.79
+        },
+        {
+          "kind": "line",
+          "stroke": "C3D7D5",
+          "weight": 0.65,
+          "x": 460.34653993254267,
+          "x2": 932,
+          "y": 280.54949999999997,
+          "y2": 280.54949999999997
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route19.when"
+          ],
+          "size": 15.0,
+          "text": "Standard request",
+          "w": 190.537,
+          "x": 469.597,
+          "y": 283.054
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route19.pair"
+          ],
+          "size": 15.0,
+          "text": "M1 → G3",
+          "w": 65.331,
+          "x": 670.134,
+          "y": 283.054
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "G3.name"
+          ],
+          "size": 14.75,
+          "text": "Check the record",
+          "w": 177.535,
+          "x": 745.465,
+          "y": 283.199
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 302.95799999999997,
+          "y2": 302.95799999999997
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "A5.name"
+          ],
+          "size": 15.75,
+          "text": "Check feasibility",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 308.332
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "A5.owner"
+          ],
+          "size": 14.5,
+          "text": "Fixture lead",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 309.056
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route73.when"
+          ],
+          "size": 15.0,
+          "text": "Terms reviewed",
+          "w": 190.537,
+          "x": 469.597,
+          "y": 308.767
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route73.pair"
+          ],
+          "size": 15.0,
+          "text": "A5 → X7",
+          "w": 65.331,
+          "x": 670.134,
+          "y": 308.767
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "X7.name"
+          ],
+          "size": 14.75,
+          "text": "Review and sign",
+          "w": 177.535,
+          "x": 745.465,
+          "y": 308.911
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 331.97499999999997,
+          "y2": 331.97499999999997
+        },
+        {
+          "fill": "F8FAFB",
+          "h": 28.117,
+          "kind": "rect",
+          "w": 853.862,
+          "x": 78.138,
+          "y": 332.425
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "G3.name"
+          ],
+          "size": 15.75,
+          "text": "Check the record",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 337.348
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "G3.owner"
+          ],
+          "size": 14.5,
+          "text": "Entry desk",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 338.073
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route79.when"
+          ],
+          "size": 15.0,
+          "text": "Record checked",
+          "w": 190.537,
+          "x": 469.597,
+          "y": 337.783
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route79.pair"
+          ],
+          "size": 15.0,
+          "text": "G3 → X7",
+          "w": 65.331,
+          "x": 670.134,
+          "y": 337.783
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "X7.name"
+          ],
+          "size": 14.75,
+          "text": "Review and sign",
+          "w": 177.535,
+          "x": 745.465,
+          "y": 337.928
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 360.99199999999996,
+          "y2": 360.99199999999996
+        },
+        {
+          "fill": "EDF7F5",
+          "h": 43.917,
+          "kind": "rect",
+          "w": 853.862,
+          "x": 78.138,
+          "y": 361.442
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "X7.name"
+          ],
+          "size": 15.75,
+          "text": "Review and sign",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 365.395
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "X7.owner"
+          ],
+          "size": 14.5,
+          "text": "Head referee",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 366.12
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 17.49,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "X7.detail"
+          ],
+          "size": 14.0,
+          "text": "Verify the chosen route and its outcome.",
+          "w": 369.208,
+          "x": 83.138,
+          "y": 385.165
+        },
+        {
+          "fill": "FFF1E2",
+          "h": 21.508,
+          "kind": "rect",
+          "w": 471.203,
+          "x": 460.797,
+          "y": 361.442
+        },
+        {
+          "fill": "C4622B",
+          "h": 21.508,
+          "kind": "rect",
+          "w": 2.6,
+          "x": 460.797,
+          "y": 361.442
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route66.when"
+          ],
+          "size": 15.0,
+          "text": "Correction required",
+          "w": 190.537,
+          "x": 469.597,
+          "y": 363.496
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route66.pair"
+          ],
+          "size": 15.0,
+          "text": "X7 → L3",
+          "w": 65.331,
+          "x": 670.134,
+          "y": 363.496
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "L3.name"
+          ],
+          "size": 14.75,
+          "text": "Correct the request",
+          "w": 177.535,
+          "x": 745.465,
+          "y": 363.641
+        },
+        {
+          "kind": "line",
+          "stroke": "C3D7D5",
+          "weight": 0.65,
+          "x": 460.34653993254267,
+          "x2": 932,
+          "y": 383.40049999999997,
+          "y2": 383.40049999999997
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route70.when"
+          ],
+          "size": 15.0,
+          "text": "Signed",
+          "w": 190.537,
+          "x": 469.597,
+          "y": 385.905
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route70.pair"
+          ],
+          "size": 15.0,
+          "text": "X7 → Q3",
+          "w": 65.331,
+          "x": 670.134,
+          "y": 385.905
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "Q3.name"
+          ],
+          "size": 14.75,
+          "text": "Notify the applicant",
+          "w": 177.535,
+          "x": 745.465,
+          "y": 386.05
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 405.80899999999997,
+          "y2": 405.80899999999997
+        },
+        {
+          "fill": "F8FAFB",
+          "h": 28.117,
+          "kind": "rect",
+          "w": 853.862,
+          "x": 78.138,
+          "y": 406.259
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "Q3.name"
+          ],
+          "size": 15.75,
+          "text": "Notify the applicant",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 411.183
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "Q3.owner"
+          ],
+          "size": 14.5,
+          "text": "Entry desk",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 411.907
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route71.when"
+          ],
+          "size": 15.0,
+          "text": "Notice sent",
+          "w": 190.537,
+          "x": 469.597,
+          "y": 411.618
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route71.pair"
+          ],
+          "size": 15.0,
+          "text": "Q3 → R3",
+          "w": 65.331,
+          "x": 670.134,
+          "y": 411.618
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "R3.name"
+          ],
+          "size": 14.75,
+          "text": "Confirm receipt",
+          "w": 177.535,
+          "x": 745.465,
+          "y": 411.762
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 434.82599999999996,
+          "y2": 434.82599999999996
+        },
+        {
+          "fill": "EDF7F5",
+          "h": 43.917,
+          "kind": "rect",
+          "w": 853.862,
+          "x": 78.138,
+          "y": 435.276
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "R3.name"
+          ],
+          "size": 15.75,
+          "text": "Confirm receipt",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 448.099
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "R3.owner"
+          ],
+          "size": 14.5,
+          "text": "Entry desk",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 448.824
+        },
+        {
+          "fill": "FFF1E2",
+          "h": 21.508,
+          "kind": "rect",
+          "w": 471.203,
+          "x": 460.797,
+          "y": 435.276
+        },
+        {
+          "fill": "C4622B",
+          "h": 21.508,
+          "kind": "rect",
+          "w": 2.6,
+          "x": 460.797,
+          "y": 435.276
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route13.when"
+          ],
+          "size": 15.0,
+          "text": "Delivery failed",
+          "w": 190.537,
+          "x": 469.597,
+          "y": 437.33
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route13.pair"
+          ],
+          "size": 15.0,
+          "text": "R3 → Q3",
+          "w": 65.331,
+          "x": 670.134,
+          "y": 437.33
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "Q3.name"
+          ],
+          "size": 14.75,
+          "text": "Notify the applicant",
+          "w": 177.535,
+          "x": 745.465,
+          "y": 437.475
+        },
+        {
+          "kind": "line",
+          "stroke": "C3D7D5",
+          "weight": 0.65,
+          "x": 460.34653993254267,
+          "x2": 932,
+          "y": 457.23449999999997,
+          "y2": 457.23449999999997
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route55.when"
+          ],
+          "size": 15.0,
+          "text": "Receipt recorded",
+          "w": 190.537,
+          "x": 469.597,
+          "y": 459.739
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route55.pair"
+          ],
+          "size": 15.0,
+          "text": "R3 → H8",
+          "w": 65.331,
+          "x": 670.134,
+          "y": 459.739
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "H8.name"
+          ],
+          "size": 14.75,
+          "text": "Archive the record",
+          "w": 177.535,
+          "x": 745.465,
+          "y": 459.884
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 479.643,
+          "y2": 479.643
+        },
+        {
+          "fill": "F8FAFB",
+          "h": 28.117,
+          "kind": "rect",
+          "w": 853.862,
+          "x": 78.138,
+          "y": 480.093
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "H8.name"
+          ],
+          "size": 15.75,
+          "text": "Archive the record",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 485.016
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "H8.owner"
+          ],
+          "size": 14.5,
+          "text": "Records team",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 485.741
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 15.0,
+          "text": "End of process",
+          "w": 459.403,
+          "x": 469.597,
+          "y": 485.451
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 508.65999999999997,
+          "y2": 508.65999999999997
+        },
+        {
+          "kind": "line",
+          "stroke": "B1CBCB",
+          "weight": 0.8,
+          "x": 460.34653993254267,
+          "x2": 460.34653993254267,
+          "y": 171.09,
+          "y2": 508.65999999999997
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 28,
+          "x2": 78.13830304023797,
+          "y": 508.65999999999997,
+          "y2": 508.65999999999997
+        },
+        {
+          "fill": "12344A",
+          "h": 21.0,
+          "kind": "ellipse",
+          "stroke": "12344A",
+          "w": 28.138,
+          "weight": 1.35,
+          "x": 39.0,
+          "y": 175.099
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "E4.id"
+          ],
+          "size": 12.5,
+          "text": "E4",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 178.149
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 21.0,
+          "kind": "roundRect",
+          "stroke": "448782",
+          "w": 28.138,
+          "weight": 1.35,
+          "x": 39.0,
+          "y": 204.115
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "L3.id"
+          ],
+          "size": 12.5,
+          "text": "L3",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 207.166
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 21.0,
+          "kind": "roundRect",
+          "stroke": "448782",
+          "w": 28.138,
+          "weight": 1.35,
+          "x": 39.0,
+          "y": 233.132
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "P6.id"
+          ],
+          "size": 12.5,
+          "text": "P6",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 236.183
+        },
+        {
+          "fill": "00645C",
+          "kind": "polygon",
+          "points": [
+            [
+              43.0,
+              270.04949999999997
+            ],
+            [
+              63.13830304023797,
+              270.04949999999997
+            ],
+            [
+              69.13830304023797,
+              280.54949999999997
+            ],
+            [
+              63.13830304023797,
+              291.04949999999997
+            ],
+            [
+              43.0,
+              291.04949999999997
+            ],
+            [
+              37.0,
+              280.54949999999997
+            ]
+          ]
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "M1.id"
+          ],
+          "size": 12.5,
+          "text": "M1",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 273.099
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 21.0,
+          "kind": "roundRect",
+          "stroke": "448782",
+          "w": 28.138,
+          "weight": 1.35,
+          "x": 39.0,
+          "y": 306.966
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "A5.id"
+          ],
+          "size": 12.5,
+          "text": "A5",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 310.017
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 21.0,
+          "kind": "roundRect",
+          "stroke": "448782",
+          "w": 28.138,
+          "weight": 1.35,
+          "x": 39.0,
+          "y": 335.983
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "G3.id"
+          ],
+          "size": 12.5,
+          "text": "G3",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 339.033
+        },
+        {
+          "fill": "00645C",
+          "kind": "polygon",
+          "points": [
+            [
+              43.0,
+              372.90049999999997
+            ],
+            [
+              63.13830304023797,
+              372.90049999999997
+            ],
+            [
+              69.13830304023797,
+              383.40049999999997
+            ],
+            [
+              63.13830304023797,
+              393.90049999999997
+            ],
+            [
+              43.0,
+              393.90049999999997
+            ],
+            [
+              37.0,
+              383.40049999999997
+            ]
+          ]
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "X7.id"
+          ],
+          "size": 12.5,
+          "text": "X7",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 375.95
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 21.0,
+          "kind": "roundRect",
+          "stroke": "448782",
+          "w": 28.138,
+          "weight": 1.35,
+          "x": 39.0,
+          "y": 409.817
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "Q3.id"
+          ],
+          "size": 12.5,
+          "text": "Q3",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 412.868
+        },
+        {
+          "fill": "00645C",
+          "kind": "polygon",
+          "points": [
+            [
+              43.0,
+              446.73449999999997
+            ],
+            [
+              63.13830304023797,
+              446.73449999999997
+            ],
+            [
+              69.13830304023797,
+              457.23449999999997
+            ],
+            [
+              63.13830304023797,
+              467.73449999999997
+            ],
+            [
+              43.0,
+              467.73449999999997
+            ],
+            [
+              37.0,
+              457.23449999999997
+            ]
+          ]
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "R3.id"
+          ],
+          "size": 12.5,
+          "text": "R3",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 449.784
+        },
+        {
+          "fill": "12344A",
+          "h": 21.0,
+          "kind": "ellipse",
+          "stroke": "12344A",
+          "w": 28.138,
+          "weight": 1.35,
+          "x": 39.0,
+          "y": 483.651
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "H8.id"
+          ],
+          "size": 12.5,
+          "text": "H8",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 486.701
+        }
+      ]
+    },
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "fill": "00645C",
+          "h": 12.5,
+          "kind": "rect",
+          "w": 4,
+          "x": 28,
+          "y": 9.5
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12.5,
+          "text": "Volunteer coordinators",
+          "w": 626,
+          "x": 38,
+          "y": 8
+        },
+        {
+          "fill": "00645C",
+          "h": 18,
+          "kind": "rect",
+          "w": 109.747,
+          "x": 822.253,
+          "y": 6.25
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.17,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12,
+          "text": "Step instructions",
+          "w": 109.747,
+          "x": 822.253,
+          "y": 8.29
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 30.25,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "title"
+          ],
+          "size": 25,
+          "text": "How a tournament entry request reaches sign-off",
+          "w": 904,
+          "x": 28,
+          "y": 23.5
+        },
+        {
+          "fill": "12344A",
+          "h": 32.56,
+          "kind": "rect",
+          "w": 904,
+          "x": 28,
+          "y": 58.5
+        },
+        {
+          "kind": "line",
+          "stroke": "538091",
+          "weight": 1.0,
+          "x": 113,
+          "x2": 113,
+          "y": 66.5,
+          "y2": 83.06
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "B0EDDF",
+          "font": "Lato",
+          "h": 15.17,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12,
+          "text": "DECISION",
+          "w": 81,
+          "x": 30,
+          "y": 67.82
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 19.81,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "decision"
+          ],
+          "size": 16,
+          "text": "Head referee signs after the assigned review. Use the specialist route for exceptions.",
+          "w": 794,
+          "x": 126,
+          "y": 65.5
+        },
+        {
+          "fill": "FFF1E2",
+          "h": 43.16,
+          "kind": "rect",
+          "w": 904,
+          "x": 28,
+          "y": 93.06
+        },
+        {
+          "fill": "CB672A",
+          "h": 43.16,
+          "kind": "rect",
+          "w": 3,
+          "x": 28,
+          "y": 93.06
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "894108",
+          "font": "Lato",
+          "h": 15.17,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12,
+          "text": "CAUTION",
+          "w": 81,
+          "x": 30,
+          "y": 107.68
+        },
+        {
+          "kind": "line",
+          "stroke": "DDBFA1",
+          "weight": 1.0,
+          "x": 113,
+          "x2": 113,
+          "y": 100.06,
+          "y2": 129.22
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 31.41,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "caveat"
+          ],
+          "size": 13,
+          "text": "After 48 hours with no response, alert the entry desk. A missed deadline never counts as approval.\nKeep unresolved requests open during a transfer of ownership and preserve all previous review stamps.",
+          "w": 794,
+          "x": 126,
+          "y": 99.56
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 11.5,
+          "text": "Source",
+          "w": 50,
+          "x": 28,
+          "y": 518.66
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "Tide Arena · Operating guide · Revision 15",
+          "w": 771,
+          "x": 77,
+          "y": 518.66
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 11.5,
+          "text": "2 / 2",
+          "w": 70,
+          "x": 862,
+          "y": 518.66
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 11.5,
+          "text": "Decision point",
+          "w": 76.488,
+          "x": 736.765,
+          "y": 8.58
+        },
+        {
+          "fill": "00645C",
+          "kind": "polygon",
+          "points": [
+            [
+              717.764802868315,
+              9.25
+            ],
+            [
+              727.764802868315,
+              9.25
+            ],
+            [
+              730.764802868315,
+              15.25
+            ],
+            [
+              727.764802868315,
+              21.25
+            ],
+            [
+              717.764802868315,
+              21.25
+            ],
+            [
+              714.764802868315,
+              15.25
+            ]
+          ]
+        },
+        {
+          "fill": "EFF4F6",
+          "h": 25.87,
+          "kind": "rect",
+          "w": 904,
+          "x": 28,
+          "y": 145.22
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "ID",
+          "w": 50.138,
+          "x": 28,
+          "y": 150.615
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "Step",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 150.615
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "Owner",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 150.615
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "Instructions",
+          "w": 455.403,
+          "x": 469.597,
+          "y": 150.615
+        },
+        {
+          "kind": "line",
+          "stroke": "9BB5BB",
+          "weight": 0.8,
+          "x": 28,
+          "x2": 932,
+          "y": 171.09,
+          "y2": 171.09
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "E4.name"
+          ],
+          "size": 15.75,
+          "text": "Prepare the file",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 176.464
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "E4.owner"
+          ],
+          "size": 14.5,
+          "text": "Applicant",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 177.189
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "E4.detail"
+          ],
+          "size": 14.75,
+          "text": "Attach the form and a dated supporting document.",
+          "w": 455.403,
+          "x": 469.597,
+          "y": 177.043
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 200.107,
+          "y2": 200.107
+        },
+        {
+          "fill": "F8FAFB",
+          "h": 28.117,
+          "kind": "rect",
+          "w": 853.862,
+          "x": 78.138,
+          "y": 200.557
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "L3.name"
+          ],
+          "size": 15.75,
+          "text": "Correct the request",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 205.481
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "L3.owner"
+          ],
+          "size": 14.5,
+          "text": "Applicant",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 206.206
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "L3.detail"
+          ],
+          "size": 14.75,
+          "text": "Keep the original reference and increment its version.",
+          "w": 455.403,
+          "x": 469.597,
+          "y": 206.06
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 229.124,
+          "y2": 229.124
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "P6.name"
+          ],
+          "size": 15.75,
+          "text": "Register the request",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 234.498
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "P6.owner"
+          ],
+          "size": 14.5,
+          "text": "Entry desk",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 235.222
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "P6.detail"
+          ],
+          "size": 14.75,
+          "text": "Open one record for the tournament entry request.",
+          "w": 455.403,
+          "x": 469.597,
+          "y": 235.077
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 258.14099999999996,
+          "y2": 258.14099999999996
+        },
+        {
+          "fill": "EDF7F5",
+          "h": 43.917,
+          "kind": "rect",
+          "w": 853.862,
+          "x": 78.138,
+          "y": 258.591
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "M1.name"
+          ],
+          "size": 15.75,
+          "text": "Assign the review",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 271.414
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "M1.owner"
+          ],
+          "size": 14.5,
+          "text": "Entry desk",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 272.139
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "M1.detail"
+          ],
+          "size": 14.75,
+          "text": "Select one route based on the exception flag.",
+          "w": 455.403,
+          "x": 469.597,
+          "y": 271.994
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 302.95799999999997,
+          "y2": 302.95799999999997
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "A5.name"
+          ],
+          "size": 15.75,
+          "text": "Check feasibility",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 308.332
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "A5.owner"
+          ],
+          "size": 14.5,
+          "text": "Fixture lead",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 309.056
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "A5.detail"
+          ],
+          "size": 14.75,
+          "text": "Record capacity constraints and any special terms.",
+          "w": 455.403,
+          "x": 469.597,
+          "y": 308.911
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 331.97499999999997,
+          "y2": 331.97499999999997
+        },
+        {
+          "fill": "F8FAFB",
+          "h": 28.117,
+          "kind": "rect",
+          "w": 853.862,
+          "x": 78.138,
+          "y": 332.425
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "G3.name"
+          ],
+          "size": 15.75,
+          "text": "Check the record",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 337.348
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "G3.owner"
+          ],
+          "size": 14.5,
+          "text": "Entry desk",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 338.073
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "G3.detail"
+          ],
+          "size": 14.75,
+          "text": "Confirm the names and the effective date.",
+          "w": 455.403,
+          "x": 469.597,
+          "y": 337.928
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 360.99199999999996,
+          "y2": 360.99199999999996
+        },
+        {
+          "fill": "EDF7F5",
+          "h": 43.917,
+          "kind": "rect",
+          "w": 853.862,
+          "x": 78.138,
+          "y": 361.442
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "X7.name"
+          ],
+          "size": 15.75,
+          "text": "Review and sign",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 374.265
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "X7.owner"
+          ],
+          "size": 14.5,
+          "text": "Head referee",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 374.99
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "X7.detail"
+          ],
+          "size": 14.75,
+          "text": "Verify the chosen route and its outcome.",
+          "w": 455.403,
+          "x": 469.597,
+          "y": 374.845
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 405.80899999999997,
+          "y2": 405.80899999999997
+        },
+        {
+          "fill": "F8FAFB",
+          "h": 28.117,
+          "kind": "rect",
+          "w": 853.862,
+          "x": 78.138,
+          "y": 406.259
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "Q3.name"
+          ],
+          "size": 15.75,
+          "text": "Notify the applicant",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 411.183
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "Q3.owner"
+          ],
+          "size": 14.5,
+          "text": "Entry desk",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 411.907
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "Q3.detail"
+          ],
+          "size": 14.75,
+          "text": "Send the signed record and the next deadline.",
+          "w": 455.403,
+          "x": 469.597,
+          "y": 411.762
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 434.82599999999996,
+          "y2": 434.82599999999996
+        },
+        {
+          "fill": "EDF7F5",
+          "h": 43.917,
+          "kind": "rect",
+          "w": 853.862,
+          "x": 78.138,
+          "y": 435.276
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "R3.name"
+          ],
+          "size": 15.75,
+          "text": "Confirm receipt",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 448.099
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "R3.owner"
+          ],
+          "size": 14.5,
+          "text": "Entry desk",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 448.824
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 35.47,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "R3.detail"
+          ],
+          "size": 14.75,
+          "text": "Use the delivery event recorded by the service.\nA queued message does not count as received.",
+          "w": 455.403,
+          "x": 469.597,
+          "y": 440.124
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 479.643,
+          "y2": 479.643
+        },
+        {
+          "fill": "F8FAFB",
+          "h": 28.117,
+          "kind": "rect",
+          "w": 853.862,
+          "x": 78.138,
+          "y": 480.093
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "H8.name"
+          ],
+          "size": 15.75,
+          "text": "Archive the record",
+          "w": 228.731,
+          "x": 83.138,
+          "y": 485.016
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "H8.owner"
+          ],
+          "size": 14.5,
+          "text": "Records team",
+          "w": 134.727,
+          "x": 321.869,
+          "y": 485.741
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "H8.detail"
+          ],
+          "size": 14.75,
+          "text": "Keep the signed version and the delivery record together.",
+          "w": 455.403,
+          "x": 469.597,
+          "y": 485.596
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 78.13830304023797,
+          "x2": 932,
+          "y": 508.65999999999997,
+          "y2": 508.65999999999997
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 28,
+          "x2": 78.13830304023797,
+          "y": 508.65999999999997,
+          "y2": 508.65999999999997
+        },
+        {
+          "fill": "12344A",
+          "h": 21.0,
+          "kind": "ellipse",
+          "stroke": "12344A",
+          "w": 28.138,
+          "weight": 1.35,
+          "x": 39.0,
+          "y": 175.099
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "E4.id"
+          ],
+          "size": 12.5,
+          "text": "E4",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 178.149
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 21.0,
+          "kind": "roundRect",
+          "stroke": "448782",
+          "w": 28.138,
+          "weight": 1.35,
+          "x": 39.0,
+          "y": 204.115
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "L3.id"
+          ],
+          "size": 12.5,
+          "text": "L3",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 207.166
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 21.0,
+          "kind": "roundRect",
+          "stroke": "448782",
+          "w": 28.138,
+          "weight": 1.35,
+          "x": 39.0,
+          "y": 233.132
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "P6.id"
+          ],
+          "size": 12.5,
+          "text": "P6",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 236.183
+        },
+        {
+          "fill": "00645C",
+          "kind": "polygon",
+          "points": [
+            [
+              43.0,
+              270.04949999999997
+            ],
+            [
+              63.13830304023797,
+              270.04949999999997
+            ],
+            [
+              69.13830304023797,
+              280.54949999999997
+            ],
+            [
+              63.13830304023797,
+              291.04949999999997
+            ],
+            [
+              43.0,
+              291.04949999999997
+            ],
+            [
+              37.0,
+              280.54949999999997
+            ]
+          ]
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "M1.id"
+          ],
+          "size": 12.5,
+          "text": "M1",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 273.099
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 21.0,
+          "kind": "roundRect",
+          "stroke": "448782",
+          "w": 28.138,
+          "weight": 1.35,
+          "x": 39.0,
+          "y": 306.966
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "A5.id"
+          ],
+          "size": 12.5,
+          "text": "A5",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 310.017
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 21.0,
+          "kind": "roundRect",
+          "stroke": "448782",
+          "w": 28.138,
+          "weight": 1.35,
+          "x": 39.0,
+          "y": 335.983
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "G3.id"
+          ],
+          "size": 12.5,
+          "text": "G3",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 339.033
+        },
+        {
+          "fill": "00645C",
+          "kind": "polygon",
+          "points": [
+            [
+              43.0,
+              372.90049999999997
+            ],
+            [
+              63.13830304023797,
+              372.90049999999997
+            ],
+            [
+              69.13830304023797,
+              383.40049999999997
+            ],
+            [
+              63.13830304023797,
+              393.90049999999997
+            ],
+            [
+              43.0,
+              393.90049999999997
+            ],
+            [
+              37.0,
+              383.40049999999997
+            ]
+          ]
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "X7.id"
+          ],
+          "size": 12.5,
+          "text": "X7",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 375.95
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 21.0,
+          "kind": "roundRect",
+          "stroke": "448782",
+          "w": 28.138,
+          "weight": 1.35,
+          "x": 39.0,
+          "y": 409.817
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "Q3.id"
+          ],
+          "size": 12.5,
+          "text": "Q3",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 412.868
+        },
+        {
+          "fill": "00645C",
+          "kind": "polygon",
+          "points": [
+            [
+              43.0,
+              446.73449999999997
+            ],
+            [
+              63.13830304023797,
+              446.73449999999997
+            ],
+            [
+              69.13830304023797,
+              457.23449999999997
+            ],
+            [
+              63.13830304023797,
+              467.73449999999997
+            ],
+            [
+              43.0,
+              467.73449999999997
+            ],
+            [
+              37.0,
+              457.23449999999997
+            ]
+          ]
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "R3.id"
+          ],
+          "size": 12.5,
+          "text": "R3",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 449.784
+        },
+        {
+          "fill": "12344A",
+          "h": 21.0,
+          "kind": "ellipse",
+          "stroke": "12344A",
+          "w": 28.138,
+          "weight": 1.35,
+          "x": 39.0,
+          "y": 483.651
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "H8.id"
+          ],
+          "size": 12.5,
+          "text": "H8",
+          "w": 28.138,
+          "x": 39.0,
+          "y": 486.701
+        }
+      ]
+    }
+  ]
+}

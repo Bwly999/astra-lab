@@ -1,0 +1,44 @@
+{
+  "call": 8,
+  "cases": [
+    "08_print",
+    "07_orientation",
+    "02_trial"
+  ],
+  "commit": "8ab8e501b4a83d1d3dcd5c58f3ae1566aa2409fd",
+  "elapsed_s": 1753.684,
+  "elapsed_to_submission_s": 1746.252,
+  "ended": "2026-12-26T05:46:16.371+00:00",
+  "final": false,
+  "over_budget": false,
+  "source_sha256": "84e8e453985eaf556767bdeede5c9a30274d0109d504c581f40cbb2c5066b902",
+  "started": "2026-12-26T05:46:08.936+00:00",
+  "summary": {
+    "cases": 3,
+    "completed": 3,
+    "edit_probes": 3,
+    "editable": 136,
+    "issues": {
+      "box_overflow": 0,
+      "check_extra_numbers": 0,
+      "collisions": 0,
+      "critical_missing": 0,
+      "invisible": 0,
+      "low_contrast": 0,
+      "missing": 0,
+      "objects_outside": 0,
+      "pdf_unmatched": 0,
+      "slide_clipped": 0,
+      "split": 0,
+      "under_11pt": 0,
+      "unverified_refs": 0
+    },
+    "pages": 4,
+    "required": 136,
+    "severe": 0,
+    "total_s": 7.426,
+    "visible": 136
+  },
+  "tag": "密集流程双页对照，复查上下界标签、并行组与中文警示位置",
+  "wall_to_submission_s": 1746.252
+}

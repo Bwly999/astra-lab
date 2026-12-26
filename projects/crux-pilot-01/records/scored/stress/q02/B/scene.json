@@ -1,0 +1,2206 @@
+{
+  "schema": "scene/1",
+  "slides": [
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 31.75,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "title"
+          ],
+          "size": 25,
+          "text": "露天放映许可申请如何完成审批",
+          "w": 764,
+          "x": 32,
+          "y": 12.0
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "放映负责人",
+          "w": 110,
+          "x": 818,
+          "y": 19.735
+        },
+        {
+          "fill": "112F40",
+          "h": 43.61,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 50.75
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9FF1D9",
+          "font": "Noto Sans CJK SC",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "行动决定",
+          "w": 82,
+          "x": 45,
+          "y": 65.1175
+        },
+        {
+          "kind": "line",
+          "stroke": "5D8187",
+          "weight": 1,
+          "x": 126,
+          "x2": 126,
+          "y": 60.75,
+          "y2": 84.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 24.61,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "decision"
+          ],
+          "size": 19,
+          "text": "两项审核都指向同一版本的申请时，总监才能签字。",
+          "w": 771,
+          "x": 141,
+          "y": 61.25
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "明舟影展 · 操作手册 · 第 6 版",
+          "w": 611,
+          "x": 32,
+          "y": 516.315
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "执行与交接",
+          "w": 209,
+          "x": 658,
+          "y": 516.315
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 50.32,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 456.99500000000006
+        },
+        {
+          "fill": "9A391A",
+          "h": 50.32,
+          "kind": "rect",
+          "w": 3.5,
+          "x": 32,
+          "y": 456.99500000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "例外条件",
+          "w": 91,
+          "x": 45,
+          "y": 475.01500000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 35.32,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "caveat"
+          ],
+          "size": 14,
+          "text": "超过 72 小时未收到回复时通知资料组。超时不代表通过审批。\n负责人交接期间不得关闭尚未解决的申请，所有历史审核标记都要保留。",
+          "w": 771,
+          "x": 141,
+          "y": 465.49500000000006
+        },
+        {
+          "fill": "F1F5F7",
+          "h": 25,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 107.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "操作与核对项",
+          "w": 270,
+          "x": 40,
+          "y": 112.72
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "负责人",
+          "w": 149,
+          "x": 342,
+          "y": 112.72
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "满足条件",
+          "w": 162,
+          "x": 513,
+          "y": 112.72
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "流向",
+          "w": 75,
+          "x": 680,
+          "y": 112.72
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "下一步",
+          "w": 160,
+          "x": 763,
+          "y": 112.72
+        },
+        {
+          "kind": "line",
+          "stroke": "3D5969",
+          "weight": 1,
+          "x": 32,
+          "x2": 928,
+          "y": 132.36,
+          "y2": 132.36
+        },
+        {
+          "fill": "00695F",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 149.18300000000002
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "X1.id"
+          ],
+          "size": 14,
+          "text": "X1",
+          "w": 32,
+          "x": 37,
+          "y": 154.853
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "X1.name"
+          ],
+          "size": 16.5,
+          "text": "准备文档",
+          "w": 322,
+          "x": 79,
+          "y": 143.94050000000001
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "X1.owner"
+          ],
+          "size": 15,
+          "text": "申请人",
+          "w": 78,
+          "x": 412,
+          "y": 144.83300000000003
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "X1.detail"
+          ],
+          "size": 15,
+          "text": "附上申请表和注明日期的证明文件。",
+          "w": 411,
+          "x": 79,
+          "y": 164.5755
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 136.36,
+          "y2": 190.00600000000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route79.when"
+          ],
+          "size": 15,
+          "text": "资料已提交",
+          "w": 162,
+          "x": 513,
+          "y": 154.25800000000004
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route79.pair"
+          ],
+          "size": 15.5,
+          "text": "X1 → T5",
+          "w": 75,
+          "x": 680,
+          "y": 153.96050000000002
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "T5.name"
+          ],
+          "size": 15,
+          "text": "登记申请",
+          "w": 160,
+          "x": 763,
+          "y": 154.25800000000004
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 194.00600000000003,
+          "y2": 194.00600000000003
+        },
+        {
+          "fill": "3D5969",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 210.82900000000004
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "T5.id"
+          ],
+          "size": 14,
+          "text": "T5",
+          "w": 32,
+          "x": 37,
+          "y": 216.49900000000002
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "T5.name"
+          ],
+          "size": 16.5,
+          "text": "登记申请",
+          "w": 322,
+          "x": 79,
+          "y": 205.58650000000003
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "T5.owner"
+          ],
+          "size": 15,
+          "text": "资料组",
+          "w": 78,
+          "x": 412,
+          "y": 206.47900000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "T5.detail"
+          ],
+          "size": 15,
+          "text": "为本次露天放映许可申请建立唯一档案。",
+          "w": 411,
+          "x": 79,
+          "y": 226.22150000000002
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 198.00600000000003,
+          "y2": 251.65200000000004
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route59.when"
+          ],
+          "size": 15,
+          "text": "档案建立",
+          "w": 162,
+          "x": 513,
+          "y": 215.90400000000005
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route59.pair"
+          ],
+          "size": 15.5,
+          "text": "T5 → M4",
+          "w": 75,
+          "x": 680,
+          "y": 215.60650000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "M4.name"
+          ],
+          "size": 15,
+          "text": "分配审核",
+          "w": 160,
+          "x": 763,
+          "y": 215.90400000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 255.65200000000004,
+          "y2": 255.65200000000004
+        },
+        {
+          "fill": "F8F6FC",
+          "h": 66.05100000000002,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 255.65200000000004
+        },
+        {
+          "fill": "5C4586",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 274.67750000000007
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "M4.id"
+          ],
+          "size": 14,
+          "text": "M4",
+          "w": 32,
+          "x": 37,
+          "y": 280.3475000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "M4.name"
+          ],
+          "size": 16.5,
+          "text": "分配审核",
+          "w": 322,
+          "x": 79,
+          "y": 269.43500000000006
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "5C4586",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "M4.owner"
+          ],
+          "size": 15,
+          "text": "资料组",
+          "w": 78,
+          "x": 412,
+          "y": 270.32750000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "M4.detail"
+          ],
+          "size": 15,
+          "text": "将同一版本同时发给两名审核人。",
+          "w": 411,
+          "x": 79,
+          "y": 290.07000000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 259.65200000000004,
+          "y2": 317.7030000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route51.when"
+          ],
+          "size": 15,
+          "text": "开始资料核对",
+          "w": 162,
+          "x": 513,
+          "y": 263.2397500000001
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route51.pair"
+          ],
+          "size": 15.5,
+          "text": "M4 → D2",
+          "w": 75,
+          "x": 680,
+          "y": 262.94225000000006
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "D2.name"
+          ],
+          "size": 15,
+          "text": "核对资料",
+          "w": 160,
+          "x": 763,
+          "y": 263.2397500000001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 507,
+          "x2": 928,
+          "y": 288.67750000000007,
+          "y2": 288.67750000000007
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route96.when"
+          ],
+          "size": 15,
+          "text": "开始可行性检查",
+          "w": 162,
+          "x": 513,
+          "y": 296.2652500000001
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route96.pair"
+          ],
+          "size": 15.5,
+          "text": "M4 → G6",
+          "w": 75,
+          "x": 680,
+          "y": 295.9677500000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "G6.name"
+          ],
+          "size": 15,
+          "text": "检查可行性",
+          "w": 160,
+          "x": 763,
+          "y": 296.2652500000001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 321.7030000000001,
+          "y2": 321.7030000000001
+        },
+        {
+          "fill": "3D5969",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 338.52600000000007
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "D2.id"
+          ],
+          "size": 14,
+          "text": "D2",
+          "w": 32,
+          "x": 37,
+          "y": 344.1960000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "D2.name"
+          ],
+          "size": 16.5,
+          "text": "核对资料",
+          "w": 322,
+          "x": 79,
+          "y": 333.2835000000001
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "D2.owner"
+          ],
+          "size": 15,
+          "text": "资料组",
+          "w": 78,
+          "x": 412,
+          "y": 334.1760000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "D2.detail"
+          ],
+          "size": 15,
+          "text": "确认申请人姓名及生效日期。",
+          "w": 411,
+          "x": 79,
+          "y": 353.9185000000001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 325.7030000000001,
+          "y2": 379.3490000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route77.when"
+          ],
+          "size": 15,
+          "text": "资料已确认",
+          "w": 162,
+          "x": 513,
+          "y": 343.6010000000001
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route77.pair"
+          ],
+          "size": 15.5,
+          "text": "D2 → P1",
+          "w": 75,
+          "x": 680,
+          "y": 343.3035000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "P1.name",
+            "P1.owner"
+          ],
+          "size": 15,
+          "text": "复核签字 · 总监",
+          "w": 160,
+          "x": 763,
+          "y": 343.6010000000001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 383.3490000000001,
+          "y2": 383.3490000000001
+        },
+        {
+          "fill": "3D5969",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 400.17200000000014
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "G6.id"
+          ],
+          "size": 14,
+          "text": "G6",
+          "w": 32,
+          "x": 37,
+          "y": 405.8420000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "G6.name"
+          ],
+          "size": 16.5,
+          "text": "检查可行性",
+          "w": 322,
+          "x": 79,
+          "y": 394.92950000000013
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "G6.owner"
+          ],
+          "size": 15,
+          "text": "场务组",
+          "w": 78,
+          "x": 412,
+          "y": 395.8220000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "G6.detail"
+          ],
+          "size": 15,
+          "text": "记录容量限制和全部特殊条款。",
+          "w": 411,
+          "x": 79,
+          "y": 415.5645000000001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 387.3490000000001,
+          "y2": 440.9950000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route58.when"
+          ],
+          "size": 15,
+          "text": "条款已复核",
+          "w": 162,
+          "x": 513,
+          "y": 405.2470000000001
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route58.pair"
+          ],
+          "size": 15.5,
+          "text": "G6 → P1",
+          "w": 75,
+          "x": 680,
+          "y": 404.9495000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "P1.name",
+            "P1.owner"
+          ],
+          "size": 15,
+          "text": "复核签字 · 总监",
+          "w": 160,
+          "x": 763,
+          "y": 405.2470000000001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 444.9950000000001,
+          "y2": 444.9950000000001
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "1 / 2",
+          "w": 54,
+          "x": 874,
+          "y": 516.315
+        }
+      ]
+    },
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 31.75,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "title"
+          ],
+          "size": 25,
+          "text": "露天放映许可申请如何完成审批",
+          "w": 764,
+          "x": 32,
+          "y": 12.0
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "放映负责人",
+          "w": 110,
+          "x": 818,
+          "y": 19.735
+        },
+        {
+          "fill": "112F40",
+          "h": 43.61,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 50.75
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9FF1D9",
+          "font": "Noto Sans CJK SC",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "行动决定",
+          "w": 82,
+          "x": 45,
+          "y": 65.1175
+        },
+        {
+          "kind": "line",
+          "stroke": "5D8187",
+          "weight": 1,
+          "x": 126,
+          "x2": 126,
+          "y": 60.75,
+          "y2": 84.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 24.61,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "decision"
+          ],
+          "size": 19,
+          "text": "两项审核都指向同一版本的申请时，总监才能签字。",
+          "w": 771,
+          "x": 141,
+          "y": 61.25
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "明舟影展 · 操作手册 · 第 6 版",
+          "w": 611,
+          "x": 32,
+          "y": 516.315
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "执行与交接",
+          "w": 209,
+          "x": 658,
+          "y": 516.315
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 50.32,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 456.99500000000006
+        },
+        {
+          "fill": "9A391A",
+          "h": 50.32,
+          "kind": "rect",
+          "w": 3.5,
+          "x": 32,
+          "y": 456.99500000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "例外条件",
+          "w": 91,
+          "x": 45,
+          "y": 475.01500000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 35.32,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "caveat"
+          ],
+          "size": 14,
+          "text": "超过 72 小时未收到回复时通知资料组。超时不代表通过审批。\n负责人交接期间不得关闭尚未解决的申请，所有历史审核标记都要保留。",
+          "w": 771,
+          "x": 141,
+          "y": 465.49500000000006
+        },
+        {
+          "fill": "F1F5F7",
+          "h": 25,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 107.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "操作与核对项",
+          "w": 270,
+          "x": 40,
+          "y": 112.72
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "负责人",
+          "w": 149,
+          "x": 342,
+          "y": 112.72
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "满足条件",
+          "w": 162,
+          "x": 513,
+          "y": 112.72
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "流向",
+          "w": 75,
+          "x": 680,
+          "y": 112.72
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "下一步",
+          "w": 160,
+          "x": 763,
+          "y": 112.72
+        },
+        {
+          "kind": "line",
+          "stroke": "3D5969",
+          "weight": 1,
+          "x": 32,
+          "x2": 928,
+          "y": 132.36,
+          "y2": 132.36
+        },
+        {
+          "fill": "F8F6FC",
+          "h": 73.885,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 132.36
+        },
+        {
+          "fill": "5C4586",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 155.3025
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "P1.id"
+          ],
+          "size": 14,
+          "text": "P1",
+          "w": 32,
+          "x": 37,
+          "y": 160.97250000000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "P1.name"
+          ],
+          "size": 16.5,
+          "text": "复核签字",
+          "w": 322,
+          "x": 79,
+          "y": 140.73000000000002
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "5C4586",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "P1.owner"
+          ],
+          "size": 15,
+          "text": "总监",
+          "w": 78,
+          "x": 412,
+          "y": 141.62250000000003
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "P1.detail"
+          ],
+          "size": 15,
+          "text": "签字前核对两份审核的版本戳。",
+          "w": 411,
+          "x": 79,
+          "y": 161.365
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route77.pair",
+            "route58.pair"
+          ],
+          "size": 14,
+          "text": "D2 → P1 · G6 → P1",
+          "w": 411,
+          "x": 79,
+          "y": 181.215
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 136.36,
+          "y2": 202.245
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route37.when"
+          ],
+          "size": 15,
+          "text": "签字完成",
+          "w": 162,
+          "x": 513,
+          "y": 141.90625000000003
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route37.pair"
+          ],
+          "size": 15.5,
+          "text": "P1 → J8",
+          "w": 75,
+          "x": 680,
+          "y": 141.60875000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "J8.name"
+          ],
+          "size": 15,
+          "text": "通知申请人",
+          "w": 160,
+          "x": 763,
+          "y": 141.90625000000003
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 507,
+          "x2": 928,
+          "y": 169.3025,
+          "y2": 169.3025
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route54.when"
+          ],
+          "size": 15,
+          "text": "需补正",
+          "w": 162,
+          "x": 513,
+          "y": 178.84875000000002
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route54.pair"
+          ],
+          "size": 15.5,
+          "text": "P1 → N8",
+          "w": 75,
+          "x": 680,
+          "y": 178.55125
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "N8.name"
+          ],
+          "size": 15,
+          "text": "补正申请",
+          "w": 160,
+          "x": 763,
+          "y": 178.84875000000002
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 206.245,
+          "y2": 206.245
+        },
+        {
+          "fill": "3D5969",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 219.85750000000002
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "J8.id"
+          ],
+          "size": 14,
+          "text": "J8",
+          "w": 32,
+          "x": 37,
+          "y": 225.5275
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "J8.name"
+          ],
+          "size": 16.5,
+          "text": "通知申请人",
+          "w": 322,
+          "x": 79,
+          "y": 214.615
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "J8.owner"
+          ],
+          "size": 15,
+          "text": "资料组",
+          "w": 78,
+          "x": 412,
+          "y": 215.50750000000002
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "J8.detail"
+          ],
+          "size": 15,
+          "text": "发送签署记录及下一次截止日期。",
+          "w": 411,
+          "x": 79,
+          "y": 235.25
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 210.245,
+          "y2": 257.47
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route24.when"
+          ],
+          "size": 15,
+          "text": "已发出通知",
+          "w": 162,
+          "x": 513,
+          "y": 224.9325
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route24.pair"
+          ],
+          "size": 15.5,
+          "text": "J8 → B3",
+          "w": 75,
+          "x": 680,
+          "y": 224.63500000000002
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "B3.name"
+          ],
+          "size": 15,
+          "text": "确认送达",
+          "w": 160,
+          "x": 763,
+          "y": 224.9325
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 261.47,
+          "y2": 261.47
+        },
+        {
+          "fill": "3D5969",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 275.08250000000004
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "N8.id"
+          ],
+          "size": 14,
+          "text": "N8",
+          "w": 32,
+          "x": 37,
+          "y": 280.75250000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "N8.name"
+          ],
+          "size": 16.5,
+          "text": "补正申请",
+          "w": 322,
+          "x": 79,
+          "y": 269.84000000000003
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "N8.owner"
+          ],
+          "size": 15,
+          "text": "申请人",
+          "w": 78,
+          "x": 412,
+          "y": 270.7325
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "N8.detail"
+          ],
+          "size": 15,
+          "text": "保留原编号并更新版本。",
+          "w": 411,
+          "x": 79,
+          "y": 290.475
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 265.47,
+          "y2": 312.69500000000005
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 53.22500000000001,
+          "kind": "rect",
+          "w": 422,
+          "x": 506,
+          "y": 262.47
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route28.when"
+          ],
+          "size": 15,
+          "text": "新版已提交",
+          "w": 162,
+          "x": 513,
+          "y": 280.1575
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 29.369999999999997,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route28.pair"
+          ],
+          "size": 11.5,
+          "text": "返回 N8\n→ M4",
+          "w": 75,
+          "x": 680,
+          "y": 275.39750000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "M4.name",
+            "M4.owner"
+          ],
+          "size": 15,
+          "text": "分配审核 · 资料组",
+          "w": 160,
+          "x": 763,
+          "y": 280.1575
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 316.69500000000005,
+          "y2": 316.69500000000005
+        },
+        {
+          "fill": "F8F6FC",
+          "h": 73.075,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 316.69500000000005
+        },
+        {
+          "fill": "5C4586",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 339.2325000000001
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "B3.id"
+          ],
+          "size": 14,
+          "text": "B3",
+          "w": 32,
+          "x": 37,
+          "y": 344.90250000000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "B3.name"
+          ],
+          "size": 16.5,
+          "text": "确认送达",
+          "w": 322,
+          "x": 79,
+          "y": 325.06500000000005
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "5C4586",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "B3.owner"
+          ],
+          "size": 15,
+          "text": "资料组",
+          "w": 78,
+          "x": 412,
+          "y": 325.95750000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 37.699999999999996,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "B3.detail"
+          ],
+          "size": 15,
+          "text": "以服务端的送达事件为准，\n进入发送队列的消息不算已送达。",
+          "w": 411,
+          "x": 79,
+          "y": 345.70000000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 320.69500000000005,
+          "y2": 385.77000000000004
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route98.when"
+          ],
+          "size": 15,
+          "text": "收到回执",
+          "w": 162,
+          "x": 513,
+          "y": 326.18750000000006
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route98.pair"
+          ],
+          "size": 15.5,
+          "text": "B3 → H2",
+          "w": 75,
+          "x": 680,
+          "y": 325.89000000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "H2.name"
+          ],
+          "size": 15,
+          "text": "归档",
+          "w": 160,
+          "x": 763,
+          "y": 326.18750000000006
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 34.239999999999995,
+          "kind": "rect",
+          "w": 422,
+          "x": 506,
+          "y": 354.53000000000003
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 507,
+          "x2": 928,
+          "y": 353.53000000000003,
+          "y2": 353.53000000000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route66.when"
+          ],
+          "size": 15,
+          "text": "送达失败",
+          "w": 162,
+          "x": 513,
+          "y": 362.725
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route66.pair"
+          ],
+          "size": 11.5,
+          "text": "返回 B3 → J8",
+          "w": 75,
+          "x": 680,
+          "y": 364.8075
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "J8.name"
+          ],
+          "size": 15,
+          "text": "通知申请人",
+          "w": 160,
+          "x": 763,
+          "y": 362.725
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 389.77000000000004,
+          "y2": 389.77000000000004
+        },
+        {
+          "fill": "00695F",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 403.38250000000005
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Noto Sans CJK SC",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "H2.id"
+          ],
+          "size": 14,
+          "text": "H2",
+          "w": 32,
+          "x": 37,
+          "y": 409.05250000000007
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "H2.name"
+          ],
+          "size": 16.5,
+          "text": "归档",
+          "w": 322,
+          "x": 79,
+          "y": 398.14000000000004
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "H2.owner"
+          ],
+          "size": 15,
+          "text": "档案组",
+          "w": 78,
+          "x": 412,
+          "y": 399.0325
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "H2.detail"
+          ],
+          "size": 15,
+          "text": "签署版本和送达记录必须一并保存。",
+          "w": 411,
+          "x": 79,
+          "y": 418.77500000000003
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 393.77000000000004,
+          "y2": 440.99500000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Noto Sans CJK SC",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 13,
+          "text": "路径结束",
+          "w": 390,
+          "x": 513,
+          "y": 409.64750000000004
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 444.99500000000006,
+          "y2": 444.99500000000006
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "142C40",
+          "font": "Noto Sans CJK SC",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "2 / 2",
+          "w": 54,
+          "x": 874,
+          "y": 516.315
+        }
+      ]
+    }
+  ]
+}

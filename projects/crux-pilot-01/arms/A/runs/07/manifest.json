@@ -1,0 +1,49 @@
+{
+  "call": 7,
+  "cases": [
+    "01_quay",
+    "02_trial",
+    "03_water",
+    "04_coldchain",
+    "05_incident",
+    "06_grants",
+    "07_orientation",
+    "08_print"
+  ],
+  "commit": "8ab8e501b4a83d1d3dcd5c58f3ae1566aa2409fd",
+  "elapsed_s": 1536.937,
+  "elapsed_to_submission_s": 1497.599,
+  "ended": "2026-12-26T05:42:39.623+00:00",
+  "final": false,
+  "over_budget": false,
+  "source_sha256": "d216b3fe84f9e660b13d2bba1f46b20e30d1b32570067fa03e30fa3c5a841807",
+  "started": "2026-12-26T05:42:00.279+00:00",
+  "summary": {
+    "cases": 8,
+    "completed": 8,
+    "edit_probes": 8,
+    "editable": 312,
+    "issues": {
+      "box_overflow": 0,
+      "check_extra_numbers": 0,
+      "collisions": 0,
+      "critical_missing": 0,
+      "invisible": 0,
+      "low_contrast": 0,
+      "missing": 0,
+      "objects_outside": 0,
+      "pdf_unmatched": 0,
+      "slide_clipped": 0,
+      "split": 0,
+      "under_11pt": 0,
+      "unverified_refs": 0
+    },
+    "pages": 8,
+    "required": 312,
+    "severe": 0,
+    "total_s": 39.256,
+    "visible": 312
+  },
+  "tag": "全量检查：提前展示操作限制，标明有依据的并行工作，复测自适应换行",
+  "wall_to_submission_s": 1497.599
+}

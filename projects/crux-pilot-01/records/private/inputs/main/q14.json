@@ -1,0 +1,125 @@
+{
+  "audience": "New grant assistants",
+  "caveat": "After 24 hours with no response, alert the intake desk. A missed deadline never counts as approval.",
+  "decision": "Board chair signs after the assigned review. Use the specialist route for exceptions.",
+  "edges": [
+    {
+      "from": "K",
+      "id": "route68",
+      "to": "V",
+      "when": "Terms reviewed"
+    },
+    {
+      "from": "C",
+      "id": "route14",
+      "to": "U",
+      "when": "File submitted"
+    },
+    {
+      "from": "E",
+      "id": "route92",
+      "to": "K",
+      "when": "Exception flagged"
+    },
+    {
+      "from": "B",
+      "id": "route12",
+      "to": "V",
+      "when": "Record checked"
+    },
+    {
+      "from": "V",
+      "id": "route25",
+      "to": "H",
+      "when": "Signed"
+    },
+    {
+      "from": "V",
+      "id": "route98",
+      "to": "L",
+      "when": "Correction required"
+    },
+    {
+      "from": "E",
+      "id": "route52",
+      "to": "B",
+      "when": "Standard request"
+    },
+    {
+      "from": "L",
+      "id": "route84",
+      "to": "E",
+      "when": "New version filed"
+    },
+    {
+      "from": "U",
+      "id": "route32",
+      "to": "E",
+      "when": "Record created"
+    }
+  ],
+  "kind": "process",
+  "language": "en",
+  "nodes": [
+    {
+      "detail": "Confirm the names and the effective date.",
+      "id": "B",
+      "name": "Check the record",
+      "owner": "Intake desk",
+      "type": "action"
+    },
+    {
+      "detail": "Send the signed record and the next deadline.",
+      "id": "H",
+      "name": "Notify the applicant",
+      "owner": "Intake desk",
+      "type": "end"
+    },
+    {
+      "detail": "Select one route based on the exception flag.",
+      "id": "E",
+      "name": "Assign the review",
+      "owner": "Intake desk",
+      "type": "gate"
+    },
+    {
+      "detail": "Record capacity constraints and any special terms.",
+      "id": "K",
+      "name": "Check feasibility",
+      "owner": "Budget team",
+      "type": "action"
+    },
+    {
+      "detail": "Keep the original reference and increment its version.",
+      "id": "L",
+      "name": "Correct the request",
+      "owner": "Applicant",
+      "type": "action"
+    },
+    {
+      "detail": "Attach the form and a dated supporting document.",
+      "id": "C",
+      "name": "Prepare the file",
+      "owner": "Applicant",
+      "type": "start"
+    },
+    {
+      "detail": "Verify the chosen route and its outcome.",
+      "id": "V",
+      "name": "Review and sign",
+      "owner": "Board chair",
+      "type": "gate"
+    },
+    {
+      "detail": "Open one record for the exhibition grant request.",
+      "id": "U",
+      "name": "Register the request",
+      "owner": "Intake desk",
+      "type": "action"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "Frame Guild · Operating guide · Revision 5",
+  "task": "Show who can approve the request, which reviews are required, and how to handle an exception.",
+  "title": "How a exhibition grant request reaches sign-off"
+}

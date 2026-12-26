@@ -1,0 +1,69 @@
+{
+  "schema": "brief/1",
+  "kind": "evidence",
+  "language": "en",
+  "title": "Night shifts are absorbing the delay",
+  "audience": "Port operations director",
+  "task": "Decide where to put one extra crew for the next five nights. Explain uncertainty.",
+  "decision": "Move one relief crew to the east quay after 22:00. Keep the weekend roster unchanged.",
+  "caveat": "The gate camera was offline for two hours on Tuesday. Queue times exclude that window.",
+  "source": "North Quay · Shift log, 6–12 May · 42 shifts",
+  "metrics": [
+    {
+      "id": "m1",
+      "name": "Inbound loads",
+      "value": "18,420",
+      "comparison": "+4.8% WoW",
+      "note": "Most of the extra loads arrived before midnight.",
+      "priority": "normal"
+    },
+    {
+      "id": "m2",
+      "name": "East quay dwell",
+      "value": "47 min",
+      "comparison": "+16 min",
+      "note": "Three cranes shared one signal team on four nights.",
+      "priority": "alert"
+    },
+    {
+      "id": "m3",
+      "name": "West quay dwell",
+      "value": "23 min",
+      "comparison": "−2 min",
+      "note": "The revised handoff held through peak arrivals.",
+      "priority": "normal"
+    },
+    {
+      "id": "m4",
+      "name": "Missed rail slots",
+      "value": "11",
+      "comparison": "+7",
+      "note": "Eight misses followed a late east-quay release.",
+      "priority": "alert"
+    },
+    {
+      "id": "m5",
+      "name": "Damage claims",
+      "value": "0",
+      "comparison": "No change",
+      "note": "No open claims at the cut-off.",
+      "priority": "normal"
+    },
+    {
+      "id": "m6",
+      "name": "Gate p95",
+      "value": "38 min",
+      "comparison": "−4 min",
+      "note": "Recorded intervals only. See camera outage below.",
+      "priority": "focus"
+    },
+    {
+      "id": "m7",
+      "name": "Overtime premium",
+      "value": "$8,950",
+      "comparison": "+12.1%",
+      "note": "Premium excludes the proposed relief crew.",
+      "priority": "focus"
+    }
+  ]
+}

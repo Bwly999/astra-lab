@@ -1,0 +1,45 @@
+{
+  "call": 7,
+  "cases": [
+    "05_incident",
+    "06_grants",
+    "07_orientation",
+    "08_print"
+  ],
+  "commit": "ee6963902a191fdc7c800450bec6c110e997a7f1",
+  "elapsed_s": 899.041,
+  "elapsed_to_submission_s": 893.444,
+  "ended": "2026-12-26T05:31:59.789+00:00",
+  "final": false,
+  "over_budget": false,
+  "source_sha256": "e31e051a746f8ee11a0da3bc57b848f1a27915592982ac0edd20bb3c9aa75fcc",
+  "started": "2026-12-26T05:31:54.187+00:00",
+  "summary": {
+    "cases": 4,
+    "completed": 4,
+    "edit_probes": 4,
+    "editable": 188,
+    "issues": {
+      "box_overflow": 0,
+      "check_extra_numbers": 0,
+      "collisions": 0,
+      "critical_missing": 0,
+      "invisible": 0,
+      "low_contrast": 0,
+      "missing": 0,
+      "objects_outside": 0,
+      "pdf_unmatched": 0,
+      "slide_clipped": 0,
+      "split": 0,
+      "under_11pt": 0,
+      "unverified_refs": 0
+    },
+    "pages": 4,
+    "required": 188,
+    "severe": 0,
+    "total_s": 5.592,
+    "visible": 188
+  },
+  "tag": "流程复查：前向可达、分叉宽度和密集汇合",
+  "wall_to_submission_s": 893.444
+}

@@ -1,0 +1,101 @@
+{
+  "audience": "项目出资方代表",
+  "caveat": "预测含税，未计入可能的返还。未经确认的节省不能用于冲抵资金缺口。 复核范围不含截止后收到的修订记录，引用时请保留版本号。",
+  "decision": "暂停新增承诺。签署前请供应商重新提交灯光系统报价。",
+  "kind": "evidence",
+  "language": "zh",
+  "metrics": [
+    {
+      "comparison": "相对招标时",
+      "id": "v83",
+      "name": "灯光系统报价",
+      "note": "该报价在下一次例行审批会之前到期。",
+      "priority": "alert",
+      "value": "+16%"
+    },
+    {
+      "comparison": "相对已批预算",
+      "id": "v62",
+      "name": "可用余量",
+      "note": "负值代表资金缺口。",
+      "priority": "alert",
+      "value": "−¥9,700"
+    },
+    {
+      "comparison": "已结算",
+      "id": "v69",
+      "name": "已支付",
+      "note": "截止日期按发票日期计算。",
+      "priority": "normal",
+      "value": "¥119,040"
+    },
+    {
+      "comparison": "已锁定",
+      "id": "v51",
+      "name": "已批预算",
+      "note": "包含原始预备金。",
+      "priority": "normal",
+      "value": "¥186,000"
+    },
+    {
+      "comparison": "含税",
+      "id": "v49",
+      "name": "完工预测",
+      "note": "按各供应商最近一次有效报价计算。",
+      "priority": "focus",
+      "value": "¥195,700"
+    },
+    {
+      "comparison": "参考值",
+      "id": "v16",
+      "name": "报价不确定性",
+      "note": "不包括范围变更。",
+      "priority": "normal",
+      "value": "±3.5%"
+    },
+    {
+      "comparison": "未关闭",
+      "id": "v35",
+      "name": "未签署补充协议",
+      "note": "因各协议约定的交付里程碑不同，采购部门无法将这些协议合并。",
+      "priority": "focus",
+      "value": "5"
+    },
+    {
+      "comparison": "未计入",
+      "id": "v66",
+      "name": "可能返还",
+      "note": "尚待书面确认。",
+      "priority": "focus",
+      "value": "未确认"
+    },
+    {
+      "comparison": "工作日",
+      "id": "v38",
+      "name": "拨款时间",
+      "note": "须两位负责人共同签字。",
+      "priority": "normal",
+      "value": "5–8 天"
+    },
+    {
+      "comparison": "持平",
+      "id": "v59",
+      "name": "争议发票",
+      "note": "历史例外均已关闭。",
+      "priority": "normal",
+      "value": "0"
+    },
+    {
+      "comparison": "按初始金额",
+      "id": "v33",
+      "name": "预备金使用率",
+      "note": "内部调拨会占用预备金，但不改变批准总额。",
+      "priority": "normal",
+      "value": "84%"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "环岛天文台 · 成本复核 · 第 6 版 · H4VQ7AC297TSFV079L03T1QH5ESS",
+  "task": "判断是否签署新合同，区分已发生成本、潜在风险和尚未确认的抵扣。",
+  "title": "科普展厅改造的预计开支已超预算"
+}

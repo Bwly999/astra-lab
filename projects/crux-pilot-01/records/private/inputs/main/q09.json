@@ -1,0 +1,93 @@
+{
+  "audience": "Festival producers",
+  "caveat": "The forecast includes tax but excludes possible rebates. Unconfirmed savings must not be booked against the funding gap.",
+  "decision": "Hold new commitments. Ask for a revised studio hire quote before signing.",
+  "kind": "evidence",
+  "language": "en",
+  "metrics": [
+    {
+      "comparison": "Against budget",
+      "id": "v79",
+      "name": "Headroom",
+      "note": "Negative means a funding shortfall.",
+      "priority": "alert",
+      "value": "−$15,100"
+    },
+    {
+      "comparison": "Of original",
+      "id": "v35",
+      "name": "Reserve used",
+      "note": "Internal transfers consume reserve without changing the approved total.",
+      "priority": "normal",
+      "value": "82%"
+    },
+    {
+      "comparison": "No change",
+      "id": "v32",
+      "name": "Disputed invoices",
+      "note": "All previous exceptions are closed.",
+      "priority": "normal",
+      "value": "0"
+    },
+    {
+      "comparison": "Fixed",
+      "id": "v83",
+      "name": "Approved budget",
+      "note": "Includes the initial reserve.",
+      "priority": "normal",
+      "value": "$195,000"
+    },
+    {
+      "comparison": "Since tender",
+      "id": "v58",
+      "name": "Studio hire quote",
+      "note": "The rate expires before the next scheduled approval meeting.",
+      "priority": "alert",
+      "value": "+14%"
+    },
+    {
+      "comparison": "Excluded",
+      "id": "v89",
+      "name": "Potential rebate",
+      "note": "Awaiting written confirmation.",
+      "priority": "focus",
+      "value": "Unconfirmed"
+    },
+    {
+      "comparison": "Tax included",
+      "id": "v52",
+      "name": "Forecast at completion",
+      "note": "Based on the latest quotes for all suppliers.",
+      "priority": "focus",
+      "value": "$210,100"
+    },
+    {
+      "comparison": "Indicative",
+      "id": "v16",
+      "name": "Quote uncertainty",
+      "note": "Excludes changes to the scope.",
+      "priority": "normal",
+      "value": "±3.5%"
+    },
+    {
+      "comparison": "Cleared",
+      "id": "v88",
+      "name": "Paid to date",
+      "note": "Invoice dates are used for the cut-off.",
+      "priority": "normal",
+      "value": "$48,750"
+    },
+    {
+      "comparison": "Working days",
+      "id": "v87",
+      "name": "Release lead time",
+      "note": "Requires both signatories.",
+      "priority": "normal",
+      "value": "5–8 days"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "Civic Sound · Cost review · Version 5",
+  "task": "Decide whether to sign a new agreement. Separate actual costs, exposure and uncertain offsets.",
+  "title": "The summer recording forecast is over budget"
+}

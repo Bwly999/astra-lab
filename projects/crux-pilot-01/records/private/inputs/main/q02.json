@@ -1,0 +1,77 @@
+{
+  "audience": "Parks funding board",
+  "caveat": "The forecast includes tax but excludes possible rebates. Unconfirmed savings must not be booked against the funding gap.",
+  "decision": "Hold new commitments. Ask for a revised stonework quote before signing.",
+  "kind": "evidence",
+  "language": "en",
+  "metrics": [
+    {
+      "comparison": "Working days",
+      "id": "v66",
+      "name": "Release lead time",
+      "note": "Requires both signatories.",
+      "priority": "normal",
+      "value": "5–8 days"
+    },
+    {
+      "comparison": "Against budget",
+      "id": "v42",
+      "name": "Headroom",
+      "note": "Negative means a funding shortfall.",
+      "priority": "alert",
+      "value": "−$7,500"
+    },
+    {
+      "comparison": "No change",
+      "id": "v63",
+      "name": "Disputed invoices",
+      "note": "All previous exceptions are closed.",
+      "priority": "normal",
+      "value": "0"
+    },
+    {
+      "comparison": "Cleared",
+      "id": "v43",
+      "name": "Paid to date",
+      "note": "Invoice dates are used for the cut-off.",
+      "priority": "normal",
+      "value": "$33,370"
+    },
+    {
+      "comparison": "Fixed",
+      "id": "v46",
+      "name": "Approved budget",
+      "note": "Includes the initial reserve.",
+      "priority": "normal",
+      "value": "$71,000"
+    },
+    {
+      "comparison": "Since tender",
+      "id": "v38",
+      "name": "Stonework quote",
+      "note": "The rate expires before the next scheduled approval meeting.",
+      "priority": "alert",
+      "value": "+10%"
+    },
+    {
+      "comparison": "Excluded",
+      "id": "v48",
+      "name": "Potential rebate",
+      "note": "Awaiting written confirmation.",
+      "priority": "focus",
+      "value": "Unconfirmed"
+    },
+    {
+      "comparison": "Tax included",
+      "id": "v59",
+      "name": "Forecast at completion",
+      "note": "Based on the latest quotes for all suppliers.",
+      "priority": "focus",
+      "value": "$78,500"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "Birch Park · Cost review · Version 5",
+  "task": "Decide whether to sign a new agreement. Separate actual costs, exposure and uncertain offsets.",
+  "title": "The trail renewal forecast is over budget"
+}

@@ -1,0 +1,2206 @@
+{
+  "schema": "scene/1",
+  "slides": [
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 31.75,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "title"
+          ],
+          "size": 25,
+          "text": "How a tournament entry request reaches sign-off",
+          "w": 738.479296875,
+          "x": 32,
+          "y": 12.0
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Volunteer coordinators",
+          "w": 135.520703125,
+          "x": 792.479296875,
+          "y": 19.735
+        },
+        {
+          "fill": "112F40",
+          "h": 43.61,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 50.75
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9FF1D9",
+          "font": "Lato",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "DECISION",
+          "w": 82,
+          "x": 45,
+          "y": 65.1175
+        },
+        {
+          "kind": "line",
+          "stroke": "5D8187",
+          "weight": 1,
+          "x": 126,
+          "x2": 126,
+          "y": 60.75,
+          "y2": 84.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 24.61,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "decision"
+          ],
+          "size": 19,
+          "text": "Head referee signs after the assigned review. Use the specialist route for exceptions.",
+          "w": 771,
+          "x": 141,
+          "y": 61.25
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "Tide Arena · Operating guide · Revision 15",
+          "w": 611,
+          "x": 32,
+          "y": 516.315
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "Steps & handoffs",
+          "w": 209,
+          "x": 658,
+          "y": 516.315
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 50.32,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 456.99500000000006
+        },
+        {
+          "fill": "9A391A",
+          "h": 50.32,
+          "kind": "rect",
+          "w": 3.5,
+          "x": 32,
+          "y": 456.99500000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "EXCEPTION",
+          "w": 91,
+          "x": 45,
+          "y": 475.01500000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 35.32,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "caveat"
+          ],
+          "size": 14,
+          "text": "After 48 hours with no response, alert the entry desk. A missed deadline never counts as approval.\nKeep unresolved requests open during a transfer of ownership and preserve all previous review stamps.",
+          "w": 771,
+          "x": 141,
+          "y": 465.49500000000006
+        },
+        {
+          "fill": "F1F5F7",
+          "h": 25,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 107.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Step & instructions",
+          "w": 270,
+          "x": 40,
+          "y": 112.72
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Owner",
+          "w": 149,
+          "x": 342,
+          "y": 112.72
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "When",
+          "w": 162,
+          "x": 513,
+          "y": 112.72
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Route",
+          "w": 75,
+          "x": 680,
+          "y": 112.72
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Next step",
+          "w": 160,
+          "x": 763,
+          "y": 112.72
+        },
+        {
+          "kind": "line",
+          "stroke": "3D5969",
+          "weight": 1,
+          "x": 32,
+          "x2": 928,
+          "y": 132.36,
+          "y2": 132.36
+        },
+        {
+          "fill": "00695F",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 149.18300000000002
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "E4.id"
+          ],
+          "size": 14,
+          "text": "E4",
+          "w": 32,
+          "x": 37,
+          "y": 154.853
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "E4.name"
+          ],
+          "size": 16.5,
+          "text": "Prepare the file",
+          "w": 322,
+          "x": 79,
+          "y": 143.94050000000001
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "E4.owner"
+          ],
+          "size": 15,
+          "text": "Applicant",
+          "w": 78,
+          "x": 412,
+          "y": 144.83300000000003
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "E4.detail"
+          ],
+          "size": 15,
+          "text": "Attach the form and a dated supporting document.",
+          "w": 411,
+          "x": 79,
+          "y": 164.5755
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 136.36,
+          "y2": 190.00600000000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route83.when"
+          ],
+          "size": 15,
+          "text": "File submitted",
+          "w": 162,
+          "x": 513,
+          "y": 154.25800000000004
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route83.pair"
+          ],
+          "size": 15.5,
+          "text": "E4 → P6",
+          "w": 75,
+          "x": 680,
+          "y": 153.96050000000002
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "P6.name"
+          ],
+          "size": 15,
+          "text": "Register the request",
+          "w": 160,
+          "x": 763,
+          "y": 154.25800000000004
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 194.00600000000003,
+          "y2": 194.00600000000003
+        },
+        {
+          "fill": "3D5969",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 210.82900000000004
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "P6.id"
+          ],
+          "size": 14,
+          "text": "P6",
+          "w": 32,
+          "x": 37,
+          "y": 216.49900000000002
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "P6.name"
+          ],
+          "size": 16.5,
+          "text": "Register the request",
+          "w": 322,
+          "x": 79,
+          "y": 205.58650000000003
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "P6.owner"
+          ],
+          "size": 15,
+          "text": "Entry desk",
+          "w": 78,
+          "x": 412,
+          "y": 206.47900000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "P6.detail"
+          ],
+          "size": 15,
+          "text": "Open one record for the tournament entry request.",
+          "w": 411,
+          "x": 79,
+          "y": 226.22150000000002
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 198.00600000000003,
+          "y2": 251.65200000000004
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route27.when"
+          ],
+          "size": 15,
+          "text": "Record created",
+          "w": 162,
+          "x": 513,
+          "y": 215.90400000000005
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route27.pair"
+          ],
+          "size": 15.5,
+          "text": "P6 → M1",
+          "w": 75,
+          "x": 680,
+          "y": 215.60650000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "M1.name"
+          ],
+          "size": 15,
+          "text": "Assign the review",
+          "w": 160,
+          "x": 763,
+          "y": 215.90400000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 255.65200000000004,
+          "y2": 255.65200000000004
+        },
+        {
+          "fill": "F8F6FC",
+          "h": 66.05100000000002,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 255.65200000000004
+        },
+        {
+          "fill": "5C4586",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 274.67750000000007
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "M1.id"
+          ],
+          "size": 14,
+          "text": "M1",
+          "w": 32,
+          "x": 37,
+          "y": 280.3475000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "M1.name"
+          ],
+          "size": 16.5,
+          "text": "Assign the review",
+          "w": 322,
+          "x": 79,
+          "y": 269.43500000000006
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "5C4586",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "M1.owner"
+          ],
+          "size": 15,
+          "text": "Entry desk",
+          "w": 78,
+          "x": 412,
+          "y": 270.32750000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "M1.detail"
+          ],
+          "size": 15,
+          "text": "Select one route based on the exception flag.",
+          "w": 411,
+          "x": 79,
+          "y": 290.07000000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 259.65200000000004,
+          "y2": 317.7030000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route35.when"
+          ],
+          "size": 15,
+          "text": "Exception flagged",
+          "w": 162,
+          "x": 513,
+          "y": 263.2397500000001
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route35.pair"
+          ],
+          "size": 15.5,
+          "text": "M1 → A5",
+          "w": 75,
+          "x": 680,
+          "y": 262.94225000000006
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "A5.name"
+          ],
+          "size": 15,
+          "text": "Check feasibility",
+          "w": 160,
+          "x": 763,
+          "y": 263.2397500000001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 507,
+          "x2": 928,
+          "y": 288.67750000000007,
+          "y2": 288.67750000000007
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route19.when"
+          ],
+          "size": 15,
+          "text": "Standard request",
+          "w": 162,
+          "x": 513,
+          "y": 296.2652500000001
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route19.pair"
+          ],
+          "size": 15.5,
+          "text": "M1 → G3",
+          "w": 75,
+          "x": 680,
+          "y": 295.9677500000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "G3.name"
+          ],
+          "size": 15,
+          "text": "Check the record",
+          "w": 160,
+          "x": 763,
+          "y": 296.2652500000001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 321.7030000000001,
+          "y2": 321.7030000000001
+        },
+        {
+          "fill": "3D5969",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 338.52600000000007
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "A5.id"
+          ],
+          "size": 14,
+          "text": "A5",
+          "w": 32,
+          "x": 37,
+          "y": 344.1960000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "A5.name"
+          ],
+          "size": 16.5,
+          "text": "Check feasibility",
+          "w": 315.532421875,
+          "x": 79,
+          "y": 333.2835000000001
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "A5.owner"
+          ],
+          "size": 15,
+          "text": "Fixture lead",
+          "w": 84.467578125,
+          "x": 405.532421875,
+          "y": 334.1760000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "A5.detail"
+          ],
+          "size": 15,
+          "text": "Record capacity constraints and any special terms.",
+          "w": 411,
+          "x": 79,
+          "y": 353.9185000000001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 325.7030000000001,
+          "y2": 379.3490000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route73.when"
+          ],
+          "size": 15,
+          "text": "Terms reviewed",
+          "w": 162,
+          "x": 513,
+          "y": 343.6010000000001
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route73.pair"
+          ],
+          "size": 15.5,
+          "text": "A5 → X7",
+          "w": 75,
+          "x": 680,
+          "y": 343.3035000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "X7.name",
+            "X7.owner"
+          ],
+          "size": 11.5,
+          "text": "Review and sign · Head referee",
+          "w": 160,
+          "x": 763,
+          "y": 345.6835000000001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 383.3490000000001,
+          "y2": 383.3490000000001
+        },
+        {
+          "fill": "3D5969",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 400.17200000000014
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "G3.id"
+          ],
+          "size": 14,
+          "text": "G3",
+          "w": 32,
+          "x": 37,
+          "y": 405.8420000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "G3.name"
+          ],
+          "size": 16.5,
+          "text": "Check the record",
+          "w": 322,
+          "x": 79,
+          "y": 394.92950000000013
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "G3.owner"
+          ],
+          "size": 15,
+          "text": "Entry desk",
+          "w": 78,
+          "x": 412,
+          "y": 395.8220000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "G3.detail"
+          ],
+          "size": 15,
+          "text": "Confirm the names and the effective date.",
+          "w": 411,
+          "x": 79,
+          "y": 415.5645000000001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 387.3490000000001,
+          "y2": 440.9950000000001
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route79.when"
+          ],
+          "size": 15,
+          "text": "Record checked",
+          "w": 162,
+          "x": 513,
+          "y": 405.2470000000001
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route79.pair"
+          ],
+          "size": 15.5,
+          "text": "G3 → X7",
+          "w": 75,
+          "x": 680,
+          "y": 404.9495000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "X7.name",
+            "X7.owner"
+          ],
+          "size": 11.5,
+          "text": "Review and sign · Head referee",
+          "w": 160,
+          "x": 763,
+          "y": 407.3295000000001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 444.9950000000001,
+          "y2": 444.9950000000001
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "1 / 2",
+          "w": 54,
+          "x": 874,
+          "y": 516.315
+        }
+      ]
+    },
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 31.75,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "title"
+          ],
+          "size": 25,
+          "text": "How a tournament entry request reaches sign-off",
+          "w": 738.479296875,
+          "x": 32,
+          "y": 12.0
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Volunteer coordinators",
+          "w": 135.520703125,
+          "x": 792.479296875,
+          "y": 19.735
+        },
+        {
+          "fill": "112F40",
+          "h": 43.61,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 50.75
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9FF1D9",
+          "font": "Lato",
+          "h": 16.875,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12.5,
+          "text": "DECISION",
+          "w": 82,
+          "x": 45,
+          "y": 65.1175
+        },
+        {
+          "kind": "line",
+          "stroke": "5D8187",
+          "weight": 1,
+          "x": 126,
+          "x2": 126,
+          "y": 60.75,
+          "y2": 84.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 24.61,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "decision"
+          ],
+          "size": 19,
+          "text": "Head referee signs after the assigned review. Use the specialist route for exceptions.",
+          "w": 771,
+          "x": 141,
+          "y": 61.25
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "Tide Arena · Operating guide · Revision 15",
+          "w": 611,
+          "x": 32,
+          "y": 516.315
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "Steps & handoffs",
+          "w": 209,
+          "x": 658,
+          "y": 516.315
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 50.32,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 456.99500000000006
+        },
+        {
+          "fill": "9A391A",
+          "h": 50.32,
+          "kind": "rect",
+          "w": 3.5,
+          "x": 32,
+          "y": 456.99500000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "EXCEPTION",
+          "w": 91,
+          "x": 45,
+          "y": 475.01500000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 35.32,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "caveat"
+          ],
+          "size": 14,
+          "text": "After 48 hours with no response, alert the entry desk. A missed deadline never counts as approval.\nKeep unresolved requests open during a transfer of ownership and preserve all previous review stamps.",
+          "w": 771,
+          "x": 141,
+          "y": 465.49500000000006
+        },
+        {
+          "fill": "F1F5F7",
+          "h": 25,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 107.36
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Step & instructions",
+          "w": 270,
+          "x": 40,
+          "y": 112.72
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Owner",
+          "w": 149,
+          "x": 342,
+          "y": 112.72
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "When",
+          "w": 162,
+          "x": 513,
+          "y": 112.72
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Route",
+          "w": 75,
+          "x": 680,
+          "y": 112.72
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 16.28,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 12,
+          "text": "Next step",
+          "w": 160,
+          "x": 763,
+          "y": 112.72
+        },
+        {
+          "kind": "line",
+          "stroke": "3D5969",
+          "weight": 1,
+          "x": 32,
+          "x2": 928,
+          "y": 132.36,
+          "y2": 132.36
+        },
+        {
+          "fill": "F8F6FC",
+          "h": 73.885,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 132.36
+        },
+        {
+          "fill": "5C4586",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 155.3025
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "X7.id"
+          ],
+          "size": 14,
+          "text": "X7",
+          "w": 32,
+          "x": 37,
+          "y": 160.97250000000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "X7.name"
+          ],
+          "size": 16.5,
+          "text": "Review and sign",
+          "w": 307.3580078125,
+          "x": 79,
+          "y": 140.73000000000002
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "5C4586",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "X7.owner"
+          ],
+          "size": 15,
+          "text": "Head referee",
+          "w": 92.64199218750001,
+          "x": 397.3580078125,
+          "y": 141.62250000000003
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "X7.detail"
+          ],
+          "size": 15,
+          "text": "Verify the chosen route and its outcome.",
+          "w": 411,
+          "x": 79,
+          "y": 161.365
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route73.pair",
+            "route79.pair"
+          ],
+          "size": 14,
+          "text": "A5 → X7 · G3 → X7",
+          "w": 411,
+          "x": 79,
+          "y": 181.215
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 136.36,
+          "y2": 202.245
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route66.when"
+          ],
+          "size": 15,
+          "text": "Correction required",
+          "w": 162,
+          "x": 513,
+          "y": 141.90625000000003
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route66.pair"
+          ],
+          "size": 15.5,
+          "text": "X7 → L3",
+          "w": 75,
+          "x": 680,
+          "y": 141.60875000000001
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "L3.name"
+          ],
+          "size": 15,
+          "text": "Correct the request",
+          "w": 160,
+          "x": 763,
+          "y": 141.90625000000003
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 507,
+          "x2": 928,
+          "y": 169.3025,
+          "y2": 169.3025
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route70.when"
+          ],
+          "size": 15,
+          "text": "Signed",
+          "w": 162,
+          "x": 513,
+          "y": 178.84875000000002
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route70.pair"
+          ],
+          "size": 15.5,
+          "text": "X7 → Q3",
+          "w": 75,
+          "x": 680,
+          "y": 178.55125
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "Q3.name"
+          ],
+          "size": 15,
+          "text": "Notify the applicant",
+          "w": 160,
+          "x": 763,
+          "y": 178.84875000000002
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 206.245,
+          "y2": 206.245
+        },
+        {
+          "fill": "3D5969",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 219.85750000000002
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "L3.id"
+          ],
+          "size": 14,
+          "text": "L3",
+          "w": 32,
+          "x": 37,
+          "y": 225.5275
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "L3.name"
+          ],
+          "size": 16.5,
+          "text": "Correct the request",
+          "w": 322,
+          "x": 79,
+          "y": 214.615
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "L3.owner"
+          ],
+          "size": 15,
+          "text": "Applicant",
+          "w": 78,
+          "x": 412,
+          "y": 215.50750000000002
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "L3.detail"
+          ],
+          "size": 15,
+          "text": "Keep the original reference and increment its version.",
+          "w": 411,
+          "x": 79,
+          "y": 235.25
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 210.245,
+          "y2": 257.47
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 53.22500000000001,
+          "kind": "rect",
+          "w": 422,
+          "x": 506,
+          "y": 207.245
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route40.when"
+          ],
+          "size": 15,
+          "text": "New version filed",
+          "w": 162,
+          "x": 513,
+          "y": 224.9325
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 29.369999999999997,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route40.pair"
+          ],
+          "size": 11.5,
+          "text": "Return\nL3 → M1",
+          "w": 75,
+          "x": 680,
+          "y": 220.1725
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "M1.name",
+            "M1.owner"
+          ],
+          "size": 11.5,
+          "text": "Assign the review · Entry desk",
+          "w": 160,
+          "x": 763,
+          "y": 227.01500000000001
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 261.47,
+          "y2": 261.47
+        },
+        {
+          "fill": "3D5969",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 275.08250000000004
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "Q3.id"
+          ],
+          "size": 14,
+          "text": "Q3",
+          "w": 32,
+          "x": 37,
+          "y": 280.75250000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "Q3.name"
+          ],
+          "size": 16.5,
+          "text": "Notify the applicant",
+          "w": 322,
+          "x": 79,
+          "y": 269.84000000000003
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "Q3.owner"
+          ],
+          "size": 15,
+          "text": "Entry desk",
+          "w": 78,
+          "x": 412,
+          "y": 270.7325
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "Q3.detail"
+          ],
+          "size": 15,
+          "text": "Send the signed record and the next deadline.",
+          "w": 411,
+          "x": 79,
+          "y": 290.475
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 265.47,
+          "y2": 312.69500000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route71.when"
+          ],
+          "size": 15,
+          "text": "Notice sent",
+          "w": 162,
+          "x": 513,
+          "y": 280.1575
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route71.pair"
+          ],
+          "size": 15.5,
+          "text": "Q3 → R3",
+          "w": 75,
+          "x": 680,
+          "y": 279.86
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "R3.name"
+          ],
+          "size": 15,
+          "text": "Confirm receipt",
+          "w": 160,
+          "x": 763,
+          "y": 280.1575
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 316.69500000000005,
+          "y2": 316.69500000000005
+        },
+        {
+          "fill": "F8F6FC",
+          "h": 73.075,
+          "kind": "rect",
+          "w": 896,
+          "x": 32,
+          "y": 316.69500000000005
+        },
+        {
+          "fill": "5C4586",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 339.2325000000001
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "R3.id"
+          ],
+          "size": 14,
+          "text": "R3",
+          "w": 32,
+          "x": 37,
+          "y": 344.90250000000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "R3.name"
+          ],
+          "size": 16.5,
+          "text": "Confirm receipt",
+          "w": 322,
+          "x": 79,
+          "y": 325.06500000000005
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "5C4586",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "R3.owner"
+          ],
+          "size": 15,
+          "text": "Entry desk",
+          "w": 78,
+          "x": 412,
+          "y": 325.95750000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 37.699999999999996,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "R3.detail"
+          ],
+          "size": 15,
+          "text": "Use the delivery event recorded by the service.\nA queued message does not count as received.",
+          "w": 411,
+          "x": 79,
+          "y": 345.70000000000005
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 320.69500000000005,
+          "y2": 385.77000000000004
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route55.when"
+          ],
+          "size": 15,
+          "text": "Receipt recorded",
+          "w": 162,
+          "x": 513,
+          "y": 323.80750000000006
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 20.445,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route55.pair"
+          ],
+          "size": 15.5,
+          "text": "R3 → H8",
+          "w": 75,
+          "x": 680,
+          "y": 323.51000000000005
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "H8.name"
+          ],
+          "size": 15,
+          "text": "Archive the record",
+          "w": 160,
+          "x": 763,
+          "y": 323.80750000000006
+        },
+        {
+          "fill": "FFF0E5",
+          "h": 39.0,
+          "kind": "rect",
+          "w": 422,
+          "x": 506,
+          "y": 349.77000000000004
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 507,
+          "x2": 928,
+          "y": 348.77000000000004,
+          "y2": 348.77000000000004
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route13.when"
+          ],
+          "size": 15,
+          "text": "Delivery failed",
+          "w": 162,
+          "x": 513,
+          "y": 360.345
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "9A391A",
+          "font": "Lato",
+          "h": 29.369999999999997,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "route13.pair"
+          ],
+          "size": 11.5,
+          "text": "Return\nR3 → Q3",
+          "w": 75,
+          "x": 680,
+          "y": 355.58500000000004
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "Q3.name"
+          ],
+          "size": 15,
+          "text": "Notify the applicant",
+          "w": 160,
+          "x": 763,
+          "y": 360.345
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 389.77000000000004,
+          "y2": 389.77000000000004
+        },
+        {
+          "fill": "00695F",
+          "h": 28,
+          "kind": "rect",
+          "w": 32,
+          "x": 37,
+          "y": 403.38250000000005
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 18.66,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "H8.id"
+          ],
+          "size": 14,
+          "text": "H8",
+          "w": 32,
+          "x": 37,
+          "y": 409.05250000000007
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 21.634999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "H8.name"
+          ],
+          "size": 16.5,
+          "text": "Archive the record",
+          "w": 303.44921875,
+          "x": 79,
+          "y": 398.14000000000004
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00695F",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "H8.owner"
+          ],
+          "size": 15,
+          "text": "Records team",
+          "w": 96.55078125,
+          "x": 393.44921875,
+          "y": 399.0325
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 19.849999999999998,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [
+            "H8.detail"
+          ],
+          "size": 15,
+          "text": "Keep the signed version and the delivery record together.",
+          "w": 411,
+          "x": 79,
+          "y": 418.77500000000003
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 502,
+          "x2": 502,
+          "y": 393.77000000000004,
+          "y2": 440.99500000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "3D5969",
+          "font": "Lato",
+          "h": 17.47,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 13,
+          "text": "End of path",
+          "w": 390,
+          "x": 513,
+          "y": 409.64750000000004
+        },
+        {
+          "kind": "line",
+          "stroke": "C7D5DB",
+          "weight": 0.75,
+          "x": 32,
+          "x2": 928,
+          "y": 444.99500000000006,
+          "y2": 444.99500000000006
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 15.684999999999999,
+          "kind": "text",
+          "leading": 1.19,
+          "refs": [],
+          "size": 11.5,
+          "text": "2 / 2",
+          "w": 54,
+          "x": 874,
+          "y": 516.315
+        }
+      ]
+    }
+  ]
+}

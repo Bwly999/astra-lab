@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>CRUX · 成品对照与模型盲评</title>
+<style>
+:root{--bg:#f6f7f4;--text:#142939;--dim:#506573;--blue:#154bc4;--deep:#11388f;--green:#007663;--rule:#d4dedf;--light:#e7eeff;--copper:#9e4522;--white:#fff;--mono:ui-monospace,"Cascadia Code",Consolas,monospace}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.64 "Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--blue);text-underline-offset:4px}button,select,input{font:inherit;color:inherit}button,select,label{cursor:pointer}button{background:none;border:0}button,select,a{touch-action:manipulation}button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #f28d4b;outline-offset:3px}
+button:disabled{cursor:default;opacity:.38}
+h1,h2,h3,h4,p{margin:0}h1,h2,h3,h4{line-height:1.28}h1{font-size:clamp(33px,3.5vw,56px);letter-spacing:-.03em}
+h2{font-size:clamp(23px,2.25vw,34px);letter-spacing:-.02em}
+.wrap{max-width:1570px;margin:auto;padding:0 4vw}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0;border-bottom:1px solid var(--rule)}
+.brand{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.brand b{font:900 25px/1 "Arial Black",Arial,sans-serif;letter-spacing:-.035em}
+.mark{height:23px;width:24px;display:flex;align-items:flex-end;gap:3px}
+.mark i{width:6px;background:var(--blue);height:42%}.mark i:nth-child(2){height:72%;background:var(--green)}.mark i:nth-child(3){height:100%}
+.kicker{font:600 12px/1.6 var(--mono);letter-spacing:.11em;color:var(--dim)}
+nav, .inline{display:flex;align-items:center;gap:18px;flex-wrap:wrap}nav a{text-decoration:none;font-size:14px;font-weight:700;color:var(--dim)}nav a:hover{color:var(--blue)}
+.hero{padding:40px 0 29px;display:grid;grid-template-columns:1.05fr 1fr;gap:5vw;align-items:end}
+.sub{margin-top:12px;color:var(--dim);font-size:16px;max-width:69ch}
+.stats{border-left:1px solid var(--rule);padding-left:27px}
+.stats p{font-size:14px;margin-bottom:10px;color:var(--dim)}.statgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.statgrid small{display:block;color:var(--dim);font-weight:650}.statgrid strong{display:block;font:700 clamp(23px,2.3vw,36px)/1.3 Arial,sans-serif;letter-spacing:-.025em;font-variant-numeric:tabular-nums}
+.sA,.sA strong,.sA small{color:var(--blue)}.sC,.sC strong,.sC small{color:var(--green)}
+header+section{scroll-margin-top:16px}
+.filters{padding:16px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.seg{display:flex;gap:2px;padding:3px;background:#e6ebe9;border-radius:6px}
+.seg button{padding:7px 13px;font-weight:700;color:var(--dim);border-radius:4px;font-size:14px;white-space:nowrap}
+.seg button[aria-pressed="true"]{color:#fff;background:var(--text)}
+.seg button:hover:not([aria-pressed="true"]){color:var(--blue)}
+.flex{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+select,.border{border:1px solid #c4d0d3;padding:8px 12px;background:#fff;border-radius:5px;font-size:15px;min-height:40px;font-weight:600}
+select{max-width:100%;padding-right:28px}
+.border:hover:not(:disabled){background:var(--light);border-color:var(--blue)}
+#caseSelect{width:253px}
+.arrows{display:flex;gap:5px}.arrows button{padding:6px 13px;font-size:19px;line-height:1.3}
+#reveal{accent-color:var(--blue);width:17px;height:17px;margin:0 8px 0 0}.toggle{display:flex;align-items:center;font-size:14px;color:var(--dim);font-weight:bold}
+.examples{margin-top:15px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;color:var(--dim);font-size:14px}.examples button{font-weight:600;color:var(--blue);padding:0;border-bottom:1px solid transparent}.examples button:hover{border-bottom-color:var(--blue)}
+#caseIntro{display:grid;grid-template-columns:1.12fr 1fr;gap:3vw;align-items:center;margin:29px 0 21px}
+#caseOver{font:600 13px/1.7 var(--mono);color:var(--blue);letter-spacing:.04em}
+#caseName{font-size:clamp(21px,1.9vw,30px);margin-top:6px;overflow-wrap:anywhere}
+#task{font-size:15px;color:var(--dim);border-left:2px solid #bccbd2;padding-left:20px}
+#reader{font-size:15px;font-weight:700;color:var(--text);display:block;margin-bottom:3px}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}.card{min-width:0;border:1px solid var(--rule);background:white}
+.deckHead{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:14px 16px}
+.deckHead select{min-width:170px;padding:6px 20px 6px 9px;min-height:34px;font-size:15px}
+.grade{font-size:16px;color:var(--blue);font-weight:750;white-space:nowrap}
+.slide{display:block;width:100%;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:0;cursor:zoom-in;background:#edf0ee;position:relative}
+.slide img{display:block;width:100%;height:auto;aspect-ratio:1441/810;object-fit:contain}
+.slide:after{content:"放大查看";opacity:0;position:absolute;right:12px;bottom:12px;font-size:13px;padding:4px 9px;border-radius:3px;background:#142939ed;color:white}
+.slide:hover:after,.slide:focus-visible:after{opacity:1}
+.pageTools{min-height:46px;padding:9px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid var(--rule)}
+.pageInfo{font-size:13px;line-height:1.6;color:var(--dim);font-variant-numeric:tabular-nums}
+.smallbtn{font-weight:700;font-size:13px;color:var(--blue);padding:4px 0;white-space:nowrap}
+.pager{display:flex;gap:13px;align-items:center}
+.rationale{padding:18px 20px 20px;line-height:1.78;font-size:15px}
+.rationale h4{font-size:14px;color:var(--green);margin-bottom:6px}
+.rationale p{overflow-wrap:anywhere}details summary{cursor:pointer;color:var(--blue);font-size:14px;font-weight:650}
+.rationale details{margin-top:12px}.rationale details p{margin:6px 0;color:var(--dim)}
+#sourceBox{padding:17px 0 0}#sourceBox summary{font-size:15px}
+#sourceBox pre{white-space:pre-wrap;word-break:break-word;max-height:510px;overflow:auto;font:14px/1.65 var(--mono);background:white;padding:20px;border:1px solid var(--rule)}
+section.normal{padding:40px 0;border-top:1px solid var(--rule);margin-top:36px}
+.eyebrow{font:700 13px/1.45 var(--mono);color:var(--blue);letter-spacing:.1em;margin-bottom:15px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:25px}
+.bodytext{font-size:16px;max-width:72ch;color:var(--dim);margin:14px 0}
+.bodytext b{color:var(--text)}
+.tablebox{overflow:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:15px}
+th,td{text-align:right;padding:11px 13px;border-bottom:1px solid var(--rule)}
+th{font-weight:700;font-size:13px;color:var(--dim)}
+td:first-child,th:first-child{text-align:left}
+tbody tr:hover{background:#ecf1f2}
+.caseTable td{padding:6px 10px}
+.caseTable th:not(:first-child),.caseTable td:not(:first-child){text-align:center}
+.caseTable button{width:100%;text-align:left;padding:5px 0;color:inherit;font-weight:650}
+.caseTable button:hover{color:var(--blue)}.caseTable button span{display:inline-block;width:50px;font:14px/1.6 var(--mono);color:var(--dim)}
+.tile{display:block;font-weight:700;min-width:31px;padding:5px 8px;border-radius:3px}
+.t2{background:#fbeadd;color:#9e4522}.t3{background:#e9eeec}.t4{background:#e7eeff;color:var(--deep)}.t5{background:var(--blue);color:white}
+aside.callout{border-left:3px solid var(--green);background:#e6f2ed;padding:18px 23px;margin:20px 0;font-size:15px}
+aside.callout h3{font-size:17px;color:var(--green);margin-bottom:7px}
+.tileList{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:25px 0}
+.tileList article{border-top:3px solid var(--blue);padding-top:15px}
+.tileList article h3{font-size:19px}.tileList article p{font-size:15px;color:var(--dim);margin-top:10px}.tileList article:last-child{border-top-color:var(--green)}
+footer{border-top:1px solid var(--rule);padding:24px 0 55px;display:flex;justify-content:space-between;color:var(--dim);font-size:14px;gap:24px}
+dialog{padding:0;border:none;position:fixed;max-width:98vw;max-height:97vh;background:#142939;color:white;overflow:hidden;margin:auto}
+dialog::backdrop{background:rgba(7,21,35,.86)}#topBar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 15px;flex-wrap:wrap}
+#topBar button{color:white;border:1px solid #a8bac9;font-size:14px;border-radius:3px;padding:4px 10px}
+#full{max-height:calc(97vh - 75px);width:95vw;overflow:auto;background:#293c4a}
+#full img{width:100%;height:auto;max-height:calc(97vh - 75px);object-fit:contain;display:block;margin:auto}
+#full.zoom img{width:1441px;max-height:none;max-width:none}
+#viewerLabel{font-size:14px}
+#topBar .flex{gap:7px}#currentStatus{font:14px var(--mono);color:#bed1d7}
+.hideReviews .rated{display:none!important}
+[hidden]{display:none!important}
+@media(max-width:1020px){.hero,#caseIntro{gap:25px}.statgrid{gap:9px}.stats{padding-left:18px}.hero{grid-template-columns:1fr}.stats{border:0;padding:0}.stats p{font-size:13px}.statgrid strong{font-size:26px}.compare{gap:12px}.deckHead{padding:10px}.pageTools{padding:8px 12px}.duo{grid-template-columns:1fr}.tileList{gap:20px}}
+@media(max-width:740px){.wrap{padding:0 17px}.top{padding:15px 0}nav{gap:13px}nav a{font-size:13px}.kicker{display:none}.hero{padding:24px 0;gap:15px}.statgrid strong{font-size:22px}.statgrid small{font-size:12px}.sub{font-size:15px}.filters{gap:10px;padding:13px 0}.picker{width:100%;order:3;flex-wrap:nowrap}#caseSelect{width:auto;min-width:0;flex:1}.seg button{padding:7px 10px}#caseIntro{grid-template-columns:1fr;gap:13px;margin-top:20px}#task{padding-left:12px}.compare,.tileList{grid-template-columns:1fr}.examples{gap:7px 13px;font-size:13px}.examples em{display:none}.pageTools{padding:8px 12px}.pageInfo{font-size:12px}.pager{gap:9px}section.normal{padding:24px 0;margin-top:28px}.duo{gap:18px}th,td{padding:10px}.tileList{gap:14px}footer{flex-wrap:wrap}.rationale{padding:15px}#topBar{padding:9px;gap:6px}#full,#full img{max-height:calc(96vh - 107px)}#viewerLabel{font-size:13px}.caseTable th,.caseTable td{padding:5px}.caseTable button span{width:39px}.caseTable{font-size:14px}}
+@media(max-width:400px){.brand b{font-size:21px}.top{gap:7px}.mark{gap:2px;width:18px;height:21px}nav{gap:9px}nav a{font-size:12px}.seg button{padding:7px;font-size:13px}.toggle{font-size:13px}.statgrid strong{font-size:19px}.pageTools{flex-wrap:wrap}.grade{font-size:14px}}
+.duo>*,.hero>*,#caseIntro>*,.tileList>*,.filters>*,.tablebox{min-width:0}
+.tablebox{max-width:100%;overscroll-behavior-x:contain}
+@media(max-width:460px){.duo .tablebox:not(:has(.caseTable)) table{font-size:13px}.duo .tablebox:not(:has(.caseTable)) td,.duo .tablebox:not(:has(.caseTable)) th{padding:9px 6px}.tile{min-width:25px;padding:5px}.sub{font-size:14px}.inline{gap:10px}}
+@media(max-width:340px){.statgrid{gap:6px}.statgrid strong{font-size:17px}.statgrid small{font-size:11px}.deckHead select{min-width:142px;font-size:14px}.deckHead{gap:6px}.examples{font-size:12px}.caseTable button span{width:32px}}
+</style>
+</head>
+<body id="top"><div class="wrap">
+<div class="top">
+<div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><b>CRUX</b><span class="kicker">PILOT 01</span></div>
+<nav><a href="#gallery">对照</a><a href="#results">结果</a><a href="#process">过程</a><a href="#limits">局限</a></nav>
+</div>
+<header class="hero">
+<div><h1>同一道题，四种简报</h1>
+<p class="sub">把共同起点与三组独立开发的成品并排查看。全部 122 张原图已嵌入，点图可放大。虚构业务材料，离线可用。</p></div>
+<div class="stats rated"><p>常规 16 题的模型盲评均档　 ·　真人样本为 0</p><div id="means" class="statgrid"></div></div>
+</header>
+<noscript>请在启用本地脚本的浏览器中打开本文件，或阅读配套 PDF。所有图文均已嵌入，不需联网。</noscript>
+<section id="gallery" aria-label="成品对照">
+<div class="filters">
+<div class="seg"><button data-set="main" aria-pressed="true">常规 16</button><button data-set="stress" aria-pressed="false">压力 8</button></div>
+<div class="flex picker"><select id="caseSelect" aria-label="选择题目"></select><div class="arrows"><button class="border" id="prev" aria-label="上一题">←</button><button class="border" id="next" aria-label="下一题">→</button></div></div>
+<div class="inline"><button class="border" id="swap">交换两侧</button><label class="toggle"><input type="checkbox" checked id="reveal">显示评分</label></div>
+</div>
+<div class="examples"><em>示例</em><button data-demo="3,A">Q04 · 分母与缺失</button><button data-demo="11,B">Q12 · 补正回路</button><button data-demo="12,C">Q13 · 两路汇签</button></div>
+<div id="caseIntro" aria-live="polite">
+<div><div id="caseOver"></div><h2 id="caseName"></h2></div>
+<div id="task"><strong id="reader"></strong><span id="taskBody"></span></div></div>
+<div id="comparison" class="compare"></div>
+<details id="sourceBox"><summary>查看本题完整来源与任务说明</summary><pre id="source"></pre></details>
+</section>
+<section class="normal rated" id="results">
+<p class="eyebrow">01　/　MODEL REVIEW</p><h2>三组都超过半档目标，A 的均档最高</h2>
+<p class="bodytext">常规集每题只由一位独立模型评审给四份匿名成品评分。每份取 1 至 5 的整数档。评审先记录首读判断，再核对来源。下表按题等权，配对差为左侧减右侧。</p>
+<div class="duo"><div><h3>逐题分档 · 点击题名查看原图</h3>
+<div class="tablebox"><table class="caseTable"><thead><tr><th>常规题</th><th>BASE</th><th>A</th><th>B</th><th>C</th></tr></thead><tbody id="matrix"></tbody></table></div>
+</div><div><h3>配对效应与低档尾部</h3>
+<div class="tablebox"><table><thead><tr><th>比较</th><th>平均档差</th><th>胜 / 平 / 负</th><th>探索性 95% 区间</th></tr></thead><tbody id="pairs"></tbody></table></div>
+<p class="bodytext">区间按数据题和流程题分层，对题目重采样 2,000 次。档号有序，无法假设相邻档位代表等距体验。区间不含开发者与评审者的方差。</p>
+<div class="tablebox"><table><thead><tr><th>组别</th><th>数据题</th><th>流程题</th><th>P10</th><th>最低</th><th>≤2 档</th></tr></thead><tbody id="tail"></tbody></table></div>
+<p class="bodytext">A、B、C 对起点都取得 16 胜。没有新增机械严重问题、评审材料性错误，也没有下降至少 2 档或从至少 3 档降至 3 档以下的情形。</p>
+<aside class="callout"><h3>事后探索 · 两类流程的相对表现不同</h3>4 道含补正的流程题，A、B、C 分别得 4.25、4.75、4.00 档。4 道无补正流程分别得 4.75、4.00、5.00 档。模板有重复，适合用来提出下一轮问题。</aside>
+</div></div>
+<details><summary>五档标准与评分纪律</summary>
+<ol><li>不可使用，关键决定错误或主要内容无法辨认。</li><li>需要重做，必须重建关键关联或路径。</li><li>可交付，逐条核对能还原正确决定与例外。</li><li>清楚且贴合受众，首读能复述决定、依据与关键限制。</li><li>可用于关键决策，面对异常也能迅速核对依据和下一步。</li></ol>
+<p class="bodytext">错误足以导致错误决策或无可用成品时，必须标为严重且得 1 档。教学图展示 1、3、5 档，未经真人校准。各组标签在此图册中已揭晓，隐藏评分只供自行对照。</p>
+</details>
+</section>
+<section class="normal" id="process">
+<p class="eyebrow">02　/　DEVELOPMENT</p><h2>相同的时间上限，不同的路线选择</h2>
+<div class="tileList">
+<article><h3>A　直接给目标</h3><p>37 分 39 秒 · 10 次检查和 1 次提交。自发尝试行内流程表、分叉合流图、路线与操作明细双页等机制。修复过 4 次开发题失败。</p></article>
+<article><h3>B　规定路线比较</h3><p>40 分 03 秒 · 11 次检查和 1 次提交。试行行内联结、分层披露和关系排布。合并适用做法，保留紧凑回退。开发时有 1 次题目失败。</p></article>
+<article><h3>C　再加独立反馈</h3><p>42 分 38 秒 · 11 次检查和 1 次提交。独立模型让开发者恢复水务共轴区间图，保留流程同页交接条件。开发中有 2 次题目失败。另计 183.08 秒暂停，评审工作 88.904 秒。</p></article>
+</div>
+<p class="bodytext">三次开发都使用 GPT-6.3 Astra 的 Persistent 模式，时间上限 45 分钟。三组各记录了三条路线。A 也自发探索，所以此轮无法隔离“是否探索”的作用。没有精确 token 成本。</p>
+<aside class="callout"><h3>技术验收</h3>每组在常规题中均有 660 / 660 个字段可见且可编辑，在压力题中为 472 / 472。全部 96 份成品均通过编辑探针和编排复测。压力集没有主观评分。实际页面由 LibreOffice 渲染，未验证桌面版 PowerPoint。</aside>
+</section>
+<section class="normal" id="limits">
+<p class="eyebrow">03　/　LIMITS</p><h2>结果适合提出假设</h2>
+<div class="duo"><p>每组只有一次开发。每名评审参与四题，不同评审看不同题目，无法计算同题评审一致率。四个终评线程的调度记录为 GPT-6.3 Astra xhigh，评审自述为 GPT-6 Codex，全部按模型记录。没有真人偏好或阅读时间数据。</p>
+<p>任务内随机呈现仍会失衡，BASE 有 10 次排第一，A 仅有 1 次。评审均报告未破盲，仍可能从风格获得线索。C 同时得到额外评审资源，无法把一次结果归因于该资源。下一轮可从同一决策快照分流，有无反馈两路分别检验。</p></div>
+</section>
+<footer><span>CRUX · Pilot 01　/　2026.12.26　/　原图与原始模型评语</span><a href="#top">返回页首 ↑</a></footer>
+</div>
+<dialog id="viewer" aria-label="大图">
+<div id="topBar"><span id="viewerLabel"></span><div class="flex"><button id="zoom">原始尺寸</button><button id="pageBack">上一页</button><button id="pageNext">下一页</button><button id="close">关闭 ×</button></div></div>
+<div id="full"><img id="fullImage" alt=""></div>
+</dialog>
+<script id="data" type="application/json">%%DATA%%</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), payload=JSON.parse($("data").textContent), all=payload.subsets.all;
+const models=["base","A","B","C"], names={base:"BASE · 共同起点", A:"A · 直接给目标",B:"B · 规定路线比较",C:"C · 加独立评审"};
+const el=(tag,cls,txt)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(txt!=null)node.textContent=txt;return node};
+const byName=m=>m==="base"?"BASE":m;
+let group="main", idx=3, sides=["base","A"], pages=[0,0], active=0;
+const current=()=>payload.items[group][idx];
+const btn=(txt,func,cls="smallbtn")=>{const n=el("button",cls,txt);n.onclick=func;return n};
+const fields=(values)=>{const tr=el("tr");for(const item of values){const td=el("td");if(typeof item==="object")td.append(item);else td.textContent=item;tr.append(td)}return tr};
+function summary(){
+  for(const m of models){
+    const node=el('div','s'+m);node.append(el("small","",byName(m)),el("strong","",all[m].mean_mapped.toFixed(4)));$("means").append(node);
+    $("tail").append(fields([byName(m),payload.subsets.evidence[m].mean_mapped,payload.subsets.process[m].mean_mapped,all[m].p10_case_grade,all[m].min_case_grade,all[m].count_case_mean_le2+"/16"]));
+  }
+  payload.items.main.forEach((item,i)=>{
+    const b=btn(item.label,()=>jump(i,"A"),"open-row");b.prepend(el("span","",item.id.toUpperCase()));
+    $("matrix").append(fields([b,...models.map(m=>{const n=item.decks[m].rating.grade;return el("span","tile t"+n,n)})]));
+  });
+  for(const id of ["A-base","B-base","C-base","B-A","C-B","C-A"]){
+    const p=all.paired[id];
+    $("pairs").append(fields([id.replace("base","BASE").replace("-"," − "),(p.mean_delta>0?"+":"")+p.mean_delta.toFixed(4),p.wtl.join(" / "),"["+p.exploratory_95pct_case_bootstrap.map(x=>x.toFixed(4)).join(", ")+"]"]));
+  }
+}
+function sync(){
+  document.querySelectorAll("[data-set]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.set===group)));
+  const data=payload.items[group], menu=$("caseSelect");
+  menu.replaceChildren(...data.map((q,i)=>new Option(q.id.toUpperCase()+"　"+q.label,i)));
+  menu.value=String(idx);
+  $("prev").disabled=idx===0;$("next").disabled=idx===data.length-1;
+  const q=current(), src=q.source;
+  $("caseOver").textContent=(group==="main"?"常规题":"压力题 · 仅机械验收")+"  /  "+q.id.toUpperCase()+"  /  "+(src.kind==="evidence"?"数据":"流程")+" · "+src.language.toUpperCase();
+  $("caseName").textContent=src.title;
+  $("reader").textContent=src.audience;
+  $("taskBody").textContent=src.task;
+  $("sourceBox").open=false;$("source").textContent=JSON.stringify(src,null,2);
+  $("comparison").replaceChildren(card(0),card(1));
+}
+function jump(i,m){
+  group="main";idx=i;sides=["base",m];pages=[0,0];sync();
+  $("gallery").scrollIntoView({block:"start"});
+}
+function change(i){
+  if(i<0||i>=payload.items[group].length)return;
+  idx=i;pages=[0,0];sync();
+}
+function step(s,n){
+  const deck=current().decks[sides[s]];
+  if(n<0||n>=deck.images.length)return;
+  pages[s]=n;
+  const prev=$("side"+s), open=prev.querySelector("details")?.open;
+  const replacement=card(s);
+  if(open&&replacement.querySelector("details"))replacement.querySelector("details").open=true;
+  prev.replaceWith(replacement);
+  if($("viewer").open)view(s);
+}
+function card(s){
+  const q=current(),m=sides[s],d=q.decks[m],r=d.rating,count=d.images.length,k=pages[s];
+  const root=el("article","card");root.id="side"+s;
+  const head=el("div","deckHead"),select=el("select");
+  select.setAttribute("aria-label",s?"右侧版本":"左侧版本");select.id="version"+s;
+  models.forEach(x=>select.add(new Option(names[x],x)));select.value=m;
+  select.onchange=()=>{
+    if(select.value===sides[1-s]){sides.reverse();pages.reverse()}else{sides[s]=select.value;pages[s]=0}
+    $("comparison").replaceChildren(card(0),card(1));
+    $("version"+s).focus();
+  };
+  head.append(select,el("span",r?"grade rated":"pageInfo",r?"模型 "+r.grade+" 档":"未打档"));
+  const image=el("img");image.src=d.images[k];image.alt=q.label+" · "+byName(m)+" · 第 "+(k+1)+" 页";
+  const slide=btn("",()=>view(s),"slide");slide.title="点图放大";slide.append(image);
+  const tools=el("div","pageTools"),pager=el("div","pager");
+  const first=btn("上一页",()=>step(s,k-1)),next=btn("下一页",()=>step(s,k+1));
+  first.disabled=k===0;next.disabled=k===count-1;
+  if(count>1)pager.append(first);
+  pager.append(el("span","pageInfo",(k+1)+" / "+count+" 页"));
+  if(count>1)pager.append(next);
+  tools.append(pager,el("span","pageInfo","字段可见 "+d.meta.visible+"/"+d.meta.required+"  ·  可编辑 "+d.meta.editable),btn("放大",()=>view(s)));
+  root.append(head,slide,tools);
+  if(r){
+    const box=el("div","rationale rated"),more=el("details");
+    more.append(el("summary","","首读判断与严重错误标记"),el("p","",r.first_read),el("p","","材料性错误　"+(r.critical==="yes"?"有":"无")));
+    box.append(el("h4","","模型评审原文"),el("p","",r.why),more);root.append(box);
+  }else{
+    const box=el("div","rationale");box.append(el("h4","","压力题 · 仅机械验收"),el("p","","最小字号 "+d.meta.min_pt+" 磅，首次编排 "+d.meta.compose_s.toFixed(3)+" 秒。编辑探针和重复编排均通过。"));root.append(box);
+  }
+  return root;
+}
+function view(s){
+  active=s;const d=current().decks[sides[s]],k=pages[s];
+  $("fullImage").src=d.images[k];$("full").classList.remove("zoom");$("zoom").textContent="原始尺寸";
+  const label=current().label+"　/　"+byName(sides[s])+"　"+(k+1)+" / "+d.images.length;
+  $("viewerLabel").textContent=label;$("fullImage").alt=label;
+  $("pageNext").disabled=k===d.images.length-1;$("pageBack").disabled=k===0;
+  if(!$("viewer").open)$("viewer").showModal();
+  $("full").scrollTo(0,0);
+}
+$("pageBack").onclick=()=>step(active,pages[active]-1);$("pageNext").onclick=()=>step(active,pages[active]+1);
+$("viewer").onkeydown=e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();step(active,pages[active]+(e.key==="ArrowRight"?1:-1))}};
+$("close").onclick=()=>$("viewer").close();
+$("viewer").addEventListener("click",e=>{if(e.target===$("viewer"))$("viewer").close()});
+$("zoom").onclick=()=>{const on=$("full").classList.toggle("zoom");$("zoom").textContent=on?"适应窗口":"原始尺寸"};
+$("prev").onclick=()=>change(idx-1);$("next").onclick=()=>change(idx+1);
+$("caseSelect").onchange=ev=>change(Number(ev.target.value));
+$("swap").onclick=()=>{sides.reverse();pages.reverse();$("comparison").replaceChildren(card(0),card(1))};
+$("reveal").onchange=e=>{document.body.classList.toggle("hideReviews",!e.target.checked);document.querySelector('nav a[href="#results"]').hidden=!e.target.checked};
+document.querySelectorAll("[data-set]").forEach(b=>b.onclick=()=>{if(b.dataset.set!==group){group=b.dataset.set;change(0)}});
+document.querySelectorAll("[data-demo]").forEach(b=>b.onclick=()=>{const [num,m]=b.dataset.demo.split(",");jump(Number(num),m)});
+summary();sync();
+</script></body></html>

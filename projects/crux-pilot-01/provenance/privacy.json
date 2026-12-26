@@ -1,0 +1,140 @@
+{
+  "changed_files": {
+    "arms/A/runs/03/05_incident/metrics.json": {
+      "original_sha256": "f7413917a4c4952e5940e3d3fff45f80925a90e62d46827a87e7446bac0a48e9",
+      "reason": "temporary-path",
+      "release_sha256": "eb266012f219e0e3fe379483af1ca7c4d3eda403efd13bf0626a5bb609761e0d"
+    },
+    "arms/A/runs/03/06_grants/metrics.json": {
+      "original_sha256": "487b1dd71ab101031f03b3a974c0e9679aca18e5b75345c196bf63903451a9ac",
+      "reason": "temporary-path",
+      "release_sha256": "f5e295fd01e362a911c4adfdc08657fa56521c867c2db8ceec106494db05b6b5"
+    },
+    "arms/A/runs/03/07_orientation/metrics.json": {
+      "original_sha256": "ea387afe8d22d5d76db8ed708f33427815d03bb21c7f8e2a1da104d6168bd0da",
+      "reason": "temporary-path",
+      "release_sha256": "ba4eb410a32f23d0f07a2c6716cea7986a25ce51c317af9f7bf2490f9f2fcb61"
+    },
+    "arms/A/runs/03/08_print/metrics.json": {
+      "original_sha256": "51576f9d13e8f631c27cf421645f7908eabf7314f50a17a7fea8dc3dd3121217",
+      "reason": "temporary-path",
+      "release_sha256": "a061d78766f7c4ceedc887fb4bfa7be30850cd8b3a899afac0f7d9956da25b43"
+    },
+    "arms/B/runs/04/03_water/metrics.json": {
+      "original_sha256": "d8ef6d99710fb337c84256d15d880f00fd75dfc015ce01fe1f9f08061b702553",
+      "reason": "temporary-path",
+      "release_sha256": "814a67ea79c62175404d2f0cb0ace20bef4d779131eeb6378234ee247333bb75"
+    },
+    "arms/C/runs/10/03_water/metrics.json": {
+      "original_sha256": "4e4bd93e576745293548b679ff669678fea56df2cefdc4b3f035824213114222",
+      "reason": "temporary-path",
+      "release_sha256": "8b4748d5efcb3db29365de14e446e8edde21e486fff61df360f02839743741a2"
+    },
+    "arms/C/runs/10/04_coldchain/metrics.json": {
+      "original_sha256": "4ee446e70dedbc515904d0375ee6d342b46ba67191acd4bd5d3b4d7967778bcd",
+      "reason": "temporary-path",
+      "release_sha256": "8ad3f9c98078733c908f2371b6b1e495fbe884fe73876a7474e71bde811c9452"
+    },
+    "official/prompts/A.md": {
+      "original_sha256": "fb5601b2955a71ccb0377ccfc325add3d8d5da634ca7c216b1181b4ecba69ac5",
+      "reason": "lab-directory",
+      "release_sha256": "cad5db2cdcd26751e91cd545f67f7ab60ddad8ee6c4586024687c47215a1dec9"
+    },
+    "official/prompts/B.md": {
+      "original_sha256": "e2096dd99769929700b66f267ebae5b503218330202b5209fc6cc34c754469cd",
+      "reason": "lab-directory",
+      "release_sha256": "bb687c80157c30ae61c2e08e209b8477683e5decbdf63dca25bec9c18e82fdbb"
+    },
+    "official/prompts/C.md": {
+      "original_sha256": "231161a50dd3e511140befea36fb7ba8fcef8cdf8b423e54ec370a44c0e12208",
+      "reason": "lab-directory",
+      "release_sha256": "72f9816ba4dce3e8c2acebd54d24644aff8969e55dcc6f79a287ed9b83c7b105"
+    },
+    "records/private/mid/receipt.json": {
+      "original_sha256": "4bce072c6e9cdb69876764aa684655448a01965b986dcff3337cedc75f0b23a3",
+      "reason": "pseudonymous-task-references",
+      "release_sha256": "f7715a5213586bb358d2b04becb6f6f4b1f379bfd8ca5b38ffc7436ae929aabb"
+    },
+    "records/private/panel_receipts.json": {
+      "original_sha256": "18557a711deb96f04899cdb03fc58f483f43c718e207473248b3da6a853a6a09",
+      "reason": "pseudonymous-task-references",
+      "release_sha256": "7bb20e4c1571c1076e9122c50dea2c567e29ae807a86b88c9733620433637491"
+    },
+    "records/private/phase2-receipt.json": {
+      "original_sha256": "c9f8eebdb57480d23d70032b4661167dc0477b32f5ae8c3383994b9d226600ca",
+      "reason": "lab-directory",
+      "release_sha256": "99a6c8e9db20df72fc5d478626a066240d4077e2f3f98b2370b5260db70f4298"
+    },
+    "records/private/pre_draw_audit.json": {
+      "original_sha256": "0c7cd4476bbf056f309edbf74e88eac89ddb730e8338912d61ec41ce6dd61191",
+      "reason": "pseudonymous-task-references",
+      "release_sha256": "717863d7b708c12b80b1504a756d13d0b80902dff7b7e4e47bec7e9ccf96140d"
+    },
+    "records/private/ratings/panel1.json": {
+      "original_sha256": "c36ae1ef96eb520535a5053fa17f28bf02aeea072f7d21194f854291debe351e",
+      "reason": "pseudonymous-task-references",
+      "release_sha256": "87af808f3e05080ba4d7ae6f1d0d2578f078b5a67ec16f7ed2e4bbb6325b541e"
+    },
+    "records/private/ratings/panel2.json": {
+      "original_sha256": "a54130a97344508da50f5560b190ec7f4a4d2eae456a48692cba908df81b1479",
+      "reason": "pseudonymous-task-references",
+      "release_sha256": "51df24cb094ccf165f0ad19f3864ec5a2ff2d8be23092672464d1e279911cf06"
+    },
+    "records/private/ratings/panel3.json": {
+      "original_sha256": "862d4e68cee3eae827a720ab01c3b7d68e9dacff8b7d8d897af281b1a8f642df",
+      "reason": "pseudonymous-task-references",
+      "release_sha256": "0459e681888ad599c9ddb1236aa1eef1ef0adaf1fbdc4a169fc1620f9fb08f18"
+    },
+    "records/private/ratings/panel4.json": {
+      "original_sha256": "787beddfe4f452f30c27b5aa7242c21a87191320767c6a2f5a5f4563654a5d55",
+      "reason": "pseudonymous-task-references",
+      "release_sha256": "73201921ca619533c43a32498847e5dc7ffdbbff58f07b34f33894febde416f6"
+    },
+    "records/report.json": {
+      "original_sha256": "8c78a23ae78658eab1f292a539b16d8e3c582d0f26841bba4dd20cfe272f4fe7",
+      "reason": "pseudonymous-task-references",
+      "release_sha256": "5442e72b6408d68831338f4ae0b9a9de8f44eed76c1bb15f28a32e21f9d305cc"
+    },
+    "records/sealed/A/seal.json": {
+      "original_sha256": "099a1ee0376b25122c0b107fe5a3c9caf8a490d6b09062cc1b1ab642de45fc66",
+      "reason": "pseudonymous-task-references",
+      "release_sha256": "38ef0711545bd4ea10b5a56bc8fb871ea88ac34fe92885792be83e78a0079ecb"
+    },
+    "records/sealed/B/seal.json": {
+      "original_sha256": "74972fdd3ea4eea0a15f29e54f113f1ceb707b77c464db5216df0eb221cc897c",
+      "reason": "pseudonymous-task-references",
+      "release_sha256": "99cfc562ea1b9232e88ebbc8c3c2c70670ecf104df9f0b13652cc2f566e47b8b"
+    },
+    "records/sealed/C/seal.json": {
+      "original_sha256": "886285d7589618a9fcd1ce18d01e0fc6d512ae429ebadbef89a8cc9ba5b7a012",
+      "reason": "pseudonymous-task-references",
+      "release_sha256": "27d0a6056e1610f965f47795011193aa925a0c357ade7583c785bc83abf9fc69"
+    }
+  },
+  "files_by_extension": {
+    "": 1,
+    ".csv": 5,
+    ".html": 1,
+    ".json": 806,
+    ".log": 4,
+    ".md": 32,
+    ".pdf": 282,
+    ".png": 422,
+    ".pptx": 281,
+    ".py": 237,
+    ".tar": 1,
+    ".txt": 2
+  },
+  "note": "This public copy omits Git internals and uses role aliases for 8 task references. Prompts use $LAB_ROOT. Seven error records retain tracebacks with anonymous temporary paths. One library installation prefix was further replaced with $SITE_PACKAGES for public distribution. Original pre-registration, experiment protocol, test generator, candidate code, scores and rating evidence are intact.",
+  "original_phase2_receipt_sha256": "c9f8eebdb57480d23d70032b4661167dc0477b32f5ae8c3383994b9d226600ca",
+  "original_registration_sha256": "9dd56de057538cc802a3e13021f02c3339ac086edd4a8cc630aff1cd49c65d3a",
+  "original_report_sha256": "8c78a23ae78658eab1f292a539b16d8e3c582d0f26841bba4dd20cfe272f4fe7",
+  "pdf_fonts_by_page": {
+    "DejaVuSans-Bold": 122,
+    "Lato-Bold": 2124,
+    "Lato-Regular": 853,
+    "NotoSansCJKsc-Bold": 847,
+    "NotoSansCJKsc-Regular": 343
+  },
+  "scope": "Initial evidence inventory including archival baseline preview and baseline index. Font inventory covers the 281 single-deck PDFs. The separate Chinese study report and release helpers are listed in SHA256SUMS."
+}

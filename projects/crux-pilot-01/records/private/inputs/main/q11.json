@@ -1,0 +1,69 @@
+{
+  "audience": "经营预算委员会",
+  "caveat": "预测含税，未计入可能的返还。未经确认的节省不能用于冲抵资金缺口。",
+  "decision": "暂停新增承诺。签署前请供应商重新提交场地租赁报价。",
+  "kind": "evidence",
+  "language": "zh",
+  "metrics": [
+    {
+      "comparison": "含税",
+      "id": "v37",
+      "name": "完工预测",
+      "note": "按各供应商最近一次有效报价计算。",
+      "priority": "focus",
+      "value": "¥101,600"
+    },
+    {
+      "comparison": "工作日",
+      "id": "v87",
+      "name": "拨款时间",
+      "note": "须两位负责人共同签字。",
+      "priority": "normal",
+      "value": "5–8 天"
+    },
+    {
+      "comparison": "相对招标时",
+      "id": "v27",
+      "name": "场地租赁报价",
+      "note": "该报价在下一次例行审批会之前到期。",
+      "priority": "alert",
+      "value": "+22%"
+    },
+    {
+      "comparison": "已结算",
+      "id": "v57",
+      "name": "已支付",
+      "note": "截止日期按发票日期计算。",
+      "priority": "normal",
+      "value": "¥30,690"
+    },
+    {
+      "comparison": "未计入",
+      "id": "v41",
+      "name": "可能返还",
+      "note": "尚待书面确认。",
+      "priority": "focus",
+      "value": "未确认"
+    },
+    {
+      "comparison": "相对已批预算",
+      "id": "v33",
+      "name": "可用余量",
+      "note": "负值代表资金缺口。",
+      "priority": "alert",
+      "value": "−¥2,600"
+    },
+    {
+      "comparison": "已锁定",
+      "id": "v11",
+      "name": "已批预算",
+      "note": "包含原始预备金。",
+      "priority": "normal",
+      "value": "¥99,000"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "远山书局 · 成本复核 · 第 5 版",
+  "task": "判断是否签署新合同，区分已发生成本、潜在风险和尚未确认的抵扣。",
+  "title": "书展布置的预计开支已超预算"
+}

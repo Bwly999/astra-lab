@@ -1,0 +1,6 @@
+# Preserve measured byte streams and CSV line endings across platforms.
+* -text
+*.pptx binary
+*.png binary
+*.pdf binary
+*.tar binary

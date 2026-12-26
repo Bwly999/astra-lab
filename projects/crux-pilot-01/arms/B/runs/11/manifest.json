@@ -1,0 +1,49 @@
+{
+  "call": 11,
+  "cases": [
+    "01_quay",
+    "02_trial",
+    "03_water",
+    "04_coldchain",
+    "05_incident",
+    "06_grants",
+    "07_orientation",
+    "08_print"
+  ],
+  "commit": "9ba078ab91b3aa18b1668c93a7ebb4e1cad36002",
+  "elapsed_s": 2289.374,
+  "elapsed_to_submission_s": 2276.984,
+  "ended": "2026-12-26T05:55:10.122+00:00",
+  "final": false,
+  "over_budget": false,
+  "source_sha256": "4c15d0db5b391383aca6293a55da3cf963380a8729f8c3ad93f22e57664fc459",
+  "started": "2026-12-26T05:54:57.730+00:00",
+  "summary": {
+    "cases": 8,
+    "completed": 8,
+    "edit_probes": 8,
+    "editable": 312,
+    "issues": {
+      "box_overflow": 0,
+      "check_extra_numbers": 0,
+      "collisions": 0,
+      "critical_missing": 0,
+      "invisible": 0,
+      "low_contrast": 0,
+      "missing": 0,
+      "objects_outside": 0,
+      "pdf_unmatched": 0,
+      "slide_clipped": 0,
+      "split": 0,
+      "under_11pt": 0,
+      "unverified_refs": 0
+    },
+    "pages": 8,
+    "required": 312,
+    "severe": 0,
+    "total_s": 12.382,
+    "visible": 312
+  },
+  "tag": "最终开发全量核查：检查八页实图、可编辑性、例外与方向",
+  "wall_to_submission_s": 2276.984
+}

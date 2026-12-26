@@ -1,0 +1,144 @@
+{
+  "schema": "brief/1",
+  "kind": "process",
+  "language": "en",
+  "title": "A correction can reopen the print proof",
+  "audience": "Editors and print-production leads",
+  "task": "Clarify what can happen in parallel and the last reversible decision before sending a job to print.",
+  "decision": "Lock the edition only after both approvals. A late correction must pass through proofing again.",
+  "caveat": "After the printer accepts the job, an erratum requires a separate issue. Do not silently replace the archived proof.",
+  "source": "Elm Review · Production desk · Edition control 2.1",
+  "nodes": [
+    {
+      "id": "A",
+      "name": "Accept the manuscript",
+      "owner": "Editor",
+      "detail": "Record the final word count and the print deadline.",
+      "type": "start"
+    },
+    {
+      "id": "B",
+      "name": "Clear illustrations",
+      "owner": "Rights desk",
+      "detail": "Check territory restrictions and credit lines.",
+      "type": "action"
+    },
+    {
+      "id": "C",
+      "name": "Copy edit",
+      "owner": "Copy desk",
+      "detail": "Resolve author queries and normalize citations.",
+      "type": "action"
+    },
+    {
+      "id": "D",
+      "name": "Build the proof",
+      "owner": "Designer",
+      "detail": "Combine text with cleared artwork and assign folios.",
+      "type": "action"
+    },
+    {
+      "id": "E",
+      "name": "Check print quality",
+      "owner": "Production",
+      "detail": "Inspect trim, bleed, overprint and the final color profile.",
+      "type": "gate"
+    },
+    {
+      "id": "F",
+      "name": "Approve the wording",
+      "owner": "Editor",
+      "detail": "Read the proof against the author-approved corrections.",
+      "type": "gate"
+    },
+    {
+      "id": "G",
+      "name": "Lock the edition",
+      "owner": "Publisher",
+      "detail": "Check that both approval records refer to the same revision.",
+      "type": "gate"
+    },
+    {
+      "id": "H",
+      "name": "Release the job",
+      "owner": "Print lead",
+      "detail": "Confirm delivery of the signed master file.",
+      "type": "action"
+    },
+    {
+      "id": "J",
+      "name": "Archive the proof",
+      "owner": "Librarian",
+      "detail": "Retain the exact file accepted by the printer.",
+      "type": "end"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "A",
+      "to": "B",
+      "when": "Art list available"
+    },
+    {
+      "id": "e2",
+      "from": "A",
+      "to": "C",
+      "when": "Text received"
+    },
+    {
+      "id": "e3",
+      "from": "B",
+      "to": "D",
+      "when": "Rights cleared"
+    },
+    {
+      "id": "e4",
+      "from": "C",
+      "to": "D",
+      "when": "Copy ready"
+    },
+    {
+      "id": "e5",
+      "from": "D",
+      "to": "E",
+      "when": "Print proof exported"
+    },
+    {
+      "id": "e6",
+      "from": "D",
+      "to": "F",
+      "when": "Reading proof exported"
+    },
+    {
+      "id": "e7",
+      "from": "E",
+      "to": "G",
+      "when": "Print pass"
+    },
+    {
+      "id": "e8",
+      "from": "F",
+      "to": "G",
+      "when": "Editorial pass"
+    },
+    {
+      "id": "e9",
+      "from": "G",
+      "to": "D",
+      "when": "Late correction"
+    },
+    {
+      "id": "e10",
+      "from": "G",
+      "to": "H",
+      "when": "Both approvals match"
+    },
+    {
+      "id": "e11",
+      "from": "H",
+      "to": "J",
+      "when": "Printer confirms receipt"
+    }
+  ]
+}

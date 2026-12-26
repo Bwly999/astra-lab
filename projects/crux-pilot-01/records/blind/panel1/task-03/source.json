@@ -1,0 +1,53 @@
+{
+  "audience": "Library service director",
+  "caveat": "101 records have no closing time. The median excludes them, and site shares use only assigned records.",
+  "decision": "Cover the mobile desk for 14 days before changing the schedule for all book holds.",
+  "kind": "evidence",
+  "language": "en",
+  "metrics": [
+    {
+      "comparison": "No prior count",
+      "id": "v29",
+      "name": "Unfinished records",
+      "note": "An import changed the timestamp field halfway through the reporting period.",
+      "priority": "alert",
+      "value": "101"
+    },
+    {
+      "comparison": "Per week",
+      "id": "v87",
+      "name": "Temporary coverage",
+      "note": "Estimate covers wages and handoff time only.",
+      "priority": "focus",
+      "value": "$910"
+    },
+    {
+      "comparison": "−2.4%",
+      "id": "v75",
+      "name": "Incoming book holds",
+      "note": "Counted on arrival, including cases still open.",
+      "priority": "normal",
+      "value": "16,475"
+    },
+    {
+      "comparison": "+11 pp",
+      "id": "v81",
+      "name": "Backlog at the mobile desk",
+      "note": "Share of all open cases with a recorded location.",
+      "priority": "alert",
+      "value": "36%"
+    },
+    {
+      "comparison": "+17 min",
+      "id": "v33",
+      "name": "Median wait",
+      "note": "From intake to first response for completed cases.",
+      "priority": "focus",
+      "value": "58 min"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "Moss County Library · Weekly register · Week 20",
+  "task": "Decide whether a temporary staffing change is justified. Show the limits of the comparison.",
+  "title": "Delays at the mobile desk need a targeted response"
+}

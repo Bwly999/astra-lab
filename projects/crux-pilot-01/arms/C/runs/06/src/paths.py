@@ -1,0 +1,378 @@
+"""Route C: an evidence sidebar and a compiler for fork/join work instructions."""
+from decimal import Decimal, InvalidOperation
+from itertools import combinations
+import re
+from layout import X, W, L, INK, SUB, RULE, WHITE, MINT, GREEN, FOG, BLUE, ROSE, RED
+from ledger import Ledger
+from reading import Graph, ordered, peers, pair, basis, relevance
+
+
+AMOUNT = re.compile(r"([$¥€£￥])\s*(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?\s*([kKmMbB万亿]?)"
+                    r"(?![\w–—]|[.,]\d|\s*[-–—~至]\s*\d)",re.ASCII)
+
+
+def amounts(s):
+    values = set()
+    for m in AMOUNT.finditer(s):
+        try:
+            v = Decimal(m[2].replace(",","")+(m[3] or ""))
+            scale = {"k":3,"m":6,"b":9,"万":4,"亿":8}.get(m[4].lower(),0)
+            values.add((m[1],v.scaleb(scale)))
+        except InvalidOperation:
+            continue
+    return values
+
+
+def status(m):
+    word = basis(m,False)
+    if word in ("Model","Estimate","Range"):
+        return "model"
+    if word in ("Suppressed","Not mature","Not alike","Data gap"):
+        return "limits"
+    return "context"
+
+
+def select(case):
+    """Select whole observations, with rewards for keeping peer rows together."""
+    rows = ordered(case)
+    mentioned = amounts(case["decision"])
+    hit = {m["id"] for m in rows if amounts(m["value"]) & mentioned}
+    score = [relevance(case,m)+12*(m["id"] in hit) for m in rows]
+    k = 3 if len(rows)>=7 else 2
+    def utility(idx):
+        return sum(score[i] for i in idx)+sum(
+            10 if peers(rows[i],rows[j]) else 0 for i,j in combinations(idx,2))
+    best = max(combinations(range(len(rows)),k), key=utility)
+    lead = sorted(best,key=lambda j:(-score[j],j))
+    selected = [rows[i] for i in lead]
+    rest = [r for i,r in enumerate(rows) if i not in best]
+    groups = []
+    for role in ("limits","model","context"):
+        group = [m for m in rest if status(m)==role]
+        if group:
+            if role=="model":
+                group.sort(key=lambda m: ({"Range":0,"Estimate":1,"Model":2}[basis(m,False)],
+                                          -relevance(case,m),m["name"]))
+            groups.append((role,group))
+    return selected,groups,hit
+
+
+class Paths(Ledger):
+    def hero_plan(self,m,w,hit,z):
+        tag = self.tr("决策金额","Decision amount") if m["id"] in hit else basis(m,self.zh)
+        tw = w-30
+        tagw = self.length(tag,11.5,True)*1.07+2
+        nw = tw-tagw-10
+        nz = self.fit(m["name"],nw,z+2.5,True,z)
+        name_h = max(self.h(m["name"],nw,nz,True),self.h(tag,tagw,11.5,True))
+        compw = min(tw*.50,max(tw*.30,self.length(m["comparison"],z+.5,True)*1.06+2))
+        vw = tw-compw-10
+        vz = self.fit(m["value"],vw,z+11,True,z+3)
+        value_h = max(self.h(m["value"],vw,vz,True),self.h(m["comparison"],compw,z+.5,True))
+        note_h = self.h(m["note"],tw,z)
+        return (name_h+value_h+note_h+23,name_h,value_h,tag,tagw,nw,nz,compw,vw,vz)
+
+    def hero(self,m,x,y,w,h,z,plan,main):
+        subtotal,name_h,value_h,tag,tagw,nw,nz,compw,vw,vz = plan
+        hot = m["priority"]=="alert"
+        color = "9CF2D8" if main else RED if hot else GREEN
+        bg = INK if main else ROSE if hot else MINT
+        text = WHITE if main else INK
+        self.rect(x,y,w,h,bg)
+        yy = y+7+(h-subtotal)/2
+        p = m["id"]+"."
+        self.text(x+15,yy,nw,m["name"],nz,text,True,p+"name",v=name_h)
+        self.text(x+w-15-tagw,yy,tagw,tag,11.5,color,True,a="right",v=name_h)
+        yy += name_h+3
+        self.text(x+15,yy,vw,m["value"],vz,color,True,p+"value",v=value_h)
+        self.text(x+w-15-compw,yy,compw,m["comparison"],z+.5,text,True,p+"comparison","right",value_h)
+        yy += value_h+5
+        self.text(x+15,yy,w-30,m["note"],z,"DFEEF3" if main else SUB,False,p+"note")
+
+    def sidebar(self,lead,groups,hit):
+        room = self.bottom-self.body
+        for z in (14,13.5,13,12.5,12,11.5):
+            for w in (342,365,321):
+                col = W-w-18
+                hero_data = [self.hero_plan(m,w,hit,z) for m in lead]
+                extra = room-sum(p[0] for p in hero_data)-8*(len(lead)-1)
+                if extra<0:
+                    continue
+                cw = col-18
+                # Select the right-hand column widths to keep comparisons
+                # and their qualifications next to the corresponding value.
+                for p,q in ((.435,.24),(.39,.27),(.46,.26)):
+                    widths = [cw*p-7,cw*q-7,cw*(1-p-q)-1]
+                    plans = []
+                    for label,rows in groups:
+                        for m in rows:
+                            top = max(self.h(m[k],widths[j],z+dz,b)
+                                      for j,(k,dz,b) in enumerate([("name",.5,True),("value",2,True),("comparison",0,False)]))
+                            plans.append((m,top,top+self.h(m["note"],cw,z-.5)+8))
+                    spare = room-sum(r[-1] for r in plans)-len(groups)*23
+                    if spare>=0:
+                        return z,w,col,hero_data,extra/len(lead),widths,plans,spare/len(plans)
+        return None
+
+    def evidence(self):
+        lead,groups,hit = select(self.c)
+        plan = self.sidebar(lead,groups,hit)
+        if not plan:
+            return super().evidence()
+        z,w,col,hero_data,bonus,widths,plans,pad = plan
+        self.page(self.tr("关键依据与口径","Evidence for the decision"))
+        y = self.body
+        for j,(m,metrics) in enumerate(zip(lead,hero_data)):
+            h = metrics[0]+bonus
+            self.hero(m,X,y,w,h,z,metrics,j==0)
+            y += h+8
+        names = {"model":self.tr("估算、模型与范围","Estimates, models & ranges"),
+                 "limits":self.tr("统计限制","Reporting limits"),
+                 "context":self.tr("其他指标","Other indicators")}
+        x,y = X+W-col,self.body
+        offsets = [x+9,x+16+widths[0],x+23+widths[0]+widths[1]]
+        idx = 0
+        for label,group in groups:
+            self.rect(x,y,col,23,FOG)
+            for pos,ww,s in zip(offsets,widths,(names[label],self.tr("数值","Value"),self.tr("比较与口径","Comparison"))):
+                self.text(pos,y,ww,s,self.fit(s,ww,11.75,True,11),SUB,True,v=23)
+            y += 23
+            for _ in group:
+                m,top,h = plans[idx]
+                idx += 1
+                h += pad
+                yy = y+3+pad/2
+                tone = {"alert":RED,"normal":INK,"focus":GREEN}[m["priority"]]
+                p = m["id"]+"."
+                for j,(key,dz,b) in enumerate([("name",.5,True),("value",2,True),("comparison",0,False)]):
+                    self.text(offsets[j],yy,widths[j],m[key],z+dz,tone if j==1 else INK,b,p+key,v=top)
+                self.text(x+9,yy+top+2,col-18,m["note"],z-.5,SUB,False,p+"note")
+                y += h
+                self.line(x,y,x+col,y)
+
+
+    # A staged process must have unambiguous forks and joins. Never create
+    # an edge by sorting IDs, or imply an AND/OR where the source is silent.
+    def structured(self,g):
+        if len(g.layers[0])!=1 or len(g.layers[-1])!=1:
+            return False
+        for k,layer in enumerate(g.layers):
+            if len(layer)>3:
+                return False
+            if len(layer)>1 and (len(g.layers[k-1])!=1 or len(g.layers[k+1])!=1):
+                return False
+            for i in layer:
+                if len(layer)>1 and len(g.forward(i))!=len(g.out[i]):
+                    return False
+                if len(g.out[i])-len(g.forward(i))>3:
+                    return False
+                expected = g.layers[k+1] if k<len(g.layers)-1 else []
+                targets = [e["to"] for e in g.forward(i)]
+                if sorted(targets)!=sorted(expected):
+                    return False
+        return True
+
+    def edge_metrics(self,e,w,z):
+        pw = max(53,self.length(pair(e),z,True)*1.08+1)
+        return pw,max(z*L,self.h(e["when"],w-pw-6,z,True))
+
+    def edge(self,e,x,y,w,h,z,c=GREEN,tc=INK):
+        pw,_ = self.edge_metrics(e,w,z)
+        self.text(x,y,pw,pair(e),z,c,True,e["id"]+".pair",v=h)
+        self.text(x+pw+6,y,w-pw-6,e["when"],z,tc,True,e["id"]+".when",v=h)
+
+    def returns(self,g,i,z):
+        entries = [e for e in g.out[i] if g.back(e)]
+        if not entries:
+            return 0,[]
+        w = (W+10)/len(entries)-10
+        data = []
+        max_h = 0
+        for e in entries:
+            t = g.nodes[e["to"]]
+            s = self.tr("返回","Return to ")+t["owner"]+"  ·  "+t["name"]
+            ew = min(w*.56,max(w*.40,self.length(pair(e),z,True)*1.08+12+self.length(e["when"],z,True)*1.08))
+            tw = w-32-ew
+            eh = self.edge_metrics(e,ew,z)[1]
+            hh = self.h(s,tw,z-.5,True)
+            max_h = max(max_h,max(eh,hh)+10)
+            data.append((e,w,s,ew,tw))
+        return max_h,data
+
+    def spine(self,g,i,k,z):
+        n = g.nodes[i]
+        prior = g.incoming(i)
+        link = prior[0] if len(prior)==1 else None
+        eh = self.edge_metrics(link,199,z)[1] if link else 0
+        ow = min(115,max(73,self.length(n["owner"],z,True)*1.06+2))
+        nw = 236-ow
+        h = max(22,eh,self.h(n["name"],nw,z+1,True),self.h(n["owner"],ow,z,True),
+                self.h(n["detail"],370,z-.5))+10
+        rh,ret = self.returns(g,i,z)
+        return h+rh,link,nw,ow,rh,ret
+
+    def draw_spine(self,g,i,k,y,z,plan,bonus,continued=False):
+        n = g.nodes[i]
+        base,link,nw,ow,rh,ret = plan
+        h = base-rh+bonus
+        merge = len(g.incoming(i))>1
+        gate = n["type"]=="gate"
+        dark = merge or (gate and bool(ret))
+        fg = WHITE if dark else INK
+        accent = "AEF3DD" if dark else GREEN
+        self.rect(X,y,W,h,INK if dark else MINT if gate else FOG)
+        if continued:
+            self.text(X+12,y,195,self.tr("接上页","Continue from"),z,accent,True,v=h)
+        elif link:
+            self.edge(link,X+10,y,199,h,z,accent,fg)
+        else:
+            if k==0:
+                tag = self.tr("起点","Start")
+                if len(g.forward(i))>1:
+                    tag = self.tr("起点  ·  分支准备","Start  ·  Branches")
+            elif merge and k-1 in g.choice:
+                tag = self.tr("任一路径完成后","After either route")
+            elif merge:
+                tag = self.tr("合流判断" if gate else "分支汇合","Join & check" if gate else "Paths converge")
+            else:
+                tag = self.tr("步骤","Step")
+            self.text(X+12,y,195,tag,z,accent,True,v=h)
+        self.line(X+215,y+6,X+215,y+h-6,"527081" if dark else "BBCECD")
+        self.rect(X+225,y+h/2-11,29,22,WHITE if dark else GREEN)
+        self.text(X+226,y,27,i,self.fit(i,27,z,True,11),INK if dark else WHITE,True,i+".id","center",h)
+        self.text(X+262,y,nw,n["name"],z+1,fg,True,i+".name",v=h)
+        self.text(X+270+nw,y,ow,n["owner"],z,accent,True,i+".owner","right",h)
+        self.text(X+516,y,370,n["detail"],z-.5,"E3F3F4" if dark else SUB,False,i+".detail",v=h)
+        y += h
+        for j,(e,w,s,ew,tw) in enumerate(ret):
+            x = X+j*(w+10)
+            self.rect(x,y,w,rh,ROSE)
+            self.edge(e,x+10,y,ew,rh,z,RED,RED)
+            self.text(x+20+ew,y,tw,s,z-.5,RED,True,e["to"]+".owner","right",rh)
+        return y+rh
+
+    def branch_plan(self,g,layer,z):
+        w = (W+10)/len(layer)-10
+        head = mid = tail = 0
+        tasks = []
+        for i in layer:
+            n = g.nodes[i]
+            a,b = g.incoming(i)[0],g.forward(i)[0]
+            head = max(head,self.edge_metrics(a,w-28,z)[1]+7)
+            tail = max(tail,self.edge_metrics(b,w-28,z)[1]+7)
+            ow = min(w*.36,max(75,self.length(n["owner"],z,True)*1.06+2))
+            nw = w-ow-70
+            th = max(22,self.h(n["name"],nw,z+1,True),self.h(n["owner"],ow,z,True))
+            dh = self.h(n["detail"],w-24,z-.5)
+            mid = max(mid,th+dh+12)
+            tasks.append((i,a,b,ow,nw,th,dh))
+        return head+mid+tail+26,w,head,mid,tail,tasks
+
+    def connector(self,y,centers,split):
+        # A drawable fork or merge. No labelled link is inferred from geometry.
+        xc = X+W/2
+        mid = y+5
+        self.line(centers[0],mid,centers[-1],mid,GREEN,1.45)
+        for x in ([xc] if split else centers):
+            self.line(x,y,x,mid,GREEN,1.45)
+        for x in (centers if split else [xc]):
+            self.line(x,mid,x,y+10,GREEN,1.45)
+            self.poly([(x-4,y+8),(x+4,y+8),(x,y+13)],GREEN)
+
+    def draw_branches(self,g,y,z,plan,bonus):
+        height,w,head,mid,tail,tasks = plan
+        mid += bonus
+        centers = [X+w/2+j*(w+10) for j in range(len(tasks))]
+        self.connector(y,centers,True)
+        y += 13
+        for j,(i,a,b,ow,nw,th,dh) in enumerate(tasks):
+            x = X+j*(w+10)
+            n = g.nodes[i]
+            self.rect(x,y,w,head+mid+tail,WHITE)
+            self.rect(x,y,w,head,MINT)
+            self.edge(a,x+12,y,w-28,head,z)
+            cy = y+head+(mid-th-dh-2)/2
+            self.rect(x+12,cy+th/2-11,29,22,GREEN)
+            self.text(x+13,cy,27,i,self.fit(i,27,z,True,11),WHITE,True,i+".id","center",th)
+            self.text(x+49,cy,nw,n["name"],z+1,INK,True,i+".name",v=th)
+            self.text(x+w-12-ow,cy,ow,n["owner"],z,GREEN,True,i+".owner","right",th)
+            self.text(x+12,cy+th+2,w-24,n["detail"],z-.5,SUB,False,i+".detail")
+            self.rect(x,y+head+mid,w,tail,MINT)
+            self.edge(b,x+12,y+head+mid,w-28,tail,z)
+            for xx in (x,x+w):
+                self.line(xx,y,xx,y+head+mid+tail,"BCDAD1")
+        y += head+mid+tail
+        self.connector(y,centers,False)
+        return y+13
+
+    def instructions(self,g):
+        """Only split between complete branch groups. A shared checkpoint
+        anchors the following page and is labelled as a continuation."""
+        if not self.structured(g):
+            return None
+        cap = self.bottom-self.body
+        options = []
+        last = len(g.layers)-1
+        cuts = [k for k in range(1,last) if len(g.layers[k])==1]
+        for z in (14.5,14,13.5,13,12.5,12,11.5):
+            plans = []
+            for k,layer in enumerate(g.layers):
+                pad = 3 if k and len(layer)==len(g.layers[k-1])==1 else 0
+                item = self.spine(g,layer[0],k,z) if len(layer)==1 else self.branch_plan(g,layer,z)
+                plans.append((pad,item))
+            for ncuts in range(3):
+                for selected in combinations(cuts,ncuts):
+                    bounds = (0,)+selected+(last,)
+                    spans = list(zip(bounds,bounds[1:]))
+                    fills = [sum(p+v[0] for p,v in plans[a:b+1])-plans[a][0] for a,b in spans]
+                    if max(fills)>cap:
+                        continue
+                    cost = ncuts*110+(14.5-z)*14+(max(fills)-min(fills))*.16
+                    for k in selected:
+                        # Prefer a join immediately before the next split.
+                        cost -= 15*(len(g.layers[k+1])>1)
+                        cost -= 15*(len(g.layers[k-1])>1)
+                        cost += 35*bool(plans[k][1][-1])
+                        cost += 10*(g.nodes[g.layers[k][0]]["type"]=="gate")
+                    sections = [(a,b,(cap-fill)/(b-a+1)) for (a,b),fill in zip(spans,fills)]
+                    options.append((cost,z,plans,sections))
+                    if not ncuts:
+                        return z,plans,sections
+        return min(options,key=lambda x:x[0])[1:] if options else None
+
+    def section_name(self,g,a,b,multiple):
+        branches = [k for k in range(a,b+1) if len(g.layers[k])>1]
+        if not branches:
+            return self.tr("执行步骤与返回条件","Actions & returns") if any(g.back(e) for e in g.edges) else self.tr("操作与交接","Actions & handoffs")
+        if set(branches)<=g.choice:
+            return self.tr("分支选择与责任人","Which route applies?")
+        parallel = re.search(r"并行|parallel",self.c["task"],re.I)
+        if parallel and multiple:
+            k = branches[-1]
+            checking = all(g.nodes[i]["type"]=="gate" for i in g.layers[k])
+            prefix = self.tr("并行核验","Parallel checks") if checking else self.tr("并行操作","Parallel work")
+            label = prefix+"  ·  "+g.nodes[g.layers[k+1][0]]["name"]
+            if self.length(label,11.5,True)<248:
+                return label
+        if parallel:
+            return self.tr("并行准备与合流条件","Parallel steps & handoffs")
+        return self.tr("分支条件与责任人","Branch conditions & owners")
+
+    def process(self):
+        g = Graph(self.c)
+        plan = self.instructions(g)
+        if not plan:
+            return self.handoffs(g)
+        z,plans,sections = plan
+        for a,b,bonus in sections:
+            self.page(self.section_name(g,a,b,len(sections)>1))
+            y = self.body
+            for k in range(a,b+1):
+                layer = g.layers[k]
+                pad,entry = plans[k]
+                if k!=a:
+                    y += pad
+                if len(layer)==1:
+                    y = self.draw_spine(g,layer[0],k,y,z,entry,bonus,continued=(k==a and a>0))
+                else:
+                    y = self.draw_branches(g,y,z,entry,bonus)

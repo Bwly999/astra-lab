@@ -1,0 +1,106 @@
+{
+  "audience": "Editors",
+  "caveat": "After 72 hours with no response, alert the rights desk. A missed deadline never counts as approval.",
+  "decision": "Rights manager signs after the assigned review. Use the specialist route for exceptions.",
+  "edges": [
+    {
+      "from": "K",
+      "id": "route79",
+      "to": "C",
+      "when": "Standard request"
+    },
+    {
+      "from": "T",
+      "id": "route71",
+      "to": "P",
+      "when": "Terms reviewed"
+    },
+    {
+      "from": "H",
+      "id": "route51",
+      "to": "Q",
+      "when": "File submitted"
+    },
+    {
+      "from": "P",
+      "id": "route31",
+      "to": "F",
+      "when": "Signed"
+    },
+    {
+      "from": "Q",
+      "id": "route93",
+      "to": "K",
+      "when": "Record created"
+    },
+    {
+      "from": "K",
+      "id": "route61",
+      "to": "T",
+      "when": "Exception flagged"
+    },
+    {
+      "from": "C",
+      "id": "route19",
+      "to": "P",
+      "when": "Record checked"
+    }
+  ],
+  "kind": "process",
+  "language": "en",
+  "nodes": [
+    {
+      "detail": "Attach the form and a dated supporting document.",
+      "id": "H",
+      "name": "Prepare the file",
+      "owner": "Applicant",
+      "type": "start"
+    },
+    {
+      "detail": "Open one record for the translation rights request.",
+      "id": "Q",
+      "name": "Register the request",
+      "owner": "Rights desk",
+      "type": "action"
+    },
+    {
+      "detail": "Select one route based on the exception flag.",
+      "id": "K",
+      "name": "Assign the review",
+      "owner": "Rights desk",
+      "type": "gate"
+    },
+    {
+      "detail": "Confirm the names and the effective date.",
+      "id": "C",
+      "name": "Check the record",
+      "owner": "Rights desk",
+      "type": "action"
+    },
+    {
+      "detail": "Record capacity constraints and any special terms.",
+      "id": "T",
+      "name": "Check feasibility",
+      "owner": "Language editor",
+      "type": "action"
+    },
+    {
+      "detail": "Verify the chosen route and its outcome.",
+      "id": "P",
+      "name": "Review and sign",
+      "owner": "Rights manager",
+      "type": "gate"
+    },
+    {
+      "detail": "Send the signed record and the next deadline.",
+      "id": "F",
+      "name": "Notify the applicant",
+      "owner": "Rights desk",
+      "type": "end"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "Sage Editions · Operating guide · Revision 5",
+  "task": "Show who can approve the request, which reviews are required, and how to handle an exception.",
+  "title": "How a translation rights request reaches sign-off"
+}

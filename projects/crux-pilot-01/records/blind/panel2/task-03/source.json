@@ -1,0 +1,69 @@
+{
+  "audience": "Passenger services team",
+  "caveat": "12 records have no closing time. The median excludes them, and site shares use only assigned records.",
+  "decision": "Cover the river terminal for 7 days before changing the schedule for all fare appeals.",
+  "kind": "evidence",
+  "language": "en",
+  "metrics": [
+    {
+      "comparison": "Per week",
+      "id": "v74",
+      "name": "Temporary coverage",
+      "note": "Estimate covers wages and handoff time only.",
+      "priority": "focus",
+      "value": "$900"
+    },
+    {
+      "comparison": "−3.7%",
+      "id": "v82",
+      "name": "Incoming fare appeals",
+      "note": "Counted on arrival, including cases still open.",
+      "priority": "normal",
+      "value": "12,165"
+    },
+    {
+      "comparison": "±2 pp",
+      "id": "v16",
+      "name": "Weekend share",
+      "note": "Estimated from a rotating sample.",
+      "priority": "normal",
+      "value": "27%"
+    },
+    {
+      "comparison": "+20 min",
+      "id": "v20",
+      "name": "Median wait",
+      "note": "From intake to first response for completed cases.",
+      "priority": "focus",
+      "value": "79 min"
+    },
+    {
+      "comparison": "+4 pp",
+      "id": "v81",
+      "name": "Backlog at the river terminal",
+      "note": "Share of all open cases with a recorded location.",
+      "priority": "alert",
+      "value": "41%"
+    },
+    {
+      "comparison": "Unchanged",
+      "id": "v63",
+      "name": "Escalations",
+      "note": "No formal referrals were logged.",
+      "priority": "normal",
+      "value": "0"
+    },
+    {
+      "comparison": "No prior count",
+      "id": "v52",
+      "name": "Unfinished records",
+      "note": "An import changed the timestamp field halfway through the reporting period.",
+      "priority": "alert",
+      "value": "12"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "Delta Tram · Weekly register · Week 15",
+  "task": "Decide whether a temporary staffing change is justified. Show the limits of the comparison.",
+  "title": "Delays at the river terminal need a targeted response"
+}

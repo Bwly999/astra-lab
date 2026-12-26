@@ -1,0 +1,37 @@
+{
+  "audience": "Regional library director",
+  "caveat": "A late arrival misses the only evening collection.",
+  "decision": "Send the reserve truck to Elm before 16:00.",
+  "kind": "evidence",
+  "language": "en",
+  "metrics": [
+    {
+      "comparison": "Limit 30 min",
+      "id": "m1",
+      "name": "Elm branch",
+      "note": "The driver is still at the depot.",
+      "priority": "alert",
+      "value": "42 min late"
+    },
+    {
+      "comparison": "Limit 30 min",
+      "id": "m2",
+      "name": "Oak branch",
+      "note": "The driver is already en route.",
+      "priority": "normal",
+      "value": "8 min late"
+    },
+    {
+      "comparison": "Until 16:00",
+      "id": "m3",
+      "name": "Reserve truck",
+      "note": "One driver can cover one branch.",
+      "priority": "focus",
+      "value": "Available"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "North Loop · Dispatch board · 14:30",
+  "task": "Decide whether to dispatch the reserve truck. Compare the two branches and identify the cutoff.",
+  "title": "A late truck puts one library at risk"
+}

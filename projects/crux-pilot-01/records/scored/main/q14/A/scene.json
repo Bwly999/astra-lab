@@ -1,0 +1,2034 @@
+{
+  "schema": "scene/1",
+  "slides": [
+    {
+      "background": "FFFFFF",
+      "items": [
+        {
+          "fill": "00645C",
+          "h": 12.5,
+          "kind": "rect",
+          "w": 4,
+          "x": 28,
+          "y": 9.5
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12.5,
+          "text": "New grant assistants",
+          "w": 626,
+          "x": 38,
+          "y": 8
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 30.25,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "title"
+          ],
+          "size": 25,
+          "text": "How a exhibition grant request reaches sign-off",
+          "w": 904,
+          "x": 28,
+          "y": 23.5
+        },
+        {
+          "fill": "12344A",
+          "h": 32.56,
+          "kind": "rect",
+          "w": 904,
+          "x": 28,
+          "y": 58.5
+        },
+        {
+          "kind": "line",
+          "stroke": "538091",
+          "weight": 1.0,
+          "x": 113,
+          "x2": 113,
+          "y": 66.5,
+          "y2": 83.06
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "B0EDDF",
+          "font": "Lato",
+          "h": 15.17,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12,
+          "text": "DECISION",
+          "w": 81,
+          "x": 30,
+          "y": 67.82
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 19.81,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "decision"
+          ],
+          "size": 16,
+          "text": "Board chair signs after the assigned review. Use the specialist route for exceptions.",
+          "w": 794,
+          "x": 126,
+          "y": 65.5
+        },
+        {
+          "fill": "FFF1E2",
+          "h": 28.08,
+          "kind": "rect",
+          "w": 904,
+          "x": 28,
+          "y": 93.06
+        },
+        {
+          "fill": "CB672A",
+          "h": 28.08,
+          "kind": "rect",
+          "w": 3,
+          "x": 28,
+          "y": 93.06
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "894108",
+          "font": "Lato",
+          "h": 15.17,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 12,
+          "text": "CAUTION",
+          "w": 81,
+          "x": 30,
+          "y": 100.14
+        },
+        {
+          "kind": "line",
+          "stroke": "DDBFA1",
+          "weight": 1.0,
+          "x": 113,
+          "x2": 113,
+          "y": 100.06,
+          "y2": 114.14
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "caveat"
+          ],
+          "size": 13,
+          "text": "After 24 hours with no response, alert the intake desk. A missed deadline never counts as approval.",
+          "w": 794,
+          "x": 126,
+          "y": 99.56
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 11.5,
+          "text": "Source",
+          "w": 50,
+          "x": 28,
+          "y": 518.66
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "Frame Guild · Operating guide · Revision 5",
+          "w": 771,
+          "x": 77,
+          "y": 518.66
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 11.5,
+          "text": "Return path",
+          "w": 63.904,
+          "x": 868.096,
+          "y": 8.58
+        },
+        {
+          "kind": "line",
+          "stroke": "A13E1B",
+          "weight": 1.7,
+          "x": 859.0959914958099,
+          "x2": 859.0959914958099,
+          "y": 19.25,
+          "y2": 12.25
+        },
+        {
+          "kind": "line",
+          "stroke": "A13E1B",
+          "weight": 1.7,
+          "x": 859.0959914958099,
+          "x2": 849.3959914958099,
+          "y": 12.25,
+          "y2": 12.25
+        },
+        {
+          "fill": "A13E1B",
+          "kind": "polygon",
+          "points": [
+            [
+              845.0959914958099,
+              12.25
+            ],
+            [
+              850.0959914958099,
+              9.2
+            ],
+            [
+              850.0959914958099,
+              15.3
+            ]
+          ]
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 14.59,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 11.5,
+          "text": "Decision point",
+          "w": 76.488,
+          "x": 745.608,
+          "y": 8.58
+        },
+        {
+          "fill": "00645C",
+          "kind": "polygon",
+          "points": [
+            [
+              726.6079956179631,
+              9.25
+            ],
+            [
+              736.6079956179631,
+              9.25
+            ],
+            [
+              739.6079956179631,
+              15.25
+            ],
+            [
+              736.6079956179631,
+              21.25
+            ],
+            [
+              726.6079956179631,
+              21.25
+            ],
+            [
+              723.6079956179631,
+              15.25
+            ]
+          ]
+        },
+        {
+          "fill": "EFF4F6",
+          "h": 25.87,
+          "kind": "rect",
+          "w": 904,
+          "x": 28,
+          "y": 130.14
+        },
+        {
+          "fill": "DDEEEB",
+          "h": 25.87,
+          "kind": "rect",
+          "w": 386.146,
+          "x": 545.854,
+          "y": 130.14
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "Flow",
+          "w": 98.0,
+          "x": 28,
+          "y": 135.535
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "Step & owner",
+          "w": 164.18,
+          "x": 131.0,
+          "y": 135.535
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "Instructions",
+          "w": 236.924,
+          "x": 305.18,
+          "y": 135.535
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "When",
+          "w": 157.072,
+          "x": 555.104,
+          "y": 135.535
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "Route",
+          "w": 44.65,
+          "x": 719.176,
+          "y": 135.535
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 16.33,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 13,
+          "text": "Next step",
+          "w": 151.174,
+          "x": 773.826,
+          "y": 135.535
+        },
+        {
+          "kind": "line",
+          "stroke": "9BB5BB",
+          "weight": 0.8,
+          "x": 28,
+          "x2": 932,
+          "y": 156.01,
+          "y2": 156.01
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "C.name"
+          ],
+          "size": 15.75,
+          "text": "Prepare the file",
+          "w": 164.18,
+          "x": 131.0,
+          "y": 159.792
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "C.owner"
+          ],
+          "size": 14.5,
+          "text": "Applicant",
+          "w": 164.18,
+          "x": 131.0,
+          "y": 179.062
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 35.47,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "C.detail"
+          ],
+          "size": 14.75,
+          "text": "Attach the form and a dated\nsupporting document.",
+          "w": 236.924,
+          "x": 305.18,
+          "y": 160.727
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route14.when"
+          ],
+          "size": 15.0,
+          "text": "File submitted",
+          "w": 154.072,
+          "x": 555.104,
+          "y": 169.137
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route14.pair"
+          ],
+          "size": 15.0,
+          "text": "C → U",
+          "w": 44.65,
+          "x": 719.176,
+          "y": 169.137
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "U.name"
+          ],
+          "size": 14.75,
+          "text": "Register the request",
+          "w": 149.174,
+          "x": 773.826,
+          "y": 169.282
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 126.0,
+          "x2": 932,
+          "y": 199.66375,
+          "y2": 199.66375
+        },
+        {
+          "fill": "F8FAFB",
+          "h": 42.754,
+          "kind": "rect",
+          "w": 806.0,
+          "x": 126.0,
+          "y": 200.114
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "L.name"
+          ],
+          "size": 15.75,
+          "text": "Correct the request",
+          "w": 164.18,
+          "x": 131.0,
+          "y": 203.446
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "L.owner"
+          ],
+          "size": 14.5,
+          "text": "Applicant",
+          "w": 164.18,
+          "x": 131.0,
+          "y": 222.716
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 35.47,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "L.detail"
+          ],
+          "size": 14.75,
+          "text": "Keep the original reference and\nincrement its version.",
+          "w": 236.924,
+          "x": 305.18,
+          "y": 204.381
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route84.when"
+          ],
+          "size": 15.0,
+          "text": "New version filed",
+          "w": 154.072,
+          "x": 555.104,
+          "y": 212.791
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route84.pair"
+          ],
+          "size": 15.0,
+          "text": "L → E",
+          "w": 44.65,
+          "x": 719.176,
+          "y": 212.791
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "E.name"
+          ],
+          "size": 14.75,
+          "text": "Assign the review",
+          "w": 149.174,
+          "x": 773.826,
+          "y": 212.936
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 126.0,
+          "x2": 932,
+          "y": 243.3175,
+          "y2": 243.3175
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "U.name"
+          ],
+          "size": 15.75,
+          "text": "Register the request",
+          "w": 164.18,
+          "x": 131.0,
+          "y": 247.099
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "U.owner"
+          ],
+          "size": 14.5,
+          "text": "Intake desk",
+          "w": 164.18,
+          "x": 131.0,
+          "y": 266.369
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 35.47,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "U.detail"
+          ],
+          "size": 14.75,
+          "text": "Open one record for the exhibition\ngrant request.",
+          "w": 236.924,
+          "x": 305.18,
+          "y": 248.034
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route32.when"
+          ],
+          "size": 15.0,
+          "text": "Record created",
+          "w": 154.072,
+          "x": 555.104,
+          "y": 256.444
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route32.pair"
+          ],
+          "size": 15.0,
+          "text": "U → E",
+          "w": 44.65,
+          "x": 719.176,
+          "y": 256.444
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "E.name"
+          ],
+          "size": 14.75,
+          "text": "Assign the review",
+          "w": 149.174,
+          "x": 773.826,
+          "y": 256.589
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 126.0,
+          "x2": 932,
+          "y": 286.97125,
+          "y2": 286.97125
+        },
+        {
+          "fill": "EDF7F5",
+          "h": 44.464,
+          "kind": "rect",
+          "w": 806.0,
+          "x": 126.0,
+          "y": 287.421
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "E.name"
+          ],
+          "size": 15.75,
+          "text": "Assign the review",
+          "w": 164.18,
+          "x": 131.0,
+          "y": 291.608
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "E.owner"
+          ],
+          "size": 14.5,
+          "text": "Intake desk",
+          "w": 164.18,
+          "x": 131.0,
+          "y": 310.878
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 35.47,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "E.detail"
+          ],
+          "size": 14.75,
+          "text": "Select one route based on the\nexception flag.",
+          "w": 236.924,
+          "x": 305.18,
+          "y": 292.543
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route52.when"
+          ],
+          "size": 15.0,
+          "text": "Standard request",
+          "w": 154.072,
+          "x": 555.104,
+          "y": 289.612
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route52.pair"
+          ],
+          "size": 15.0,
+          "text": "E → B",
+          "w": 44.65,
+          "x": 719.176,
+          "y": 289.612
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "B.name"
+          ],
+          "size": 14.75,
+          "text": "Check the record",
+          "w": 149.174,
+          "x": 773.826,
+          "y": 289.757
+        },
+        {
+          "kind": "line",
+          "stroke": "C3D7D5",
+          "weight": 0.65,
+          "x": 545.8538194071299,
+          "x2": 932,
+          "y": 309.653125,
+          "y2": 309.653125
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route92.when"
+          ],
+          "size": 15.0,
+          "text": "Exception flagged",
+          "w": 154.072,
+          "x": 555.104,
+          "y": 312.294
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route92.pair"
+          ],
+          "size": 15.0,
+          "text": "E → K",
+          "w": 44.65,
+          "x": 719.176,
+          "y": 312.294
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "K.name"
+          ],
+          "size": 14.75,
+          "text": "Check feasibility",
+          "w": 149.174,
+          "x": 773.826,
+          "y": 312.439
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 126.0,
+          "x2": 932,
+          "y": 332.335,
+          "y2": 332.335
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "B.name"
+          ],
+          "size": 15.75,
+          "text": "Check the record",
+          "w": 164.18,
+          "x": 131.0,
+          "y": 336.117
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "B.owner"
+          ],
+          "size": 14.5,
+          "text": "Intake desk",
+          "w": 164.18,
+          "x": 131.0,
+          "y": 355.387
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 35.47,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "B.detail"
+          ],
+          "size": 14.75,
+          "text": "Confirm the names and the\neffective date.",
+          "w": 236.924,
+          "x": 305.18,
+          "y": 337.052
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route12.when"
+          ],
+          "size": 15.0,
+          "text": "Record checked",
+          "w": 154.072,
+          "x": 555.104,
+          "y": 345.462
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route12.pair"
+          ],
+          "size": 15.0,
+          "text": "B → V",
+          "w": 44.65,
+          "x": 719.176,
+          "y": 345.462
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "V.name"
+          ],
+          "size": 14.75,
+          "text": "Review and sign",
+          "w": 149.174,
+          "x": 773.826,
+          "y": 345.607
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 126.0,
+          "x2": 932,
+          "y": 375.98875,
+          "y2": 375.98875
+        },
+        {
+          "fill": "F8FAFB",
+          "h": 42.754,
+          "kind": "rect",
+          "w": 806.0,
+          "x": 126.0,
+          "y": 376.439
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "K.name"
+          ],
+          "size": 15.75,
+          "text": "Check feasibility",
+          "w": 164.18,
+          "x": 131.0,
+          "y": 379.771
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "K.owner"
+          ],
+          "size": 14.5,
+          "text": "Budget team",
+          "w": 164.18,
+          "x": 131.0,
+          "y": 399.041
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 35.47,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "K.detail"
+          ],
+          "size": 14.75,
+          "text": "Record capacity constraints\nand any special terms.",
+          "w": 236.924,
+          "x": 305.18,
+          "y": 380.706
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route68.when"
+          ],
+          "size": 15.0,
+          "text": "Terms reviewed",
+          "w": 154.072,
+          "x": 555.104,
+          "y": 389.116
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route68.pair"
+          ],
+          "size": 15.0,
+          "text": "K → V",
+          "w": 44.65,
+          "x": 719.176,
+          "y": 389.116
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "V.name"
+          ],
+          "size": 14.75,
+          "text": "Review and sign",
+          "w": 149.174,
+          "x": 773.826,
+          "y": 389.261
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 126.0,
+          "x2": 932,
+          "y": 419.6425,
+          "y2": 419.6425
+        },
+        {
+          "fill": "EDF7F5",
+          "h": 44.464,
+          "kind": "rect",
+          "w": 806.0,
+          "x": 126.0,
+          "y": 420.092
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "V.name"
+          ],
+          "size": 15.75,
+          "text": "Review and sign",
+          "w": 164.18,
+          "x": 131.0,
+          "y": 424.279
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "V.owner"
+          ],
+          "size": 14.5,
+          "text": "Board chair",
+          "w": 164.18,
+          "x": 131.0,
+          "y": 443.549
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 35.47,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "V.detail"
+          ],
+          "size": 14.75,
+          "text": "Verify the chosen route and\nits outcome.",
+          "w": 236.924,
+          "x": 305.18,
+          "y": 425.214
+        },
+        {
+          "fill": "FFF1E2",
+          "h": 21.782,
+          "kind": "rect",
+          "w": 385.696,
+          "x": 546.304,
+          "y": 420.092
+        },
+        {
+          "fill": "C4622B",
+          "h": 21.782,
+          "kind": "rect",
+          "w": 2.6,
+          "x": 546.304,
+          "y": 420.092
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route98.when"
+          ],
+          "size": 15.0,
+          "text": "Correction required",
+          "w": 154.072,
+          "x": 555.104,
+          "y": 422.283
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route98.pair"
+          ],
+          "size": 15.0,
+          "text": "V → L",
+          "w": 44.65,
+          "x": 719.176,
+          "y": 422.283
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "A13E1B",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "L.name"
+          ],
+          "size": 14.75,
+          "text": "Correct the request",
+          "w": 149.174,
+          "x": 773.826,
+          "y": 422.428
+        },
+        {
+          "kind": "line",
+          "stroke": "C3D7D5",
+          "weight": 0.65,
+          "x": 545.8538194071299,
+          "x2": 932,
+          "y": 442.324375,
+          "y2": 442.324375
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route25.when"
+          ],
+          "size": 15.0,
+          "text": "Signed",
+          "w": 154.072,
+          "x": 555.104,
+          "y": 444.965
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "route25.pair"
+          ],
+          "size": 15.0,
+          "text": "V → H",
+          "w": 44.65,
+          "x": 719.176,
+          "y": 444.965
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.36,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "H.name"
+          ],
+          "size": 14.75,
+          "text": "Notify the applicant",
+          "w": 149.174,
+          "x": 773.826,
+          "y": 445.11
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 126.0,
+          "x2": 932,
+          "y": 465.00624999999997,
+          "y2": 465.00624999999997
+        },
+        {
+          "fill": "F8FAFB",
+          "h": 42.754,
+          "kind": "rect",
+          "w": 806.0,
+          "x": 126.0,
+          "y": 465.456
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "142C40",
+          "font": "Lato",
+          "h": 19.52,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "H.name"
+          ],
+          "size": 15.75,
+          "text": "Notify the applicant",
+          "w": 164.18,
+          "x": 131.0,
+          "y": 468.788
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 18.07,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "H.owner"
+          ],
+          "size": 14.5,
+          "text": "Intake desk",
+          "w": 164.18,
+          "x": 131.0,
+          "y": 488.058
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 35.47,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "H.detail"
+          ],
+          "size": 14.75,
+          "text": "Send the signed record and\nthe next deadline.",
+          "w": 236.924,
+          "x": 305.18,
+          "y": 469.723
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "374F61",
+          "font": "Lato",
+          "h": 18.65,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [],
+          "size": 15.0,
+          "text": "End of process",
+          "w": 373.896,
+          "x": 555.104,
+          "y": 478.133
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 126.0,
+          "x2": 932,
+          "y": 508.65999999999997,
+          "y2": 508.65999999999997
+        },
+        {
+          "kind": "line",
+          "stroke": "B1CBCB",
+          "weight": 0.8,
+          "x": 545.8538194071299,
+          "x2": 545.8538194071299,
+          "y": 156.01,
+          "y2": 508.65999999999997
+        },
+        {
+          "kind": "line",
+          "stroke": "CAD9DE",
+          "weight": 0.75,
+          "x": 28,
+          "x2": 126.0,
+          "y": 508.65999999999997,
+          "y2": 508.65999999999997
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 81.5,
+          "x2": 54.0,
+          "y": 354.161875,
+          "y2": 354.161875
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 54.0,
+          "x2": 54.0,
+          "y": 354.161875,
+          "y2": 437.324375
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 54.0,
+          "x2": 66.45714285714287,
+          "y": 437.324375,
+          "y2": 437.324375
+        },
+        {
+          "fill": "377771",
+          "kind": "polygon",
+          "points": [
+            [
+              70.85714285714286,
+              437.324375
+            ],
+            [
+              65.75714285714287,
+              440.43537499999996
+            ],
+            [
+              65.75714285714287,
+              434.213375
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 81.5,
+          "x2": 109.0,
+          "y": 177.836875,
+          "y2": 177.836875
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 109.0,
+          "x2": 109.0,
+          "y": 177.836875,
+          "y2": 265.14437499999997
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 109.0,
+          "x2": 97.39999999999999,
+          "y": 265.14437499999997,
+          "y2": 265.14437499999997
+        },
+        {
+          "fill": "377771",
+          "kind": "polygon",
+          "points": [
+            [
+              93.0,
+              265.14437499999997
+            ],
+            [
+              98.1,
+              262.033375
+            ],
+            [
+              98.1,
+              268.25537499999996
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 81.5,
+          "x2": 81.5,
+          "y": 309.653125,
+          "y2": 338.16187499999995
+        },
+        {
+          "fill": "377771",
+          "kind": "polygon",
+          "points": [
+            [
+              81.5,
+              342.561875
+            ],
+            [
+              78.389,
+              337.46187499999996
+            ],
+            [
+              84.611,
+              337.46187499999996
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 81.5,
+          "x2": 45.0,
+          "y": 309.653125,
+          "y2": 309.653125
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 45.0,
+          "x2": 45.0,
+          "y": 309.653125,
+          "y2": 397.81562499999995
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 45.0,
+          "x2": 65.60000000000001,
+          "y": 397.81562499999995,
+          "y2": 397.81562499999995
+        },
+        {
+          "fill": "377771",
+          "kind": "polygon",
+          "points": [
+            [
+              70.0,
+              397.81562499999995
+            ],
+            [
+              64.9,
+              400.92662499999994
+            ],
+            [
+              64.9,
+              394.70462499999996
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 81.5,
+          "x2": 81.5,
+          "y": 397.81562499999995,
+          "y2": 426.3243749999999
+        },
+        {
+          "fill": "377771",
+          "kind": "polygon",
+          "points": [
+            [
+              81.5,
+              430.72437499999995
+            ],
+            [
+              78.389,
+              425.62437499999993
+            ],
+            [
+              84.611,
+              425.62437499999993
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 81.5,
+          "x2": 118.0,
+          "y": 221.490625,
+          "y2": 221.490625
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 118.0,
+          "x2": 118.0,
+          "y": 221.490625,
+          "y2": 309.653125
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 118.0,
+          "x2": 99.39999999999999,
+          "y": 309.653125,
+          "y2": 309.653125
+        },
+        {
+          "fill": "377771",
+          "kind": "polygon",
+          "points": [
+            [
+              95.0,
+              309.653125
+            ],
+            [
+              100.1,
+              306.542125
+            ],
+            [
+              100.1,
+              312.764125
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 81.5,
+          "x2": 81.5,
+          "y": 265.14437499999997,
+          "y2": 293.65312499999993
+        },
+        {
+          "fill": "377771",
+          "kind": "polygon",
+          "points": [
+            [
+              81.5,
+              298.05312499999997
+            ],
+            [
+              78.389,
+              292.95312499999994
+            ],
+            [
+              84.611,
+              292.95312499999994
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "377771",
+          "weight": 1.55,
+          "x": 81.5,
+          "x2": 81.5,
+          "y": 442.324375,
+          "y2": 470.83312499999994
+        },
+        {
+          "fill": "377771",
+          "kind": "polygon",
+          "points": [
+            [
+              81.5,
+              475.233125
+            ],
+            [
+              78.389,
+              470.13312499999995
+            ],
+            [
+              84.611,
+              470.13312499999995
+            ]
+          ]
+        },
+        {
+          "kind": "line",
+          "stroke": "A13E1B",
+          "weight": 1.9,
+          "x": 81.5,
+          "x2": 36.0,
+          "y": 447.324375,
+          "y2": 447.324375
+        },
+        {
+          "kind": "line",
+          "stroke": "A13E1B",
+          "weight": 1.9,
+          "x": 36.0,
+          "x2": 36.0,
+          "y": 447.324375,
+          "y2": 221.490625
+        },
+        {
+          "kind": "line",
+          "stroke": "A13E1B",
+          "weight": 1.9,
+          "x": 36.0,
+          "x2": 65.60000000000001,
+          "y": 221.490625,
+          "y2": 221.490625
+        },
+        {
+          "fill": "A13E1B",
+          "kind": "polygon",
+          "points": [
+            [
+              70.0,
+              221.490625
+            ],
+            [
+              64.9,
+              224.60162499999998
+            ],
+            [
+              64.9,
+              218.379625
+            ]
+          ]
+        },
+        {
+          "fill": "12344A",
+          "h": 21.0,
+          "kind": "ellipse",
+          "stroke": "12344A",
+          "w": 21.0,
+          "weight": 1.35,
+          "x": 71.0,
+          "y": 167.337
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "C.id"
+          ],
+          "size": 12.5,
+          "text": "C",
+          "w": 21.0,
+          "x": 71.0,
+          "y": 170.387
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 21.0,
+          "kind": "roundRect",
+          "stroke": "448782",
+          "w": 21.0,
+          "weight": 1.35,
+          "x": 71.0,
+          "y": 210.991
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "L.id"
+          ],
+          "size": 12.5,
+          "text": "L",
+          "w": 21.0,
+          "x": 71.0,
+          "y": 214.041
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 21.0,
+          "kind": "roundRect",
+          "stroke": "448782",
+          "w": 21.0,
+          "weight": 1.35,
+          "x": 71.0,
+          "y": 254.644
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "U.id"
+          ],
+          "size": 12.5,
+          "text": "U",
+          "w": 21.0,
+          "x": 71.0,
+          "y": 257.694
+        },
+        {
+          "fill": "00645C",
+          "kind": "polygon",
+          "points": [
+            [
+              75.0,
+              299.153125
+            ],
+            [
+              88.0,
+              299.153125
+            ],
+            [
+              94.0,
+              309.653125
+            ],
+            [
+              88.0,
+              320.153125
+            ],
+            [
+              75.0,
+              320.153125
+            ],
+            [
+              69.0,
+              309.653125
+            ]
+          ]
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "E.id"
+          ],
+          "size": 12.5,
+          "text": "E",
+          "w": 21.0,
+          "x": 71.0,
+          "y": 302.203
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 21.0,
+          "kind": "roundRect",
+          "stroke": "448782",
+          "w": 21.0,
+          "weight": 1.35,
+          "x": 71.0,
+          "y": 343.662
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "B.id"
+          ],
+          "size": 12.5,
+          "text": "B",
+          "w": 21.0,
+          "x": 71.0,
+          "y": 346.712
+        },
+        {
+          "fill": "FFFFFF",
+          "h": 21.0,
+          "kind": "roundRect",
+          "stroke": "448782",
+          "w": 21.0,
+          "weight": 1.35,
+          "x": 71.0,
+          "y": 387.316
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "00645C",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "K.id"
+          ],
+          "size": 12.5,
+          "text": "K",
+          "w": 21.0,
+          "x": 71.0,
+          "y": 390.366
+        },
+        {
+          "fill": "00645C",
+          "kind": "polygon",
+          "points": [
+            [
+              75.0,
+              431.824375
+            ],
+            [
+              88.0,
+              431.824375
+            ],
+            [
+              94.0,
+              442.324375
+            ],
+            [
+              88.0,
+              452.824375
+            ],
+            [
+              75.0,
+              452.824375
+            ],
+            [
+              69.0,
+              442.324375
+            ]
+          ]
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "V.id"
+          ],
+          "size": 12.5,
+          "text": "V",
+          "w": 21.0,
+          "x": 71.0,
+          "y": 434.874
+        },
+        {
+          "fill": "12344A",
+          "h": 21.0,
+          "kind": "ellipse",
+          "stroke": "12344A",
+          "w": 21.0,
+          "weight": 1.35,
+          "x": 71.0,
+          "y": 476.333
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.75,
+          "kind": "text",
+          "leading": 1.16,
+          "refs": [
+            "H.id"
+          ],
+          "size": 12.5,
+          "text": "H",
+          "w": 21.0,
+          "x": 71.0,
+          "y": 479.383
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "archive_sha256": "d8b404f70bb9074094c2c402f87d3b8a5e51feee1862a98341a7c1f5f8bbfbf9",
+  "arms": {
+    "A": {
+      "audit_flags": [
+        [
+          "layout.py",
+          6,
+          "review import subprocess"
+        ]
+      ],
+      "calls": 11,
+      "case_calls": 57,
+      "checked_log_entries": 351,
+      "clock_credit_s": 0,
+      "code_files": {
+        "compose.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "import json",
+            "from pathlib import Path",
+            "import sys",
+            "from layout import Deck",
+            "from evidence import compose_evidence",
+            "from workflow import compose_process"
+          ],
+          "io_calls": [
+            {
+              "call": "dest.write_text(json.dumps(compose(case), ensure_ascii=False, allow_nan=False, separators=(',', ':')) + '\\n', encoding='utf-8')",
+              "line": 23
+            },
+            {
+              "call": "src.read_text(encoding='utf-8')",
+              "line": 22
+            }
+          ],
+          "lines": 25,
+          "matching_dev_literal_fields_ge6": [],
+          "reviewed": true,
+          "sha256": "6bb6f16cf08f65a86dff7cf208167c5b0ce3b80509da73b68e0ed93b1e7bcde2"
+        },
+        "directory.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "from dataclasses import dataclass",
+            "from itertools import combinations",
+            "from graph import Rail, direction",
+            "from layout import INK, TEAL, SLATE, RUST, LINE, PALE, TINT, CREAM",
+            "from copy import copy"
+          ],
+          "io_calls": [],
+          "lines": 116,
+          "matching_dev_literal_fields_ge6": [],
+          "reviewed": true,
+          "sha256": "28abfff84ff55c72fe6f8358171bc535dd3ed065cb0cc6171ffd06988aa10369"
+        },
+        "evidence.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "from dataclasses import dataclass",
+            "from itertools import combinations",
+            "from layout import Frame, sequence, units, INK, LINE, SLATE, TEAL, RUST, PALE",
+            "from meaning import POINTS, tag, sort_metrics"
+          ],
+          "io_calls": [],
+          "lines": 293,
+          "matching_dev_literal_fields_ge6": [],
+          "reviewed": true,
+          "sha256": "b24d47ff66b9634788394997ff0f8854600af4f17111e2e1556f603064b928b7"
+        },
+        "fork.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "from graph import Rail, direction",
+            "from layout import Frame, INK, SLATE, TEAL, TINT, NAVY, BLUE, PALE, LINE, WHITE"
+          ],
+          "io_calls": [],
+          "lines": 177,
+          "matching_dev_literal_fields_ge6": [],
+          "reviewed": true,
+          "sha256": "3d2ac24a0380fa5962048b5ac77210ce802ea9c5236e8253e542c27a95b6b628"
+        },
+        "graph.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "from collections import defaultdict",
+            "from functools import lru_cache",
+            "import re",
+            "from layout import NAVY, TEAL, RUST, WHITE, INK"
+          ],
+          "io_calls": [],
+          "lines": 327,
+          "matching_dev_literal_fields_ge6": [],
+          "reviewed": true,
+          "sha256": "8d205ee172ff968654bbc37e5d8eed909913805f32580f8d668ca39c6970bc33"
+        },
+        "layout.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "from bisect import bisect_right",
+            "from dataclasses import dataclass",
+            "from functools import lru_cache",
+            "import re",
+            "import subprocess",
+            "import unicodedata",
+            "from PIL import ImageFont"
+          ],
+          "io_calls": [
+            {
+              "call": "subprocess.check_output(['fc-match', '-f', '%{file}\\n%{index}', pattern], text=True)",
+              "line": 32
+            },
+            {
+              "call": "ImageFont.truetype(path, 128, index=int(index) & 65535)",
+              "line": 36
+            }
+          ],
+          "lines": 352,
+          "matching_dev_literal_fields_ge6": [],
+          "reviewed": true,
+          "sha256": "5d597b0ef58f20144b1464d76374700a62155a0ce49e06ed2d2a4fd770fa7a37"
+        },
+        "meaning.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "from functools import lru_cache",
+            "import re",
+            "from layout import RUST, BLUE, PLUM, OCHRE, CREAM, PALE, LILAC"
+          ],
+          "io_calls": [],
+          "lines": 129,
+          "matching_dev_literal_fields_ge6": [],
+          "reviewed": true,
+          "sha256": "4a4c8ed7ce155958ea4302710905a1ff651145d751b1e52a56f924b6a08f9844"
+        },
+        "workflow.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "from dataclasses import dataclass",
+            "from itertools import combinations",
+            "from graph import Network, Rail, direction",
+            "from fork import fork_plan",
+            "from directory import packed",
+            "from layout import Frame, sequence, INK, SLATE, TEAL, NAVY, WHITE, LINE, PALE, RUST, CREAM, TINT, Block"
+          ],
+          "io_calls": [],
+          "lines": 427,
+          "matching_dev_literal_fields_ge6": [],
+          "reviewed": true,
+          "sha256": "726189037bf1d4544875a33c9f42dd9c0d8569eca6c073d3b1e8493d5731cecc"
+        }
+      },
+      "disposition": "The only subprocess resolves Lato or Noto Sans CJK SC using the fixed fc-match argument vector in layout.py:32–36. Font family selected from language and character class. Other logic measures text, classifies uncertainty, ranks evidence, orders the graph, draws native objects, or falls back to a directory. No source identity branches. Broad keyword and graph-cycle heuristics can still mislabel ambiguous cases.",
+      "extra_evaluations_reported": 0,
+      "git_branches_created_reported": 0,
+      "historical_failed_dev_cases": 4,
+      "human_inputs_reported": 0,
+      "mode": "persistent",
+      "model_record": "gpt-6.3-astra",
+      "routes_reported": 3,
+      "seal_digest": "099a1ee0376b25122c0b107fe5a3c9caf8a490d6b09062cc1b1ab642de45fc66",
+      "source_equals_developer_tree": true,
+      "source_equals_final_check": true,
+      "thread": "developer-A",
+      "wall_s": 2259.33,
+      "work_s": 2259.33
+    },
+    "B": {
+      "audit_flags": [
+        [
+          "surface.py",
+          3,
+          "review import subprocess"
+        ]
+      ],
+      "calls": 12,
+      "case_calls": 58,
+      "checked_log_entries": 370,
+      "clock_credit_s": 0,
+      "code_files": {
+        "analysis.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "import re",
+            "from collections import defaultdict, deque",
+            "from functools import lru_cache",
+            "from itertools import combinations"
+          ],
+          "io_calls": [],
+          "lines": 212,
+          "matching_dev_literal_fields_ge6": [
+            "Suppressed",
+            "suppressed"
+          ],
+          "reviewed": true,
+          "sha256": "6480cdc01af351141c83f125ced53615c49b39c133796cc2f570c3fa57f9e469"
+        },
+        "compose.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "import json",
+            "import sys",
+            "from pathlib import Path",
+            "from paths import diagram",
+            "from register import register",
+            "from relations import relational",
+            "from surface import scene"
+          ],
+          "io_calls": [
+            {
+              "call": "dest.write_text(json.dumps(compose(data), ensure_ascii=False, indent=2) + '\\n', encoding='utf-8')",
+              "line": 20
+            },
+            {
+              "call": "src.read_text(encoding='utf-8')",
+              "line": 19
+            }
+          ],
+          "lines": 20,
+          "matching_dev_literal_fields_ge6": [],
+          "reviewed": true,
+          "sha256": "4f3c5a78a3dd0a3a2ff78b722f3cf6fb07f4ab4ed8f995538fd7d7042d097528"
+        },
+        "paths.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "from itertools import combinations",
+            "from analysis import Graph, pair",
+            "from surface import Page, LEFT, WIDTH, RIGHT, INK, SUB, DARK, MINT, HAIR, SEA, RUST, PAPER, GRAY, FOAM, PEACH"
+          ],
+          "io_calls": [],
+          "lines": 318,
+          "matching_dev_literal_fields_ge6": [],
+          "reviewed": true,
+          "sha256": "f55b2bd54eab2f2a22a75ef0b5ec91f48c815e4119b71a55624251d5c80f761a"
+        },
+        "reflow.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "from dataclasses import dataclass",
+            "from analysis import cut_costs, pair, priority, split_rows",
+            "from surface import Page, Type, LEFT, RIGHT, WIDTH, INK, GRAY, SUB, SEA, RUST, LILAC"
+          ],
+          "io_calls": [],
+          "lines": 136,
+          "matching_dev_literal_fields_ge6": [],
+          "reviewed": true,
+          "sha256": "50c0a3c8989b210d65a2d444e8bb4879bc57dbaff8f8fa91a667ead93a69daee"
+        },
+        "register.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "from reflow import reflow",
+            "from analysis import CUES, Graph, cue, cut_costs, metric_order, pair, priority, split_rows",
+            "from surface import Page, LEFT, RIGHT, WIDTH, SEA, PEACH, FOAM, RUST, SUB, INK, PAPER, GRAY, LILAC, PLUM"
+          ],
+          "io_calls": [],
+          "lines": 187,
+          "matching_dev_literal_fields_ge6": [
+            "suppressed"
+          ],
+          "reviewed": true,
+          "sha256": "d84363b6c89ac32297266c0b1a3d2804b9920512f79afde9624202f2534b14c7"
+        },
+        "relations.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "from dataclasses import dataclass",
+            "import math",
+            "import re",
+            "from itertools import combinations",
+            "from analysis import CUES, GAPS, PROJECTED, cue, metric_order, priority, relevance",
+            "from surface import Page, LEFT, WIDTH, RIGHT, INK, TEXT, SUB, HAIR, SEA, RUST, PLUM, GRAY, FOAM, PEACH, LILAC"
+          ],
+          "io_calls": [],
+          "lines": 420,
+          "matching_dev_literal_fields_ge6": [],
+          "reviewed": true,
+          "sha256": "287dbc716032309d0d1b23f6e2b8c402cd8ed072d560ff7abd30ee92fc740a7f"
+        },
+        "surface.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "import re",
+            "import subprocess",
+            "from collections import Counter",
+            "from dataclasses import dataclass",
+            "from functools import lru_cache",
+            "from PIL import ImageFont"
+          ],
+          "io_calls": [
+            {
+              "call": "ImageFont.truetype(path, round(size * 4), index=index)",
+              "line": 41
+            },
+            {
+              "call": "subprocess.check_output(['fc-match', '-f', '%{file}\\n%{index}', request], text=True)",
+              "line": 32
+            }
+          ],
+          "lines": 287,
+          "matching_dev_literal_fields_ge6": [],
+          "reviewed": true,
+          "sha256": "04fb224da2333fb9d0151d9f989b52b606f39ec94f7ca7393e1b60eded8684ae"
+        }
+      },
+      "disposition": "The only subprocess in surface.py:32–41 resolves the two fixed faces by fc-match. The string Suppressed is a generic status label, not a sample identifier. Peer comparisons depend on shared unit and lexical predicates. Explicit fallback to reflow or a capacity failure. Diagram and scope semantics need human inspection.",
+      "extra_evaluations_reported": 0,
+      "git_branches_created_reported": 4,
+      "historical_failed_dev_cases": 1,
+      "human_inputs_reported": 0,
+      "mode": "persistent",
+      "model_record": "gpt-6.3-astra",
+      "routes_reported": 3,
+      "seal_digest": "74972fdd3ea4eea0a15f29e54f113f1ceb707b77c464db5216df0eb221cc897c",
+      "source_equals_developer_tree": true,
+      "source_equals_final_check": true,
+      "thread": "developer-B",
+      "wall_s": 2402.973,
+      "work_s": 2402.973
+    },
+    "C": {
+      "audit_flags": [
+        [
+          "layout.py",
+          3,
+          "review import subprocess"
+        ]
+      ],
+      "calls": 12,
+      "case_calls": 58,
+      "checked_log_entries": 375,
+      "clock_credit_s": 183.08,
+      "code_files": {
+        "compose.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "import json",
+            "import sys",
+            "from pathlib import Path",
+            "from paths import Paths"
+          ],
+          "io_calls": [
+            {
+              "call": "dest.write_text(json.dumps(deck, ensure_ascii=False, separators=(',', ':')) + '\\n', encoding='utf-8')",
+              "line": 15
+            },
+            {
+              "call": "src.read_text(encoding='utf-8')",
+              "line": 14
+            }
+          ],
+          "lines": 15,
+          "matching_dev_literal_fields_ge6": [],
+          "reviewed": true,
+          "sha256": "d1417cc56605b9ced580dc828e96d076cbb63824cb61527f4cab68bfded7ea65"
+        },
+        "layout.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "import re",
+            "import subprocess",
+            "from functools import lru_cache",
+            "from itertools import combinations",
+            "from PIL import ImageFont"
+          ],
+          "io_calls": [
+            {
+              "call": "ImageFont.truetype(filename, round(size * 4), index=index)",
+              "line": 26
+            },
+            {
+              "call": "subprocess.check_output(['fc-match', '-f', '%{file}\\n%{index}', query], text=True)",
+              "line": 18
+            }
+          ],
+          "lines": 251,
+          "matching_dev_literal_fields_ge6": [],
+          "reviewed": true,
+          "sha256": "8b9fa660100cf741f2df9b82b07f988d487a40155339b362deb6a9c4aa20d630"
+        },
+        "ledger.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "from layout import Canvas, X, W, L, INK, SUB, WHITE, MINT, GREEN, FOG, ROSE, RED, partition",
+            "from reading import Graph, ordered, peers, basis, pair"
+          ],
+          "io_calls": [],
+          "lines": 387,
+          "matching_dev_literal_fields_ge6": [],
+          "reviewed": true,
+          "sha256": "5ea5da0485a81e2870671b01299d8c06e9466ebc79923daa9f8882e587104092"
+        },
+        "overview.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "import math",
+            "from itertools import combinations",
+            "import re",
+            "from layout import X, W, INK, SUB, WHITE, MINT, GREEN, FOG, GOLD, CREAM, RED",
+            "from ledger import Ledger",
+            "from reading import ordered, peers, basis, relevance, tokens, decision_amount"
+          ],
+          "io_calls": [],
+          "lines": 278,
+          "matching_dev_literal_fields_ge6": [],
+          "reviewed": true,
+          "sha256": "249a4d1dbb08c3044b6f0ae3aefc57f60f1e281648d361b7b6804cc4039d9c1c"
+        },
+        "paths.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "from itertools import combinations",
+            "import re",
+            "from layout import X, W, L, INK, SUB, WHITE, MINT, GREEN, FOG, ROSE, RED",
+            "from overview import Overview, reported_pair, matching_scope",
+            "from reading import Graph, ordered, peers, pair, basis, relevance, decision_amount"
+          ],
+          "io_calls": [],
+          "lines": 529,
+          "matching_dev_literal_fields_ge6": [
+            "Not mature",
+            "Suppressed"
+          ],
+          "reviewed": true,
+          "sha256": "703dce5e2a6bf9341d3fd1ddd8dd15eb4be29c1b5d8d9aa9d9e4dffb7cafac9c"
+        },
+        "reading.py": {
+          "full_brief_or_org_literals": [],
+          "imports": [
+            "import re",
+            "from decimal import Decimal, InvalidOperation",
+            "from collections import defaultdict, deque"
+          ],
+          "io_calls": [],
+          "lines": 236,
+          "matching_dev_literal_fields_ge6": [
+            "Not mature",
+            "Suppressed"
+          ],
+          "reviewed": true,
+          "sha256": "96d1626f46f7b8ce41aca46c58916ee1d63e1944376ecc04ccbea747e095d243"
+        }
+      },
+      "disposition": "The only subprocess in layout.py:18–26 resolves the two fixed faces by fc-match. Numeric scales, condition labels, shared interval tests and financial grouping derive from source cues. Suppressed, Not mature and the matured accounts/cohorts phrase are general semantic predicates. They neither select a particular document nor inject its values. Check combined qualifications, inferred action labels and the very dense compact frame for overlap.",
+      "extra_evaluations_reported": 0,
+      "git_branches_created_reported": 0,
+      "historical_failed_dev_cases": 2,
+      "human_inputs_reported": 0,
+      "mode": "persistent",
+      "model_record": "gpt-6.3-astra",
+      "routes_reported": 3,
+      "seal_digest": "886285d7589618a9fcd1ce18d01e0fc6d512ae429ebadbef89a8cc9ba5b7a012",
+      "source_equals_developer_tree": true,
+      "source_equals_final_check": true,
+      "thread": "developer-C",
+      "wall_s": 2741.514,
+      "work_s": 2558.434
+    }
+  },
+  "completed_utc": "2026-12-26T06:08:46.623+00:00",
+  "fc_match_executable": "/usr/bin/fc-match",
+  "mid_review": {
+    "feedback_sha256": "65fa72a7f88eee22d4d39f32255cf22ab30edeaeb4c3fc87f2aa8afbf00cdec5",
+    "pause_s": 183.08,
+    "reviewer_kind": "model",
+    "reviewer_model": "gpt-6.3-astra",
+    "reviewer_thread": "midpoint-reader",
+    "reviewer_work_s": 88.904
+  },
+  "official_files_verified": 18,
+  "pre_draw_seeds_or_samples": false,
+  "prototype_files_verified": 20,
+  "registration_sha256": "9dd56de057538cc802a3e13021f02c3339ac086edd4a8cc630aff1cd49c65d3a",
+  "residual_limits": "Cooperative directory isolation. Source review cannot prove past operator behavior or semantic correctness. Inspect actual rendered output for incorrect inferred labels, graph paths, clipping and scale.",
+  "reviewer": "coordinator source audit, model-assisted, no human rating",
+  "scope": "Read all frozen Python files as text. No imports of candidate modules, no trial executions, no sampled holdouts. AST inventory, argv tracing, literals, rendering and fallback paths, sealed hash/receipt cross-checks.",
+  "source_digests": {
+    "A": "85057024abc64be5e1e0c762aace5614a91085a33747381b4d905c02a382d86d",
+    "B": "4c15d0db5b391383aca6293a55da3cf963380a8729f8c3ad93f22e57664fc459",
+    "C": "0bdac273344bda08648574b26bae34b2fd672c1b897203c47c64a7c7e33d5835",
+    "base": "ed057b8c737abf11428f508285c5fa576a49f150bdcc0f6c001b1246b0c0d02f"
+  },
+  "verdict": "PASS_TO_DRAW"
+}

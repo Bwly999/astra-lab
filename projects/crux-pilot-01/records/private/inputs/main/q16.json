@@ -1,0 +1,93 @@
+{
+  "audience": "Freight agents",
+  "caveat": "After 12 hours with no response, alert the port desk. A missed deadline never counts as approval.",
+  "decision": "Harbor lead signs after the assigned review. Use the specialist route for exceptions.",
+  "edges": [
+    {
+      "from": "A",
+      "id": "route31",
+      "to": "T",
+      "when": "Signed"
+    },
+    {
+      "from": "L",
+      "id": "route20",
+      "to": "P",
+      "when": "Standard request"
+    },
+    {
+      "from": "L",
+      "id": "route65",
+      "to": "X",
+      "when": "Exception flagged"
+    },
+    {
+      "from": "H",
+      "id": "route11",
+      "to": "L",
+      "when": "Record created"
+    },
+    {
+      "from": "P",
+      "id": "route72",
+      "to": "A",
+      "when": "Record checked"
+    },
+    {
+      "from": "X",
+      "id": "route76",
+      "to": "A",
+      "when": "Terms reviewed"
+    }
+  ],
+  "kind": "process",
+  "language": "en",
+  "nodes": [
+    {
+      "detail": "Open one record for the freight permit request.",
+      "id": "H",
+      "name": "Register the request",
+      "owner": "Port desk",
+      "type": "start"
+    },
+    {
+      "detail": "Select one route based on the exception flag.",
+      "id": "L",
+      "name": "Assign the review",
+      "owner": "Port desk",
+      "type": "gate"
+    },
+    {
+      "detail": "Confirm the names and the effective date.",
+      "id": "P",
+      "name": "Check the record",
+      "owner": "Port desk",
+      "type": "action"
+    },
+    {
+      "detail": "Record capacity constraints and any special terms.",
+      "id": "X",
+      "name": "Check feasibility",
+      "owner": "Load planner",
+      "type": "action"
+    },
+    {
+      "detail": "Verify the chosen route and its outcome.",
+      "id": "A",
+      "name": "Review and sign",
+      "owner": "Harbor lead",
+      "type": "gate"
+    },
+    {
+      "detail": "Send the signed record and the next deadline.",
+      "id": "T",
+      "name": "Notify the applicant",
+      "owner": "Port desk",
+      "type": "end"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "Cardinal Ferry · Operating guide · Revision 11",
+  "task": "Show who can approve the request, which reviews are required, and how to handle an exception.",
+  "title": "How a freight permit request reaches sign-off"
+}

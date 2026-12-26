@@ -1,0 +1,125 @@
+{
+  "audience": "Event coordinators",
+  "caveat": "After 12 hours with no response, alert the booking desk. A missed deadline never counts as approval.",
+  "decision": "Events lead signs after the assigned review. Use the specialist route for exceptions.",
+  "edges": [
+    {
+      "from": "D",
+      "id": "route12",
+      "to": "J",
+      "when": "Record created"
+    },
+    {
+      "from": "G",
+      "id": "route81",
+      "to": "L",
+      "when": "Correction required"
+    },
+    {
+      "from": "G",
+      "id": "route54",
+      "to": "W",
+      "when": "Signed"
+    },
+    {
+      "from": "C",
+      "id": "route92",
+      "to": "G",
+      "when": "Terms reviewed"
+    },
+    {
+      "from": "J",
+      "id": "route89",
+      "to": "C",
+      "when": "Exception flagged"
+    },
+    {
+      "from": "U",
+      "id": "route76",
+      "to": "D",
+      "when": "File submitted"
+    },
+    {
+      "from": "L",
+      "id": "route95",
+      "to": "J",
+      "when": "New version filed"
+    },
+    {
+      "from": "X",
+      "id": "route94",
+      "to": "G",
+      "when": "Record checked"
+    },
+    {
+      "from": "J",
+      "id": "route58",
+      "to": "X",
+      "when": "Standard request"
+    }
+  ],
+  "kind": "process",
+  "language": "en",
+  "nodes": [
+    {
+      "detail": "Attach the form and a dated supporting document.",
+      "id": "U",
+      "name": "Prepare the file",
+      "owner": "Applicant",
+      "type": "start"
+    },
+    {
+      "detail": "Verify the chosen route and its outcome.",
+      "id": "G",
+      "name": "Review and sign",
+      "owner": "Events lead",
+      "type": "gate"
+    },
+    {
+      "detail": "Open one record for the venue booking request.",
+      "id": "D",
+      "name": "Register the request",
+      "owner": "Booking desk",
+      "type": "action"
+    },
+    {
+      "detail": "Select one route based on the exception flag.",
+      "id": "J",
+      "name": "Assign the review",
+      "owner": "Booking desk",
+      "type": "gate"
+    },
+    {
+      "detail": "Confirm the names and the effective date.",
+      "id": "X",
+      "name": "Check the record",
+      "owner": "Booking desk",
+      "type": "action"
+    },
+    {
+      "detail": "Send the signed record and the next deadline.",
+      "id": "W",
+      "name": "Notify the applicant",
+      "owner": "Booking desk",
+      "type": "end"
+    },
+    {
+      "detail": "Keep the original reference and increment its version.",
+      "id": "L",
+      "name": "Correct the request",
+      "owner": "Applicant",
+      "type": "action"
+    },
+    {
+      "detail": "Record capacity constraints and any special terms.",
+      "id": "C",
+      "name": "Check feasibility",
+      "owner": "Site manager",
+      "type": "action"
+    }
+  ],
+  "schema": "brief/1",
+  "source": "Portico Center · Operating guide · Revision 9",
+  "task": "Show who can approve the request, which reviews are required, and how to handle an exception.",
+  "title": "How a venue booking request reaches sign-off"
+}

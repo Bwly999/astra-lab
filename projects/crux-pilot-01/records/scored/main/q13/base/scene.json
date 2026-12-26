@@ -1,0 +1,1052 @@
+{
+  "schema": "scene/1",
+  "slides": [
+    {
+      "background": "FEFEFC",
+      "items": [
+        {
+          "fill": "006B63",
+          "h": 5,
+          "kind": "rect",
+          "w": 960,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "006B63",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 12,
+          "text": "Regional newsrooms",
+          "w": 745,
+          "x": 42,
+          "y": 19
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "132E43",
+          "font": "Lato",
+          "h": 36.8,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "title"
+          ],
+          "size": 29,
+          "text": "How a syndication request reaches sign-off",
+          "w": 876,
+          "x": 42,
+          "y": 41
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "132E43",
+          "font": "Lato",
+          "h": 21.2,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "decision"
+          ],
+          "size": 16,
+          "text": "Publisher signs only after both reviews refer to the same request version.",
+          "w": 876,
+          "x": 42,
+          "y": 83.8
+        },
+        {
+          "fill": "D1DEE2",
+          "h": 1,
+          "kind": "rect",
+          "w": 876,
+          "x": 42,
+          "y": 478.8
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "455D6B",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "caveat"
+          ],
+          "size": 12,
+          "text": "After 24 hours with no response, alert the news desk. A missed deadline never counts as approval.",
+          "w": 876,
+          "x": 42,
+          "y": 485.8
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "455D6B",
+          "font": "Lato",
+          "h": 15.799999999999999,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "source"
+          ],
+          "size": 11.5,
+          "text": "Lightbox News · Operating guide · Revision 3",
+          "w": 790,
+          "x": 42,
+          "y": 508.2
+        },
+        {
+          "fill": "132E43",
+          "h": 27,
+          "kind": "rect",
+          "w": 520,
+          "x": 42,
+          "y": 119.0
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.799999999999999,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 11.5,
+          "text": "Steps and owners",
+          "w": 490,
+          "x": 53,
+          "y": 125.0
+        },
+        {
+          "fill": "006B63",
+          "h": 27,
+          "kind": "rect",
+          "w": 337,
+          "x": 581,
+          "y": 119.0
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "FFFFFF",
+          "font": "Lato",
+          "h": 15.799999999999999,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 11.5,
+          "text": "Transitions",
+          "w": 310,
+          "x": 592,
+          "y": 125.0
+        },
+        {
+          "fill": "EBF2F3",
+          "h": 26,
+          "kind": "rect",
+          "w": 27,
+          "x": 45,
+          "y": 153.0
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "006B63",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "P.id"
+          ],
+          "size": 12,
+          "text": "P",
+          "w": 27,
+          "x": 45,
+          "y": 158.0
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "132E43",
+          "font": "Lato",
+          "h": 18.8,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "P.name"
+          ],
+          "size": 14,
+          "text": "Prepare the file",
+          "w": 305,
+          "x": 86,
+          "y": 152.0
+        },
+        {
+          "align": "right",
+          "bold": false,
+          "color": "006B63",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "P.owner"
+          ],
+          "size": 12,
+          "text": "Applicant",
+          "w": 150,
+          "x": 404,
+          "y": 153.0
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "455D6B",
+          "font": "Lato",
+          "h": 17.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "P.detail"
+          ],
+          "size": 12.5,
+          "text": "Attach the form and a dated supporting document.",
+          "w": 463,
+          "x": 86,
+          "y": 169.8
+        },
+        {
+          "fill": "D1DEE2",
+          "h": 0.6,
+          "kind": "rect",
+          "w": 520,
+          "x": 42,
+          "y": 191.20000000000002
+        },
+        {
+          "fill": "EBF2F3",
+          "h": 26,
+          "kind": "rect",
+          "w": 27,
+          "x": 45,
+          "y": 198.8
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "A64222",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "U.id"
+          ],
+          "size": 12,
+          "text": "U",
+          "w": 27,
+          "x": 45,
+          "y": 203.8
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "132E43",
+          "font": "Lato",
+          "h": 18.8,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "U.name"
+          ],
+          "size": 14,
+          "text": "Review and sign",
+          "w": 305,
+          "x": 86,
+          "y": 197.8
+        },
+        {
+          "align": "right",
+          "bold": false,
+          "color": "A64222",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "U.owner"
+          ],
+          "size": 12,
+          "text": "Publisher",
+          "w": 150,
+          "x": 404,
+          "y": 198.8
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "455D6B",
+          "font": "Lato",
+          "h": 17.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "U.detail"
+          ],
+          "size": 12.5,
+          "text": "Match the revision stamps before signing.",
+          "w": 463,
+          "x": 86,
+          "y": 215.60000000000002
+        },
+        {
+          "fill": "D1DEE2",
+          "h": 0.6,
+          "kind": "rect",
+          "w": 520,
+          "x": 42,
+          "y": 237.00000000000003
+        },
+        {
+          "fill": "EBF2F3",
+          "h": 26,
+          "kind": "rect",
+          "w": 27,
+          "x": 45,
+          "y": 244.60000000000002
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "A64222",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "X.id"
+          ],
+          "size": 12,
+          "text": "X",
+          "w": 27,
+          "x": 45,
+          "y": 249.60000000000002
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "132E43",
+          "font": "Lato",
+          "h": 18.8,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "X.name"
+          ],
+          "size": 14,
+          "text": "Assign the review",
+          "w": 305,
+          "x": 86,
+          "y": 243.60000000000002
+        },
+        {
+          "align": "right",
+          "bold": false,
+          "color": "A64222",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "X.owner"
+          ],
+          "size": 12,
+          "text": "News desk",
+          "w": 150,
+          "x": 404,
+          "y": 244.60000000000002
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "455D6B",
+          "font": "Lato",
+          "h": 17.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "X.detail"
+          ],
+          "size": 12.5,
+          "text": "Send the same revision to both reviewers.",
+          "w": 463,
+          "x": 86,
+          "y": 261.40000000000003
+        },
+        {
+          "fill": "D1DEE2",
+          "h": 0.6,
+          "kind": "rect",
+          "w": 520,
+          "x": 42,
+          "y": 282.8
+        },
+        {
+          "fill": "EBF2F3",
+          "h": 26,
+          "kind": "rect",
+          "w": 27,
+          "x": 45,
+          "y": 290.40000000000003
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "006B63",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "R.id"
+          ],
+          "size": 12,
+          "text": "R",
+          "w": 27,
+          "x": 45,
+          "y": 295.40000000000003
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "132E43",
+          "font": "Lato",
+          "h": 18.8,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "R.name"
+          ],
+          "size": 14,
+          "text": "Check the record",
+          "w": 305,
+          "x": 86,
+          "y": 289.40000000000003
+        },
+        {
+          "align": "right",
+          "bold": false,
+          "color": "006B63",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "R.owner"
+          ],
+          "size": 12,
+          "text": "News desk",
+          "w": 150,
+          "x": 404,
+          "y": 290.40000000000003
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "455D6B",
+          "font": "Lato",
+          "h": 17.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "R.detail"
+          ],
+          "size": 12.5,
+          "text": "Confirm the names and the effective date.",
+          "w": 463,
+          "x": 86,
+          "y": 307.20000000000005
+        },
+        {
+          "fill": "D1DEE2",
+          "h": 0.6,
+          "kind": "rect",
+          "w": 520,
+          "x": 42,
+          "y": 328.6
+        },
+        {
+          "fill": "EBF2F3",
+          "h": 26,
+          "kind": "rect",
+          "w": 27,
+          "x": 45,
+          "y": 336.20000000000005
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "006B63",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "J.id"
+          ],
+          "size": 12,
+          "text": "J",
+          "w": 27,
+          "x": 45,
+          "y": 341.20000000000005
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "132E43",
+          "font": "Lato",
+          "h": 18.8,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "J.name"
+          ],
+          "size": 14,
+          "text": "Check feasibility",
+          "w": 305,
+          "x": 86,
+          "y": 335.20000000000005
+        },
+        {
+          "align": "right",
+          "bold": false,
+          "color": "006B63",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "J.owner"
+          ],
+          "size": 12,
+          "text": "Copy editor",
+          "w": 150,
+          "x": 404,
+          "y": 336.20000000000005
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "455D6B",
+          "font": "Lato",
+          "h": 17.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "J.detail"
+          ],
+          "size": 12.5,
+          "text": "Record capacity constraints and any special terms.",
+          "w": 463,
+          "x": 86,
+          "y": 353.00000000000006
+        },
+        {
+          "fill": "D1DEE2",
+          "h": 0.6,
+          "kind": "rect",
+          "w": 520,
+          "x": 42,
+          "y": 374.40000000000003
+        },
+        {
+          "fill": "EBF2F3",
+          "h": 26,
+          "kind": "rect",
+          "w": 27,
+          "x": 45,
+          "y": 382.00000000000006
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "006B63",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "E.id"
+          ],
+          "size": 12,
+          "text": "E",
+          "w": 27,
+          "x": 45,
+          "y": 387.00000000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "132E43",
+          "font": "Lato",
+          "h": 18.8,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "E.name"
+          ],
+          "size": 14,
+          "text": "Notify the applicant",
+          "w": 305,
+          "x": 86,
+          "y": 381.00000000000006
+        },
+        {
+          "align": "right",
+          "bold": false,
+          "color": "006B63",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "E.owner"
+          ],
+          "size": 12,
+          "text": "News desk",
+          "w": 150,
+          "x": 404,
+          "y": 382.00000000000006
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "455D6B",
+          "font": "Lato",
+          "h": 17.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "E.detail"
+          ],
+          "size": 12.5,
+          "text": "Send the signed record and the next deadline.",
+          "w": 463,
+          "x": 86,
+          "y": 398.80000000000007
+        },
+        {
+          "fill": "D1DEE2",
+          "h": 0.6,
+          "kind": "rect",
+          "w": 520,
+          "x": 42,
+          "y": 420.20000000000005
+        },
+        {
+          "fill": "EBF2F3",
+          "h": 26,
+          "kind": "rect",
+          "w": 27,
+          "x": 45,
+          "y": 427.80000000000007
+        },
+        {
+          "align": "center",
+          "bold": true,
+          "color": "006B63",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "M.id"
+          ],
+          "size": 12,
+          "text": "M",
+          "w": 27,
+          "x": 45,
+          "y": 432.80000000000007
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "132E43",
+          "font": "Lato",
+          "h": 18.8,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "M.name"
+          ],
+          "size": 14,
+          "text": "Register the request",
+          "w": 305,
+          "x": 86,
+          "y": 426.80000000000007
+        },
+        {
+          "align": "right",
+          "bold": false,
+          "color": "006B63",
+          "font": "Lato",
+          "h": 16.4,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "M.owner"
+          ],
+          "size": 12,
+          "text": "News desk",
+          "w": 150,
+          "x": 404,
+          "y": 427.80000000000007
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "455D6B",
+          "font": "Lato",
+          "h": 17.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "M.detail"
+          ],
+          "size": 12.5,
+          "text": "Open one record for the syndication request.",
+          "w": 463,
+          "x": 86,
+          "y": 444.6000000000001
+        },
+        {
+          "fill": "D1DEE2",
+          "h": 0.6,
+          "kind": "rect",
+          "w": 520,
+          "x": 42,
+          "y": 466.00000000000006
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "006B63",
+          "font": "Lato",
+          "h": 17.6,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "route68.pair"
+          ],
+          "size": 13,
+          "text": "M → X",
+          "w": 75,
+          "x": 592,
+          "y": 152.0
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "132E43",
+          "font": "Lato",
+          "h": 17.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "route68.when"
+          ],
+          "size": 12.5,
+          "text": "Record created",
+          "w": 235,
+          "x": 673,
+          "y": 152.0
+        },
+        {
+          "fill": "D1DEE2",
+          "h": 0.6,
+          "kind": "rect",
+          "w": 337,
+          "x": 581,
+          "y": 176.4
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "006B63",
+          "font": "Lato",
+          "h": 17.6,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "route17.pair"
+          ],
+          "size": 13,
+          "text": "P → M",
+          "w": 75,
+          "x": 592,
+          "y": 183.0
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "132E43",
+          "font": "Lato",
+          "h": 17.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "route17.when"
+          ],
+          "size": 12.5,
+          "text": "File submitted",
+          "w": 235,
+          "x": 673,
+          "y": 183.0
+        },
+        {
+          "fill": "D1DEE2",
+          "h": 0.6,
+          "kind": "rect",
+          "w": 337,
+          "x": 581,
+          "y": 207.4
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "006B63",
+          "font": "Lato",
+          "h": 17.6,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "route12.pair"
+          ],
+          "size": 13,
+          "text": "X → J",
+          "w": 75,
+          "x": 592,
+          "y": 214.0
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "132E43",
+          "font": "Lato",
+          "h": 17.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "route12.when"
+          ],
+          "size": 12.5,
+          "text": "Start feasibility check",
+          "w": 235,
+          "x": 673,
+          "y": 214.0
+        },
+        {
+          "fill": "D1DEE2",
+          "h": 0.6,
+          "kind": "rect",
+          "w": 337,
+          "x": 581,
+          "y": 238.4
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "006B63",
+          "font": "Lato",
+          "h": 17.6,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "route20.pair"
+          ],
+          "size": 13,
+          "text": "U → E",
+          "w": 75,
+          "x": 592,
+          "y": 245.0
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "132E43",
+          "font": "Lato",
+          "h": 17.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "route20.when"
+          ],
+          "size": 12.5,
+          "text": "Signed",
+          "w": 235,
+          "x": 673,
+          "y": 245.0
+        },
+        {
+          "fill": "D1DEE2",
+          "h": 0.6,
+          "kind": "rect",
+          "w": 337,
+          "x": 581,
+          "y": 269.4
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "006B63",
+          "font": "Lato",
+          "h": 17.6,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "route90.pair"
+          ],
+          "size": 13,
+          "text": "X → R",
+          "w": 75,
+          "x": 592,
+          "y": 276.0
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "132E43",
+          "font": "Lato",
+          "h": 17.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "route90.when"
+          ],
+          "size": 12.5,
+          "text": "Start record check",
+          "w": 235,
+          "x": 673,
+          "y": 276.0
+        },
+        {
+          "fill": "D1DEE2",
+          "h": 0.6,
+          "kind": "rect",
+          "w": 337,
+          "x": 581,
+          "y": 300.4
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "006B63",
+          "font": "Lato",
+          "h": 17.6,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "route86.pair"
+          ],
+          "size": 13,
+          "text": "R → U",
+          "w": 75,
+          "x": 592,
+          "y": 307.0
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "132E43",
+          "font": "Lato",
+          "h": 17.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "route86.when"
+          ],
+          "size": 12.5,
+          "text": "Record checked",
+          "w": 235,
+          "x": 673,
+          "y": 307.0
+        },
+        {
+          "fill": "D1DEE2",
+          "h": 0.6,
+          "kind": "rect",
+          "w": 337,
+          "x": 581,
+          "y": 331.4
+        },
+        {
+          "align": "left",
+          "bold": true,
+          "color": "006B63",
+          "font": "Lato",
+          "h": 17.6,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "route95.pair"
+          ],
+          "size": 13,
+          "text": "J → U",
+          "w": 75,
+          "x": 592,
+          "y": 338.0
+        },
+        {
+          "align": "left",
+          "bold": false,
+          "color": "132E43",
+          "font": "Lato",
+          "h": 17.0,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [
+            "route95.when"
+          ],
+          "size": 12.5,
+          "text": "Terms reviewed",
+          "w": 235,
+          "x": 673,
+          "y": 338.0
+        },
+        {
+          "fill": "D1DEE2",
+          "h": 0.6,
+          "kind": "rect",
+          "w": 337,
+          "x": 581,
+          "y": 362.4
+        },
+        {
+          "align": "right",
+          "bold": true,
+          "color": "455D6B",
+          "font": "Lato",
+          "h": 15.799999999999999,
+          "kind": "text",
+          "leading": 1.2,
+          "refs": [],
+          "size": 11.5,
+          "text": "1 / 1",
+          "w": 79,
+          "x": 839,
+          "y": 508.2
+        }
+      ]
+    }
+  ]
+}

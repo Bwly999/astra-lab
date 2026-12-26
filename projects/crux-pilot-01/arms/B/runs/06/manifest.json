@@ -1,0 +1,49 @@
+{
+  "call": 6,
+  "cases": [
+    "01_quay",
+    "02_trial",
+    "03_water",
+    "04_coldchain",
+    "05_incident",
+    "06_grants",
+    "07_orientation",
+    "08_print"
+  ],
+  "commit": "aaa73fd24ccbfcc12d204b6b84036fe6dfa6b19d",
+  "elapsed_s": 672.039,
+  "elapsed_to_submission_s": 656.922,
+  "ended": "2026-12-26T05:28:12.787+00:00",
+  "final": false,
+  "over_budget": false,
+  "source_sha256": "91461d626b296b1cbc31307943d642e76de0dab6c3f8fbca6e12c2d21dfba421",
+  "started": "2026-12-26T05:27:57.667+00:00",
+  "summary": {
+    "cases": 8,
+    "completed": 8,
+    "edit_probes": 8,
+    "editable": 312,
+    "issues": {
+      "box_overflow": 0,
+      "check_extra_numbers": 0,
+      "collisions": 0,
+      "critical_missing": 0,
+      "invisible": 0,
+      "low_contrast": 0,
+      "missing": 0,
+      "objects_outside": 0,
+      "pdf_unmatched": 0,
+      "slide_clipped": 0,
+      "split": 0,
+      "under_11pt": 0,
+      "unverified_refs": 0
+    },
+    "pages": 9,
+    "required": 312,
+    "severe": 0,
+    "total_s": 15.105,
+    "visible": 312
+  },
+  "tag": "主干初次全覆盖：关系排布与行内联结的适用边界",
+  "wall_to_submission_s": 656.922
+}

@@ -1,0 +1,21 @@
+{
+  "case": "08_print",
+  "edit_probe": false,
+  "editable": 0,
+  "error": "ValueError: Composer exit 1. flow.py\", line 338, in compose_process\n    pages = select(d, g)\n            ^^^^^^^^^^^^\n  File \"<run>/src/workflow.py\", line 320, in select\n    full = best_view(d, g, frames[:2], ids, \"full\", 15., 12.5)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<run>/src/workflow.py\", line 278, in best_view\n    p = layout(d, f, g, ids, view, size, dense)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<run>/src/workflow.py\", line 263, in layout\n    options = [Matrix(d, frame, g, ids, view, size, dense=dense)]\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<run>/src/workflow.py\", line 52, in __init__\n    self.g, self.view, self.f = g, view, frame\n                                ^\nNameError: name 'g' is not defined\n",
+  "input_sha256": "53c8b4730042eab9c02bf227b3fd0304109139e8f20a403d0a296619dc5535ca",
+  "issue_counts": {},
+  "kind": "process",
+  "language": "en",
+  "pages": 0,
+  "reasons": [
+    "failed_compose"
+  ],
+  "required": 62,
+  "severe": true,
+  "source_sha256": "f8d6e91929287099dc18dfb360173613b688012636d3ef21cb978953b7459b00",
+  "status": "error",
+  "total_s": 0.2514,
+  "visible": 0,
+  "visible_rate": 0.0
+}

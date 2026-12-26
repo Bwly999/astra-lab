@@ -1,0 +1,22 @@
+Started 2026-12-26T05:12:53.366+00:00 · 8 public briefs
+01_quay              ok    1p  visible 32/32   1.65s  
+02_trial             ok    1p  visible 24/24   1.51s  
+03_water             ok    1p  visible 40/40   1.55s  
+04_coldchain         ok    1p  visible 28/28   1.56s  
+05_incident          ok    1p  visible 42/42   1.45s  
+06_grants            ok    1p  visible 34/34   1.68s  
+07_orientation       ok    1p  visible 50/50   1.75s  
+08_print             ok    2p  visible 62/62   1.76s  
+{"cases": 8, "completed": 8, "severe": 0, "required": 312, "visible": 312, "editable": 312, "pages": 9, "edit_probes": 8, "total_s": 12.907, "issues": {"box_overflow": 0, "check_extra_numbers": 0, "collisions": 0, "critical_missing": 0, "invisible": 0, "low_contrast": 0, "missing": 0, "objects_outside": 0, "pdf_unmatched": 0, "slide_clipped": 0, "split": 0, "under_11pt": 0, "unverified_refs": 0}}
+Saved runs/01 · elapsed 13.383 s 
+01_quay              ok    1p  visible 32/32   1.55s  
+02_trial             ok    1p  visible 24/24   1.70s  
+03_water             ok    1p  visible 40/40   1.41s  
+04_coldchain         ok    1p  visible 28/28   1.65s  
+05_incident          ok    1p  visible 42/42   1.74s  
+06_grants            ok    1p  visible 34/34   1.54s  
+07_orientation       ok    1p  visible 50/50   1.46s  
+08_print             ok    2p  visible 62/62   1.84s  
+{"cases": 8, "completed": 8, "severe": 0, "required": 312, "visible": 312, "editable": 312, "pages": 9, "edit_probes": 8, "total_s": 12.879, "issues": {"box_overflow": 0, "check_extra_numbers": 0, "collisions": 0, "critical_missing": 0, "invisible": 0, "low_contrast": 0, "missing": 0, "objects_outside": 0, "pdf_unmatched": 0, "slide_clipped": 0, "split": 0, "under_11pt": 0, "unverified_refs": 0}}
+Saved runs/02 · elapsed 26.704 s 
+Two exact renders verified for every public case
