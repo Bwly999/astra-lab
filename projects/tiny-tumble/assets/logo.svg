@@ -1,0 +1,23 @@
+<svg viewBox="0 0 249 85" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <g id="brandStrokes">
+      <path id="wan" d="M16 18H59M39 20Q35 50 15 61M37 32H56L50 57Q49 62 38 58"/>
+      <path id="wu" d="M76 20L69 35M75 28H88M69 48L87 40M83 13L81 63M103 14L92 31M101 23H120L114 58Q113 64 102 60M104 26Q99 42 90 46M113 26Q108 48 94 57"/>
+      <path id="chai" d="M130 25H148M128 45L148 37M140 13L137 60L131 59M177 14L157 20Q157 48 146 60M157 32H179M169 33L167 62M158 42L179 52"/>
+      <path id="qian" d="M193 15L199 22M190 33H198L195 51M187 61L195 52Q201 60 213 60H236M233 14L208 20M204 35H236M221 18L219 51"/>
+    </g>
+  </defs>
+  <g transform="translate(5 2) skewX(-5)">
+    <use href="#brandStrokes" stroke="#153B68" stroke-width="19" transform="translate(0 5)"/>
+    <use href="#brandStrokes" stroke="#153B68" stroke-width="18"/>
+    <use href="#brandStrokes" stroke="#4C9EC8" stroke-width="10.5" transform="translate(0 3)"/>
+    <use href="#wan" stroke="#fffdf3" stroke-width="10"/>
+    <use href="#wu" stroke="#fffdf3" stroke-width="8.7"/>
+    <g stroke-width="9">
+      <use href="#chai" stroke="#ef7b19" transform="translate(0 3)"/>
+      <use href="#qian" stroke="#ef7b19" transform="translate(0 3)"/>
+      <use href="#chai" stroke="#ffda3b"/>
+      <use href="#qian" stroke="#ffda3b"/>
+    </g>
+  </g>
+</svg>

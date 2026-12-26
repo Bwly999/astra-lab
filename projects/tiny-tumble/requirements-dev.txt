@@ -1,0 +1,6 @@
+# Optional browser tests, image exports and font refresh only.
+# tools/build.py and tools/package.py use only the Python standard library.
+playwright==1.62.0
+Pillow==13.0.0
+fonttools==4.61.1
+Brotli==1.2.0

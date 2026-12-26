@@ -1,0 +1,9 @@
+# Generated outputs and local test data
+/dist/
+/.build/
+/.test-output/
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.ruff_cache/
