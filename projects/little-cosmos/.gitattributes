@@ -1,0 +1,3 @@
+# Keep release builds reproducible on checkouts with automatic line endings.
+* text=auto eol=lf
+*.webp binary
