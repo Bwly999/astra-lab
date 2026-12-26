@@ -1,0 +1,12 @@
+__pycache__/
+.cache/
+.ruff_cache/
+.pytest_cache/
+*.pyc
+build/
+dist/
+*.blend*
+.DS_Store
+.venv/
+node_modules/
+test-results/

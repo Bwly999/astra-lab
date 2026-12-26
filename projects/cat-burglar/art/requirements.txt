@@ -1,0 +1,4 @@
+# Optional offline artwork post-processing, tested with CPython 3.12 on Linux x86-64
+numpy==2.3.5
+Pillow==13.0.0
+oidn==0.2.1

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#ffdc93">
+  <meta name="application-name" content="猫猫大盗">
+  <meta name="description" content="趁主人读书时拍落玩具，钻进纸箱藏好。六间等距小屋，随时离线捣蛋。">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; media-src data:; base-uri 'none'; form-action 'none'">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,@favicon">
+  <title>猫猫大盗</title>
+  <!-- LICENSE -->
+  <style>/* STYLES */</style>
+</head>
+<body>
+  <!-- SYMBOLS -->
+  <main id="app">
+    <section id="home" aria-label="首页">
+      <div class="cover-frame">
+        <img alt="" id="cover" draggable="false">
+        <div class="wink w1">@icon(spark)</div>
+        <div class="wink w2">@icon(spark)</div>
+        <div class="wink w3">@icon(spark)</div>
+        <svg class="motion-lines" viewBox="0 0 100 80" aria-hidden="true" fill="none" stroke="#fff9df" stroke-width="6.9" stroke-linecap="round">
+          <path d="M21 66L6 59M43 50L24 21M74 39L77 10"/>
+        </svg>
+      </div>
+      <div class="home-top">
+        <button class="inventory counter" data-do="shop" aria-label="小鱼干和星星，打开升级">
+          @icon(fish)<b data-balance>0</b><span class="split"></span>@icon(star)<b id="home-stars">0</b>
+        </button>
+        <div class="row tools">
+          <button class="circle" data-do="sound" aria-label="音效">@icon(sound)</button>
+          <button class="circle" data-do="help" aria-label="玩法说明">@icon(help)</button>
+        </div>
+      </div>
+      <div class="menu">
+        <h1><!-- TITLE --></h1>
+        <nav class="home-buttons" aria-label="模式与成长">
+          <button id="start" class="button honey" data-do="start">@icon(paw)<span>开始挑战</span></button>
+          <button class="button ocean" data-do="free">@icon(endless)自由捣蛋</button>
+          <div class="row shortcuts">
+            <button class="button milk" data-do="rooms">@icon(map)选关</button>
+            <button class="button milk" data-do="shop">@icon(up)升级<span class="dot" hidden></span></button>
+          </div>
+        </nav>
+      </div>
+    </section>
+    <section id="play" aria-label="房间" hidden>
+      <div class="wallpaper" aria-hidden="true">
+        <i>@icon(paw)</i><i>@icon(paw)</i><i>@icon(paw)</i><i>@icon(paw)</i>
+      </div>
+      <div id="stage">
+        <div class="float-shadow"></div>
+        <img id="room" alt="" draggable="false">
+        <canvas id="field" aria-label="点玩具可自动跑过去拍落，点纸箱藏身，点空地或拖动可以移动。"></canvas>
+      </div>
+      <div id="danger-tint"></div>
+      <header class="hud">
+        <div class="mission card">
+          <div class="mission-title">
+            <span id="number">01</span>
+            <h2 id="room-title"></h2>
+            <span id="progress">@icon(paw)<b id="count"></b></span>
+          </div>
+          <p id="goal"></p>
+        </div>
+        <div class="metrics">
+          <div class="score card">@icon(star)<b id="score">0</b><div id="combo" hidden></div></div>
+          <div class="time-card card">@icon(clock)<b id="time">01:05</b></div>
+          <button class="circle" data-do="pause" aria-label="暂停">@icon(pause)</button>
+        </div>
+        <div id="attention" class="card">
+          <span id="eye">@icon(read)</span>
+          <div class="status">
+            <div class="status-top"><span id="phase"></span><b id="phase-time"></b></div>
+            <div class="track"><div id="alert"></div></div>
+          </div>
+          <span class="alert-box"><small>警觉</small><span id="alert-value"></span></span>
+        </div>
+      </header>
+      <button class="refill counter" data-do="refill" hidden>@icon(retry)重摆玩具</button>
+      <div id="helper" aria-live="polite" hidden></div>
+      <div id="stick-pad" aria-label="移动摇杆">
+        <div class="joystick"><div class="ticks"></div><div id="knob">@icon(paw)</div></div>
+        <div class="key-group"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></div>
+      </div>
+      <div class="actions">
+        <button id="meow" data-act="call" class="gamekey tiny" aria-label="喵叫引开主人">
+          <span class="game-icon">@icon(call)</span><b>喵</b><kbd>Q</kbd><i id="cool" hidden></i>
+        </button>
+        <button id="pose" data-act="pose" class="gamekey calm">
+          <span class="game-icon">@icon(cat)</span><b>装乖</b><kbd>Shift</kbd>
+        </button>
+        <button id="swat" data-act="swat" class="gamekey strike">
+          <span class="game-icon">@icon(paw)</span><b>拍一下</b><kbd>空格</kbd>
+        </button>
+      </div>
+    </section>
+    <div id="shade" hidden>
+      <section id="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title"></section>
+    </div>
+    <div id="toast" role="status" hidden></div>
+    <div id="loading">
+      <div class="loader">@icon(paw)</div><b>伸个懒腰…</b>
+      <noscript>请用允许执行 JavaScript 的浏览器打开游戏。</noscript>
+    </div>
+  </main>
+  <script>
+  'use strict';
+  (() => {
+    /* DATA */
+    /* GAME */
+  })();
+  </script>
+</body>
+</html>
