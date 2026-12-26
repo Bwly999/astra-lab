@@ -1,0 +1,276 @@
+{
+  "orderedPairs": 30,
+  "simulatedTrips": 32,
+  "distinctDirections": 20,
+  "issues": [],
+  "results": [
+    {
+      "from": 0,
+      "to": 1,
+      "via": [
+        "silver"
+      ],
+      "ticks": 103
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "via": [
+        "dome"
+      ],
+      "ticks": 109
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "via": [
+        "silver",
+        "ebb"
+      ],
+      "ticks": 306
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "via": [
+        "brass"
+      ],
+      "ticks": 127
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "via": [
+        "print"
+      ],
+      "ticks": 109
+    },
+    {
+      "from": 1,
+      "to": 0,
+      "via": [
+        "tide"
+      ],
+      "ticks": 157
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "via": [
+        "tide",
+        "dome"
+      ],
+      "ticks": 271
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "via": [
+        "ebb"
+      ],
+      "ticks": 205
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "via": [
+        "little"
+      ],
+      "ticks": 194
+    },
+    {
+      "from": 1,
+      "to": 5,
+      "via": [
+        "tide",
+        "print"
+      ],
+      "ticks": 272
+    },
+    {
+      "from": 2,
+      "to": 0,
+      "via": [
+        "homeward"
+      ],
+      "ticks": 109
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "via": [
+        "homeward",
+        "silver"
+      ],
+      "ticks": 225
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "via": [
+        "zenith"
+      ],
+      "ticks": 180
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "via": [
+        "homeward",
+        "brass"
+      ],
+      "ticks": 248
+    },
+    {
+      "from": 2,
+      "to": 5,
+      "via": [
+        "nadir"
+      ],
+      "ticks": 170
+    },
+    {
+      "from": 3,
+      "to": 0,
+      "via": [
+        "wall",
+        "tide"
+      ],
+      "ticks": 303
+    },
+    {
+      "from": 3,
+      "to": 1,
+      "via": [
+        "wall"
+      ],
+      "ticks": 100
+    },
+    {
+      "from": 3,
+      "to": 2,
+      "via": [
+        "summit"
+      ],
+      "ticks": 278
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "via": [
+        "wall",
+        "little"
+      ],
+      "ticks": 339
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "via": [
+        "summit",
+        "nadir"
+      ],
+      "ticks": 512
+    },
+    {
+      "from": 4,
+      "to": 0,
+      "via": [
+        "dial"
+      ],
+      "ticks": 142
+    },
+    {
+      "from": 4,
+      "to": 1,
+      "via": [
+        "giant"
+      ],
+      "ticks": 135
+    },
+    {
+      "from": 4,
+      "to": 2,
+      "via": [
+        "cell",
+        "violet"
+      ],
+      "ticks": 334
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "via": [
+        "giant",
+        "ebb"
+      ],
+      "ticks": 353
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "via": [
+        "cell"
+      ],
+      "ticks": 182
+    },
+    {
+      "from": 5,
+      "to": 0,
+      "via": [
+        "study"
+      ],
+      "ticks": 150
+    },
+    {
+      "from": 5,
+      "to": 1,
+      "via": [
+        "negative",
+        "giant"
+      ],
+      "ticks": 369
+    },
+    {
+      "from": 5,
+      "to": 2,
+      "via": [
+        "violet"
+      ],
+      "ticks": 149
+    },
+    {
+      "from": 5,
+      "to": 3,
+      "via": [
+        "violet",
+        "zenith"
+      ],
+      "ticks": 384
+    },
+    {
+      "from": 5,
+      "to": 4,
+      "via": [
+        "negative"
+      ],
+      "ticks": 156
+    },
+    {
+      "from": 3,
+      "to": 3,
+      "via": [
+        "hinge"
+      ],
+      "ticks": 131
+    },
+    {
+      "from": 3,
+      "to": 3,
+      "via": [
+        "spine"
+      ],
+      "ticks": 284
+    }
+  ]
+}

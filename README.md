@@ -1,8 +1,8 @@
 # astra-lab
 
-十七个可在本地运行的项目，包含九款离线游戏，以及调度优化、代码分析、区间推理、演示设计、图形编程、创意作品评测和开发方法实验。每个项目都提供源码、示例、测试与复现说明。
+十八个可在本地运行的项目，包含十款离线游戏，以及调度优化、代码分析、区间推理、演示设计、图形编程、创意作品评测和开发方法实验。每个项目都提供源码、示例、测试与复现说明。
 
-Seventeen local projects include nine offline games and experiments in scheduling, code analysis, interval reasoning, presentation design, graphics programming, creative evaluation and development methods. Each project includes source, examples, tests and reproduction notes.
+Eighteen local projects include ten offline games and experiments in scheduling, code analysis, interval reasoning, presentation design, graphics programming, creative evaluation and development methods. Each project includes source, examples, tests and reproduction notes.
 
 **[下载源码 ZIP](https://github.com/Bwly999/astra-lab/archive/refs/heads/main.zip) · [English guide](#english-guide)**
 
@@ -27,6 +27,7 @@ Seventeen local projects include nine offline games and experiments in schedulin
 | [失重回廊 · PARALLAX](projects/parallax/) | 旋转海上的浮岛，让两段金边在视野中接合。登上日晷后，试着把针影移到圆心。 | [八站光学解谜](projects/parallax/index.html) |
 | [智能纪元 · Intelligence Epoch](projects/intelligence-epoch/) | 从一盒纸带开始经营 AI 工坊。在「年鉴 → 今日展厅」导出三页简报，或给三条未来路线分配相同预算，看哪一道工序先排起长队。 | [像素工坊](projects/intelligence-epoch/index.html) |
 | [猫猫大盗 · Cat Burglar](projects/cat-burglar/) | 趁主人低头看书，按住小黄鸭向纸箱划。等弧线变绿时松手，投进箱子多得 60 分。主人回头时，点「装乖」。 | [离线开玩](projects/cat-burglar/dist/猫猫大盗.html) · [玩法](projects/cat-burglar/HOW_TO_PLAY.md) |
+| [梦境摄像机 · Dream Camera](projects/dream-camera/) | 在书房拍下月蛾，穿过银镜去追鲸。六个世界由十组入口连接，还能从剧场走回照片中的拍摄位置。 | [离线游戏](projects/dream-camera/dream-camera.html) · [可编辑 Blender 工程](projects/dream-camera/assets/Dream-Objects.blend) |
 | [Fold 视觉压缩实验室](projects/visual-compression-lab/) | 把 D01 中的等候时间从 18 改为 22，观察柱形和结论一起更新，再导出可编辑的 PowerPoint。 | [离线工作台](projects/visual-compression-lab/lab.html) |
 | [CRUX Pilot 01](projects/crux-pilot-01/) | 先看 Q04 的两份可编辑简报，判断哪份更容易核对分母和缺失值。再查[逐题评分](projects/crux-pilot-01/analysis/grades.csv)。 | [10 页研究报告](projects/crux-pilot-01/docs/CRUX-Pilot-01.pdf) |
 
@@ -47,7 +48,7 @@ Seventeen local projects include nine offline games and experiments in schedulin
 - **失重回廊**　[八站共 1,409 个可达状态](projects/parallax/docs/verification.md)均能抵达出口。194,400 次角度采样中，305 次符合接缝容差。关卡支持触摸、鼠标与键盘，关闭 WebGL 时可用软件渲染。
 - **智能纪元**　24 个纪元、72 个目标。[前 18 章的史料](projects/intelligence-epoch/src/eras.js)区分了早期 GPT-3 的 `ada` 和后来公布的 GPT-Ada。2027 年起的三条路线和所有性能数值均为游戏设定，不代表预测。[32 项单元测试、96 局自动通关与 756 组预算对照](projects/intelligence-epoch/docs/playtest.md)可在本地复验。[原始实测记录](projects/intelligence-epoch/docs/soak.csv)显示桌面原速 20 分钟到第 10 章，8 倍速模拟触屏在 21 分 30 秒的采样时已通关。
 - **猫猫大盗**　六间房共有 17 种、37 件玩具。游戏以每秒 120 步模拟跳跃与碰撞。[28 项逻辑测试与 7 项构建检查](projects/cat-burglar/docs/DEVELOPMENT.md)通过。原版验收记录包含 15 次全屋流程，共 90 次房间通关。可用[关卡测试](projects/cat-burglar/tests/browser.py)复验 18 颗星与 6 枚金箱徽章。
-- **设备范围**　九款游戏的触屏测试均使用浏览器模拟，未在手机真机验证。
+- **设备范围**　十款游戏的触屏测试均使用浏览器模拟，未在手机真机验证。
 - **视觉压缩**　[12 个留出任务](projects/visual-compression-lab/results/summary.json)生成相同的有序图元与 SVG。按 `o200k_base` 估算，逐图元 JSON、自动提取重复模式、JSX 风格标签和 Fold 的输出分别为 28,779、10,576、2,330 和 1,769 个 token。每次计入任务与指南后，标签和 Fold 的总数分别为 8,484 和 8,331，差距缩至 **1.8%**。[研究报告](projects/visual-compression-lab/docs/Fold-Research.pdf)只统计程序与输入文本长度。未做独立模型试写、模型内部推理测量、真人评测或 PowerPoint 实机验证。
 - **开发方法**　[CRUX 的独立模型盲评](projects/crux-pilot-01/docs/EVIDENCE.md)覆盖 16 题 × 4 个版本，共 64 次评分，真人评分为 0。BASE、A、B、C 的平均档位依次为 2.8125、4.7500、4.1875、4.3125。三组对 BASE 均为 16 胜 0 平 0 负。每组只开发一次，每题只有一位模型评审。直接给目标的 A 组也自发探索了三种机制，无法据此认定强制多路线更优。另 8 题只做机械验收。[独立复跑](projects/crux-pilot-01/provenance/replay.jsonl)的 96 份正式成品及 122 张页面图一致。
 
@@ -72,10 +73,11 @@ Seventeen local projects include nine offline games and experiments in schedulin
 | [PARALLAX](projects/parallax/docs/guide-en.md) | [Rotate a floating city](projects/parallax/index.html) to join disconnected staircases. All [1,409 reachable states](projects/parallax/docs/verification.md) in eight stations have a route to the exit. Of 194,400 angle samples, 305 met the seam tolerance. | Chinese and English. Supports keyboard, mouse, touch and software rendering without WebGL. |
 | [Intelligence Epoch](projects/intelligence-epoch/) | Run a [pixel-art AI workshop](projects/intelligence-epoch/index.html) through 24 eras and 72 goals. Export a PPTX, an OBJ or CSV data. [Checks](projects/intelligence-epoch/docs/playtest.md) include 32 unit tests, 96 completed automatic runs and 756 budget comparisons. | Chinese interface. The first 18 chapters draw on [historical sources](projects/intelligence-epoch/src/eras.js). All three scenarios from 2027 onward are fictional. Game values do not forecast real AI performance. |
 | [Cat Burglar](projects/cat-burglar/) | [Play as an orange kitten](projects/cat-burglar/dist/猫猫大盗.html) and swat 37 toys into boxes across six rooms. The game combines original Blender art with a 120 Hz simulation. [28 logic tests and seven build checks](projects/cat-burglar/docs/DEVELOPMENT.md) passed. | Chinese interface. The original release checks recorded 15 full campaigns and 90 room clears. Supports touch, mouse and keyboard. |
+| [Dream Camera](projects/dream-camera/) | Explore six connected worlds with a camera and step back through your photos. [Build the game](projects/dream-camera/DEPENDENCIES.md) with Python 3 or edit the four objects in Blender. | WebGL required. The public edition retains synthesized effects and omits the original score. See [credits and licenses](projects/dream-camera/CREDITS.md). |
 | [Fold](projects/visual-compression-lab/docs/english.md) | Across 12 held-out tasks with identical SVG, estimated output lengths were 28,779 tokens for JSON, 10,576 for inferred repeats, 2,330 for JSX-style tags and 1,769 for Fold. [Adding each task and guide](projects/visual-compression-lab/REPORT.md) reduced Fold’s advantage over tags to 1.8%. | These estimates measure text length. Independent model trials, internal reasoning, human evaluation and desktop PowerPoint remain untested. |
 | [CRUX Pilot 01](projects/crux-pilot-01/) | Four independent model judges gave [64 blind ratings](projects/crux-pilot-01/analysis/grades.csv) across 16 tasks. Mean grades for BASE, A, B and C were 2.8125, 4.7500, 4.1875 and 4.3125. Each variant beat BASE on all 16 tasks. Replays matched 96 decks and 122 PNGs including the ungraded stress set. | One development run per arm, one judge per task and no human ratings. Goal-only A also explored three mechanisms. The pilot cannot establish an advantage for mandating multiple approaches. |
 
-Touch checks for all nine games used browser emulation. Physical phones remain untested.
+Touch checks for all ten games used browser emulation. Physical phones remain untested.
 
 ## 本地验证 · Reproduce locally
 
@@ -98,6 +100,7 @@ Run from the repository root with Node.js 20+ (22+ for Spellforge, Little Cosmos
 (cd projects/parallax && node tools/build.mjs && npm test)
 (cd projects/intelligence-epoch && npm run build && npm test && npm run sim && npm run balance && npm run package && npm run verify)
 (cd projects/cat-burglar && python3 tools/build.py && python3 tests/portable.py && node --test tests/logic.test.mjs && python3 tools/package.py)
+(cd projects/dream-camera && python3 build.py && python3 tests/offline.py)
 (cd projects/visual-compression-lab && node tools/build.mjs && npm test)
 (cd projects/crux-pilot-01 && python3 -B restore.py && python3 -B reproduce.py verify && python3 -B supplement.py)
 ```
@@ -113,6 +116,8 @@ Run from the repository root with Node.js 20+ (22+ for Spellforge, Little Cosmos
 CRUX 首次检查会从本地证据包还原原始文件，保留已有文件。The first CRUX check restores missing files from local evidence bundles and leaves existing files intact.
 
 ## 许可与来源 · Licenses and sources
+
+[梦境摄像机](projects/dream-camera/CREDITS.md)的原创代码沿用仓库 MIT 许可，Three.js 及 Noto 字形保留各自许可。公开版保留合成音效，未收录原版配乐。
 
 原创代码和合成示例使用 [MIT 许可](LICENSE)，各目录保留原有版权声明。第三方代码、字体与公开数据沿用各自条款。游戏的字体、音效和依赖来源见[失落未来](projects/lost-tomorrow/README.md)、[咒语工坊](projects/spellforge/THIRD_PARTY.md)、[万物拆迁](projects/tiny-tumble/THIRD_PARTY.md)、[宇宙造物主](projects/little-cosmos/THIRD_PARTY.md)、[回到五分钟前](projects/time-loop-detective/vendor/README.md)与[失重回廊](projects/parallax/README.md#制作与复现)。[智能纪元](projects/intelligence-epoch/LICENSE)的原创代码、文案与像素画使用 MIT 许可，引用的论文、产品名和商标归各自权利人所有。[猫猫大盗的资源声明](projects/cat-burglar/THIRD_PARTY.md)列出了原创 Blender 美术与合成音效的制作方式。开发工具保留各自许可。
 

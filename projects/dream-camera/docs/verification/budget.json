@@ -1,0 +1,217 @@
+{
+  "build": "148d2982377a01612075943a9a57dab9c856a7804b0cf4276662215c629f944f",
+  "viewport": [
+    1280,
+    720
+  ],
+  "dpr": 1,
+  "timeSeconds": 4.46,
+  "triangleRatio": 0.6704,
+  "scenePassRatio": 0.9375,
+  "samples": [
+    {
+      "world": 0,
+      "mode": "detail",
+      "passes": 3,
+      "triangles": 199787,
+      "size": [
+        1280,
+        720
+      ],
+      "pixel": [
+        109,
+        171,
+        150,
+        255
+      ],
+      "error": 0
+    },
+    {
+      "world": 1,
+      "mode": "detail",
+      "passes": 3,
+      "triangles": 197579,
+      "size": [
+        1280,
+        720
+      ],
+      "pixel": [
+        195,
+        110,
+        85,
+        255
+      ],
+      "error": 0
+    },
+    {
+      "world": 2,
+      "mode": "detail",
+      "passes": 3,
+      "triangles": 120712,
+      "size": [
+        1280,
+        720
+      ],
+      "pixel": [
+        255,
+        232,
+        171,
+        255
+      ],
+      "error": 0
+    },
+    {
+      "world": 3,
+      "mode": "detail",
+      "passes": 2,
+      "triangles": 76201,
+      "size": [
+        1280,
+        720
+      ],
+      "pixel": [
+        255,
+        116,
+        85,
+        255
+      ],
+      "error": 0
+    },
+    {
+      "world": 4,
+      "mode": "detail",
+      "passes": 2,
+      "triangles": 208241,
+      "size": [
+        1280,
+        720
+      ],
+      "pixel": [
+        132,
+        135,
+        144,
+        255
+      ],
+      "error": 0
+    },
+    {
+      "world": 5,
+      "mode": "detail",
+      "passes": 3,
+      "triangles": 136194,
+      "size": [
+        1280,
+        720
+      ],
+      "pixel": [
+        87,
+        42,
+        77,
+        255
+      ],
+      "error": 0
+    },
+    {
+      "world": 0,
+      "mode": "light",
+      "passes": 2,
+      "triangles": 101804,
+      "size": [
+        919,
+        517
+      ],
+      "pixel": [
+        145,
+        197,
+        162,
+        255
+      ],
+      "error": 0
+    },
+    {
+      "world": 1,
+      "mode": "light",
+      "passes": 3,
+      "triangles": 138767,
+      "size": [
+        919,
+        517
+      ],
+      "pixel": [
+        191,
+        108,
+        84,
+        255
+      ],
+      "error": 0
+    },
+    {
+      "world": 2,
+      "mode": "light",
+      "passes": 3,
+      "triangles": 100878,
+      "size": [
+        919,
+        517
+      ],
+      "pixel": [
+        250,
+        224,
+        165,
+        255
+      ],
+      "error": 0
+    },
+    {
+      "world": 3,
+      "mode": "light",
+      "passes": 2,
+      "triangles": 62355,
+      "size": [
+        919,
+        517
+      ],
+      "pixel": [
+        243,
+        98,
+        66,
+        255
+      ],
+      "error": 0
+    },
+    {
+      "world": 4,
+      "mode": "light",
+      "passes": 2,
+      "triangles": 131085,
+      "size": [
+        919,
+        517
+      ],
+      "pixel": [
+        169,
+        158,
+        159,
+        255
+      ],
+      "error": 0
+    },
+    {
+      "world": 5,
+      "mode": "light",
+      "passes": 3,
+      "triangles": 94426,
+      "size": [
+        919,
+        517
+      ],
+      "pixel": [
+        90,
+        45,
+        78,
+        255
+      ],
+      "error": 0
+    }
+  ]
+}

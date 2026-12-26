@@ -1,0 +1,202 @@
+[
+  {
+    "gate": "silver",
+    "target": "tide",
+    "mean8bit": 2.63,
+    "above32Percent": 1.78,
+    "passes": [
+      4,
+      3
+    ]
+  },
+  {
+    "gate": "dome",
+    "target": "homeward",
+    "mean8bit": 2.43,
+    "above32Percent": 2.46,
+    "passes": [
+      4,
+      3
+    ]
+  },
+  {
+    "gate": "print",
+    "target": "study",
+    "mean8bit": 3.29,
+    "above32Percent": 3.22,
+    "passes": [
+      4,
+      3
+    ]
+  },
+  {
+    "gate": "brass",
+    "target": "dial",
+    "mean8bit": 2.93,
+    "above32Percent": 2.4,
+    "passes": [
+      3,
+      2
+    ]
+  },
+  {
+    "gate": "tide",
+    "target": "silver",
+    "mean8bit": 5.53,
+    "above32Percent": 5.97,
+    "passes": [
+      5,
+      3
+    ]
+  },
+  {
+    "gate": "ebb",
+    "target": "wall",
+    "mean8bit": 2.47,
+    "above32Percent": 2.35,
+    "passes": [
+      4,
+      2
+    ]
+  },
+  {
+    "gate": "little",
+    "target": "giant",
+    "mean8bit": 2.97,
+    "above32Percent": 2.52,
+    "passes": [
+      4,
+      2
+    ]
+  },
+  {
+    "gate": "homeward",
+    "target": "dome",
+    "mean8bit": 8.67,
+    "above32Percent": 8.02,
+    "passes": [
+      4,
+      4
+    ]
+  },
+  {
+    "gate": "zenith",
+    "target": "summit",
+    "mean8bit": 2.22,
+    "above32Percent": 1.87,
+    "passes": [
+      3,
+      2
+    ]
+  },
+  {
+    "gate": "nadir",
+    "target": "violet",
+    "mean8bit": 3.22,
+    "above32Percent": 3.23,
+    "passes": [
+      4,
+      3
+    ]
+  },
+  {
+    "gate": "wall",
+    "target": "ebb",
+    "mean8bit": 1.78,
+    "above32Percent": 1.27,
+    "passes": [
+      4,
+      3
+    ]
+  },
+  {
+    "gate": "summit",
+    "target": "zenith",
+    "mean8bit": 1.85,
+    "above32Percent": 1.93,
+    "passes": [
+      3,
+      2
+    ]
+  },
+  {
+    "gate": "hinge",
+    "target": "spine",
+    "mean8bit": 2.03,
+    "above32Percent": 1.97,
+    "passes": [
+      4,
+      3
+    ]
+  },
+  {
+    "gate": "spine",
+    "target": "hinge",
+    "mean8bit": 2.68,
+    "above32Percent": 2.5,
+    "passes": [
+      4,
+      3
+    ]
+  },
+  {
+    "gate": "giant",
+    "target": "little",
+    "mean8bit": 2.22,
+    "above32Percent": 1.39,
+    "passes": [
+      4,
+      3
+    ]
+  },
+  {
+    "gate": "cell",
+    "target": "negative",
+    "mean8bit": 3.27,
+    "above32Percent": 2.68,
+    "passes": [
+      4,
+      3
+    ]
+  },
+  {
+    "gate": "dial",
+    "target": "brass",
+    "mean8bit": 4.35,
+    "above32Percent": 4.64,
+    "passes": [
+      3,
+      2
+    ]
+  },
+  {
+    "gate": "negative",
+    "target": "cell",
+    "mean8bit": 1.48,
+    "above32Percent": 0.95,
+    "passes": [
+      4,
+      3
+    ]
+  },
+  {
+    "gate": "study",
+    "target": "print",
+    "mean8bit": 6.03,
+    "above32Percent": 5.99,
+    "passes": [
+      4,
+      4
+    ]
+  },
+  {
+    "gate": "violet",
+    "target": "nadir",
+    "mean8bit": 2.52,
+    "above32Percent": 2.78,
+    "passes": [
+      4,
+      3
+    ]
+  }
+]

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; media-src data: blob:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#101e29">
+<meta name="description" content="梦境摄像机 · 一部可以走进去的六帧相册。单文件离线 3D 梦游。">
+<link rel="icon" href="data:,">
+<title>梦境摄像机 · Dream Camera</title>
+<style>/*css*/</style>
+</head>
+<body>
+<svg class="svgdefs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+ <symbol id="i-lens" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14"/><path d="M3 10.8H19" transform="rotate(0 16 16)"/><path d="M3 10.8H19" transform="rotate(60 16 16)"/><path d="M3 10.8H19" transform="rotate(120 16 16)"/><path d="M3 10.8H19" transform="rotate(180 16 16)"/><path d="M3 10.8H19" transform="rotate(240 16 16)"/><path d="M3 10.8H19" transform="rotate(300 16 16)"/></symbol>
+ <symbol id="i-back" viewBox="0 0 24 24"><path d="M8 4 3 9l5 5M4 9h9a6 6 0 0 1 0 12H9"/></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14"/></symbol>
+ <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14m10-14v14M3 10h4m-4 4h4m10-4h4m-4 4h4"/></symbol>
+ <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3.5 9H7l5-4v14l-5-4H3.5zM16 9a4 4 0 0 1 0 6M18.6 5.4a9.1 9.1 0 0 1 0 13.2"/></symbol>
+ <symbol id="i-muted" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m0-6-6 6"/></symbol>
+ <symbol id="i-next" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol>
+ <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+ <symbol id="i-guide" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
+ <symbol id="i-save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+ <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4M5 11l7-7 7 7"/></symbol>
+ <symbol id="i-full" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+ <symbol id="i-star" viewBox="0 0 30 30"><path fill="currentColor" stroke="none" d="M15 0C13 12 11 13 0 15c11 2 13 3 15 15 2-12 4-13 15-15C19 13 17 12 15 0Z"/></symbol>
+ <symbol id="i-map" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16 8-2 6-6 2 2-6 6-2Z"/></symbol>
+</defs>
+</svg>
+<canvas id="view" aria-label="可自由移动的三维梦境"></canvas>
+<div id="grade"></div>
+<div id="splash" class="splash">
+  <svg class="icon iris"><use href="#i-lens"/></svg>
+  <div class="mono">DREAM CAMERA</div>
+  <span id="status">正在装入底片…</span><div id="retry" hidden><button class="primary" onclick="location.reload()">重新载入</button></div>
+</div>
+<section id="title" hidden>
+  <div class="marginline"></div>
+  <div class="titleTop">
+    <div class="seal"><svg class="icon"><use href="#i-lens"/></svg><span>第 一 卷</span><i></i><span class="mono">01 — 06</span></div>
+    <div class="actions"><button class="chip qualityToggle" id="qualityTitle"></button><button class="round muteToggle" aria-label="声音"></button></div>
+  </div>
+  <div class="titleCopy">
+    <div class="overline"><span></span><svg class="icon"><use href="#i-star"/></svg><span class="mono">DREAM CAMERA</span></div>
+    <h1><!--wordmark--></h1>
+    <p>跟随月蛾，拍下六帧不会醒来的梦。</p>
+    <div class="titleButtons">
+      <button id="enter" class="primary"><span id="enterText">进入梦境</span><svg class="icon"><use href="#i-next"/></svg></button>
+      <button id="how" class="plain"><svg class="icon"><use href="#i-guide"/></svg>操作指南</button>
+    </div>
+  </div>
+  <div class="titleBottom"><span id="startKeys"></span><span class="mono">35 MM　✧　F / 2.8</span></div>
+</section>
+<section id="hud" hidden>
+  <div id="upper">
+    <button id="compass" class="location" aria-label="路线与底片">
+      <svg class="icon"><use href="#i-map"/></svg>
+      <span><b id="area"></b><small id="progress"></small></span>
+    </button>
+    <div class="actions">
+      <button id="back" class="round" aria-label="回退到上一个入口" title="回退 B"><svg class="icon"><use href="#i-back"/></svg></button>
+      <button id="album" class="round" aria-label="查看相册" title="相册 P"><svg class="icon"><use href="#i-film"/></svg></button>
+      <button class="round muteToggle" aria-label="声音"></button>
+      <button id="menu" class="round" aria-label="菜单和设置" title="菜单 Esc"><svg class="icon"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+  <div id="focusRing"><div></div><i></i></div>
+  <div id="sight"><div></div><div></div><div></div><div></div></div>
+  <div id="floatingMark" hidden><i></i><span></span></div>
+  <div id="edge" hidden><svg class="icon"><use href="#i-up"/></svg></div>
+  <div id="announce" hidden><small class="mono" id="areaEn"></small><strong id="areaName"></strong><span id="areaTip"></span></div>
+  <div id="message" hidden><img id="memory" alt="" hidden><span></span></div>
+  <div id="hintBox"><div id="hint"></div></div>
+  <div id="telemetry"><span id="tele"></span></div>
+  <div id="stick"><div id="knob"></div></div>
+  <div id="vertical">
+    <button id="up" class="round" aria-label="跳跃或上浮"><svg class="icon"><use href="#i-up"/></svg></button>
+    <button id="down" class="round" aria-label="下降"><svg class="icon"><use href="#i-up"/></svg></button>
+  </div>
+  <div id="capture">
+    <button id="zoom" class="round" aria-label="变焦">1×</button>
+    <button id="shutter" aria-label="拍照" title="拍照 E"><i></i></button>
+  </div>
+  <button id="showHud" class="round" aria-label="显示操作界面" hidden><svg class="icon"><use href="#i-full"/></svg></button>
+</section>
+<div id="flash"></div>
+<section id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div id="sheet">
+    <div class="head">
+      <h2 id="modalTitle">梦境手记</h2>
+      <button id="close" class="round" aria-label="关闭"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    <div id="tabs">
+      <button data-page="map">旅图</button><button data-page="film">相册</button>
+      <button data-page="guide">操作</button><button data-page="settings">设置</button>
+    </div>
+    <div id="content"></div>
+  </div>
+</section>
+<noscript>请在启用 JavaScript 和 WebGL 的浏览器中打开本文件。</noscript>
+<!--licenses-->
+<script>/*code*/</script>
+</body>
+</html>

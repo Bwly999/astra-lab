@@ -1,0 +1,9 @@
+{
+  "states": 198,
+  "routesToNewSubject": 192,
+  "routesAfterEnding": 6,
+  "maxHops": 2,
+  "memorySets": 33,
+  "endingVisibility": 33,
+  "issues": []
+}

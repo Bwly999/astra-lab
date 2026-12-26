@@ -1,0 +1,32 @@
+{
+  "bytes": 2048279,
+  "sha256": "9d6a14ae96755d07570ff0f023e10383f76138ecd9641830f1c5299fa654e310",
+  "rebuildIdentical": true,
+  "scriptTags": 1,
+  "localReferences": 15,
+  "csp": "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; media-src data: blob:; base-uri 'none'; form-action 'none'",
+  "embeddedContentsMatch": true,
+  "models": {
+    "whale": {
+      "vertices": 24564,
+      "triangles": 27098,
+      "lightTriangles": 8874
+    },
+    "moth": {
+      "vertices": 5258,
+      "triangles": 5480,
+      "lightTriangles": 3544
+    },
+    "camera": {
+      "vertices": 5748,
+      "triangles": 10760,
+      "lightTriangles": 5110
+    },
+    "chair": {
+      "vertices": 1244,
+      "triangles": 2112,
+      "lightTriangles": 1402
+    }
+  },
+  "soundtrackBytes": 0
+}

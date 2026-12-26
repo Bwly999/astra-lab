@@ -1,0 +1,86 @@
+{
+  "sha256": "148d2982377a01612075943a9a57dab9c856a7804b0cf4276662215c629f944f",
+  "count": 75,
+  "kinds": {
+    "start": 1,
+    "shutter": 6,
+    "foot": 56,
+    "region": 6,
+    "cross": 6
+  },
+  "important": [
+    [
+      72,
+      "start",
+      0
+    ],
+    [
+      101,
+      "shutter",
+      true
+    ],
+    [
+      201,
+      "cross",
+      1,
+      false
+    ],
+    [
+      258,
+      "shutter",
+      true
+    ],
+    [
+      463,
+      "cross",
+      3,
+      false
+    ],
+    [
+      671,
+      "shutter",
+      true
+    ],
+    [
+      798,
+      "cross",
+      2,
+      false
+    ],
+    [
+      969,
+      "shutter",
+      true
+    ],
+    [
+      1100,
+      "cross",
+      0,
+      false
+    ],
+    [
+      1268,
+      "cross",
+      4,
+      true
+    ],
+    [
+      1338,
+      "shutter",
+      true
+    ],
+    [
+      1530,
+      "cross",
+      5,
+      false
+    ],
+    [
+      1647,
+      "shutter",
+      true
+    ]
+  ],
+  "maxFootstepGainError": 0.0,
+  "matched": true
+}

@@ -1,0 +1,195 @@
+{
+  "html": "148d2982377a01612075943a9a57dab9c856a7804b0cf4276662215c629f944f",
+  "size": [
+    1920,
+    1080
+  ],
+  "gallery": [
+    {
+      "frame": 99,
+      "file": "01-study.jpg",
+      "world": 0,
+      "position": [
+        0,
+        1.61,
+        4.75
+      ],
+      "tally": 0
+    },
+    {
+      "frame": 160,
+      "file": "silver.jpg",
+      "world": 0,
+      "position": [
+        0,
+        1.61,
+        0.9415114866817613
+      ],
+      "tally": 1
+    },
+    {
+      "frame": 249,
+      "file": "02-sea.jpg",
+      "world": 1,
+      "position": [
+        6.119559520735289e-16,
+        1.61,
+        7.500000218268638
+      ],
+      "tally": 1
+    },
+    {
+      "frame": 409,
+      "file": "causeway.jpg",
+      "world": 1,
+      "position": [
+        7.174677154106097e-15,
+        1.61,
+        -5.59048847911251
+      ],
+      "tally": 2
+    },
+    {
+      "frame": 502,
+      "file": "fold.jpg",
+      "world": 3,
+      "position": [
+        1.165645232982976e-14,
+        1.61,
+        4.9595115208874665
+      ],
+      "tally": 2
+    },
+    {
+      "frame": 654,
+      "file": "04-city.jpg",
+      "world": 3,
+      "position": [
+        1.5736767189068605e-14,
+        1.61,
+        -11.699638122866677
+      ],
+      "tally": 2
+    },
+    {
+      "frame": 895,
+      "file": "parallax.jpg",
+      "world": 2,
+      "position": [
+        3.5654582351855475,
+        3.4294512351278543,
+        0.3323710573447371
+      ],
+      "tally": 3
+    },
+    {
+      "frame": 966,
+      "file": "03-orbit.jpg",
+      "world": 2,
+      "position": [
+        0.0010877089023889933,
+        3.4294501772669443,
+        4.219583199652464
+      ],
+      "tally": 3
+    },
+    {
+      "frame": 1237,
+      "file": "camera.jpg",
+      "world": 0,
+      "position": [
+        3.6633377465067993,
+        1.7563105333308173,
+        -0.27634443359904887
+      ],
+      "tally": 4
+    },
+    {
+      "frame": 1335,
+      "file": "05-garden.jpg",
+      "world": 4,
+      "position": [
+        4.475555433039929,
+        5.287379026116115,
+        3.071621942060927
+      ],
+      "tally": 4
+    },
+    {
+      "frame": 1569,
+      "file": "aisle.jpg",
+      "world": 5,
+      "position": [
+        -0.3637391829081809,
+        1.61,
+        6.569459733444031
+      ],
+      "tally": 5
+    },
+    {
+      "frame": 1644,
+      "file": "06-theatre.jpg",
+      "world": 5,
+      "position": [
+        -0.2976291096207436,
+        1.61,
+        5.381786810250434
+      ],
+      "tally": 5
+    }
+  ],
+  "exposures": 6,
+  "memories": [
+    {
+      "slot": 0,
+      "arrived": 0,
+      "seconds": 0.4888888888888891,
+      "err": 0.03812616426241336,
+      "angle": 0,
+      "back": 1.06,
+      "backRejected": true,
+      "passed": true
+    },
+    {
+      "slot": 1,
+      "arrived": 1,
+      "seconds": 0.4888888888888891,
+      "err": 0.03812616426241551,
+      "angle": 2.9802322387695312e-08,
+      "back": 1.0600000000000005,
+      "backRejected": true,
+      "passed": true
+    },
+    {
+      "slot": 2,
+      "arrived": 2,
+      "seconds": 0.4888888888888891,
+      "err": 0.03812616426241303,
+      "angle": 0,
+      "back": 1.0600000000000005,
+      "backRejected": true,
+      "passed": true
+    },
+    {
+      "slot": 3,
+      "arrived": 3,
+      "seconds": 0.4888888888888891,
+      "err": 0.03812616426241543,
+      "angle": 0,
+      "back": 1.0600000000000005,
+      "backRejected": true,
+      "passed": true
+    },
+    {
+      "slot": 4,
+      "arrived": 4,
+      "seconds": 0.4888888888888891,
+      "err": 0.0381261642624136,
+      "angle": 2.9802322387695312e-08,
+      "back": 1.06,
+      "backRejected": true,
+      "passed": true
+    }
+  ],
+  "errors": []
+}
