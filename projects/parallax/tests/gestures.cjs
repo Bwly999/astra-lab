@@ -41,6 +41,8 @@ const assert=require('node:assert/strict');
     await drag();await stream('touchEnd');
     await p.waitForFunction(()=>!!document.querySelector('[data-node=O]'));
     assert.deepEqual(await state(),{...original,k:0});
+    // Keep the undo tap separate from the completed swipe on touch emulators.
+    await p.waitForTimeout(600);
     await tap('undo');await unchanged();
     await tap('guide');
     for(const i of [1,2,0]){

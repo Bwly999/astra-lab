@@ -10,7 +10,7 @@
 
 ## 直接玩
 
-1. 下载 [index.html](index.html) 的原始文件。如果下载了整个仓库，请解压后打开 `projects/time-loop-detective/index.html`。也可以先看 [32 秒预告片](preview/Before-the-Bell-trailer.mp4)。
+1. 下载 [index.html](index.html) 的原始文件。如果下载了整个仓库，请解压后打开 `projects/time-loop-detective/index.html`。也可以先看 [32 秒预告片](https://github.com/Bwly999/astra-lab/blob/main/projects/time-loop-detective/preview/Before-the-Bell-trailer.mp4)。
 2. 用支持 WebGL 2 的浏览器打开本地文件。手机可以竖屏玩。文件管理器只显示预览或源码时，请在允许执行本地网页脚本的浏览器里打开。无需安装游戏、注册、联网、运行服务器或另外加载模型。
 3. 点「倒回五分钟」。看完片头后，先点铜燕胸前的取景框，拍下它的模样。把时间向前推半分钟，再去看看西侧柜台发生了什么。
 
