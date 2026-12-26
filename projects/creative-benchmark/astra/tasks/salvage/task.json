@@ -1,0 +1,85 @@
+{
+  "id": "salvage",
+  "title": "Seed ledger",
+  "category": "Robustness",
+  "summary": "Reconcile conflicting seed records while retaining literal names, accessible sorting and safe recovery.",
+  "prompt": "Build a community seed-library workbench for a volunteer combining several imperfect stock lists. Keep an inviting, readable record of what is available and what was discarded. An unsuccessful paste must never cost the volunteer their work. Let them search, sort and replace a list without leaving the page. Read the accompanying contract and fixtures, including the malformed records and names that resemble markup.",
+  "deliverable": [
+    "Show the fixture branch in #branch. Initialize a visible textarea#source with the complete records array as JSON. Provide a native button#import to parse the editor and a native button#restore to restore the original array and editor contents. Keep the import source editable after errors.",
+    "Provide input#filter of type search or text. Use a real table#ledger with an accessible name and four visible th elements with scope=col in the order Code, Variety, Rev and Count. Put button#sort inside the Count heading. Use aria-sort=ascending or descending on the current sort heading.",
+    "Give each visible tbody row data-code equal to its normalized code. In order show four td cells with data-key values code, name, rev and count. Print normalized values as plain text, with decimal integers and no thousands separators. Put only data rows in tbody. Show a separate visible nonempty #empty message exactly when no rows match.",
+    "Show decimal integers in #visible for the number of displayed lots and #stock for the sum of their counts. Show import-wide totals in #invalid for rejected records and #replaced for valid duplicate records superseded by another record. Keep both import-wide figures fixed while searching or sorting.",
+    "Use visible associated labels containing JSON for #source and Filter for #filter. Give the three buttons accessible names containing Import, Restore and Count respectively. Keep inputs and buttons keyboard-focusable and at least 32 by 32 CSS pixels. Give visible #status role=status or aria-live=polite."
+  ],
+  "constraints": [
+    "A record must be an object. Its code must be a string of two ASCII letters, a hyphen and two ASCII digits after trimming. Uppercase accepted codes. Its name must be a nonempty string after trimming and collapsing whitespace runs to one space. Preserve its case, punctuation and literal text. Never interpret supplied values as HTML.",
+    "Accept count as an integer in 0–9999 or a trimmed string of one to four ASCII digits. Accept rev as an integer in 0–99. Booleans do not count as integers. Ignore extra fields. Reject the whole record on any invalid field.",
+    "Group valid rows by normalized code. Keep the highest revision, choosing the last occurrence on ties. Each other valid row contributes one to #replaced. Initially sort by ascending code. On successive Count activations sort numerically ascending, then descending, then ascending again. Always break count ties by ascending code.",
+    "Filter on every input event with a case-insensitive literal substring of code or name. Trim and collapse whitespace in the query. Keep sort order while filtering. Show the entire reconciled list for an empty query.",
+    "Import accepts any JSON array, including an empty array or an array with only invalid items. Replace the list, clear the filter and reset sorting on successful import or restore. Malformed JSON and non-array roots preserve the previous table, counts, order and query as well as the attempted source text.",
+    "Start live feedback with Ready initially, Filtered after searching, Sorted after ordering, Error after a failed import, Imported on success and Restored on restore. Match case-insensitively. Add useful guidance and finish updates synchronously after each action."
+  ],
+  "checks": {
+    "reconcile": [
+      "data",
+      "The visible table contains the correct normalized values and duplicate winners, including reversed input order."
+    ],
+    "audit": [
+      "data",
+      "Invalid and superseded totals remain accurate across successful imports, failures, filtering and sorting."
+    ],
+    "stock": [
+      "data",
+      "Visible record counts and seed totals agree with the independent view after each operation."
+    ],
+    "filtering": [
+      "function",
+      "Literal searches handle normalized case, spaces and punctuation, including empty results and clearing."
+    ],
+    "sorting": [
+      "function",
+      "Pointer and keyboard activation toggle numeric order and break ties by ascending code."
+    ],
+    "recovery": [
+      "function",
+      "Invalid JSON and non-array roots preserve a filtered, sorted view and leave the attempted source editable."
+    ],
+    "replacement": [
+      "function",
+      "Valid replacement, all-invalid and empty lists, and restoration change the table and editor consistently."
+    ],
+    "literal": [
+      "function",
+      "Markup-like names appear as literal visible text and create no parsed markup."
+    ],
+    "controls": [
+      "access",
+      "Visible labels and accessible names identify usable controls with keyboard focus and 32 pixel targets."
+    ],
+    "semantics": [
+      "access",
+      "The named table uses column headers and reports the current sort direction on the correct column."
+    ],
+    "messages": [
+      "access",
+      "A visible live region communicates each successful operation and error."
+    ]
+  },
+  "rubric": {
+    "craft": [
+      "Dense rows, broken wrapping or vague controls make the ledger hard to scan.",
+      "The stock table is legible. Long names, empty states or error feedback receive less attention.",
+      "Careful alignment, hierarchy and typography support comparison even with long names, zero counts and a phone keyboard."
+    ],
+    "utility": [
+      "The volunteer cannot tell whether an import succeeded or which entries survived.",
+      "Import, search and restore work, but the relationship between invalid, duplicate and filtered counts takes effort to infer.",
+      "Every state explains what changed, what was kept and how to recover. A volunteer can distinguish discarded rows from temporarily hidden ones."
+    ],
+    "novelty": [
+      "An unedited generic table gives little context for the reconciliation task.",
+      "A considered visual motif or helpful summary adds character.",
+      "A distinctive interaction or visual encoding helps volunteers discover conflicts or reason about stock without obscuring the underlying records."
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "branch": "Fern Park seed exchange",
+  "records": [
+    {
+      "code": "RO-19",
+      "name": "Rock   rose",
+      "count": "009",
+      "rev": 1
+    },
+    {
+      "code": "ro-19",
+      "name": "Rose campion",
+      "count": "0",
+      "rev": 1
+    },
+    {
+      "code": "SO-02",
+      "name": "Silver [C]",
+      "count": 7,
+      "rev": 2
+    },
+    {
+      "code": "OX-45",
+      "name": "<b>Oxeye</b>",
+      "count": 7,
+      "rev": 7
+    },
+    {
+      "code": "ch-08",
+      "name": "Chervil from the north greenhouse",
+      "count": 108,
+      "rev": 5
+    },
+    {
+      "code": "ro-19",
+      "name": "Late rose",
+      "count": "12 pcs",
+      "rev": 9
+    },
+    {
+      "code": "CH-08",
+      "name": "Old chervil",
+      "count": 81,
+      "rev": 2
+    },
+    {
+      "code": "XI-18",
+      "name": "Annual vetch",
+      "count": true,
+      "rev": 4
+    },
+    {
+      "code": 823,
+      "name": "Wrong label",
+      "count": 99,
+      "rev": 1
+    },
+    {
+      "code": "BB-04",
+      "name": false,
+      "count": 31,
+      "rev": 2
+    },
+    {
+      "code": "XY-08",
+      "name": "Lost mint",
+      "count": "\t",
+      "rev": 8
+    }
+  ]
+}

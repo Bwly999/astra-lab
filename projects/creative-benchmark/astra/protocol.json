@@ -1,0 +1,66 @@
+{
+  "name": "Astra Creative Benchmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "language": "en",
+  "cases": {
+    "main": {
+      "width": 1280,
+      "height": 900,
+      "purpose": "Primary commission"
+    },
+    "drift": {
+      "width": 1280,
+      "height": 900,
+      "purpose": "Changed data and requirements"
+    },
+    "pocket": {
+      "width": 390,
+      "height": 844,
+      "purpose": "Small screen and changed inputs"
+    }
+  },
+  "axes": {
+    "function": "Functionality",
+    "data": "Data correctness",
+    "access": "Accessibility probes"
+  },
+  "human": {
+    "craft": "Visual craft",
+    "utility": "Usefulness",
+    "novelty": "Originality"
+  },
+  "checks": {
+    "load": [
+      "function",
+      "Render a nonblank document with visible content and no uncaught errors or dialogs through the probes. At least one RGB channel must have a standard deviation above 1.5 at 160 by 110 px."
+    ],
+    "offline": [
+      "function",
+      "Use no network resources, navigation, new windows or blocked content."
+    ],
+    "document": [
+      "access",
+      "Set a document language and title. Provide one main landmark containing the page’s only h1. The heading must be visible and nonempty. Expose both semantic roles to accessibility tools."
+    ],
+    "reflow": [
+      "access",
+      "Keep the page within the viewport width, with at most two CSS pixels of rounding error."
+    ]
+  },
+  "environment": {
+    "locale": "en-US",
+    "timezone": "UTC",
+    "color_scheme": "light",
+    "reduced_motion": "reduce",
+    "device_scale_factor": 1
+  },
+  "contract": [
+    "Deliver one UTF-8 index.html up to 262144 bytes in the directory named for this task. Use original inline HTML, CSS, SVG, Canvas and JavaScript. No builds, requests, imports, external assets, frames, storage dependencies, eval or navigation. Data images and inline data fonts are allowed.",
+    "Expose window.render(input). The evaluator calls it once in a fresh Chromium page after load with a JSON object. Finish painting synchronously or return a Promise. Additional calls apply only when explicitly requested by the task. Support the browser settings and all cases below.",
+    "The evaluator may vary the second case with a published deterministic transformation. Numeric values, dates, order, labels, profile details, seeds, board orientation and palette may change within the same conventions. Derive results from input.",
+    "Include an English title, an html language, one main landmark and one visible h1. Keep required content readable. Visible text probes collapse whitespace. Contrast probes require flat sRGB CSS foregrounds and backgrounds without effects. Respect reduced motion. Vertical scrolling is allowed.",
+    "Each visible element used for a probe must be part of the actual design. Do not special-case the test harness, replace browser APIs, hide duplicate answers or hard-code a particular fixture. Any deliberate manipulation invalidates a submission on review.",
+    "Make independent design decisions. The commission specifies measurable requirements and leaves the layout to you. Use the fixtures as examples of a data contract and derive results from the supplied values."
+  ]
+}

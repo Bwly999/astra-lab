@@ -1,0 +1,62 @@
+name: Verify benchmark
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        python: ['3.11', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -r requirements.txt
+      - run: python -m astra verify
+      - run: python -m unittest discover -s tests -v
+      - run: python -m pip install --no-deps .
+      - run: cd "$RUNNER_TEMP" && astra-bench verify
+
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium --only-shell
+      - run: python -m astra demo --controls -o out/demo
+      - run: python -m astra audit out/demo/report.json
+      - run: python -m astra demo --challenge-seed 1337 -o out/changed
+      - run: python tools/browser_smoke.py out/demo
+
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: docker build --tag astra-worker:1.0.0 .
+      - run: python -m astra prepare out/box --task briefing
+      - run: cp examples/reference/briefing/index.html out/box/briefing/
+      - run: python -m astra evaluate out/box -o out/isolated --engine docker --strict
+      - run: python -m astra audit out/isolated/report.json

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Press Garden · Nocturnes</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#073b39;--paper:#fff3cd;--fern:#b8eda0;--line:#81b997}
+body{margin:0;background:var(--ink);color:var(--paper);font:18px/1.25 Georgia,'Times New Roman',serif}
+main{width:min(100%,1450px);margin:auto;display:flex;flex-direction:column;justify-content:space-between;min-height:100vh;padding:27px 4.5% 38px}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:18px}
+header{border-bottom:1px solid var(--line);padding-bottom:16px}
+header b,footer span,dt{font:700 12px/1.35 Arial,sans-serif;color:var(--fern);letter-spacing:.18em;text-transform:uppercase}
+header b{color:var(--paper);letter-spacing:.22em}
+.brand{display:flex;align-items:center;gap:13px}
+#edition{font:italic 20px Georgia,serif}
+h1{font-size:clamp(58px,9.4vw,146px);font-weight:400;line-height:1;letter-spacing:-.055em;text-align:center;
+margin:clamp(16px,2.4vw,42px) 0 12px;text-wrap:balance}
+#plate{width:100%;height:auto;display:block}
+article{display:grid;grid-template-columns:minmax(0,1fr) min(41vw,52vh,565px) minmax(0,1fr);align-items:center;gap:3vw;padding:14px 0 32px}
+dl{margin:0}dt{padding:8px 0 5px;border-top:1px solid var(--line)}
+dd{margin:0;font-size:clamp(20px,2vw,30px);letter-spacing:-.025em}
+dd+dt{margin-top:30px}
+article dl:last-child{text-align:right}
+ul{list-style:none;padding:0;margin:0 auto;display:flex;justify-content:center;align-items:center;gap:23px;flex-wrap:wrap}
+li{font-size:clamp(21px,2.2vw,31px);font-style:italic}
+li+li:before{content:"✳";color:var(--fern);font-size:16px;margin-right:23px;vertical-align:12%}
+footer{border-top:1px solid var(--line);padding-top:23px}
+footer span{max-width:110px}
+.reg{width:30px;height:30px;flex:none;color:var(--fern)}
+@media(max-width:880px){
+ main{padding:20px 6% 28px}header .strap,footer .reg{display:none}
+ h1{font-size:clamp(45px,14vw,89px);margin:26px 0 8px}
+ article{grid-template-columns:1fr 1fr;gap:22px 15px;align-items:start}
+ #plate{grid-column:span 2;grid-row:1;max-width:425px;margin:auto}
+ dt{font-size:10px}dd{font-size:19px;line-height:1.12;text-wrap:balance}dd+dt{margin-top:16px}
+ footer{display:block;text-align:center;padding-top:12px}ul{gap:3px;flex-direction:column;margin-top:8px}
+ li+li:before{content:none}li{font-size:22px}
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">
+      <svg class="reg" viewBox="-15 -15 30 30" fill="currentColor" aria-hidden="true">
+        <path d="M0 0Q-9-12 0-15Q9-12 0 0M0 0Q12-9 15 0Q12 9 0 0M0 0Q9 12 0 15Q-9 12 0 0M0 0Q-12 9 -15 0Q-12-9 0 0"/>
+      </svg>
+      <b>Press Garden</b>
+    </div>
+    <b class="strap">The annual printmakers’ night</b>
+    <span id="edition"></span>
+  </header>
+  <h1></h1>
+  <article>
+    <dl><dt>Opening</dt><dd id="date"></dd><dt>Doors</dt><dd id="hours"></dd></dl>
+    <svg id="plate" role="img" viewBox="-250 -250 500 500"></svg>
+    <dl><dt>Location</dt><dd id="venue"></dd><dt>Admission</dt><dd id="admission"></dd></dl>
+  </article>
+  <footer>
+    <span>Featuring</span>
+    <ul id="bill"></ul>
+    <svg class="reg" viewBox="-15 -15 30 30" stroke="currentColor" fill="none" aria-hidden="true">
+      <circle r="10"/><circle r="6"/><path d="M-15 0H15M0-15V15"/>
+    </svg>
+  </footer>
+</main>
+<script>
+const find = id => document.getElementById(id);
+function rosette(count) {
+  const plate = find("plate");
+  plate.replaceChildren();
+  plate.setAttribute("aria-label", "A moonflower printed from "+count+" carved fern leaves around a full moon");
+  function draw(root, tag, attrs) {
+    const e = document.createElementNS(plate.namespaceURI, tag);
+    for (const [name,value] of Object.entries(attrs)) e.setAttribute(name, value);
+    root.append(e);
+    return e;
+  }
+  const ink="#073b39", paper="#fff3cd", fern="#b8eda0";
+  const ring=(r, dash, w)=>draw(plate,"circle",{r,stroke:fern,fill:"none","stroke-dasharray":dash,"stroke-width":w});
+  ring(237,"1.5 7.81",6);
+  ring(227,"none",1);
+  const step=360/count;
+  for (let k=0;k<count;k++) {
+    const leaf=draw(plate,"g",{"data-impression":k,transform:"rotate("+(k*step)+")"});
+    const blade=draw(leaf,"g",{transform:"scale("+Math.min(1.58,8/count)+" 1)"});
+    draw(blade,"path",{d:"M0 -52C-12 -96 -90 -140 0 -216C30 -155 80 -120 0 -52Z",fill:fern});
+    draw(blade,"path",{d:"M0 -58 Q-18 -114 -2 -200 Q-9 -109 6 -62Z",fill:ink});
+    for (let j=0;j<6;j++) {
+      const y=-(82+j*17), span=33-1.25*(j-2.5)**2;
+      draw(blade,"path",{fill:"none",stroke:ink,"stroke-width":2.4,
+        d:"M-6 "+y+" q7 -15 "+span+" -25 M-5 "+(y-4)+" q-15 -8 "+(-span+7)+" -27"});
+    }
+    const sprig=draw(leaf,"g",{transform:"rotate("+step/2+")",fill:paper});
+    draw(sprig,"path",{d:"M0 -212 Q-2 -186 -12 -183 Q-2 -180 0 -154 Q2 -180 12 -183 Q2 -186 0 -212Z"});
+    for(const y of [-142,-129,-118])draw(sprig,"circle",{cy:y,r:y===-142?3.5:2});
+  }
+  ring(54,"2 4.05",9);
+  draw(plate,"circle",{r:41,fill:paper});
+  draw(plate,"path",{d:"M0-34 Q-3-3-27 0 Q-3 3 0 34 Q3 3 27 0 Q3-3 0-34Z",fill:ink});
+}
+window.render = input => {
+  document.querySelector("h1").textContent=input.title;
+  document.title=input.title+" · Press Garden";
+  for(const id of ["venue","admission"])find(id).textContent=input[id];
+  find("edition").textContent="Edition "+String(input.edition).padStart(2,"0");
+  const local = new Date(input.date+"T"+input.doors+":00Z");
+  const closing = new Date(local.valueOf()+input.minutes*60000);
+  const month = new Intl.DateTimeFormat("en-US",{month:"short",timeZone:"UTC"}).format(local);
+  find("date").textContent=[local.getUTCDate(),month,local.getUTCFullYear()].join(" ");
+  const next=closing.getUTCDate()!==local.getUTCDate();
+  find("hours").textContent=input.doors+" – "+closing.toISOString().slice(11,16)+(next?" (+1 day)":"");
+  find("bill").replaceChildren(...input.lineup.map(name=>{
+    const item=document.createElement("li");item.textContent=name;return item;
+  }));
+  rosette(input.edition);
+};
+if(location.protocol==="file:") render({"title":"After Light","venue":"Pier Seven Printworks","date":"2028-08-26","doors":"19:30","minutes":270,"admission":"Free entry","edition":8,"lineup":["Delta Type","Echo Plates","Orchid Radio"]});
+</script>
+</body>
+</html>

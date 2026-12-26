@@ -1,0 +1,33 @@
+{
+  "name": "After rain",
+  "rows": 3,
+  "columns": 3,
+  "budget": 31,
+  "setup": 2,
+  "jobs": [
+    {
+      "id": "wet",
+      "title": "Rivulet",
+      "motif": "ripples",
+      "copies": 2,
+      "limit": 6,
+      "cost": 5
+    },
+    {
+      "id": "red",
+      "title": "Umbra",
+      "motif": "eclipse",
+      "copies": 2,
+      "limit": 7,
+      "cost": 1
+    },
+    {
+      "id": "wild",
+      "title": "Frond",
+      "motif": "foliage",
+      "copies": 2,
+      "limit": 5,
+      "cost": 3
+    }
+  ]
+}

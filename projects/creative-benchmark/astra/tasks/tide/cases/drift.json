@@ -1,0 +1,52 @@
+{
+  "station": "Bower Sound",
+  "date": "2029-11-08",
+  "axis": [
+    -20,
+    40
+  ],
+  "records": [
+    {
+      "id": "p1",
+      "name": "Weir",
+      "cm": -16,
+      "low": -20,
+      "high": -12
+    },
+    {
+      "id": "p2",
+      "name": "Blue Slip",
+      "cm": 33,
+      "low": 25,
+      "high": 37
+    },
+    {
+      "id": "p3",
+      "name": "Watergate",
+      "cm": null,
+      "low": null,
+      "high": null
+    },
+    {
+      "id": "p4",
+      "name": "Crown",
+      "cm": 33,
+      "low": 29,
+      "high": 40
+    },
+    {
+      "id": "p5",
+      "name": "Cairn",
+      "cm": 0,
+      "low": -6,
+      "high": 2
+    },
+    {
+      "id": "p6",
+      "name": "Spur",
+      "cm": -8,
+      "low": -11,
+      "high": 4
+    }
+  ]
+}

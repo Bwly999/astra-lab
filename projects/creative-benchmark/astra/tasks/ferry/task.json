@@ -1,0 +1,75 @@
+{
+  "id": "ferry",
+  "title": "Last ferry",
+  "category": "Interaction",
+  "summary": "Steer a one-seat rescue boat through a changing shoal, ferrying every stranded passenger home.",
+  "prompt": "Design a compact, turn-based rescue game for a visitor with one minute to learn the controls. Turn the supplied chart into an original place that feels alive even with motion reduced. Make it easy to see a safe route, understand a full boat, recover from a wrong turn and recognize the final homecoming. Read the accompanying contract and all three fixtures. The chart size, coastline, number of people and starting point vary.",
+  "deliverable": [
+    "Show the fixture name in #chart. Read rows top to bottom. Each character is one square. A dot is open sea, # is a reef, S is the starting boat on water, P is one waiting person and D is the only dock. Coordinates x,y are zero-based from the upper left.",
+    "Place the visible chart in #sea. Its border box spans all and only the evenly spaced cells. Use one visible #boat and #dock. Give each reef a visible [data-reef] marker and each waiting person a visible [data-person] marker. Set each attribute value to x,y with no spaces. Remove markers immediately after pickup. Overlap the boat and dock only while docked.",
+    "Center each marker within 0.18 cell of its location on each axis. Its bounding box must span 0.3 to 1.1 cells on each axis. Make cells at least 32 CSS pixels wide and tall. Paint the moving boat clearly so its departure and arrival both change at least 4% of the respective cell pixels by 36 or more on at least one RGB channel.",
+    "Show separate visible decimal integers for accepted moves in #moves, passengers aboard in #aboard and passengers delivered in #saved. Start with all three at 0.",
+    "Provide six native buttons with data-action set to up, down, left, right, undo and reset. Include the matching word in each accessible name and keep every target at least 36 by 36 CSS pixels. Support all four arrow keys anywhere on the page, including after button activation, without scrolling the document.",
+    "Use visible #status with role=status or aria-live=polite. Start each update with the respective English word Ready, Sailing, Blocked, Aboard, Delivered, Complete or Undone. Extend these words with your own guidance."
+  ],
+  "constraints": [
+    "A turn moves one cell north, south, east or west and costs one move. Entering a waiting person's square with an empty boat boards them automatically. Reaching the dock with a passenger unloads them immediately. End the game when everyone has landed.",
+    "Reject moves outside the chart, into reefs or onto waiting people while occupied. These attempts cost nothing and add no history. Ignore movement after completion. Undo remains available after victory and restores exactly one accepted turn, including pickups and deliveries. Reset clears history and restores the initial chart. Undo with no history leaves the game unchanged.",
+    "Show Ready initially and after reset, Blocked on rejected moves, Aboard on pickup, Delivered on an intermediate landing, Complete on victory, Undone after a successful undo and Sailing on other accepted moves. Use case-insensitive text. Finish logical and geometric updates synchronously after each input."
+  ],
+  "checks": {
+    "chart": [
+      "data",
+      "The named chart, dock, reefs and waiting passengers start at measured fixture coordinates."
+    ],
+    "ledger": [
+      "data",
+      "Rendered turn, onboard and delivered counts agree with the route after every tested action."
+    ],
+    "positions": [
+      "data",
+      "Boat position and remaining passenger markers match the simulated trip, including undo."
+    ],
+    "steering": [
+      "function",
+      "A pointer move and an arrow key each steer the boat and undo restores the starting square."
+    ],
+    "paint": [
+      "function",
+      "The boat visibly leaves one cell and enters another in consecutive chart screenshots."
+    ],
+    "barriers": [
+      "function",
+      "A shore, a reef and a second pickup while occupied each reject a turn without consuming undo."
+    ],
+    "rescue": [
+      "function",
+      "A computed rescue route lands everyone, freezes movement, reverses the win and starts over cleanly."
+    ],
+    "controls": [
+      "access",
+      "Six named, keyboard-focusable native controls provide 36 pixel targets."
+    ],
+    "announcements": [
+      "access",
+      "Visible live feedback distinguishes moves, blocked paths, boarding, landings, undo, reset and completion."
+    ]
+  },
+  "rubric": {
+    "craft": [
+      "Markers merge into the backdrop or collide with the map frame.",
+      "The fleet, obstacles and pier read clearly, but the chart and instruments feel separate.",
+      "A consistent sense of place links shore, vessel and instruments. Markers remain distinct at phone size and while docked."
+    ],
+    "utility": [
+      "The visitor cannot infer how to rescue someone, what blocked a move or how to recover.",
+      "Basic routing and undo are clear. The last trip or full-boat rule needs experimentation.",
+      "A first-time visitor anticipates legal turns, understands capacity and can reverse a mistake without losing their bearings."
+    ],
+    "novelty": [
+      "A bare matrix of glyphs supplies all the atmosphere.",
+      "The chart has a recognizable theme with a few custom cues.",
+      "A distinctive visual or interaction idea makes rescue decisions more legible, for example a wake that doubles as useful route memory."
+    ]
+  }
+}

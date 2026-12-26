@@ -1,0 +1,33 @@
+{
+  "name": "Sunroom series",
+  "rows": 3,
+  "columns": 4,
+  "budget": 40,
+  "setup": 3,
+  "jobs": [
+    {
+      "id": "orb",
+      "title": "Orbit",
+      "motif": "eclipse",
+      "copies": 4,
+      "limit": 8,
+      "cost": 1
+    },
+    {
+      "id": "leaf",
+      "title": "Canopy",
+      "motif": "foliage",
+      "copies": 3,
+      "limit": 7,
+      "cost": 4
+    },
+    {
+      "id": "sea",
+      "title": "Current",
+      "motif": "ripples",
+      "copies": 2,
+      "limit": 6,
+      "cost": 3
+    }
+  ]
+}

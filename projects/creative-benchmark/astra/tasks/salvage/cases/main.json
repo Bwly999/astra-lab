@@ -1,0 +1,84 @@
+{
+  "branch": "Juniper Lane exchange",
+  "records": [
+    {
+      "code": "BL-08",
+      "name": "Blue flax",
+      "count": 42,
+      "rev": 1
+    },
+    {
+      "code": "pe-02",
+      "name": "Pea   shoots",
+      "count": " 0080 ",
+      "rev": 3
+    },
+    {
+      "code": "LK-04",
+      "name": "Early leek",
+      "count": 16,
+      "rev": 2
+    },
+    {
+      "code": " BL-08 ",
+      "name": "  Blue   flax  ",
+      "count": "052",
+      "rev": 2
+    },
+    {
+      "code": "PE-02",
+      "name": "Old pea lot",
+      "count": 97,
+      "rev": 1
+    },
+    {
+      "code": "TH-11",
+      "name": "Thyme [A]",
+      "count": 12,
+      "rev": 5
+    },
+    {
+      "code": "CS-41",
+      "name": "Cress",
+      "count": 34,
+      "rev": 2
+    },
+    {
+      "code": "CS-41",
+      "name": "Garden cress",
+      "count": "80",
+      "rev": 2
+    },
+    {
+      "code": "RG-01",
+      "name": "<b>Rye</b>",
+      "count": 0,
+      "rev": 3
+    },
+    {
+      "code": "LK-04",
+      "name": "Winter leek",
+      "count": -5,
+      "rev": 7
+    },
+    {
+      "code": "Z-7",
+      "name": "Aster",
+      "count": 10,
+      "rev": 4
+    },
+    {
+      "code": "BA-20",
+      "name": "  ",
+      "count": 17,
+      "rev": 3
+    },
+    null,
+    {
+      "code": "TH-11",
+      "name": "No revision",
+      "count": 36,
+      "rev": "6"
+    }
+  ]
+}

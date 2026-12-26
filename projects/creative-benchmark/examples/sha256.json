@@ -1,0 +1,42 @@
+{
+  "afterlight": {
+    "source": "36a16f387e18cf520729a3d235e4ab08f1433176f36eff1264be8713368bf5ad",
+    "control": "f701904e5f0bd02bba4abbc40831a73911a060d89f134b12a894754552ca53b1"
+  },
+  "marks": {
+    "source": "0026ab983746f688cbd23b5e858fbfd3071ba03ba1b3c9fb436a6c322cc000d3",
+    "control": "7a725b2c3583a92c504fb1c314806aaecf1f528d59d7cbb6cd51744298426371"
+  },
+  "tide": {
+    "source": "ccf57e5835df554c3096e44b515be1c17fba538d430d88c81a3309fea763fbce",
+    "control": "1d1238719ac9158814247bd0fada4afaee03b0cc514a9b3e19d614c07e9d1450"
+  },
+  "relay": {
+    "source": "a0f064ea33976d481c956e5fe02af974dc26934e20ce93a5affb5d15903f1c82",
+    "control": "29e80dd46b1db4b8b2efe18565a843145defaf0171fd541bf07791702e269a1c"
+  },
+  "briefing": {
+    "source": "90377283c86438f6893ad18705d5a0c4dd5efaecc280262f79310dba2946c284",
+    "control": "62a089703a3e20c0927c85c853277007fee8463687235c4bd804311f58e1284a"
+  },
+  "ferry": {
+    "source": "fc534cf545a06beefbbf96ff9bbef3e72fc2f902d9128ad6f38fd9c26a81b2e8",
+    "control": "2c08f22a6a5f4e66d8009a11f1ad5f1043e2966edc3ef3dec78396fecb7f0832"
+  },
+  "press": {
+    "source": "520a2a832a12269b84d48be85eedd8ae945c7178868de53541312da912d59763",
+    "control": "9bb3b18bf6436f1f15440f190a8c4389f8d054460b594155ac9c18631da0ea92"
+  },
+  "vessel": {
+    "source": "6e78614a2019ff7a50792dae6bd8b62a586c2c9aa4110a87bb63adce501a440f",
+    "control": "2984fb1ca4c98447e5faf3b775e94b14fb69c51e24990025c85b87b720f66b06"
+  },
+  "loom": {
+    "source": "3ee77dc4078e3111bbcf58ba0d5de3463f3bbdb8dbfc6d4b99923a49a3d2e01e",
+    "control": "9b2a79e7111cceede508a01d0cda20e6775967f8d66b7ffae3c7936434ca9113"
+  },
+  "salvage": {
+    "source": "d92a1d8ef867eb04c6e727edfe22181d98255fdb021ff840af5c15046e20b846",
+    "control": "93e4b449d113ce0b6473fe961350e1f72498d282474add414db39a732723c41c"
+  }
+}

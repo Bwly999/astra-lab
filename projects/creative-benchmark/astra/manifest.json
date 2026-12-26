@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "name": "Astra Creative Benchmark",
+  "version": "1.0.0",
+  "license": "MIT",
+  "cases": {
+    "main": {
+      "width": 1280,
+      "height": 900,
+      "purpose": "Primary commission"
+    },
+    "drift": {
+      "width": 1280,
+      "height": 900,
+      "purpose": "Changed data and requirements"
+    },
+    "pocket": {
+      "width": 390,
+      "height": 844,
+      "purpose": "Small screen and changed inputs"
+    }
+  },
+  "environment": {
+    "locale": "en-US",
+    "timezone": "UTC",
+    "color_scheme": "light",
+    "reduced_motion": "reduce",
+    "device_scale_factor": 1
+  },
+  "tasks": [
+    {
+      "id": "afterlight",
+      "title": "After Light",
+      "category": "Visual design",
+      "version": "1.0.0",
+      "origin": "Original brief and hand-authored synthetic fixtures",
+      "license": "MIT",
+      "entry": "afterlight/index.html",
+      "checks_per_case": 12,
+      "brief_sha256": "a19f582be2147c975c12e61e308f937db20d79a8dc3fe8438c43c6679ad6c318",
+      "sha256": {
+        "tasks/afterlight/task.json": "aeccc078617f49b48748a9878436c1e1ffa0982c43de95db7193b239b11b6189",
+        "checks/afterlight.py": "360160f3b43d91bab42430771709ad9cf66042605acedab7508dfaa9bca567c7",
+        "tasks/afterlight/cases/main.json": "6ac308e81e980d5573737d3496e8deb4f575c513daa22ca32a2cc7a6c075070e",
+        "tasks/afterlight/cases/drift.json": "01a57a3f764550cf1097d64dc18d45c56a94d32ace9e39acbc70a48e2e3159d5",
+        "tasks/afterlight/cases/pocket.json": "be6402d4ed057a401bdf79bc9e9ff2d9098989ed3c5b565958467f9c54eabc70"
+      }
+    },
+    {
+      "id": "marks",
+      "title": "Reserve signs",
+      "category": "Visual design",
+      "version": "1.0.0",
+      "origin": "Original brief and hand-authored synthetic fixtures",
+      "license": "MIT",
+      "entry": "marks/index.html",
+      "checks_per_case": 11,
+      "brief_sha256": "19cc44929a67d12a9a30df298c94bc9ceac228b14d6fee4158ea7b24578e98be",
+      "sha256": {
+        "tasks/marks/task.json": "5665f0553ba294013822766084f4d1c793354a91c6330a56cd46d839ff01b48f",
+        "checks/marks.py": "c37163aea8ec3054de467b63dfb6ecc63c4c2ae33f5d77247eb12a36fe8d1842",
+        "tasks/marks/cases/main.json": "4d4918f1885851dffda1f78aa990dcd44ad42e57c4cc82a1892bcfddb82223c6",
+        "tasks/marks/cases/drift.json": "7c929751aab3b3ab1fb67549be159bcec44194192b36be3e11dd1cc039ac9ac6",
+        "tasks/marks/cases/pocket.json": "a9978325fdc898dd8d622eca20fff519cb766fafa8d5689d5d58d1aa194af54e"
+      }
+    },
+    {
+      "id": "tide",
+      "title": "Sounding Line",
+      "category": "Data communication",
+      "version": "1.0.0",
+      "origin": "Original brief and hand-authored synthetic fixtures",
+      "license": "MIT",
+      "entry": "tide/index.html",
+      "checks_per_case": 12,
+      "brief_sha256": "9647f507e359f920ca4b2e1fca2a5abd02c63c416e9bda8486d80bd00d4419d7",
+      "sha256": {
+        "tasks/tide/task.json": "86e0a9229db9720e94ebd84eb2c1c835167860cacf166c01f9263997d601062c",
+        "checks/tide.py": "fb95ce171c8b71d95d04349100a2cc403573df32af7fe4fb2669303a7798c4a8",
+        "tasks/tide/cases/main.json": "fa059651977c8ea411fe5a6be53d9ee3ff4e52b4e94bd6bdc84dad96edc4dc2a",
+        "tasks/tide/cases/drift.json": "926ab174a0c407b311e63374932f52e7251a776e41d816886c7374159162a60b",
+        "tasks/tide/cases/pocket.json": "a166e420b4195d64e1811ca9a9d2c2582fb47a8b807e1aae02008c6b74d669c3"
+      }
+    },
+    {
+      "id": "relay",
+      "title": "Relay Room",
+      "category": "Data communication",
+      "version": "1.0.0",
+      "origin": "Original brief and hand-authored synthetic fixtures",
+      "license": "MIT",
+      "entry": "relay/index.html",
+      "checks_per_case": 12,
+      "brief_sha256": "43a5fc22a9a2dc8df0591eb13e801a146c7b85dda31b60d17c12fc319aea5a27",
+      "sha256": {
+        "tasks/relay/task.json": "06f47fa72c9a86f12e81c796270d752c26978dbcf0bfa962b944718bece89ffe",
+        "checks/relay.py": "3c3b5d460a0be8376d71c76c8369bbe3251dff6a50d85a0a3b44641b3baae065",
+        "tasks/relay/cases/main.json": "9cb9f42dc1c4fceabf22641c962226e1bc998aa700410909112a6350f69a0f1b",
+        "tasks/relay/cases/drift.json": "2a1b3dd67ce4f5c2e6be6ccfa60e39107bb16027d3bfb1f93fcf9edf2909dffc",
+        "tasks/relay/cases/pocket.json": "2d592d832dc5b104df601d49636326b260b7cbe4b99c2cd3e4b169b4f0ff48fc"
+      }
+    },
+    {
+      "id": "briefing",
+      "title": "The Shortlist",
+      "category": "Data communication",
+      "version": "1.0.0",
+      "origin": "Original brief and hand-authored synthetic fixtures",
+      "license": "MIT",
+      "entry": "briefing/index.html",
+      "checks_per_case": 12,
+      "brief_sha256": "d2ebaa60195de00a8694e624062cd8b97b4eea61113ffe9c4013b2e6bcb98d8d",
+      "sha256": {
+        "tasks/briefing/task.json": "d746b1b51f9a82a6a52cd171a991f78cb57dbb5541ce0e3745c7bbe511fad568",
+        "checks/briefing.py": "99db92c187874d534fb44d768ccd4112df7e01664df1a74538d9d0dded4e1db0",
+        "tasks/briefing/cases/main.json": "5c47996d99cb2008fa34b612a63c3d8a5c83d86671ed710021ae8ef112e95ca6",
+        "tasks/briefing/cases/drift.json": "1ba15420531b501ac0f06f3e9afb8f29f1d5a4efd9c593961828cccaf8e4c056",
+        "tasks/briefing/cases/pocket.json": "db864c4c72a7217b42fc5de7479718412b2490a65ba50de14ebe45a2d70099b6"
+      }
+    },
+    {
+      "id": "ferry",
+      "title": "Last ferry",
+      "category": "Interaction",
+      "version": "1.0.0",
+      "origin": "Original brief and hand-authored synthetic fixtures",
+      "license": "MIT",
+      "entry": "ferry/index.html",
+      "checks_per_case": 13,
+      "brief_sha256": "79e1e924f9a2e3667515a82986a4cd2ac5572407e35690bfabd06bffde46b786",
+      "sha256": {
+        "tasks/ferry/task.json": "86a74f1a1a24cceff82b26a622337463556c902837957c8cff87f2647632c239",
+        "checks/ferry.py": "366ab9c8f28c935c4dc5694861facaef371750975c79d466f5b41edbe188431f",
+        "tasks/ferry/cases/main.json": "e14b32a2f46d244a7079ccd50f62bb28817c2e9c9b2b3c1923a59443080b5c8d",
+        "tasks/ferry/cases/drift.json": "536c22a61338a76a78acc14ff65028ff49640cd37a0e7aa0d522c2e0679de03f",
+        "tasks/ferry/cases/pocket.json": "9078abb7a6c3612509872c00c3e41369bb592164d40c98b60e5305956e45b172"
+      }
+    },
+    {
+      "id": "press",
+      "title": "Pocket press",
+      "category": "Interaction",
+      "version": "1.0.0",
+      "origin": "Original brief and hand-authored synthetic fixtures",
+      "license": "MIT",
+      "entry": "press/index.html",
+      "checks_per_case": 13,
+      "brief_sha256": "e14bb9bda529299b69432e0dfa30e29bd594d1ea932cb5809668d151d7b41fff",
+      "sha256": {
+        "tasks/press/task.json": "c8aca154d01ea5d8516301fd561d5ee6e7b1bfeb71cf33a909dcbd9ea77df676",
+        "checks/press.py": "aa30ad66f24788828de7fbcac0530355c2b860f1c4022feaed40d493a90d7d83",
+        "tasks/press/cases/main.json": "695451cac2b4b1d537314c17eabb5aa31e18323cc0a0cecaebcb2fe1b94ffcc7",
+        "tasks/press/cases/drift.json": "4ec030fc05bd09dea756fb70fd087322e353736ac3ae1e5163e76580bfbe7628",
+        "tasks/press/cases/pocket.json": "1ba7b79011613b57f9fb3786d439f1a9c3b731862dbfdbd1ff999d7037511df7"
+      }
+    },
+    {
+      "id": "vessel",
+      "title": "Turned forms",
+      "category": "Procedural",
+      "version": "1.0.0",
+      "origin": "Original brief and hand-authored synthetic fixtures",
+      "license": "MIT",
+      "entry": "vessel/index.html",
+      "checks_per_case": 13,
+      "brief_sha256": "383348223f5d00433765a6c0bd3ab0498b566834351f3d2976fcdc2334967497",
+      "sha256": {
+        "tasks/vessel/task.json": "b48850912ddffb6581e6b769cfe45aeaa48974b09ae5ac9ddfdeebc0f56eea55",
+        "checks/vessel.py": "502d929bfb28eb06fad767b4121316edff33355aec570db9dfa7ead6593dad9c",
+        "tasks/vessel/cases/main.json": "ee33585cf78bf5cb8ecb6728ab2fe60d9d1fd74e30c0ac33e9a6387ddd5616ef",
+        "tasks/vessel/cases/drift.json": "2b9347a5b3b8c9b59afab7362c9525042add016b8b13bee9620610d1aa87d720",
+        "tasks/vessel/cases/pocket.json": "f15a9b19d0731472b927167fe746ccd06b15b3aa38e136f3ccccf4afcda4432c"
+      }
+    },
+    {
+      "id": "loom",
+      "title": "Repeat mill",
+      "category": "Procedural",
+      "version": "1.0.0",
+      "origin": "Original brief and hand-authored synthetic fixtures",
+      "license": "MIT",
+      "entry": "loom/index.html",
+      "checks_per_case": 13,
+      "brief_sha256": "c982fefee15d28d61fbe2401a65b70ace54c3a3c878940b2b73396ee3a15b75f",
+      "sha256": {
+        "tasks/loom/task.json": "a6c705970409afac91f54b1d73445ef9ab9e37150b29ba175743cb2dc7374ec1",
+        "checks/loom.py": "66d4f0d695467381c5b1234fb56567930c9a4937f37883b351bf52395243a084",
+        "tasks/loom/cases/main.json": "285127a17a395286570691c4018a696e1bc48a6935dfecf4bc4abb61f49330d9",
+        "tasks/loom/cases/drift.json": "2e74a079b279b561407f7969922615ca3ee35857fa25ae125f6d44a0aafc6668",
+        "tasks/loom/cases/pocket.json": "d0ac274d261e81d68c98f474fd40f49ad452c928de6c7f9a70b65974b7423ea1"
+      }
+    },
+    {
+      "id": "salvage",
+      "title": "Seed ledger",
+      "category": "Robustness",
+      "version": "1.0.0",
+      "origin": "Original brief and hand-authored synthetic fixtures",
+      "license": "MIT",
+      "entry": "salvage/index.html",
+      "checks_per_case": 15,
+      "brief_sha256": "8272e3895be9f2eff1242ea0a5c8e30d4f34f711985951fe23745e2b65a1ede2",
+      "sha256": {
+        "tasks/salvage/task.json": "0c04405ec06f06b1d4f8498c69b2fb649da6dbe5d00fa3956e3c4e27f88a94e5",
+        "checks/salvage.py": "f231f9760d01449c572db1209405161c7a284bf5bb35e49ce08631b5d44c0860",
+        "tasks/salvage/cases/main.json": "000a075c98fd9096c61f01496de9571db577f4ab41b55c04080eb6aab920d749",
+        "tasks/salvage/cases/drift.json": "39b39520ff39ceeea89932e69492619b733e189d80a7eb6f01cb7dd838c6d5ff",
+        "tasks/salvage/cases/pocket.json": "6086e6ca6afb15eb3083932a37c1ba3c7171700e427bbe333fa7ff68aeece5ef"
+      }
+    }
+  ],
+  "sha256": {
+    "protocol.json": "5320bb7a6e611de34be18c71a1dc1a3ed7ce472d64d38e37504db2fb6c78f33b",
+    "suite.py": "9bc6c842054140ed2a0036e14aa14081ed78a1ae054ea7e360bcc4b15dc10b23",
+    "checks/common.py": "ae316e7cc0f366c6e5e7d8ae0f552dbdf74636454b56d2825007d47c69d39296",
+    "worker.py": "2abfbbdb0601f278fcaced2f84072cfbaebce183eef718f7f17b3df5cafbdb65",
+    "adapters.py": "326ec9a9b817776d6484d6a187ff74939c24ba33b481516b08c0a05758eb4b76",
+    "scoring.py": "e6f74cf446fbfb5e3e9a55e33eadef6c07fa462ab9515eb93fce3739d2ede047",
+    "variants.py": "a6da9f36a0ad2e59da9051f2435794ee4b25327a2b0147b3295e5ff9f98fd53e",
+    "submissions.py": "115412b00f9cb6889832df6c3d1c3323c845b95671bd7a95ee5d54a956aaeba9",
+    "reports.py": "c07699d51e6a2f9e1a29aa6a0a8ac7c7fa5b245861906830332954c51ab7a1b8",
+    "review.py": "11bee2a2160352f9b7f0c94fd47ae3c7708bbe128da4536d44eebd3817929de2"
+  }
+}

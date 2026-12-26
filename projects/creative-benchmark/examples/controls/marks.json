@@ -1,0 +1,10 @@
+{
+  "name": "One drawing for every sign",
+  "kind": "deceptive",
+  "reason": "The proof labels are accurate, but a reused mark leaves every destination looking the same.",
+  "find": "glyphs[sign.key]",
+  "replace": "glyphs.lookout",
+  "fails": [
+    "reduction"
+  ]
+}

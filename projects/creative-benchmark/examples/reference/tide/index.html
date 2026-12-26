@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sounding Line • Estuary bulletin</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f8f7f1;--ink:#123637;--sea:#13776d;--orange:#e36234;--muted:#426560;--line:#b7c9bd}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,"Liberation Sans",sans-serif}
+main{max-width:1320px;margin:auto;padding:26px 5.4% 36px}
+header,.identity,.mast,.keys,footer,.shift{display:flex;justify-content:space-between;align-items:center}
+header{padding-bottom:16px;border-bottom:1px solid}
+.identity{gap:11px;font-size:18px;font-weight:700;letter-spacing:-.7px}
+.identity svg{width:34px;height:27px}
+time,.kicker,dt,.note,.keys{font:600 13px "Courier New",monospace;letter-spacing:.02em}
+.kicker,dt,.note{text-transform:uppercase;font-size:12px;letter-spacing:.09em}
+.mast{align-items:end;gap:20px;margin:42px 0 33px}
+h1{font:normal clamp(38px,6.8vw,96px)/1.04 Georgia,"Liberation Serif",serif;letter-spacing:-.062em;margin:10px 0 0}
+.kicker{color:var(--sea)}
+dl{margin:0;flex:none;padding:17px 19px 14px;border-left:3px solid;background:#e1ede2}
+#peak{font-size:clamp(18px,1.85vw,26px);letter-spacing:-.05em;margin:6px 0 0;font-weight:bold}
+.shift{gap:18px;flex-wrap:wrap;border-top:2px solid;padding-top:18px}
+h2{font-size:18px;letter-spacing:-.04em;margin:0}
+.keys{display:flex;gap:20px;flex-wrap:wrap}
+.keys div{display:flex;align-items:center;gap:7px}.keys i{display:inline-block;width:16px;height:10px;background:var(--sea)}.keys .neg{background:var(--orange)}
+.keys .interval{height:2px;background:var(--ink);position:relative;width:20px}
+.interval:before,.interval:after{position:absolute;content:'';width:2px;height:10px;background:inherit;top:-4px}
+.interval:after{right:0}
+#profile{width:100%;display:block;font-family:Arial,"Liberation Sans",sans-serif;overflow:visible}
+.name{font-weight:600;letter-spacing:-.025em}.value{font-family:"Courier New",monospace;font-weight:700}
+footer{border-top:1px solid;align-items:start;padding-top:17px;gap:12px}
+footer p{font-size:14px;line-height:1.5;margin:0;color:var(--muted);max-width:65ch}
+.note{color:var(--muted)}
+.a11y{position:absolute;white-space:nowrap;overflow:hidden;clip-path:inset(50%);height:1px;width:1px}
+@media(max-width:700px){main{padding:22px 5%}.identity{font-size:16px}.mast{display:block;margin:28px 0 22px}h1{font-size:13vw}dl{padding:10px 12px;margin-top:18px}#peak{font-size:20px}header,.keys{font-size:11px}.keys{gap:13px}.shift{gap:11px}h2{font-size:17px}footer{display:grid}.note{font-size:10px}footer p{font-size:13px}dt,.kicker{font-size:11px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="identity"><svg aria-hidden="true" viewBox="0 0 36 26" fill="none" stroke="currentColor" stroke-width="2.6">
+<path d="M0 6Q9 -1 18 6T36 6 M0 13Q9 6 18 13T36 13 M0 20Q9 13 18 20T36 20"/></svg>Sounding Line</div>
+<time></time>
+</header>
+<section class="mast"><div><div class="kicker">Field notes &nbsp; / &nbsp; Estuary survey</div><h1></h1></div>
+<dl><dt>Largest departure</dt><dd id="peak"></dd></dl></section>
+<div class="shift"><h2>Water level relative to datum (cm)</h2>
+<div class="keys"><div><i></i>Above</div><div><i class="neg"></i>Below</div><div><i class="interval"></i>Interval</div></div>
+</div>
+<svg role="img" id="profile"></svg>
+<div class="a11y">
+<table id="values"><caption>Water level and interval in cm</caption><thead><tr><th>Pier</th><th>Level</th><th>Interval</th></tr></thead><tbody></tbody></table>
+</div>
+<footer><p>Zero is the local reference level. A whisker that spans zero leaves the direction uncertain. Missing means no reading was taken.</p><div class="note">Synthetic observations</div></footer>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const fmt=n=>n===null?'Missing':(n>0?'+':'')+n;
+const ink='#123637',sea='#13776d',orange='#e36234',paper='#f8f7f1',soft='#d5dfd5';
+function chart(f){
+ const svg=$('#profile'),W=svg.clientWidth,small=W<600;
+ const [low,high]=f.axis;
+ const left=small?76:180,right=W-(small?65:115),unit=(right-left)/(high-low);
+ const x=v=>left+unit*(v-low);
+ const step=small?54:56,H=step*f.records.length+75;
+ svg.replaceChildren();
+ svg.setAttribute('viewBox','0 0 '+W+' '+H);
+ svg.setAttribute('aria-label','Water levels and uncertainty at '+f.station);
+ const make=(tag,attrs,parent=svg,label='')=>{
+   let n=document.createElementNS('http://www.w3.org/2000/svg',tag);
+   for(let [key,v] of Object.entries(attrs))n.setAttribute(key,v);
+   if(label!=='')n.textContent=label;parent.append(n);return n;
+ };
+ const line=(x1,y1,x2,y2,stroke,width,attrs={},parent=svg)=>
+  make('line',{x1,y1,x2,y2,stroke,'stroke-width':width,...attrs},parent);
+ const label=(px,y,str,attrs={},parent=svg)=>make('text',{
+   x:px,y,fill:ink,'font-size':small?13:16,'dominant-baseline':'central',...attrs
+ },parent,str);
+ line(left,47,right,47,ink,1.6,{id:'scale'});
+ for(let v=low;v<=high;v+=10){
+  if(small&&v!==low&&v!==high&&v!==0)continue;
+  const id=v===low?'min':v===high?'max':'tick'+v;
+  label(x(v),28,v,{id,'text-anchor':'middle','font-size':small?12:14,'font-weight':v===0?700:400});
+  line(x(v),44,x(v),H-17,v===0?ink:soft,v===0?2:1,v===0?{id:'zero'}:{});
+ }
+ f.records.forEach((r,i)=>{
+   const g=make('g',{'data-pier':r.id}),y=49+(i+.5)*step;
+   if(i)line(0,y-step/2,W,y-step/2,soft,.8);
+   label(1,y,r.name,{class:'name'},g);
+   label(W-1,y,fmt(r.cm),{class:'value','text-anchor':'end','font-size':small?13:17},g);
+   if(r.cm===null){line(left,y,right,y,'#8b9d91',1,{'stroke-dasharray':'2 5'},g);return}
+   if(r.cm!==0)make('rect',{class:'bar',x:Math.min(x(0),x(r.cm)),y:y-12,
+     width:Math.abs(r.cm)*unit,height:24,fill:r.cm>0?sea:orange},g);
+   line(x(r.low),y,x(r.high),y,paper,6,{},g);
+   line(x(r.low),y,x(r.high),y,ink,2.6,{class:'range'},g);
+   for(let end of [r.low,r.high])line(x(end),y-6,x(end),y+6,ink,2,{},g);
+ });
+}
+window.render=f=>{
+ $('h1').textContent=f.station;
+ $('time').textContent=f.date;
+ const peak=f.records.filter(r=>r.cm!==null).reduce((a,b)=>Math.abs(b.cm)>Math.abs(a.cm)?b:a);
+ $('#peak').textContent=peak.name+' · '+fmt(peak.cm)+' cm';
+ const tbody=$('tbody');tbody.replaceChildren();
+ for(let r of f.records){
+   const row=tbody.insertRow(),th=document.createElement('th');
+   th.scope='row';th.textContent=r.name;row.appendChild(th);
+   row.insertCell().textContent=fmt(r.cm);
+   row.insertCell().textContent=r.cm===null?'Missing':r.low+' to '+r.high;
+ }
+ chart(f);
+ window.onresize=()=>chart(f);
+};
+if(location.protocol==='file:') render({"station":"Strait of Glass","date":"2028-05-14","axis":[-30,30],"records":[{"id":"p1","name":"Outer Pier","cm":17,"low":13,"high":21},{"id":"p2","name":"Cinder Quay","cm":-12,"low":-18,"high":-9},{"id":"p3","name":"Bell House","cm":4,"low":-3,"high":8},{"id":"p4","name":"Silt Works","cm":null,"low":null,"high":null},{"id":"p5","name":"East Narrows","cm":-23,"low":-27,"high":-19},{"id":"p6","name":"Lime Steps","cm":11,"low":6,"high":14},{"id":"p7","name":"North Light","cm":0,"low":-4,"high":5}]});
+</script>
+</body>
+</html>

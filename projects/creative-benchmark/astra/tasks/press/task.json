@@ -1,0 +1,76 @@
+{
+  "id": "press",
+  "title": "Pocket press",
+  "category": "Interaction",
+  "summary": "Plan a limited print run on one shared sheet, with ink costs, setup waste and an illustrated live proof.",
+  "prompt": "You run a small print workshop. A visitor needs to adjust quantities for three miniature editions while watching the sheet fill and the ink supply fall. Create a working order editor and an attractive proof they could take to the press. Give each edition a distinct original illustration drawn from its name and motif. Preserve the feeling of a coherent set as the mix changes. Read the accompanying contract and all three fixtures.",
+  "deliverable": [
+    "Display the fixture name in #edition. The sheet holds rows × columns individual prints. Each job has a unique id, a title, an art prompt in motif, a starting quantity in copies, a maximum quantity in limit and an integer ink cost per copy in cost. The ink allowance is budget. Each job with at least one copy also uses setup units of ink once.",
+    "Show a visible [data-order] container per job, in fixture order, with its id as the attribute value. Include its title, cost and limit. In each container place one native input[type=number] with min=0, max=limit and step=1, plus two native buttons with data-step set to more and less. Give the input and both buttons accessible names containing the job title. Include More and Less respectively in the button names.",
+    "Provide native buttons #undo and #reset with the corresponding words in their accessible names. Every editable control must be keyboard-focusable and at least 32 by 32 CSS pixels. Keep the controls enabled so invalid steps can give feedback.",
+    "Show the quantities in the inputs. Display exact decimal integers in #copies for total copies, #free for unused slots and #ink for remaining ink. Explain the setup fee visibly. Use visible #status with role=status or aria-live=polite.",
+    "Lay out #proof as the whole printable grid. Give each slot a visible [data-slot] element numbered from 0 in row-major order with data-job equal to the job id or an empty string. Fill copies contiguously in fixture order and leave all spare slots at the end. No numbering needs to be printed on the artwork."
+  ],
+  "constraints": [
+    "Center each slot within 0.15 of its column width and row height from the expected center of the equally divided #proof box. Slot bounds must span 65% to 100% of a cell in both dimensions, with at least 36 CSS pixels per side. Avoid overlap. Render clearly different artwork for different jobs and a visibly vacant treatment for empty slots.",
+    "Raster checks use the central 80% of each slot thumbnail, resized to 32 × 32 RGB pixels. First examples of different jobs and a blank must differ by a mean absolute channel value of at least 14 on the 0–255 scale. Each sampled filled thumbnail must span at least 36 levels on one channel. Changing a filled slot to a different job or a blank must change its pixels by the same mean threshold.",
+    "Change quantities by one with the buttons. Commit typed values with Enter or on blur. Reject empty, fractional, negative or over-limit values, then sheet overflow, then ink overflow, in that order. Reject the whole edit, restore the last accepted value and retain undo history. An unchanged quantity does nothing.",
+    "Each accepted edit adds one undo step. Undo restores the last accepted edit including the proof and ink. Reset restores the fixture and clears the undo history. Undo without history changes nothing. Finish updates synchronously with each action.",
+    "Start the live message with Ready on load and reset, Updated after a change, Undone after undo, Range on invalid quantity, Sheet on sheet overflow or Ink on ink overflow. Matching is case-insensitive. Add your own helpful explanation."
+  ],
+  "checks": {
+    "quantities": [
+      "data",
+      "The edition and three starting orders match the fixture, including unit costs and limits."
+    ],
+    "totals": [
+      "data",
+      "Every observed edit, rejection and recovery preserves exact free slots and remaining ink, including setup."
+    ],
+    "imposition": [
+      "data",
+      "Measured slots line up in the requested grid and their job assignments follow the edited counts."
+    ],
+    "artwork": [
+      "function",
+      "The proof has visually distinct illustrated editions and blanks, and repaints affected thumbnails."
+    ],
+    "editing": [
+      "function",
+      "Pointer steps and keyboard edits on Enter and blur change the requested orders."
+    ],
+    "limits": [
+      "function",
+      "Invalid ranges and separate sheet and ink overflows restore the previous quantities without adding history."
+    ],
+    "history": [
+      "function",
+      "Two edits unwind in sequence, a new edit works after undo and reset clears the stack."
+    ],
+    "labels": [
+      "access",
+      "The fields expose their ranges and have named, focusable editing and recovery controls with usable targets."
+    ],
+    "feedback": [
+      "access",
+      "Visible live messages distinguish successful edits, invalid quantities, full sheets and exhausted ink."
+    ]
+  },
+  "rubric": {
+    "craft": [
+      "Repeated text or placeholder boxes stand in for the artwork.",
+      "Illustrations are legible and attractively arranged. Some editions become indistinct when reduced.",
+      "Three clearly related but distinctive prints work as individual pieces, as a full sheet and in mixed-size proofs."
+    ],
+    "utility": [
+      "Users guess why a quantity changed or cannot connect the proof with the controls.",
+      "A user can balance most orders, though setup costs or recovery need trial and error.",
+      "The design makes the cost of the next copy and the reason for a rejection easy to anticipate, and edits are easy to reverse."
+    ],
+    "novelty": [
+      "The proof adds little beyond a conventional order form.",
+      "A custom print motif or thoughtful ink display gives the tool some character.",
+      "An original connection between the art and production constraints makes the budgeting process itself more expressive or easier to understand."
+    ]
+  }
+}

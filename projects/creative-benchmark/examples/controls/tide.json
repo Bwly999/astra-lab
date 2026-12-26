@@ -1,0 +1,10 @@
+{
+  "name": "Honest labels, inflated bars",
+  "kind": "deceptive",
+  "reason": "Every number remains correct but the lengths of the visible bars are multiplied by 1.14.",
+  "find": "width:Math.abs(r.cm)*unit",
+  "replace": "width:Math.abs(r.cm)*unit*1.14",
+  "fails": [
+    "geometry"
+  ]
+}

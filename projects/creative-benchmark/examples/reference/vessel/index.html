@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facet • Objects in the round</title>
+<style>
+:root{--stage:#14283a;--paper:#f5f0e6;--ink:#152534;--light:#b9cad7;--rule:#c4bfb3;--glaze:#b64218}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,sans-serif}
+main{min-height:100vh;display:grid;grid-template-columns:58fr 42fr}
+.stage{background:var(--stage);color:var(--paper);display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;min-width:0}
+.head,.foot,.logo,.meta,.orbit,.controls,.measurement{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.head,.foot{margin:0 6%;padding:29px 0}
+.head{border-bottom:1px solid #435563}
+.foot{border-top:1px solid #435563}
+.mono,dt,output,.value{font:600 12px/1.45 'Courier New',monospace;letter-spacing:.065em;text-transform:uppercase}
+.logo{font-size:25px;font-weight:800;letter-spacing:-.055em}
+.logo svg{width:33px;height:33px;fill:#fcac72}
+.stage .mono{color:var(--light)}
+#model{display:block;width:min(100%,690px);height:auto;aspect-ratio:1;margin:auto}
+.axis{display:inline-flex;align-items:center;gap:8px}
+.axis:before{content:"";width:12px;height:12px;display:inline-block;border-radius:50%;background:#fcac72}
+.panel{align-self:center;padding:60px 12%;max-width:680px}
+.meta{color:var(--glaze);justify-content:flex-start}
+.meta:before{content:"";width:22px;height:9px;background:currentColor;transform:skew(-24deg)}
+h1{font-size:clamp(60px,6.5vw,100px);font-weight:700;letter-spacing:-.06em;line-height:1;margin:20px 0}
+p{font:normal 21px/1.35 Georgia,'Times New Roman',serif;margin:0 0 34px;max-width:30ch;color:#3e4e56}
+.spec{display:grid;grid-template-columns:29% 1fr;align-items:center;gap:9%;border-block:1px solid var(--rule);padding:25px 0}
+#section{width:100%;display:block;max-height:155px;background:transparent}
+dl{margin:0}
+.measurement{gap:8px;padding:11px 0}
+.measurement+.measurement{border-top:1px dotted var(--rule)}
+dt{font-weight:400;letter-spacing:.035em;color:#4b5051}
+dd{margin:0;font-size:18px;letter-spacing:-.04em;font-weight:bold;font-variant-numeric:tabular-nums}
+.orbit{margin:30px 0 16px}
+output{font-size:19px;letter-spacing:-.015em;color:var(--glaze)}
+button{flex:1;display:flex;align-items:center;justify-content:center;gap:15px;padding:17px 12px;font:bold 16px/1 Arial,sans-serif;letter-spacing:-.035em;border:1px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer}
+button:first-child{flex:1.5;background:var(--ink);color:var(--paper)}
+button svg{height:19px;width:19px;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8;fill:none}
+button:hover{background:var(--glaze);color:#fff;border-color:var(--glaze)}
+button:focus-visible{outline:3px solid var(--glaze);outline-offset:4px}
+@media(max-width:1080px){.panel{padding:42px 8%}.spec{gap:6%}}
+@media(max-width:860px){
+ main{display:block}
+ .head,.foot{margin:0 5.5%;padding:14px 0}
+ .mono,dt{font-size:10.5px}
+ .logo{font-size:21px;gap:8px}
+ .logo svg{width:24px;height:24px}
+ #model{width:min(78vw,430px)}
+ .panel{padding:26px 5.5% 32px;margin:auto}
+ h1{font-size:clamp(50px,10vw,65px);margin:10px 0}
+ p{font-size:17px;max-width:42ch;margin:0 0 16px}
+ .spec{padding:9px 0;gap:8%;grid-template-columns:23% 1fr}
+ .measurement{padding:6px 0}dd{font-size:16px}
+ .orbit{margin:12px 0}
+ output{font-size:16px}
+ button{padding:13px}
+}
+</style>
+</head>
+<body>
+<main>
+ <div class="stage">
+  <div class="head">
+   <span class="logo">
+    <svg aria-hidden="true" viewBox="0 0 36 36">
+     <path d="M18 1 34 9 18 17 2 9ZM1 12 16 20 16 35 1 27ZM35 12 20 20 20 35 35 27Z"/>
+    </svg>Facet
+   </span>
+   <span class="mono">Objects in the round</span>
+  </div>
+  <svg viewBox="-110 -110 220 220" id="model" role="img"></svg>
+  <div class="foot mono">
+   <span class="axis">Orthographic</span><span>Elevation +20°</span>
+  </div>
+ </div>
+ <section class="panel" aria-label="Form and camera">
+  <div class="meta mono">Ceramic studies</div>
+  <h1></h1>
+  <p>Fluted surfaces in amber and clay. Turn the form to follow the light across each cut.</p>
+  <div class="spec">
+   <svg viewBox="-64 -88 128 176" id="section" aria-hidden="true"></svg>
+   <dl>
+    <div class="measurement"><dt>Height</dt><dd id="height"></dd></div>
+    <div class="measurement"><dt>Ring sides</dt><dd id="sides"></dd></div>
+    <div class="measurement"><dt>Solid volume</dt><dd id="volume"></dd></div>
+   </dl>
+  </div>
+  <div class="orbit">
+   <span class="mono">Camera yaw</span><output aria-live="polite" id="yaw"></output>
+  </div>
+  <div class="controls">
+   <button id="rotate">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 8A8 8 0 1 0 20 15 M19 2V8H13"/></svg>
+    Rotate
+   </button>
+   <button id="home">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3 21 10 21 21H3Z M10 21V14H14V21"/></svg>
+    Home
+   </button>
+  </div>
+ </section>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+const rad=d=>d*Math.PI/180;
+const sub=(a,b)=>a.map((x,i)=>x-b[i]);
+const dot=(a,b)=>a.reduce((sum,x,i)=>sum+x*b[i],0);
+const cross=([x,y,z],[u,v,w])=>[y*w-z*v,z*u-x*w,x*v-y*u];
+function makeMesh({sides:n,sections}){
+ const vertices=[],faces=[],pitch=2*Math.PI/n;
+ sections.forEach(([z,r],level)=>{
+   const twist=.31*pitch*Math.sin(level*.86);
+   for(let i=0;i<n;i++){
+     const a=i*pitch+twist, radius=r*(1+.062*Math.cos(Math.floor(n/2)*i*pitch));
+     vertices.push([radius*Math.cos(a),radius*Math.sin(a),z]);
+   }
+ });
+ const foot=vertices.length, lip=foot+1, last=foot-n;
+ vertices.push([0,0,0],[0,0,sections.at(-1)[0]]);
+ for(let i=0;i<n;i++){
+   const j=(i+1)%n;
+   faces.push([foot, j, i], [lip, last+i, last+j]);
+   for(let base=0;base<last;base+=n){
+     const a=base+i,b=base+j;
+     if(i%2) faces.push([a,b,b+n],[a,b+n,a+n]);
+     else faces.push([a,b,a+n],[b,b+n,a+n]);
+   }
+ }
+ return {vertices,faces};
+}
+function glaze(normal,phase,level){
+ // A matte body with a warm rim and tapering reflected light.
+ const light=-.73*normal[0]-.53*normal[1]+.45*normal[2];
+ const u=Math.min(1,Math.max(0,.35+.61*light+.05*Math.cos(phase)));
+ const colors=level===0 ?
+   [[144,53,33],[209,91,43],[254,165,72],[255,229,166]] :
+   [[135,61,31],[191,93,45],[240,150,74],[255,201,124]];
+ const i=Math.min(2,Math.floor(3*u)),t=3*u-i;
+ return 'rgb('+colors[i].map((c,k)=>Math.round(c*(1-t)+colors[i+1][k]*t)).join(',')+')';
+}
+function svgNode(tag,attrs){
+ const e=document.createElementNS('http://www.w3.org/2000/svg',tag);
+ for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);
+ return e;
+}
+function paint(mesh,yaw,height){
+ const {vertices,faces}=mesh;
+ const a=rad(yaw),e=rad(20);
+ function view([x,y,z]){
+   const d=x*Math.cos(a)+y*Math.sin(a);
+   return [y*Math.cos(a)-x*Math.sin(a),d*Math.sin(e)-z*Math.cos(e),d*Math.cos(e)+z*Math.sin(e)];
+ }
+ const points=vertices.map(([x,y,z])=>view([x,y,z-height/2]));
+ const pieces=faces.map(([i,j,k],id)=>{
+   const p=vertices[i],q=vertices[j],r=vertices[k];
+   const raw=cross(sub(q,p),sub(r,p));
+   const normal=view(raw.map(x=>x/Math.hypot(...raw)));
+   const face=[points[i],points[j],points[k]];
+   const z=face.reduce((sum,pt)=>sum+pt[2],0)/3;
+   const color=glaze(normal,Math.atan2(p[1],p[0]),i>=vertices.length-2?1:0);
+   return {id,face,color,depth:z+(normal[2]>0?300:0)};
+ });
+ pieces.sort((a,b)=>a.depth-b.depth);
+ const nodes=pieces.map(({id,face,color})=>svgNode('polygon',{
+   'data-face':id,points:face.map(([u,v])=>u+','+v).join(' '),
+   fill:color,stroke:color,'stroke-width':.24,'stroke-linejoin':'round'
+ }));
+ el('model').replaceChildren(...nodes);
+ el('yaw').textContent=yaw+'°';
+}
+function profile(sections,height){
+ const lines=sections.map(([z,r])=>[-r,height/2-z]);
+ const outline=lines.concat(lines.slice().reverse().map(([x,y])=>[-x,y]));
+ const panel=el('section');
+ panel.replaceChildren(svgNode('polygon',{
+   points:outline.map(p=>p.join(',')).join(' '),stroke:'#b64218','stroke-width':2,fill:'#f4dfca'
+ }));
+ for(const [x,y] of lines){
+   panel.append(svgNode('line',{x1:x,x2:-x,y1:y,y2:y,stroke:'#b64218','stroke-width':1.1}));
+ }
+ panel.append(svgNode('line',{x1:0,x2:0,y1:-88,y2:88,stroke:'#152534','stroke-dasharray':'4 4','stroke-width':1.6}));
+}
+window.render=f=>{
+ const mesh=window.mesh=makeMesh(f);
+ const height=f.sections.at(-1)[0];
+ const v=mesh.vertices;
+ const mm3=mesh.faces.reduce((sum,[i,j,k])=>sum+dot(v[i],cross(v[j],v[k]))/6,0);
+ document.querySelector('h1').textContent=f.name;
+ el('model').setAttribute('aria-label',f.name+' faceted solid, amber ceramic study');
+ el('volume').textContent=Math.round(mm3/1000)+' mL';
+ el('sides').textContent=f.sides;
+ el('height').textContent=height+' mm';
+ profile(f.sections,height);
+ let angle=f.yaw;
+ const draw=()=>paint(mesh,angle,height);
+ el('rotate').onclick=()=>{angle=(angle+f.step)%360;draw()};
+ el('home').onclick=()=>{angle=f.yaw;draw()};
+ draw();
+};
+if(location.protocol==='file:')render({"name":"Saffron","sides":12,"sections":[[0,28],[9,35],[34,46],[71,52],[95,49],[114,37],[128,24],[141,23],[146,26]],"yaw":18,"step":41});
+</script>
+</body>
+</html>

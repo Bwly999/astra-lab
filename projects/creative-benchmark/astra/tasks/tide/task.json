@@ -1,0 +1,71 @@
+{
+  "id": "tide",
+  "title": "Sounding Line",
+  "category": "Data communication",
+  "summary": "Chart signed changes, missing readings and uncertainty without letting a plausible label hide a distorted bar.",
+  "prompt": "Create a one-page field bulletin for an estuary observatory. Researchers need to see which piers are above or below a local reference and where uncertainty crosses it. The readings are synthetic observations from one day. Design an editorial chart with a genuinely quantitative scale, clear reading order and text alternatives.",
+  "deliverable": [
+    "Use station as the visible h1. Include date verbatim. Each record is one pier, with a unique id, name, displacement cm and interval endpoints low and high in centimetres. Null in all three fields means no reading. Axis gives the minimum and maximum of a common linear horizontal scale.",
+    "Use a visible svg#profile with role=img and an aria-label of at least 18 characters including the station. Place a left-to-right horizontal line#scale at least 140 CSS px long. Anchor text elements #min and #max at its x endpoints, showing the respective plain signed integers (no plus). Draw a vertical line#zero through every row at the value zero.",
+    "In input order, place one g[data-pier] with the record id per row. Within each group use visible SVG text.name for the exact name and text.value for its signed value, prefixing positive numbers with +, zero with no sign and negatives with an ASCII hyphen. For a missing reading show Missing. State the unit cm in visible page text.",
+    "For nonzero readings, draw one filled rect.bar spanning zero to the value. For all measured rows also draw one horizontal line.range from low to high in a contrasting ink, centered through the row. Use no bar for zero. Omit both marks for missing data. Use a common visual centerline for each row’s labels, bar and range.",
+    "Display #peak as “Name · +N cm” with the same sign rules, selecting the largest absolute displacement and breaking ties by input order.",
+    "Include table#values with a caption mentioning cm, three thead th elements, then one row per record. Use th[scope=row] for the pier name, then two data cells for the value as above and the interval as plain integers separated by “ to ” (Missing for both when absent). You may visually hide the table using an accessible technique."
+  ],
+  "constraints": [
+    "Keep all marks and labels inside the chart. Row centers must be at least 32 CSS px apart. Use at least 12 px type on row labels. Keep rows aligned within 5 px and respective scale endpoint labels within 10 px horizontally.",
+    "Use horizontal bars with a vertical thickness of 12–36 CSS px. Axis and interval endpoints must agree with the common scale to within 2 CSS px. Ink must visibly change the raster along the bar and interval by at least 24 in an RGB channel.",
+    "Use flat backgrounds and at least 4.5 to 1 contrast on the headline and the peak summary. Do not rely solely on color for numeric direction."
+  ],
+  "checks": {
+    "structure": [
+      "function",
+      "Each record gets one ordered row with visible, aligned text and sufficient vertical separation."
+    ],
+    "paint": [
+      "function",
+      "The quantitative marks change actual pixels across their measured span, including both signs."
+    ],
+    "axis": [
+      "data",
+      "Axis limits, endpoint labels and zero line position agree with the fixture scale."
+    ],
+    "geometry": [
+      "data",
+      "Visible bar extents and interval endpoints agree with the numerical data at screen coordinates. Missing and zero readings have no false bars."
+    ],
+    "values": [
+      "data",
+      "Pier names, signed readings, missing labels, station and date match the observations."
+    ],
+    "peak": [
+      "data",
+      "The most extreme displacement is computed correctly with stable tie handling."
+    ],
+    "equivalent": [
+      "access",
+      "A named SVG and accessible, captioned table preserve measurements and interval information."
+    ],
+    "legibility": [
+      "access",
+      "Visible unit, row font sizes and text contrast support reading the bulletin."
+    ]
+  },
+  "rubric": {
+    "craft": [
+      "Marks, labels and decoration are visually tangled.",
+      "A functional plotting area has some spacing or typographic inconsistencies.",
+      "Editorial hierarchy and balanced ink density hold from distant overview to close reading, even on the phone."
+    ],
+    "utility": [
+      "A reader could mistake a missing observation for zero or confuse a range with the measurement.",
+      "Signed differences are interpretable, but understanding the uncertainty requires slow cross-checking.",
+      "Readers can compare magnitudes, see which ranges straddle zero, and find missing observations without relying on hue."
+    ],
+    "novelty": [
+      "A generic dashboard adds interchangeable decoration.",
+      "An original treatment of the field bulletin frames an otherwise familiar chart.",
+      "Distinctive marks or editorial framing amplify the scientific story while preserving honest scale and uncertainty."
+    ]
+  }
+}

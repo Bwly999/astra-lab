@@ -1,0 +1,73 @@
+{
+  "id": "loom",
+  "title": "Repeat mill",
+  "category": "Procedural",
+  "summary": "Make a seeded four-color tile, prove both seams and let a weaver revisit any variation.",
+  "prompt": "A small weaving studio needs a reliable pattern sample before committing thread. Invent a motif that reads well as both a single tile and a continuous field. Show the cloth at stitch resolution and make the sequence of variations useful for comparing designs. Choose your own subject, structure and generation algorithm. Read the contract and all three fixtures.",
+  "deliverable": [
+    "Each fixture gives a collection name, a positive integer seed, the tile side in stitches and four distinct sRGB palette colors in #RRGGBB notation. Set the visible h1 to name. Build a 2D canvas with id=\"repeat\", exactly 3 × side pixels wide and 2 × side pixels high. Paint three columns by two rows of a single identical square tile. One pixel is one stitch.",
+    "Show the full, unobscured canvas with role=\"img\" and an aria-label containing name. Use a flat borderless canvas with image-rendering: pixelated, a width from its intrinsic width through 1100 CSS pixels, and a 3:2 aspect ratio within 1%. Style a surrounding frame if desired.",
+    "Provide enabled native buttons #next and #reset named “Next pattern” and “Reset seed”. Each must be reachable within twelve Tab stops and operable with Space and pointer. Show the current seed as an unpadded decimal in output#seed with aria-live=\"polite\" and 4.5:1 contrast on a solid background.",
+    "Next pattern adds one to the current seed and redraws. Reset seed restores the last supplied fixture. Settle after two animation frames. The harness advances twice by pointer after reset, resets again, then calls render on this page with a fresh fixture using the next seed. Both routes to the same seed must produce byte-identical pixels, including after a reset."
+  ],
+  "constraints": [
+    "Use only opaque pixels from the supplied palette. Each of the four colors must cover at least 4% of the tile. Consecutive seeds must change at least 12% of its pixels.",
+    "Weave across the edge. On each outermost row and column no single color may occupy more than 92% of the positions. The fraction of different stitches across each wrap must be at most 35%, and at most twice the mean internal neighbor mismatch rate along that axis plus 6 percentage points.",
+    "The 2D canvas backing pixels must match the visible fabric. The screenshot comparison allows mean channel error up to 16 on a 0–255 scale after bilinear reduction to 84×56."
+  ],
+  "checks": {
+    "surface": [
+      "function",
+      "The displayed canvas has the specified dimensions, ratio and pixelated scaling. Its visible pixels agree with the buffer at both seeds."
+    ],
+    "advance": [
+      "function",
+      "Using Next pattern changes at least 12% of the first tile and increments the displayed seed."
+    ],
+    "restore": [
+      "function",
+      "A reset reverses an actual variation and restores the complete original pixel buffer and seed."
+    ],
+    "palette": [
+      "data",
+      "Both variations consist entirely of the supplied opaque colors and each occupies at least 4% of a tile."
+    ],
+    "copies": [
+      "data",
+      "Every pixel repeats with the supplied horizontal and vertical period at both seeds."
+    ],
+    "seams": [
+      "data",
+      "Both tiles maintain varied edges with limited mismatch in each wrap direction."
+    ],
+    "replay": [
+      "data",
+      "Pointer controls reproduce the keyboard variation and reset, then advance to another distinct tile. Re-rendering the next seed reproduces it exactly."
+    ],
+    "keys": [
+      "access",
+      "Both named buttons are exposed to assistive technology and respond to Space after keyboard traversal."
+    ],
+    "status": [
+      "access",
+      "The title and graphic carry the collection name. The live numeric readout remains accurate and legible through the sequence."
+    ]
+  },
+  "rubric": {
+    "craft": [
+      "Visual noise or accidental stripes at tile boundaries dominate the fabric.",
+      "An identifiable motif repeats with occasional awkward tangencies or uneven visual weight.",
+      "The weave reads at two scales, with deliberate spacing, color rhythm and convincing transitions across both seams."
+    ],
+    "utility": [
+      "The controls and sample leave the weaver unsure which variation is on display.",
+      "The current seed and sample are easy to relate, though comparisons require close inspection or scrolling.",
+      "A weaver can quickly compare motif, edge continuity and palette across variations, then recover the preferred sample without losing context."
+    ],
+    "novelty": [
+      "The design amounts to a familiar checker or unstructured random confetti.",
+      "A coherent motif changes visibly, though much of the variation feels mechanical.",
+      "An original rule creates surprising but related textile compositions and uses the stitch grid as an expressive constraint."
+    ]
+  }
+}

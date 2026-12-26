@@ -1,0 +1,69 @@
+{
+  "id": "afterlight",
+  "title": "After Light",
+  "category": "Visual design",
+  "summary": "Create a press-night poster whose artwork counts the edition and whose doors can stay open past midnight.",
+  "prompt": "A volunteer print collective needs a striking digital poster for its annual night opening. Show a visitor what, where, when and how much at a glance. Turn the edition number into a recognisable visual idea that survives a different title and a phone screen. The printmakers want an original composition, a clear reading order and a complete bill.",
+  "deliverable": [
+    "Use the exact title as the only h1. Set #venue and #admission to their input strings, #edition to Edition NN (two digits), and list the lineup as the direct li children of ul#bill in input order.",
+    "Use #date for the local ISO date formatted D Mon YYYY with an English three-letter month. Display #hours as HH:MM – HH:MM in 24-hour time with a space on each side of the en dash. Add the exact suffix “ (+1 day)” when closing after or at midnight. doors is local 24-hour time and minutes is the event duration (1–720).",
+    "Build an inline svg#plate with a viewBox and exactly edition descendants carrying data-impression. Each must be a separate, independently painted motif in the artwork. Each contributes at least 0.25% of the rendered plate area in changed pixels when removed. The background and other decoration are free.",
+    "Give #plate role=img and an aria-label describing the artwork in at least 20 characters, including the unpadded edition count as a word of digits."
+  ],
+  "constraints": [
+    "The whole plate must be between 220 and 760 CSS pixels on each side at the specified viewports. Keep impressions within the plate and do not nest them. Use normal SVG painting. Each changed pixel must differ by at least 24 in an RGB channel.",
+    "Keep h1, #venue, #date, #hours, #admission, #edition and each bill item fully visible, mutually disjoint, unclipped and naturally legible. Use at least 44 CSS px for the headline and at least 14 px for these other fields. The headline should be at least 1.8 times the largest of them.",
+    "Provide flat CSS backgrounds and a minimum 4.5 to 1 text contrast on all of those fields. Avoid CSS case transforms on required copy. Keep artwork unanimated for reduced motion."
+  ],
+  "checks": {
+    "hierarchy": [
+      "function",
+      "Headline scale and minimum field sizes survive the supplied title."
+    ],
+    "composition": [
+      "function",
+      "Required text occupies distinct readable boxes without horizontal clipping, ellipsis or overflow."
+    ],
+    "impressions": [
+      "function",
+      "The plate has a viewBox, an appropriate footprint, and removing each required motif changes enough of its raster."
+    ],
+    "copy": [
+      "data",
+      "Exact title, edition, venue and admission appear in the visible poster."
+    ],
+    "schedule": [
+      "data",
+      "Local date and computed opening interval match, including midnight rollover."
+    ],
+    "bill": [
+      "data",
+      "Every billed act appears once in the supplied sequence."
+    ],
+    "plate_name": [
+      "access",
+      "A named image describes the plate and its actual impression count."
+    ],
+    "contrast": [
+      "access",
+      "Required copy meets the flat text contrast threshold."
+    ]
+  },
+  "rubric": {
+    "craft": [
+      "Typography and artwork compete or collapse at phone width.",
+      "A legible poster with separate image and type blocks, but weak optical alignment or uneven rhythm.",
+      "Scale, rhythm and negative space make type and image feel printed together at both widths."
+    ],
+    "utility": [
+      "The event identity, time or venue is difficult to locate.",
+      "A visitor can find the details after scanning the complete bill.",
+      "The first glance identifies the event, the next finds logistics, and midnight and access details are unambiguous."
+    ],
+    "novelty": [
+      "A generic event template with a stock symbol or arbitrary repeated marks.",
+      "A custom motif repeats consistently but could advertise many events unchanged.",
+      "The act of repetition expresses printmaking and the edition, with a memorable silhouette that holds across variants."
+    ]
+  }
+}

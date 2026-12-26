@@ -1,0 +1,66 @@
+{
+  "title": "Screen room",
+  "steps": [
+    {
+      "id": "p",
+      "label": "Paper",
+      "minutes": 8
+    },
+    {
+      "id": "m",
+      "label": "Mix inks",
+      "minutes": 19
+    },
+    {
+      "id": "a",
+      "label": "Align",
+      "minutes": 12
+    },
+    {
+      "id": "t",
+      "label": "Test pull",
+      "minutes": 15
+    },
+    {
+      "id": "q",
+      "label": "Dry stock",
+      "minutes": 12
+    },
+    {
+      "id": "r",
+      "label": "Run prints",
+      "minutes": 42
+    },
+    {
+      "id": "s",
+      "label": "Dispatch",
+      "minutes": 6
+    }
+  ],
+  "edges": [
+    [
+      "p",
+      "a"
+    ],
+    [
+      "m",
+      "t"
+    ],
+    [
+      "a",
+      "q"
+    ],
+    [
+      "t",
+      "r"
+    ],
+    [
+      "q",
+      "s"
+    ],
+    [
+      "r",
+      "s"
+    ]
+  ]
+}

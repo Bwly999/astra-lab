@@ -1,0 +1,10 @@
+{
+  "name": "Free ride",
+  "kind": "corrupt",
+  "reason": "The boat silently passes through occupied boarding squares while already carrying a passenger.",
+  "find": "if (state.aboard && state.waiting.has(cell))",
+  "replace": "if (false)",
+  "fails": [
+    "barriers"
+  ]
+}

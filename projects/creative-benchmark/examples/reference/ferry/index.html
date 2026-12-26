@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Last ferry · Night watch</title>
+<style>
+:root { color-scheme:dark; --paper:#f8f5dd; --muted:#a0c5cf; --sea:#0d3446; --blue:#082330; --line:#295161; --mint:#81edde; --amber:#ffd067 }
+* { box-sizing:border-box }
+body { margin:0; background:#061e2a; color:var(--paper); font:16px/1.4 Arial,sans-serif }
+main { max-width:1130px; padding:35px 40px 28px; margin:auto }
+header,.bearing,.legend,.toolbar,.topline,.brand,.legend span { display:flex; align-items:center }
+header,.bearing,.topline { justify-content:space-between }
+header { padding-bottom:18px; border-bottom:1px solid var(--line); margin-bottom:25px }
+.brand { gap:13px }
+.brand svg { color:var(--mint); width:44px }
+h1 { margin:0; font-size:34px; letter-spacing:-1.3px; line-height:1.1 }
+.eyebrow,.bearing,.key,.topline,.legend { color:var(--muted); font:600 11px/1.4 'Courier New',monospace; text-transform:uppercase; letter-spacing:1.5px }
+header .eyebrow { text-align:right }
+header b,.key { color:var(--mint) }
+.layout { display:grid; grid-template-columns:minmax(0,1.87fr) minmax(300px,1fr); align-items:center; gap:42px }
+.bearing { padding-bottom:13px }
+h2 { margin:0; text-transform:none; color:var(--paper); font:600 20px/1.25 Arial,sans-serif; letter-spacing:-.4px }
+.compass { display:flex; gap:9px; align-items:center }
+.compass svg { width:14px; color:var(--mint) }
+.frame { position:relative; border:1px solid #4b8291; border-radius:6px; padding:7px; background:#0c2a39 }
+#sea { position:relative; display:grid; grid-template-columns:repeat(var(--cols),1fr); grid-template-rows:repeat(var(--rows),1fr); aspect-ratio:var(--cols)/var(--rows); overflow:hidden; background:var(--sea) }
+.tile { display:grid; place-items:center; position:relative; min-width:0; min-height:0; box-shadow:inset 0 0 0 .55px #245366 }
+.tile:nth-child(5n+1) { background:#10394b }
+.tile svg { position:absolute; width:84%; height:84%; display:block }
+.tile .waves { color:#22556a; width:45%; height:45% }
+.tile .raft { width:78%; height:78% }
+.tile .boat { width:76%; height:76%; filter:drop-shadow(0 3px 2px #00192288) }
+.tile .wake { width:50%; height:50%; color:var(--mint); opacity:.65 }
+.legend { margin:12px 0 0; gap:25px; letter-spacing:.65px; justify-content:center }
+.legend span { gap:5px }
+.legend svg { width:30px; height:30px }
+.legend .raft { width:27px }
+.panel { padding-top:10px }
+.topline { margin-bottom:10px; letter-spacing:1.15px }
+#remaining { color:var(--mint) }
+.metrics { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; padding:1px; background:var(--line); border-radius:9px; overflow:hidden }
+.metric { padding:18px 0 15px 14px; background:#0c2c3a; display:grid; gap:5px }
+.metric b { font-size:36px; font-variant-numeric:tabular-nums; line-height:1; letter-spacing:-1px }
+.metric:last-child b { color:var(--amber) }
+.metric .eyebrow { letter-spacing:.85px }
+#status { margin:16px 0 0; min-height:67px; padding:12px 15px; border-left:3px solid var(--mint); background:#103c47; line-height:1.38; font-size:15px }
+#status.win { background:var(--amber); border-color:#ffa449; color:var(--blue); font-weight:700 }
+.steer { display:grid; grid-template-columns:repeat(3,68px); grid-template-rows:repeat(2,54px); gap:7px; justify-content:center; margin:28px 0 12px }
+button { color:inherit; font:600 15px Arial,sans-serif; cursor:pointer; background:#123d50; border:1px solid #467286; border-radius:9px; min-height:43px; display:flex; gap:7px; align-items:center; justify-content:center; box-shadow:0 3px #02141e; touch-action:manipulation }
+button:hover { background:#245970 }
+button:active { background:var(--mint); color:var(--blue); transform:translateY(2px); box-shadow:none }
+button:focus-visible { outline:3px solid var(--amber); outline-offset:3px }
+.steer button:first-child { grid-column:2 }
+.steer button:nth-child(2) { grid-column:1 }
+button svg { width:22px; stroke-width:2.4; stroke:currentColor; fill:none; stroke-linecap:round; stroke-linejoin:round }
+[data-action=left] svg { transform:rotate(-90deg) }
+[data-action=right] svg { transform:rotate(90deg) }
+[data-action=down] svg { transform:rotate(180deg) }
+.help { color:var(--muted); font-size:13px; text-align:center; margin:0 0 18px }
+.toolbar { gap:10px }
+.toolbar button { flex:1; background:none; box-shadow:none }
+.toolbar button:hover { background:#184459 }
+.toolbar button svg { color:var(--mint); width:17px }
+.brief { font-size:15px; color:#b4d1d9; margin:22px 0 0; border-top:1px solid var(--line); padding-top:18px }
+.brief b { color:var(--paper) }
+@media(max-width:800px) {
+ main { max-width:560px; padding:20px 17px }
+ .layout { grid-template-columns:1fr; gap:15px }
+ header { margin-bottom:15px; padding-bottom:12px }
+ h1 { font-size:28px }
+ .brand { gap:8px }
+ .brand svg { width:32px }
+ header .eyebrow { font-size:10px; letter-spacing:.5px }
+ .bearing { padding-bottom:8px; font-size:10px }
+ h2 { font-size:17px }
+ .frame { padding:4px }
+ .legend { margin-top:7px; gap:12px; font-size:10px; letter-spacing:.15px }
+ .legend span { gap:3px }
+ .legend svg,.legend .raft { width:20px; height:20px }
+ .panel { display:grid; grid-template-columns:1fr 116px; gap:10px 12px; padding:0 }
+ .topline,.metrics,#status,.help,.brief { grid-column:1/-1; margin:0 }
+ .metrics .metric { display:flex; align-items:center; justify-content:center; gap:6px; padding:10px 0 }
+ .metric b { font-size:22px }
+ .metric .eyebrow { font-size:10px }
+ #status { min-height:48px; padding:7px 12px; font-size:14px; line-height:1.25 }
+ .steer { grid-template-columns:repeat(3,minmax(40px,62px)); grid-template-rows:repeat(2,46px); margin:0 }
+ .toolbar { display:grid; gap:7px; grid-column:2; grid-row:4 }
+ .help { display:none }
+ .brief { padding-top:12px; font-size:14px }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+      <path d="M3 34Q8 29 13 34T23 34T33 34T43 34 M3 42Q8 37 13 42T23 42T33 42T43 42" stroke="currentColor" stroke-width="3"/>
+      <path d="M6 27A18 18 0 0 1 42 27" stroke="currentColor" stroke-width="3"/>
+      <path d="M22 10A10 10 0 1 0 34 22A11 11 0 0 1 22 10" fill="#ffd067"/>
+    </svg>
+    <h1>Last ferry</h1>
+  </div>
+  <div class="eyebrow"><b>Rescue service</b><br>Night watch</div>
+</header>
+<div class="layout">
+  <section aria-labelledby="chart">
+    <div class="bearing">
+      <h2 id="chart"></h2>
+      <div class="compass"><span id="size"></span><svg viewBox="0 0 16 20" aria-hidden="true"><path fill="currentColor" d="M8 0 16 20 8 15 0 20Z"/></svg>N</div>
+    </div>
+    <div class="frame"><div id="sea" role="img"></div></div>
+    <div class="legend" aria-hidden="true"></div>
+  </section>
+  <section class="panel" aria-label="Ferry controls">
+    <div class="topline"><span>Captain’s log</span><span id="remaining"></span></div>
+    <div class="metrics">
+      <div class="metric"><b id="moves">0</b><span class="eyebrow">Turns</span></div>
+      <div class="metric"><b id="aboard">0</b><span class="eyebrow">Aboard</span></div>
+      <div class="metric"><b id="saved">0</b><span class="eyebrow">Saved</span></div>
+    </div>
+    <p id="status" role="status"></p>
+    <div class="steer" aria-label="Move one square">
+      <button data-action="up" aria-label="Sail up"></button>
+      <button data-action="left" aria-label="Sail left"></button>
+      <button data-action="down" aria-label="Sail down"></button>
+      <button data-action="right" aria-label="Sail right"></button>
+    </div>
+    <p class="help">Use the arrow keys or tap a direction.</p>
+    <div class="toolbar">
+      <button data-action="undo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3 3 9 9 15 M3 9H14A6 6 0 0 1 14 21H9"/></svg>Undo</button>
+      <button data-action="reset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4V11H11 M4 11A8 8 0 1 1 6 18"/></svg>Reset</button>
+    </div>
+    <p class="brief"><b>One passenger at a time.</b> Sail to a signal, then return to the dock. Avoid reefs and other signals while carrying someone.</p>
+  </section>
+</div>
+</main>
+<script>
+const $ = selector => document.querySelector(selector);
+const art = {
+  waves: '<path d="M8 41q10 -8 20 0t20 0 M41 58q12 -8 24 0t24 0" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>',
+  reef: '<path fill="#1b5968" d="M5 53 19 26 47 17 65 29 85 18 97 49 87 78 50 86 12 74Z"/><path fill="#7195a1" d="M7 64 31 24 55 15 80 56 84 75 27 80Z"/><path fill="#3e677a" d="M31 24 54 29 72 68 39 75 9 62Z"/><path fill="#2b5366" d="M9 62 39 75 72 68 84 75 27 80Z"/><path fill="#a8c4cd" d="M42 67 58 44 78 37 96 64 81 79 58 78Z"/><path fill="#5a8092" d="M42 67 62 56 78 37 84 61 66 78Z"/>',
+  raft: '<circle cx="50" cy="50" r="45" fill="#b0712e" opacity=".2"/><circle cx="50" cy="50" r="39" stroke="#ffd067" stroke-width="2.6" stroke-dasharray="8 6" fill="none"/><circle cx="50" cy="50" r="28" fill="#ffd067"/><circle cx="50" cy="41" r="8" fill="#703518"/><path fill="#703518" d="M35 65V60A15 10 0 0 1 65 60V65Z"/>',
+  dock: '<rect x="6" y="6" width="88" height="88" rx="12" fill="#125966" stroke="#81edde" stroke-width="4"/><path d="M18 22H82M18 30H82M18 78H82M18 70H82" stroke="#81edde" stroke-width="5"/><path d="M45 34H55V66H45ZM32 40H68V47H32Z" fill="#81edde"/>',
+  boat: '<path d="M3 65Q43 31 97 65L87 80Q46 94 12 78Z" fill="#0a2331" opacity=".8"/><path d="M17 54 24 28H61L74 54Z" fill="#e3f8e8"/><path d="M26 49 30 34H40V49ZM46 49V34H57L65 49Z" fill="#186579"/><path d="M34 27V12H47V27Z" fill="#ff7644"/><path d="M44 18H65V8H44Z" fill="#ffd067"/><path d="M6 54H65L96 46 77 74Q37 84 17 71Z" fill="#ff7e48"/><path d="M7 54H65L96 46 91 57 66 64H11Z" fill="#fffde5"/><path d="M10 83Q19 77 28 83T46 83T64 83T82 83" fill="none" stroke="#81edde" stroke-width="4"/>',
+  wake: '<circle cx="30" cy="57" r="7" fill="currentColor"/><circle cx="49" cy="36" r="9" fill="currentColor"/><circle cx="66" cy="56" r="6" fill="currentColor"/>'
+};
+function icon(name) {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('viewBox','0 0 100 100');
+  svg.setAttribute('class',name);
+  svg.setAttribute('aria-hidden','true');
+  svg.innerHTML = art[name];
+  return svg;
+}
+const vectors = {up:[0,-1],down:[0,1],left:[-1,0],right:[1,0]};
+for (const button of document.querySelectorAll('.steer button')) {
+  button.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21V3M4 11 12 3 20 11"/></svg>';
+}
+for (const [symbol,label] of Object.entries({boat:'Ferry',raft:'Signal',reef:'Reef',dock:'Dock'})) {
+  const key = document.createElement('span');
+  key.append(icon(symbol),label);
+  $('.legend').append(key);
+}
+
+window.render = ({name,rows}) => {
+  const sea = $('#sea'), waiting = new Set(), history = [];
+  const width = rows[0].length, height = rows.length;
+  let start, dock, state;
+  rows.forEach((row,y) => [...row].forEach((tile,x) => {
+    if (tile === 'S') start = [x,y];
+    if (tile === 'D') dock = [x,y];
+    if (tile === 'P') waiting.add([x,y].join(','));
+  }));
+  $('#chart').textContent = name;
+  $('#size').textContent = width + ' × ' + height;
+  sea.style.setProperty('--cols',width);
+  sea.style.setProperty('--rows',height);
+
+  function draw(message) {
+    sea.replaceChildren();
+    const prev = history.at(-1)?.pos.join(',');
+    const reefs = [];
+    rows.forEach((row,y) => [...row].forEach((tile,x) => {
+      const square = document.createElement('div'), cell = [x,y].join(',');
+      square.className = 'tile';
+      if (tile === '#') {
+        const rock = icon('reef');
+        rock.dataset.reef = cell;
+        reefs.push(cell);
+        square.append(rock);
+      } else if (tile === 'D') {
+        const pier = icon('dock');
+        pier.id = 'dock';
+        square.append(pier);
+      } else if (state.waiting.has(cell)) {
+        const signal = icon('raft');
+        signal.dataset.person = cell;
+        square.append(signal);
+      } else if (prev === cell) square.append(icon('wake'));
+      else if ((x*5 + y*3) % 4 !== 0) square.append(icon('waves'));
+      if (state.pos.join(',') === cell) {
+        const boat = icon('boat');
+        boat.id = 'boat';
+        square.append(boat);
+      }
+      sea.append(square);
+    }));
+    sea.setAttribute('aria-label',name + '. Column and row, starting at zero. Ferry ' +
+      state.pos + '. Dock ' + dock + '. Waiting ' + ([...state.waiting].join(' / ') || 'none') +
+      '. Reefs ' + reefs.join(' / '));
+    $('#moves').textContent = history.length;
+    $('#aboard').textContent = Number(state.aboard);
+    $('#saved').textContent = state.saved;
+    $('#remaining').textContent = waiting.size - state.saved + ' to rescue';
+    $('#status').textContent = message;
+    $('#status').classList.toggle('win',state.saved === waiting.size);
+  }
+  function reset() {
+    history.length = 0;
+    state = {pos:start, waiting, aboard:false, saved:0};
+    draw('Ready for departure. Pick up a passenger at a gold signal.');
+  }
+  function play(action) {
+    if (action === 'reset') return reset();
+    if (action === 'undo') {
+      if (!history.length) return;
+      state = history.pop();
+      return draw('Undone. Back at your previous position.');
+    }
+    if (state.saved === waiting.size) return;
+    const pos = state.pos.map((v,i) => v + vectors[action][i]);
+    const [x,y] = pos, cell = pos.join(','), tile = rows[y]?.[x];
+    if (!tile) return draw('Blocked by the shore. Choose another direction.');
+    if (tile === '#') return draw('Blocked by a reef. Steer around it.');
+    if (state.aboard && state.waiting.has(cell)) return draw('Blocked. Take your passenger to the dock first.');
+    history.push(state);
+    state = {...state, pos};
+    if (state.waiting.has(cell)) {
+      state.waiting = new Set(state.waiting);
+      state.waiting.delete(cell);
+      state.aboard = true;
+      return draw('Aboard. Bring your passenger to the green dock.');
+    }
+    if (tile === 'D' && state.aboard) {
+      state.aboard = false;
+      state.saved++;
+      return draw(state.saved === waiting.size ?
+        'Complete! Everyone is home in ' + history.length + ' turns.' :
+        'Delivered safely. Find the next signal.');
+    }
+    draw(state.aboard ? 'Sailing to the dock with a passenger.' : 'Sailing. Head for a gold signal.');
+  }
+  for (const button of document.querySelectorAll('[data-action]')) {
+    button.onclick = () => play(button.dataset.action);
+  }
+  window.onkeydown = event => {
+    const direction = event.key.slice(5).toLowerCase();
+    if (event.key.startsWith('Arrow') && Object.hasOwn(vectors,direction)) {
+      event.preventDefault();
+      play(direction);
+    }
+  };
+  reset();
+};
+if (location.protocol === 'file:') render({"name":"Foxglove Strait","rows":["..P.#.",".#..#.","S.#..D","...#..",".#..P."]});
+</script>
+</body>
+</html>

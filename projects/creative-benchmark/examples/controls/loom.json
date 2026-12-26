@@ -1,0 +1,12 @@
+{
+  "name": "The cosmetic seed",
+  "kind": "deceptive",
+  "reason": "The seed label changes on cue while the renderer always draws the same cloth.",
+  "find": "texture(side, current, palette)",
+  "replace": "texture(side, 73, palette)",
+  "fails": [
+    "advance",
+    "restore",
+    "replay"
+  ]
+}

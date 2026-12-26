@@ -1,0 +1,10 @@
+{
+  "name": "Frozen proof",
+  "kind": "deceptive",
+  "reason": "The order, labels and ink totals update while the printed thumbnails keep showing the original artwork.",
+  "find": "slot.replaceChildren(...(job ? [art(job)] : []));",
+  "replace": "if (!slot.dataset.painted) { slot.replaceChildren(...(job ? [art(job)] : [])); slot.dataset.painted = 'yes'; }",
+  "fails": [
+    "artwork"
+  ]
+}

@@ -1,8 +1,8 @@
 # astra-lab
 
-五个可在本地运行的实验，涵盖调度优化、代码分析、区间推理和演示设计。每个项目都提供源码、示例、测试与复现说明。
+六个可在本地运行的实验，涵盖调度优化、代码分析、区间推理、演示设计和创意作品评测。每个项目都提供源码、示例、测试与复现说明。
 
-Five local experiments in scheduling, code analysis, interval reasoning and presentation design. Each project includes source, examples, tests and reproduction notes.
+Six local experiments in scheduling, code analysis, interval reasoning, presentation design and creative evaluation. Each project includes source, examples, tests and reproduction notes.
 
 **[下载源码 ZIP](https://github.com/Bwly999/astra-lab/archive/refs/heads/main.zip) · [English guide](#english-guide)**
 
@@ -17,6 +17,7 @@ Five local experiments in scheduling, code analysis, interval reasoning and pres
 | [RIFT 反转尺](projects/rift/) | 在“提前预取”中调整允许缺席的工况数，观察为什么一个宽区间不能同时支撑正负两个结论。 | [离线实验室](projects/rift/dist/RIFT.html) |
 | [PPT Visual Lab](projects/ppt-visual-lab/) | 用相同的合成数据盲选 20 款设计，再将选定的配色与主题带入六页可编辑演示稿。 | [设计竞技场](projects/ppt-visual-lab/arena/index.html) |
 | [Visual DNA](projects/visual-dna/README.zh-CN.md) | 从原创海报测量配色与留白，替换文案，比较 12 套风格和 6 种构图的适配效果。 | [设计工作台](projects/visual-dna/index.html) |
+| [Creative Benchmark](projects/creative-benchmark/README.zh-CN.md) | 数字正确，柱子的长度却多了 14%，评测程序能发现吗？打开参考图表，再看[负向对照](projects/creative-benchmark/docs/controls.md)。 | [潮位图示例](projects/creative-benchmark/examples/reference/tide/index.html) |
 
 ## 结果与边界
 
@@ -25,10 +26,11 @@ Five local experiments in scheduling, code analysis, interval reasoning and pres
 - **区间推理**　[11,413 次查询](projects/rift/results/core.json)和 [7,651 个复测分支](projects/rift/results/branch.json)与独立计算一致。图形解码由程序完成，尚未验证人的理解准确率和阅读速度。
 - **演示设计**　[竞技场检查](projects/ppt-visual-lab/arena/proof/checks.json)覆盖 20 款设计和 8 种视口。三个 [Blender 场景](projects/ppt-visual-lab/blender/)可从脚本生成。六页 PPTX 有原生图表与表格，版式经 LibreOffice 检查，未在 Microsoft PowerPoint 实机验证。
 - **风格迁移**　[360 组排版压力测试和 288 组浏览器渲染检查](projects/visual-dna/docs/evaluation.md)使用受控样例。PPTX 导出保留可编辑文本框，图形合并为一张 PNG。
+- **创意作品评测**　10 个原创任务、30 个合成案例。自带参考作品通过 [378 项检查](projects/creative-benchmark/docs/evidence/calibration.json)，10 个负向对照触发 44 项失败。这些结果用于校验评测程序。没有测试模型或收集真人评分。Docker、Podman 与远程 CI 尚未验证。
 
 ## English guide
 
-[Download the ZIP](https://github.com/Bwly999/astra-lab/archive/refs/heads/main.zip), extract it and open the linked HTML files locally. Keep the Visual DNA project directory together. The other four HTML demos are self-contained. Each project has its own build environment.
+[Download the ZIP](https://github.com/Bwly999/astra-lab/archive/refs/heads/main.zip), extract it and open the linked HTML files locally. Keep the Visual DNA project directory together. The other five linked HTML demos are self-contained. Each project has its own build environment.
 
 | Project | Implementation and evidence | Scope |
 | --- | --- | --- |
@@ -37,12 +39,13 @@ Five local experiments in scheduling, code analysis, interval reasoning and pres
 | [RIFT](projects/rift/) | Check signed effects under interval uncertainty and group deletion. Independent checks agreed on 11,413 queries and 7,651 retest branches. | Human comprehension and reading time remain untested. |
 | [PPT Visual Lab](projects/ppt-visual-lab/) | [A slide compiler](projects/ppt-visual-lab/compiler/), [three Blender models](projects/ppt-visual-lab/blender/) and [20 designs](projects/ppt-visual-lab/arena/). The selected palette and theme carry into the six-slide deck. | The case is synthetic. Rendering was checked in LibreOffice. Desktop PowerPoint remains untested. |
 | [Visual DNA](projects/visual-dna/) | Extract a style recipe and reflow content. [Evaluation](projects/visual-dna/docs/evaluation.md) covers 360 stress cases and 288 rendered combinations. | The PowerPoint export uses editable text and one raster graphics layer. |
+| [Creative Benchmark](projects/creative-benchmark/) | Chromium checks 10 original commissions across 30 synthetic cases. The bundled references passed 378/378 checks. [Ten targeted changes](projects/creative-benchmark/docs/controls.md) triggered 44 failures. | These results calibrate the evaluator. No models or human ratings were involved. Docker, Podman and remote CI remain unverified. |
 
 ## 本地验证 · Reproduce locally
 
-在仓库根目录运行。以下快速检查使用 Node.js 20+ 和 Python 3.10+，无需安装项目依赖。完整扫描、渲染和浏览器测试所需的依赖见各项目说明。
+在仓库根目录运行。以下快速检查使用 Node.js 20+ 和 Python 3.10+（Creative Benchmark 需要 3.11+），无需安装项目依赖。完整扫描、渲染和浏览器测试所需的依赖见各项目说明。
 
-Run from the repository root with Node.js 20+ and Python 3.10+. These quick checks require no additional packages. See the project guides for the full scanner, browser and rendering suites.
+Run from the repository root with Node.js 20+ and Python 3.10+ (3.11+ for Creative Benchmark). These quick checks require no additional packages. See the project guides for the full scanner, browser and rendering suites.
 
 ```sh
 (cd projects/algorithm-evolution && npm test && npm run check:evidence)
@@ -50,9 +53,10 @@ Run from the repository root with Node.js 20+ and Python 3.10+. These quick chec
 (cd projects/rift && npm test && npm run study && npm run build && node scripts/verify.js)
 (cd projects/ppt-visual-lab && python3 arena/build.py)
 (cd projects/visual-dna && npm test)
+(cd projects/creative-benchmark && python3 -m astra verify)
 ```
 
-[Atlas scanner setup](projects/codebase-atlas/README.md#generate-an-atlas) · [RIFT 复现](projects/rift/research/reproduce.md) · [PPT 完整构建](projects/ppt-visual-lab/README.md) · [Visual DNA browser tests](projects/visual-dna/README.md#verify-and-reproduce)
+[Atlas scanner setup](projects/codebase-atlas/README.md#generate-an-atlas) · [RIFT 复现](projects/rift/research/reproduce.md) · [PPT 完整构建](projects/ppt-visual-lab/README.md) · [Visual DNA browser tests](projects/visual-dna/README.md#verify-and-reproduce) · [Creative Benchmark calibration](projects/creative-benchmark/CONTRIBUTING.md#local-checks)
 
 ## 许可与来源 · Licenses and sources
 

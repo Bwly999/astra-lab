@@ -1,0 +1,45 @@
+{
+  "title": "Weekend workshops",
+  "budget": 600,
+  "by": "2028-10-12",
+  "options": [
+    {
+      "id": "l",
+      "name": "Library",
+      "cost": 610,
+      "sessions": 8,
+      "seats": 45,
+      "stepFree": true,
+      "risk": "Limited hours",
+      "response": "Confirm staffing.",
+      "owner": "Host liaison"
+    },
+    {
+      "id": "p",
+      "name": "Pool Hall",
+      "cost": 590,
+      "sessions": 15,
+      "seats": 20,
+      "stepFree": true,
+      "risk": "No on-site storage",
+      "response": "Schedule a daily van.",
+      "owner": "Transport lead"
+    },
+    {
+      "id": "a",
+      "name": "Arcade",
+      "cost": 590,
+      "sessions": 12,
+      "seats": 25,
+      "stepFree": true,
+      "risk": "Crowded walkway",
+      "response": "Mark out a clear aisle.",
+      "owner": "Floor manager"
+    }
+  ],
+  "fallback": {
+    "risk": "No accessible offer fits the budget.",
+    "response": "Request a revised step-free quote.",
+    "owner": "Programme lead"
+  }
+}

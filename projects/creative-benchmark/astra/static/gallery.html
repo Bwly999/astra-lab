@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; script-src 'sha256-@@SCRIPT_HASH@@'; style-src 'sha256-@@STYLE_HASH@@'; base-uri 'none'; form-action 'none'">
+<title>@@TITLE@@ · Astra</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<a class="skip" href="#catalog">Skip to artifacts</a>
+<header class="shell top">
+<a href="#start" class="brand" aria-label="Astra home">
+<svg aria-hidden="true" width="36" height="36" viewBox="0 0 48 48" fill="currentColor">
+<path d="M20 0h8v14l10-10 6 6-10 10h14v8H34l10 10-6 6-10-10v14h-8V34L10 44l-6-6 10-10H0v-8h14L4 10l6-6 10 10Z"/>
+<circle cx="24" cy="24" r="5" fill="#f7f6f2"/>
+</svg>
+<span>Astra</span></a>
+<nav aria-label="Sections"><a href="#catalog">Gallery</a><a href="#controls" id="controls-link">Controls</a><a href="#method">Method</a></nav>
+<a id="review-link" class="action" href="review.html">Review packet <span class="jump" aria-hidden="true">→</span></a>
+<button id="save" class="action" hidden>Export sheet ↓</button>
+</header>
+<main class="shell" id="start">
+<noscript>Enable local JavaScript to explore this report. The machine-readable files are report.json and checks.csv.</noscript>
+<div class="intro">
+<div><p class="eyebrow" id="kind"></p><h1>@@TITLE@@</h1><p class="lede" id="description"></p></div>
+<section id="summary" class="summary" aria-label="Measurement summary"></section>
+</div>
+<section id="catalog" aria-label="Artifacts">
+<div class="toolbar">
+<div id="tabs" role="group" aria-label="Filter by domain"></div>
+<label class="search"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg><input id="query" placeholder="Find an artifact" aria-label="Find an artifact" type="search"></label>
+</div>
+<p id="count" role="status" class="sr"></p>
+<div id="grid"></div>
+</section>
+<section id="controls" class="block" aria-labelledby="log-heading">
+<p class="eyebrow">Sensitivity</p><h2 id="log-heading">Control log</h2>
+<p>Each intervention changes one part of a working example. Open a row to inspect the checks that responded.</p>
+<div id="log"></div>
+</section>
+<section id="method" class="block">
+<p class="eyebrow">Reading the evidence</p><h2>Method</h2>
+<div id="method-insert"></div>
+</section>
+</main>
+<footer class="shell"><span id="identity"></span><a href="#start">Back to top ↑</a></footer>
+<dialog id="reader" aria-labelledby="task-title">
+<div class="reader-top"><div><p id="task-kicker" class="eyebrow"></p><h2 id="task-title"></h2></div>
+<div class="actions"><button id="prior" aria-label="Previous task">←</button><button id="following" aria-label="Next task">→</button><button id="dismiss" aria-label="Close" autofocus>×</button></div></div>
+<div id="workspace">
+<div class="stage">
+<div id="cases" role="group" aria-label="Input cases"></div>
+<figure id="viewport"><img id="capture" alt=""><p id="missing" hidden>No captured frame.</p></figure>
+<div class="frame-nav"><div id="frames" role="group" aria-label="Captured frames"></div><button id="zoom">Expand</button></div>
+</div>
+<div class="inspector"><div id="modes" role="group" aria-label="Inspector"></div><div id="body"></div></div>
+</div>
+</dialog>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

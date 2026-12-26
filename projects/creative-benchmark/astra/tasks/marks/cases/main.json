@@ -1,0 +1,29 @@
+{
+  "place": "Mossbank Reserve",
+  "signs": [
+    {
+      "key": "lookout",
+      "label": "Scenic overlook"
+    },
+    {
+      "key": "refill",
+      "label": "Water refill"
+    },
+    {
+      "key": "bird",
+      "label": "Bird hide"
+    },
+    {
+      "key": "night",
+      "label": "Night trail"
+    },
+    {
+      "key": "boat",
+      "label": "River shuttle"
+    },
+    {
+      "key": "wheel",
+      "label": "Cycle loop"
+    }
+  ]
+}

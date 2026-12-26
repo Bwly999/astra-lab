@@ -1,0 +1,64 @@
+{
+  "id": "marks",
+  "title": "Reserve signs",
+  "category": "Visual design",
+  "summary": "Design a family of one-ink park symbols that remain distinct on a pocket map.",
+  "prompt": "A wetland reserve needs a visual language for trail junctions. Design a family of pictograms and a proof sheet for the reserve manager. Each destination should be recognizable at a glance, even when the mark is reduced to a single postage-stamp-sized symbol. Choose the drawing style, proportions and typography. Read the contract and the three fixture files for the full set of destinations.",
+  "deliverable": [
+    "Use place as the visible h1. For each signs entry, in input order, show one figure with data-sign set to its key. Keep the reading order left to right, then top to bottom. Assign imagery by key even when a caption changes.",
+    "Inside each figure put one direct child SVG with a positive square viewBox and one direct figcaption whose sole visible text is the supplied label. Give the SVG role=\"img\" and an aria-label exactly equal to that label. Keep figures, artwork and captions fully visible and clear of one another.",
+    "Draw original vector symbols with native path, group (g), line, polyline, polygon, rect, circle or ellipse elements. An SVG title or desc is fine. Use an unadorned square artboard between 56 and 320 CSS pixels wide. Keep decorative frames and supporting copy outside the SVG."
+  ],
+  "constraints": [
+    "Print the entire set in one ink on a single flat paper color. Keep the outer 1/64 of every artboard clear. Light or dark stock is welcome. Aim for at least 3:1 contrast between the solid colors. Avoid gradients, alpha effects, filters, patterns, lettering or raster imagery in the marks.",
+    "At 24×24 pixels a mark must cover 9–65% of the square. No two masks may share more than 80% intersection over union, either as printed or after centering and fitting each ink bounding box inside 24×24 while preserving aspect ratio. Masks threshold pixels at 40% of the sampled paper-to-ink transition. The automated readings tolerate edge antialiasing.",
+    "Use opaque captions at 14 CSS pixels or larger, with at least 4.5:1 text contrast on a plain background. Allow long labels to wrap. Use normal text casing for the supplied title and labels."
+  ],
+  "checks": {
+    "layout": [
+      "function",
+      "All requested figures appear in order, with disjoint art and caption boxes and no overlapping figures."
+    ],
+    "vector": [
+      "function",
+      "Each mark has a square SVG artboard at the requested display size and uses the allowed vector elements."
+    ],
+    "labels": [
+      "data",
+      "The visible reserve name and key-to-caption mapping match this fixture."
+    ],
+    "reduction": [
+      "data",
+      "Each 24-pixel reduction has the required ink coverage and all pairs pass the mask difference test."
+    ],
+    "press": [
+      "data",
+      "Raster samples show a clear edge and a consistent single ink and paper across the set."
+    ],
+    "naming": [
+      "access",
+      "Each SVG exposes its matching destination label as the accessible name of an image."
+    ],
+    "legibility": [
+      "access",
+      "The captions meet size and contrast requirements and the ink contrasts with its paper."
+    ]
+  },
+  "rubric": {
+    "craft": [
+      "Uneven strokes, unrelated motifs or cramped captions make the proof sheet hard to scan.",
+      "A consistent family at display size with some small gaps or corners that fill in on reduction.",
+      "Shared angles, optical weights and negative spaces survive reduction. Long captions preserve the rhythm of the sheet."
+    ],
+    "utility": [
+      "A visitor needs to read almost every label to tell the services apart.",
+      "Most destinations are easy to infer, but at least one pair is ambiguous on a pocket map.",
+      "A visitor can match each symbol to its purpose without reading and then confirm it from the caption. Different subsets still form a coherent wayfinding system."
+    ],
+    "novelty": [
+      "Generic badges repeat a single decoration with little connection to these places.",
+      "A recognizable local motif appears, though only some destinations benefit from it.",
+      "An inventive visual convention ties the reserve to even its least related services and makes their differences easier to remember."
+    ]
+  }
+}

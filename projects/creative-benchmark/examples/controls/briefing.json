@@ -1,0 +1,12 @@
+{
+  "name": "A polished but inaccessible choice",
+  "kind": "corrupt",
+  "reason": "The selection code drops the access requirement while the comparison continues to promise it.",
+  "find": "o.stepFree&&o.cost<=f.budget",
+  "replace": "o.cost<=f.budget",
+  "fails": [
+    "decision",
+    "evidence",
+    "handoff"
+  ]
+}

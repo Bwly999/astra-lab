@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Astra · Creative benchmark</title>
+<style>
+:root{--ink:#1a211e;--paper:#f7f6f2;--accent:#b82f00;--quiet:#536159;--rule:#c9cec5}
+*{box-sizing:border-box}
+html[lang=en] [lang=zh-CN],html[lang=zh-CN] [lang=en]{display:none}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Arial,'Microsoft YaHei',sans-serif}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+header,main,footer{width:min(90%,1480px);margin:auto}
+header,.bar,.name,.links,footer{display:flex;align-items:center;justify-content:space-between;gap:20px}
+header{height:82px;border-bottom:1px solid var(--rule)}
+.brand{display:flex;align-items:center;gap:10px;font-size:31px;font-weight:bold;letter-spacing:-1.5px}
+.brand svg{width:36px;fill:currentColor}
+button{font:inherit;cursor:pointer;color:var(--ink);background:transparent;padding:6px 13px;border:1px solid var(--rule);border-radius:7px}
+button:hover{border-color:var(--ink)}
+nav{display:flex;align-items:center;gap:28px;font-weight:600;font-size:14px}
+nav a:hover,footer a:hover{text-decoration:underline}
+.intro{padding:62px 0 53px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,1fr);gap:36px;align-items:end}
+.tag,small,.num{font:700 12px/1.5 'Courier New',monospace;text-transform:uppercase;letter-spacing:.08em}
+.tag{margin:0 0 19px;color:var(--accent)}
+h1{font-size:clamp(48px,5.4vw,82px);line-height:1.02;margin:0;letter-spacing:-.067em}
+[lang=zh-CN] h1{letter-spacing:-.03em;line-height:1.15}
+p{margin:0}
+.details p{color:var(--quiet);font-size:17px;line-height:1.48}
+.cta{display:inline-flex;align-items:center;gap:25px;margin-top:20px;font-weight:bold;border-radius:8px;padding:13px 21px;background:var(--ink);color:white;font-size:15px}
+.cta:hover{background:var(--accent)}
+.bar{border-top:1px solid var(--rule);padding:21px 0 25px}
+h2{font-size:20px;letter-spacing:-.03em;margin:0}
+.num{color:var(--quiet);text-align:right}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:39px 24px}
+.work{display:block;border-radius:10px}
+.work img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid #d9dbd0}
+.name{gap:12px;line-height:1.2;margin-top:16px}
+small{color:var(--accent)}
+strong{flex:1;font-size:23px;letter-spacing:-.035em}
+.arrow{width:19px;height:19px;stroke:currentColor;stroke-width:1.8;fill:none;flex:none}.cta .arrow{width:15px;height:15px}
+.hint{display:block;margin:9px 0 0;color:var(--quiet);line-height:1.45}
+.work:hover .name,.work:hover .arrow{color:var(--accent)}
+.work:hover img{outline:2px solid var(--ink);outline-offset:2px}
+.note{grid-column:span 2;background:#eaece1;align-self:stretch;border-radius:12px;padding:8%;display:flex;flex-direction:column;justify-content:center}
+.note h2{font-size:clamp(28px,3vw,43px);line-height:1.15}
+.note>p{margin:14px 0;color:var(--quiet);font-size:17px;max-width:540px}
+.links{justify-content:start;gap:10px 28px;flex-wrap:wrap}
+.links a{font-weight:700;border-bottom:1px solid;padding-bottom:3px}
+.links a:hover{color:var(--accent)}
+footer{margin-top:70px;border-top:1px solid var(--rule);padding:23px 0 38px;color:var(--quiet);font-size:14px}
+footer a{font-weight:bold}
+@media(max-width:960px){
+ .intro{grid-template-columns:1fr;gap:20px;padding:36px 0}
+ .details p{max-width:56ch}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .note{grid-column:span 2}
+}
+@media(max-width:610px){
+ header{height:66px}.brand{font-size:25px}.brand svg{width:30px}nav a{display:none}
+ .grid{grid-template-columns:minmax(0,1fr);gap:32px}.note{grid-column:auto;padding:28px 22px}
+ .tag,.num{font-size:11px}.bar{padding:18px 0}.intro{gap:15px}
+ h1{font-size:clamp(43px,12vw,62px)}
+ footer{flex-direction:column;align-items:start;gap:10px;margin-top:35px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="brand">
+<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M20 0h8v14l10-10 6 6-10 10h14v8H34l10 10-6 6-10-10v14h-8V34L10 44l-6-6 10-10H0v-8h14L4 10l6-6 10 10Z"/><circle cx="24" cy="24" r="5" fill="#f7f6f2"/></svg>
+Astra
+</div>
+<nav>
+<a href="#collection"><span lang="en">Examples</span><span lang="zh-CN">示例作品</span></a>
+<a href="#participate"><span lang="en">Get the briefs</span><span lang="zh-CN">获取题面</span></a>
+<button id="language" type="button"><span lang="zh-CN">English</span><span lang="en">简体中文</span></button>
+</nav>
+</header>
+<main>
+<div class="intro">
+<div>
+<p class="tag"><span lang="en">Creative benchmark &nbsp; / &nbsp; Offline kit</span><span lang="zh-CN">创意工程评测 &nbsp; / &nbsp; 离线体验包</span></p>
+<h1><span lang="en">Try the artifacts</span><span lang="zh-CN">亲手体验作品</span></h1>
+</div>
+<div class="details">
+<p lang="en">Open a working example below, or see how the evaluator handled changed inputs and deliberate errors. These are reference examples. No models or human ratings are included.</p>
+<p lang="zh-CN">点击下方作品即可离线体验。评测报告记录了更换输入和故意引入错误后的结果。所有作品均为项目示例，没有模型对比或真人评分。</p>
+<a class="cta" href="report/index.html"><span lang="en">Inspect the report</span><span lang="zh-CN">查看评测报告</span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M4 4H20V20"/></svg></a>
+</div>
+</div>
+<section id="collection">
+<div class="bar">
+<h2><span lang="en">Working examples</span><span lang="zh-CN">可运行示例</span></h2>
+<div class="num"><span lang="en">10 tasks &nbsp; / &nbsp; 30 cases</span><span lang="zh-CN">10 项任务 &nbsp; / &nbsp; 30 组输入</span></div>
+</div>
+<div class="grid">
+@@EXHIBITS@@
+<section class="note" id="participate">
+<h2><span lang="en">Try the same briefs</span><span lang="zh-CN">用相同的任务评测自己的作品</span></h2>
+<p lang="en">The entry folder contains ten prompts and a blank run manifest. Share only the prompts with participants. The poster has a second valid solution to explore after the trial.</p>
+<p lang="zh-CN">提交目录包含十份英文题面和空白运行清单。请只把题面交给参评者。评测后还可以查看另一份符合要求的海报设计。</p>
+<div class="links">
+<a href="prompts.zip" download="prompts.zip"><span lang="en">Get the prompts (.zip)</span><span lang="zh-CN">下载纯题面包 (.zip)</span></a>
+<a href="artifacts/garden.html"><span lang="en">Alternate poster →</span><span lang="zh-CN">第二份海报 →</span></a>
+</div>
+</section>
+</div>
+</section>
+</main>
+<footer>
+<p>Astra Creative Benchmark &nbsp; / &nbsp; @@VERSION@@ &nbsp; / &nbsp; MIT</p>
+<a href="report/review.html"><span lang="en">Masked review packet →</span><span lang="zh-CN">匿名评审文件 →</span></a>
+</footer>
+<script>
+const setLanguage = value => {
+ document.documentElement.lang=value;
+ document.title=value==='en'?'Astra · Creative benchmark':'Astra · 创意工程评测';
+};
+document.getElementById('language').onclick=()=>setLanguage(document.documentElement.lang==='en'?'zh-CN':'en');
+if(navigator.language.toLowerCase().startsWith('zh')) setLanguage('zh-CN');
+</script>
+</body>
+</html>

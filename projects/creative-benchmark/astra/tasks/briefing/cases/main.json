@@ -1,0 +1,45 @@
+{
+  "title": "Studio on wheels",
+  "budget": 720,
+  "by": "2028-06-15",
+  "options": [
+    {
+      "id": "quay",
+      "name": "Canal Yard",
+      "cost": 685,
+      "sessions": 12,
+      "seats": 28,
+      "stepFree": true,
+      "risk": "Shared loading bay",
+      "response": "Book the early delivery slot.",
+      "owner": "Site coordinator"
+    },
+    {
+      "id": "loop",
+      "name": "North Loop",
+      "cost": 650,
+      "sessions": 14,
+      "seats": 32,
+      "stepFree": false,
+      "risk": "Steep steps",
+      "response": "Find a ramp.",
+      "owner": "Access lead"
+    },
+    {
+      "id": "square",
+      "name": "Hearth Square",
+      "cost": 710,
+      "sessions": 10,
+      "seats": 30,
+      "stepFree": true,
+      "risk": "Wind exposure",
+      "response": "Reserve a canopy.",
+      "owner": "Stage crew"
+    }
+  ],
+  "fallback": {
+    "risk": "No accessible offer fits the budget.",
+    "response": "Request a revised step-free quote.",
+    "owner": "Programme lead"
+  }
+}

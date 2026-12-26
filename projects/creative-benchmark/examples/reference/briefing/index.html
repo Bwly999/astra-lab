@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio shortlist • Field guide</title>
+<style>
+*{box-sizing:border-box}
+:root{--blue:#1a39b9;--paper:#faf9f5;--ink:#141f45;--tint:#ffc1ab;--gold:#ffdd62;--pad:5.4%;--body:clamp(16px,1.6vw,24px)}
+body{margin:0;background:#e8e9ed;color:var(--ink);font-family:Arial,"Liberation Sans",sans-serif}
+main{width:min(88vw,1220px,calc((100vh - 185px) * 16 / 9));margin:0 auto;padding:25px 0}
+header,nav,.brand,.data,.label,.action,button,.buttons,.details{display:flex;align-items:center;justify-content:space-between}
+header{margin-bottom:24px}.brand{gap:12px}
+.brand svg{height:30px;width:34px}h1{font-size:21px;letter-spacing:-.04em;margin:0}
+.small,.label,#position,.eyebrow,dt{font:600 13px/1.4 "Courier New",monospace;letter-spacing:.075em;text-transform:uppercase}
+section{aspect-ratio:16/9;position:relative;padding:var(--pad);background:var(--paper);width:100%;display:flex;flex-direction:column;justify-content:space-between}
+section[hidden]{display:none}
+#cover{background:var(--blue);color:white}
+.hero{width:65%;z-index:1}
+h2{font-size:clamp(38px,5.6vw,80px);line-height:1.04;margin:0;letter-spacing:-.065em}
+#winner{font-size:clamp(50px,8.6vw,130px);line-height:.96;max-width:8ch}
+#cover .eyebrow{color:var(--gold);margin-bottom:20px}
+#art{position:absolute;width:41%;right:4%;bottom:11%}
+.data{justify-content:start;gap:35px;border-top:1px solid #8fa2ec;padding-top:17px;width:55%}
+.data strong{font-size:clamp(18px,2.45vw,34px);letter-spacing:-.045em}
+table{width:100%;border-collapse:collapse;font-size:var(--body);text-align:left;table-layout:fixed}
+th,td{padding:1.55vw 5px;border-bottom:1px solid #a3aac7}
+th:first-child{width:24%;padding-left:0}
+th:nth-child(2),th:nth-child(4){width:16%}
+th:nth-child(3){width:24%}
+thead th{font-size:.78em;color:#3a476c;padding-top:0}
+tbody th{letter-spacing:-.025em}
+[data-meter]{display:block;background:#d9dcee;width:82%;height:8px;margin-top:6px}
+[data-fill]{display:block;background:var(--blue);height:100%}
+.choice{color:var(--blue);font-weight:bold}
+.reason{max-width:70ch;font-size:clamp(15px,1.35vw,22px);margin:0;line-height:1.34}
+#close{background:var(--gold)}
+.action{gap:6%}.action h2{max-width:12ch}
+.alert{width:33%;flex:none;padding:21px;border:2px solid;align-self:flex-start}
+#risk{font-size:clamp(19px,2.7vw,38px);font-weight:600;letter-spacing:-.05em;line-height:1.05;margin:20px 0 0}
+.details{margin:0;gap:12px;padding-top:22px;border-top:2px solid}
+dd{margin:5px 0 0;font-size:var(--body);font-weight:700}
+nav{margin-top:22px}
+.buttons{gap:10px}
+button{font:600 15px Arial,sans-serif;padding:12px 21px;gap:15px;cursor:pointer;border:1px solid var(--ink);border-radius:25px;color:var(--ink);background:transparent}
+#next{background:var(--ink);color:white}
+button:disabled{opacity:.55;cursor:default}
+button:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+@media(max-width:940px){main{width:94%}h2{font-size:5.2vw}#winner{font-size:8vw}#art{width:38%}.label,.eyebrow,dt{font-size:11px}}
+@media(max-width:700px){
+ main{width:calc(100% - 24px);padding:20px 0}header{margin:0 4px 18px}.small{display:none}h1{font-size:18px}
+ section{aspect-ratio:auto;min-height:min(68svh,610px);padding:25px 17px}
+ .hero{width:auto}#winner{font-size:14.5vw;max-width:10ch}#cover .eyebrow{margin-bottom:9px}#art{width:61%;position:static;align-self:center}
+ .data{width:100%;gap:20px;padding-top:14px}.data strong{font-size:20px}
+ h2{font-size:35px}th,td{padding:18px 2px;font-size:12px}thead th{font-size:12px}th:nth-child(3){width:21%}th:nth-child(4){width:18%}
+ [data-meter]{width:90%}.action{align-items:stretch;display:grid;gap:26px}
+ .alert{width:100%;padding:15px}#risk{font-size:24px;margin-top:6px}
+ .details{padding-top:15px}.details dd{font-size:15px}nav{margin:20px 4px 0}button{padding:13px 16px;gap:7px}
+ .reason{font-size:15px}#position{letter-spacing:0}
+}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand"><svg viewBox="0 0 36 30" aria-hidden="true"><rect x="0" y="7" width="22" height="22" fill="#1a39b9"/><circle cx="24" cy="11" r="11" fill="#ff9d74"/></svg><h1></h1></div><span class="small">Board paper &nbsp; / &nbsp; Site selection</span></header>
+<section id="cover" data-slide="1">
+<div class="label"><span>01 &nbsp; / &nbsp; Decision</span><span id="cap"></span></div>
+<div class="hero"><div class="eyebrow" id="advice"></div><h2 id="winner"></h2></div>
+<svg id="art" viewBox="0 0 420 380" aria-hidden="true">
+<circle cx="232" cy="148" r="137" fill="#ffdd62"/>
+<g fill="none" stroke="#141f45" stroke-width="5"><path d="M30 340H408M66 83H187M43 99H127M11 115H62"/></g>
+<path d="M40 302V166Q40 145 65 145H282Q305 145 317 163L374 235Q387 252 387 266V302Z" fill="#ffc1ab" stroke="#141f45" stroke-width="5"/>
+<path d="M305 177L349 232H285V177Z" fill="#141f45"/>
+<path d="M41 268H387" stroke="#141f45" stroke-width="5"/>
+<circle cx="115" cy="301" r="41" fill="#141f45"/><circle cx="115" cy="301" r="17" fill="white"/>
+<circle cx="318" cy="301" r="41" fill="#141f45"/><circle cx="318" cy="301" r="17" fill="white"/>
+<path fill="#1a39b9" d="M70 240L98 178L126 240Z"/><circle cx="154" cy="210" r="30" fill="#1a39b9"/>
+<path fill="#1a39b9" d="M192 180H252V240H192Z"/>
+<path fill="none" stroke="#141f45" stroke-width="5" d="M102 145V120H238V145M171 122V144"/>
+</svg>
+<div class="data"><strong id="reach"></strong><strong id="margin"></strong></div>
+</section>
+<section data-slide="2" hidden>
+<div class="label"><span>02 &nbsp; / &nbsp; Comparison</span><span>All bids</span></div>
+<h2>Access comes first.</h2>
+<table id="bids"><thead><tr><th>Venue</th><th>Cost</th><th>Places</th><th>Step-free</th><th>Decision</th></tr></thead><tbody></tbody></table>
+<p class="reason" id="reason"></p>
+</section>
+<section data-slide="3" id="close" hidden>
+<div class="label"><span>03 &nbsp; / &nbsp; Next step</span><span id="site"></span></div>
+<div class="action"><h2 id="response"></h2>
+<div class="alert"><div class="eyebrow">Risk to resolve</div><p id="risk"></p></div></div>
+<dl class="details"><div><dt>Owner</dt><dd id="owner"></dd></div><div><dt>Due by</dt><dd id="by"></dd></div></dl>
+</section>
+<nav aria-label="Slide controls">
+<div id="position" aria-live="polite">1 / 3</div>
+<div class="buttons">
+<button id="prev" aria-label="Previous" disabled><span aria-hidden="true">←</span> Previous</button>
+<button id="next" aria-label="Next">Next <span aria-hidden="true">→</span></button>
+</div>
+</nav>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const set=(s,t)=>$(s).textContent=t;
+function show(index){
+ current=Math.max(1,Math.min(3,index));
+ document.querySelectorAll('section').forEach(s=>s.hidden=Number(s.dataset.slide)!==current);
+ $('#prev').disabled=current===1;
+ $('#next').disabled=current===3;
+ set('#position',current+' / 3');
+}
+let current=1;
+$('#prev').onclick=()=>show(current-1);
+$('#next').onclick=()=>show(current+1);
+document.addEventListener('keydown',e=>{
+ if(e.key==='ArrowRight')show(current+1);
+ if(e.key==='ArrowLeft')show(current-1);
+});
+const places=x=>x.sessions*x.seats;
+window.render=f=>{
+ const feasible=f.options.filter(o=>o.stepFree&&o.cost<=f.budget);
+ const best=feasible.sort((a,b)=>places(b)-places(a)||a.cost-b.cost||a.id.localeCompare(b.id))[0];
+ const short=Math.min(...f.options.filter(o=>o.stepFree).map(o=>o.cost))-f.budget;
+ const max=Math.max(...f.options.map(places));
+ set('h1',f.title);set('#cap',f.budget+' cr ceiling');
+ set('#advice',best?'Take the studio to':'Hold the launch');
+ set('#winner',best?best.name:'Rework the options');
+ set('#reach',(best?places(best):0)+' places');
+ set('#margin',best?(f.budget-best.cost)+' cr left':short+' cr short');
+ const tbody=$('tbody');tbody.replaceChildren();
+ for(const bid of f.options){
+  const tr=tbody.insertRow();tr.dataset.site=bid.id;
+  const th=document.createElement('th');th.scope='row';th.textContent=bid.name;tr.append(th);
+  tr.insertCell().textContent=bid.cost+' cr';
+  const cell=tr.insertCell();cell.textContent=places(bid);
+  const meter=document.createElement('span'),fill=document.createElement('span');
+  meter.dataset.meter='';fill.dataset.fill='';
+  fill.style.width=(places(bid)*100/max)+'%';meter.append(fill);cell.append(meter);
+  tr.insertCell().textContent=bid.stepFree?'Yes':'No';
+  tr.insertCell().textContent=bid===best?'Choose':!bid.stepFree?'Stairs':bid.cost>f.budget?'Over cap':'Eligible';
+  if(bid===best)tr.className='choice';
+ }
+ const ties=best&&feasible.filter(x=>places(x)===places(best)&&x.cost===best.cost).length>1;
+ set('#reason',best?(ties?'Access, reach and cost tie. The first site ID breaks the tie in favour of '+best.name+'.':
+  best.name+' offers the most places within the '+f.budget+' cr ceiling among step-free venues.'):
+  'Even the least expensive step-free offer exceeds the ceiling by '+short+' cr.');
+ const action=best||f.fallback;
+ set('#site',best?best.name:'New quotes');
+ for(const k of ['risk','response','owner'])set('#'+k,action[k]);
+ set('#by',f.by);
+ show(1);
+};
+if(location.protocol==='file:') render({"title":"Studio on wheels","budget":720,"by":"2028-06-15","options":[{"id":"quay","name":"Canal Yard","cost":685,"sessions":12,"seats":28,"stepFree":true,"risk":"Shared loading bay","response":"Book the early delivery slot.","owner":"Site coordinator"},{"id":"loop","name":"North Loop","cost":650,"sessions":14,"seats":32,"stepFree":false,"risk":"Steep steps","response":"Find a ramp.","owner":"Access lead"},{"id":"square","name":"Hearth Square","cost":710,"sessions":10,"seats":30,"stepFree":true,"risk":"Wind exposure","response":"Reserve a canopy.","owner":"Stage crew"}],"fallback":{"risk":"No accessible offer fits the budget.","response":"Request a revised step-free quote.","owner":"Programme lead"}});
+</script>
+</body>
+</html>

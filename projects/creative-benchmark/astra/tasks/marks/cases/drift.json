@@ -1,0 +1,29 @@
+{
+  "place": "Foxglove Wetlands",
+  "signs": [
+    {
+      "key": "library",
+      "label": "Field library"
+    },
+    {
+      "key": "bird",
+      "label": "Observation blind"
+    },
+    {
+      "key": "picnic",
+      "label": "Picnic grove"
+    },
+    {
+      "key": "wheel",
+      "label": "Cycle loop"
+    },
+    {
+      "key": "refill",
+      "label": "Water refill"
+    },
+    {
+      "key": "lookout",
+      "label": "Panorama deck"
+    }
+  ]
+}

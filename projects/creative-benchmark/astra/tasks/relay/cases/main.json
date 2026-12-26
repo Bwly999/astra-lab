@@ -1,0 +1,70 @@
+{
+  "title": "Opening shift",
+  "steps": [
+    {
+      "id": "a",
+      "label": "Survey",
+      "minutes": 12
+    },
+    {
+      "id": "b",
+      "label": "Cut panels",
+      "minutes": 28
+    },
+    {
+      "id": "c",
+      "label": "Mix paint",
+      "minutes": 14
+    },
+    {
+      "id": "d",
+      "label": "Fit frames",
+      "minutes": 16
+    },
+    {
+      "id": "e",
+      "label": "Coat walls",
+      "minutes": 23
+    },
+    {
+      "id": "f",
+      "label": "Hang work",
+      "minutes": 18
+    },
+    {
+      "id": "g",
+      "label": "Walkthrough",
+      "minutes": 8
+    }
+  ],
+  "edges": [
+    [
+      "a",
+      "b"
+    ],
+    [
+      "a",
+      "c"
+    ],
+    [
+      "b",
+      "d"
+    ],
+    [
+      "c",
+      "e"
+    ],
+    [
+      "d",
+      "f"
+    ],
+    [
+      "e",
+      "f"
+    ],
+    [
+      "f",
+      "g"
+    ]
+  ]
+}

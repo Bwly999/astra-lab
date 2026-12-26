@@ -1,0 +1,33 @@
+{
+  "name": "Miniatures",
+  "rows": 2,
+  "columns": 3,
+  "budget": 23,
+  "setup": 2,
+  "jobs": [
+    {
+      "id": "palm",
+      "title": "Fern",
+      "motif": "foliage",
+      "copies": 2,
+      "limit": 5,
+      "cost": 1
+    },
+    {
+      "id": "tide",
+      "title": "Foam",
+      "motif": "ripples",
+      "copies": 1,
+      "limit": 4,
+      "cost": 6
+    },
+    {
+      "id": "haze",
+      "title": "Corona",
+      "motif": "eclipse",
+      "copies": 1,
+      "limit": 4,
+      "cost": 3
+    }
+  ]
+}

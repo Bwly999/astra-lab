@@ -1,0 +1,75 @@
+{
+  "id": "vessel",
+  "title": "Turned forms",
+  "category": "Procedural",
+  "summary": "Model a closed faceted form, measure its volume and build an honest rotating catalog view.",
+  "prompt": "A ceramics studio wants a browser catalog for solid studies of vessel shapes. Make a distinctive interpretation of each profile through fluting, ring offsets, facets, color, light and page composition. Give the curator a way to turn the piece and verify its geometry. Read the modeling and viewing contract below alongside the three fixtures.",
+  "deliverable": [
+    "Use the fixture name as the visible h1. sections lists [height, nominal radius] pairs in millimeters from foot to lip. sides gives the number n of vertices in every ring. yaw and step are integer camera angles in degrees. Each piece is a capped solid. Measure the volume of space occupied by the solid.",
+    "Expose window.mesh as {vertices, faces}. Each vertex is [x,y,z] in a right-handed coordinate system with Z up. List the rings bottom to top, then two center vertices on the axis, foot followed by lip. Each face is a triple of zero-based vertex indices with outward winding.",
+    "Draw the mesh inside svg#model with viewBox=\"-110 -110 220 220\", role=\"img\" and an aria-label containing name. Draw one filled polygon per triangle including the hidden faces. Keep fill and element opacity at least 95% throughout. Give it data-face equal to its decimal face index. Map its three points in the same order as the indexed vertices. Choose your own light, color and drawing order so the front surfaces read correctly.",
+    "Use a 20° elevation. For camera yaw a, let d = x cos(a) + y sin(a). The projected SVG point is [y cos(a) − x sin(a), d sin(20°) − (z − H/2) cos(20°)] where H is the last section height. Keep each screen coordinate within 0.2 SVG units of this projection.",
+    "Show #volume as the nearest whole milliliter followed by a space and mL. Show the normalized angle in output#yaw with aria-live=\"polite\" as an integer immediately followed by °. Provide native buttons #rotate named “Rotate” and #home named “Home”. Rotate adds step modulo 360 and Home returns to the initial yaw. Respond within two animation frames to pointer and Enter after keyboard traversal."
+  ],
+  "constraints": [
+    "At each section keep z within 0.01 mm and every radius within 8% of nominal. Within a ring, advance counterclockwise by 360°/n per vertex viewed from above. Keep angular error relative to that ring’s first vertex within 0.1°. Pick any initial phase and change the first vertex’s phase by at most 180°/n between consecutive rings.",
+    "Join each pair of consecutive rings with n quads between matching indices, splitting each quad along either diagonal. Fan each cap to its own axis center within 0.01 mm of [0,0,z]. Every directed edge must have one reverse mate and each triangle must have area greater than 0.000001 mm². Maintain one connected closed surface with positive signed volume and keep mesh data unchanged while turning.",
+    "Use a borderless square SVG between 225 and 900 CSS pixels wide. Keep a flat background inside it and put annotations outside. At least 88% of the projected interior must differ visibly from the background and at most 6% of the exterior may do so. The test uses a 20-level difference in any sRGB channel on a 220px reduction and ignores a two-unit band at the boundary.",
+    "At least 1.5% of the 220px image must change by 12 sRGB levels or more after turning. Home must return within 2% changed pixels of the initial image. Keep both buttons within twelve Tab stops, with high-contrast volume and angle text of at least 4.5:1 on solid backgrounds."
+  ],
+  "checks": {
+    "orbit": [
+      "function",
+      "Real keyboard and pointer input advance the camera, accumulate the step and restore the original yaw."
+    ],
+    "silhouette": [
+      "function",
+      "Rendered pixels on the square artboard match the projected solid in the original and rotated views."
+    ],
+    "repaint": [
+      "function",
+      "Turning produces a visible change, returning restores the image and neither action mutates the mesh."
+    ],
+    "profile": [
+      "data",
+      "The indexed vertex rings, angular spacing, radii, heights and cap centers match the specified profile."
+    ],
+    "closed": [
+      "data",
+      "The triangulation has matching oppositely wound edges, the required ring and cap connectivity and positive signed volume."
+    ],
+    "measure": [
+      "data",
+      "Visible milliliters agree with the signed tetrahedral volume of the submitted faces throughout the turn."
+    ],
+    "projection": [
+      "data",
+      "The displayed triangle points match the independently projected mesh at both camera angles."
+    ],
+    "keys": [
+      "access",
+      "Both named buttons can be reached by Tab and activated with Enter."
+    ],
+    "description": [
+      "access",
+      "The title and graphic carry the piece name. The angle is announced live and both numeric readouts meet contrast requirements."
+    ]
+  },
+  "rubric": {
+    "craft": [
+      "Facets appear accidental or broken, or the catalog view obscures the outline.",
+      "The silhouette is legible but shading, typography or changing overlap loses coherence on rotation.",
+      "Surface treatment, contour, spacing and light reinforce one another across the collection and remain convincing from the second angle."
+    ],
+    "utility": [
+      "A curator cannot relate the shape to its dimensions or tell how to change the view.",
+      "Orientation and volume are present, but comparing views or interpreting the solid takes effort.",
+      "A curator can judge proportion, understand the solid volume and return to a known angle without losing the object or its measurements."
+    ],
+    "novelty": [
+      "The result looks like an unconsidered default primitive and viewer.",
+      "The artist has made a coherent material or form choice but it is only loosely tied to the supplied profiles.",
+      "A distinctive modeling and rendering idea turns changes in ring rhythm and profile into a recognizable collection with individual character."
+    ]
+  }
+}

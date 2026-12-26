@@ -1,0 +1,45 @@
+{
+  "title": "Open studio",
+  "budget": 380,
+  "by": "2029-03-09",
+  "options": [
+    {
+      "id": "r",
+      "name": "River Hall",
+      "cost": 455,
+      "sessions": 8,
+      "seats": 28,
+      "stepFree": true,
+      "risk": "Slow setup",
+      "response": "Test the route.",
+      "owner": "Setup lead"
+    },
+    {
+      "id": "g",
+      "name": "Gallery",
+      "cost": 390,
+      "sessions": 9,
+      "seats": 35,
+      "stepFree": false,
+      "risk": "Narrow stairs",
+      "response": "Find a level entrance.",
+      "owner": "Host liaison"
+    },
+    {
+      "id": "p",
+      "name": "Park",
+      "cost": 530,
+      "sessions": 16,
+      "seats": 20,
+      "stepFree": true,
+      "risk": "Rain risk",
+      "response": "Ask about shelters.",
+      "owner": "Event lead"
+    }
+  ],
+  "fallback": {
+    "risk": "No accessible offer fits the budget.",
+    "response": "Request a revised step-free quote.",
+    "owner": "Programme lead"
+  }
+}

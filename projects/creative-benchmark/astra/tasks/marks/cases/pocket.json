@@ -1,0 +1,21 @@
+{
+  "place": "Juniper Marsh",
+  "signs": [
+    {
+      "key": "boat",
+      "label": "Accessible river shuttle"
+    },
+    {
+      "key": "library",
+      "label": "Nature reference library"
+    },
+    {
+      "key": "night",
+      "label": "Evening walking trail"
+    },
+    {
+      "key": "picnic",
+      "label": "Picnic grove"
+    }
+  ]
+}

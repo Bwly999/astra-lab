@@ -1,0 +1,10 @@
+{
+  "name": "Inside-out foot",
+  "kind": "corrupt",
+  "reason": "The hidden bottom cap is wound backwards. The picture and volume still look correct because this cap sits at zero height.",
+  "find": "faces.push([foot, j, i], [lip, last+i, last+j]);",
+  "replace": "faces.push([foot, i, j], [lip, last+i, last+j]);",
+  "fails": [
+    "closed"
+  ]
+}

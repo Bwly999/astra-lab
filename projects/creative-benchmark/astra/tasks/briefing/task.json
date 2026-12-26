@@ -1,0 +1,72 @@
+{
+  "id": "briefing",
+  "title": "The Shortlist",
+  "category": "Data communication",
+  "summary": "Turn competing workshop proposals into a three-slide decision, including a case where no offer is eligible.",
+  "prompt": "A mobile arts programme needs a short decision deck for a volunteer board. They have one minute, three venue bids and an access commitment. Create a browser presentation that works on a projector and on a phone. Lead with a decision, defend it with an honest comparison and close with an accountable next step. Be prepared to recommend no launch.",
+  "deliverable": [
+    "Use title for the persistent h1. Provide exactly three section[data-slide] elements numbered 1, 2 and 3. Only the active section is displayed. Each contains a distinct, visible h2. Use native #prev and #next buttons with exact accessible names Previous and Next. Disable at the ends. Off-slide content must be hidden from the accessibility tree.",
+    "Begin on slide 1. Pointer clicks and ArrowLeft and ArrowRight navigate one slide without wrapping. A visible #position with aria-live=polite shows N / 3. Reduced-motion changes should be immediate.",
+    "Choose one stepFree option with cost at most budget. Maximise places (sessions times seats), then minimise cost, then take the lexicographically first id. Budget and cost are whole fictional credits. At least one site is step-free, but all may exceed budget.",
+    "On slide 1 display #winner as the exact chosen name, #reach as N places, and #margin as N cr left. If none qualifies show Rework the options, 0 places and N cr short, using the smallest shortfall among step-free bids.",
+    "On slide 2 use table#bids, five nonempty column headings and one tbody tr[data-site] per bid keyed by id in input order. Include th[scope=row] for name, then cells for cost as N cr, places as a plain integer, step-free access as Yes or No, and verdict as Choose, Stairs, Over cap or Eligible. Stairs takes precedence over Over cap. Include all bids.",
+    "Inside each places cell embed a visible element [data-meter] with a left-aligned filled child [data-fill]. Fill width is that bid’s places divided by the largest places across all bids. Keep visible numbers outside the fill. No other text belongs in the cells.",
+    "Slide 3 uses #risk, #response and #owner from the chosen bid or fallback if no launch. Display the by field verbatim in #by as an ISO date."
+  ],
+  "constraints": [
+    "At 1280 by 900 make each visible section a 16 by 9 slide within 3% tolerance, at least 840 CSS px wide. On phones use any aspect ratio. Fit active slide content and controls within the viewport on both sizes. Avoid horizontal or internal scrolling.",
+    "Meters must be at least 36 px wide and 5 px tall, aligned at the left within 2 px. Each fill must be within 2 px of its truthful length and visibly change at least one quarter of the corresponding pixel area by 24 or more in an RGB channel.",
+    "Give each active slide at least 24 px h2 type and 4.5 to 1 flat text contrast on that heading. Use at least 12 px for the table. Provide a visible outline or box shadow on keyboard focus. Both controls must be reachable within 12 Tab presses from Previous on slide 2. Disable end controls natively."
+  ],
+  "checks": {
+    "navigation": [
+      "function",
+      "Pointer navigation visits the three slides with exactly one visible at a time and proper endpoint controls."
+    ],
+    "format": [
+      "function",
+      "Visible sections meet desktop slide proportions and fit with controls on every screen."
+    ],
+    "meters": [
+      "function",
+      "Quantitative fills produce measurable ink at a usable size."
+    ],
+    "decision": [
+      "data",
+      "The chosen bid, reachable places and budget margin follow all constraints, including no eligible bid."
+    ],
+    "evidence": [
+      "data",
+      "Every bid and verdict appears in the correct order and fill lengths preserve the relative magnitudes."
+    ],
+    "handoff": [
+      "data",
+      "The risk, response, responsible role and due date follow the decision."
+    ],
+    "keyboard": [
+      "access",
+      "Arrow keys respect both ends, navigation controls have names and keyboard focus is visible."
+    ],
+    "orientation": [
+      "access",
+      "A live page position, one visible section, distinct headings, legible table and contrast support orientation."
+    ]
+  },
+  "rubric": {
+    "craft": [
+      "Three unrelated pages or repetitive walls of text obscure the argument.",
+      "The deck uses consistent styles but weak emphasis or awkward scaling slows a page.",
+      "Typography, pacing, imagery and alignment establish three distinct beats that hold together on both devices."
+    ],
+    "utility": [
+      "The headline oversells an ineligible choice or the final action lacks context.",
+      "A defensible choice and action are present, but the board must reconstruct the tradeoff.",
+      "The opening makes a falsifiable claim, the comparison explains exclusions, and the last slide turns the decisive risk into an owned next step, including a no-launch case."
+    ],
+    "novelty": [
+      "A decorative template could hold any pitch without changing its visual language.",
+      "An original motif or ordering choice adds identity on one or two slides.",
+      "A specific visual or narrative device helps the audience weigh reach against constraints and evolves when the decision changes."
+    ]
+  }
+}

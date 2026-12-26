@@ -1,0 +1,10 @@
+{
+  "name": "Connectors point backward",
+  "kind": "deceptive",
+  "reason": "The node and edge metadata stay intact, but every polyline is drawn in the opposite direction.",
+  "find": "points:stops.map",
+  "replace": "points:stops.reverse().map",
+  "fails": [
+    "wiring"
+  ]
+}

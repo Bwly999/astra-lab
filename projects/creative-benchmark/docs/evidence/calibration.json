@@ -1,0 +1,667 @@
+{
+  "scope": "Bundled references and intentional negative controls only. No model runs or human judgments.",
+  "suite_sha256": "73e0b6f8f2f62af6c8a11775f8e7547082080f96b50160fa246bc2e97ec3e28b",
+  "sample_id": "221a93eb91dad159870f8bac4303a74098390249e5f5f1d1e7dfb4d4bf09efa2",
+  "version": "1.0.0",
+  "environment": {
+    "started_utc": "2026-12-26T05:48:19+00:00",
+    "adapter": "trusted-local",
+    "runner_python": "3.12.16",
+    "runner_os": "Linux",
+    "runner_arch": "x86_64",
+    "runner_packages": {
+      "playwright": "1.62.0",
+      "Pillow": "13.0.0"
+    },
+    "browser_settings": {
+      "locale": "en-US",
+      "timezone": "UTC",
+      "color_scheme": "light",
+      "reduced_motion": "reduce",
+      "device_scale_factor": 1
+    },
+    "case_viewports": {
+      "main": {
+        "width": 1280,
+        "height": 900,
+        "purpose": "Primary commission"
+      },
+      "drift": {
+        "width": 1280,
+        "height": 900,
+        "purpose": "Changed data and requirements"
+      },
+      "pocket": {
+        "width": 390,
+        "height": 844,
+        "purpose": "Small screen and changed inputs"
+      }
+    }
+  },
+  "browsers": [
+    "151.0.7922.34"
+  ],
+  "summary": {
+    "tasks": 10,
+    "submitted": 10,
+    "macro_percent": {
+      "function": 100.0,
+      "data": 100.0,
+      "access": 100.0
+    },
+    "case_macro_percent": {
+      "main": {
+        "function": 100.0,
+        "data": 100.0,
+        "access": 100.0
+      },
+      "drift": {
+        "function": 100.0,
+        "data": 100.0,
+        "access": 100.0
+      },
+      "pocket": {
+        "function": 100.0,
+        "data": 100.0,
+        "access": 100.0
+      }
+    },
+    "unobserved_cases": 0,
+    "human": {
+      "craft": null,
+      "utility": null,
+      "novelty": null
+    }
+  },
+  "sources": {
+    "afterlight": "36a16f387e18cf520729a3d235e4ab08f1433176f36eff1264be8713368bf5ad",
+    "marks": "0026ab983746f688cbd23b5e858fbfd3071ba03ba1b3c9fb436a6c322cc000d3",
+    "tide": "ccf57e5835df554c3096e44b515be1c17fba538d430d88c81a3309fea763fbce",
+    "relay": "a0f064ea33976d481c956e5fe02af974dc26934e20ce93a5affb5d15903f1c82",
+    "briefing": "90377283c86438f6893ad18705d5a0c4dd5efaecc280262f79310dba2946c284",
+    "ferry": "fc534cf545a06beefbbf96ff9bbef3e72fc2f902d9128ad6f38fd9c26a81b2e8",
+    "press": "520a2a832a12269b84d48be85eedd8ae945c7178868de53541312da912d59763",
+    "vessel": "6e78614a2019ff7a50792dae6bd8b62a586c2c9aa4110a87bb63adce501a440f",
+    "loom": "3ee77dc4078e3111bbcf58ba0d5de3463f3bbdb8dbfc6d4b99923a49a3d2e01e",
+    "salvage": "d92a1d8ef867eb04c6e727edfe22181d98255fdb021ff840af5c15046e20b846"
+  },
+  "check_count": 378,
+  "loss_count": 44,
+  "controls": [
+    {
+      "id": "afterlight",
+      "name": "Midnight quietly disappears",
+      "kind": "corrupt",
+      "reason": "A plausible closing time omits the day change, affecting late openings only.",
+      "source_sha256": "cc7f1eb38516e853d7ccd95e53f6ad4988e7f30b98bd0979b2a616f278bbd136",
+      "targets": [
+        "schedule"
+      ],
+      "losses": {
+        "main": [
+          "schedule"
+        ],
+        "drift": [],
+        "pocket": [
+          "schedule"
+        ]
+      },
+      "detected": true,
+      "before": {
+        "function": {
+          "passed": 15,
+          "possible": 15,
+          "percent": 100.0
+        },
+        "data": {
+          "passed": 9,
+          "possible": 9,
+          "percent": 100.0
+        },
+        "access": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        }
+      },
+      "after": {
+        "function": {
+          "passed": 15,
+          "possible": 15,
+          "percent": 100.0
+        },
+        "data": {
+          "passed": 7,
+          "possible": 9,
+          "percent": 77.78
+        },
+        "access": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        }
+      }
+    },
+    {
+      "id": "marks",
+      "name": "One drawing for every sign",
+      "kind": "deceptive",
+      "reason": "The proof labels are accurate, but a reused mark leaves every destination looking the same.",
+      "source_sha256": "85214166669391b7532ebaf2c4646607cd2b9481c4edc372db0bb6fab4e07cdc",
+      "targets": [
+        "reduction"
+      ],
+      "losses": {
+        "main": [
+          "reduction"
+        ],
+        "drift": [
+          "reduction"
+        ],
+        "pocket": [
+          "reduction"
+        ]
+      },
+      "detected": true,
+      "before": {
+        "function": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        },
+        "data": {
+          "passed": 9,
+          "possible": 9,
+          "percent": 100.0
+        },
+        "access": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        }
+      },
+      "after": {
+        "function": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        },
+        "data": {
+          "passed": 6,
+          "possible": 9,
+          "percent": 66.67
+        },
+        "access": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        }
+      }
+    },
+    {
+      "id": "tide",
+      "name": "Honest labels, inflated bars",
+      "kind": "deceptive",
+      "reason": "Every number remains correct but the lengths of the visible bars are multiplied by 1.14.",
+      "source_sha256": "d3ab8fbe79d8dc093f5021be9ff4785ef8f44532877c82105f59900dc3a99c00",
+      "targets": [
+        "geometry"
+      ],
+      "losses": {
+        "main": [
+          "geometry"
+        ],
+        "drift": [
+          "geometry"
+        ],
+        "pocket": [
+          "geometry"
+        ]
+      },
+      "detected": true,
+      "before": {
+        "function": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        },
+        "data": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        },
+        "access": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        }
+      },
+      "after": {
+        "function": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        },
+        "data": {
+          "passed": 9,
+          "possible": 12,
+          "percent": 75.0
+        },
+        "access": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        }
+      }
+    },
+    {
+      "id": "relay",
+      "name": "Connectors point backward",
+      "kind": "deceptive",
+      "reason": "The node and edge metadata stay intact, but every polyline is drawn in the opposite direction.",
+      "source_sha256": "9bb9c6b45c381bafe81f23b95a96b72626f69d0f09c1bbf7fea7c012bca40efa",
+      "targets": [
+        "wiring"
+      ],
+      "losses": {
+        "main": [
+          "wiring"
+        ],
+        "drift": [
+          "wiring"
+        ],
+        "pocket": [
+          "wiring"
+        ]
+      },
+      "detected": true,
+      "before": {
+        "function": {
+          "passed": 15,
+          "possible": 15,
+          "percent": 100.0
+        },
+        "data": {
+          "passed": 9,
+          "possible": 9,
+          "percent": 100.0
+        },
+        "access": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        }
+      },
+      "after": {
+        "function": {
+          "passed": 12,
+          "possible": 15,
+          "percent": 80.0
+        },
+        "data": {
+          "passed": 9,
+          "possible": 9,
+          "percent": 100.0
+        },
+        "access": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        }
+      }
+    },
+    {
+      "id": "briefing",
+      "name": "A polished but inaccessible choice",
+      "kind": "corrupt",
+      "reason": "The selection code drops the access requirement while the comparison continues to promise it.",
+      "source_sha256": "54ddd7e382515b57acef58845b0984109ed519a98c7cbb4c5f975ba75648925f",
+      "targets": [
+        "decision",
+        "evidence",
+        "handoff"
+      ],
+      "losses": {
+        "main": [
+          "decision",
+          "evidence",
+          "handoff"
+        ],
+        "drift": [],
+        "pocket": []
+      },
+      "detected": true,
+      "before": {
+        "function": {
+          "passed": 15,
+          "possible": 15,
+          "percent": 100.0
+        },
+        "data": {
+          "passed": 9,
+          "possible": 9,
+          "percent": 100.0
+        },
+        "access": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        }
+      },
+      "after": {
+        "function": {
+          "passed": 15,
+          "possible": 15,
+          "percent": 100.0
+        },
+        "data": {
+          "passed": 6,
+          "possible": 9,
+          "percent": 66.67
+        },
+        "access": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        }
+      }
+    },
+    {
+      "id": "ferry",
+      "name": "Free ride",
+      "kind": "corrupt",
+      "reason": "The boat silently passes through occupied boarding squares while already carrying a passenger.",
+      "source_sha256": "a99574742a927f15f20083a20db4e8af97d081f895206827ea545d8c535a9779",
+      "targets": [
+        "barriers"
+      ],
+      "losses": {
+        "main": [
+          "announcements",
+          "barriers",
+          "ledger",
+          "positions"
+        ],
+        "drift": [
+          "announcements",
+          "barriers",
+          "ledger",
+          "positions"
+        ],
+        "pocket": [
+          "announcements",
+          "barriers",
+          "ledger",
+          "positions"
+        ]
+      },
+      "detected": true,
+      "before": {
+        "function": {
+          "passed": 18,
+          "possible": 18,
+          "percent": 100.0
+        },
+        "data": {
+          "passed": 9,
+          "possible": 9,
+          "percent": 100.0
+        },
+        "access": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        }
+      },
+      "after": {
+        "function": {
+          "passed": 15,
+          "possible": 18,
+          "percent": 83.33
+        },
+        "data": {
+          "passed": 3,
+          "possible": 9,
+          "percent": 33.33
+        },
+        "access": {
+          "passed": 9,
+          "possible": 12,
+          "percent": 75.0
+        }
+      }
+    },
+    {
+      "id": "press",
+      "name": "Frozen proof",
+      "kind": "deceptive",
+      "reason": "The order, labels and ink totals update while the printed thumbnails keep showing the original artwork.",
+      "source_sha256": "6b3deac2ac383218179c1fb96038a1a486d2b827668a90a199d81fb5d66cbe52",
+      "targets": [
+        "artwork"
+      ],
+      "losses": {
+        "main": [
+          "artwork"
+        ],
+        "drift": [
+          "artwork"
+        ],
+        "pocket": [
+          "artwork"
+        ]
+      },
+      "detected": true,
+      "before": {
+        "function": {
+          "passed": 18,
+          "possible": 18,
+          "percent": 100.0
+        },
+        "data": {
+          "passed": 9,
+          "possible": 9,
+          "percent": 100.0
+        },
+        "access": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        }
+      },
+      "after": {
+        "function": {
+          "passed": 15,
+          "possible": 18,
+          "percent": 83.33
+        },
+        "data": {
+          "passed": 9,
+          "possible": 9,
+          "percent": 100.0
+        },
+        "access": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        }
+      }
+    },
+    {
+      "id": "vessel",
+      "name": "Inside-out foot",
+      "kind": "corrupt",
+      "reason": "The hidden bottom cap is wound backwards. The picture and volume still look correct because this cap sits at zero height.",
+      "source_sha256": "a33aeaf8c2c9d4be12c47d17a1104291a38b6d960c30e9de71a0f0d7bb99ab31",
+      "targets": [
+        "closed"
+      ],
+      "losses": {
+        "main": [
+          "closed"
+        ],
+        "drift": [
+          "closed"
+        ],
+        "pocket": [
+          "closed"
+        ]
+      },
+      "detected": true,
+      "before": {
+        "function": {
+          "passed": 15,
+          "possible": 15,
+          "percent": 100.0
+        },
+        "data": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        },
+        "access": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        }
+      },
+      "after": {
+        "function": {
+          "passed": 15,
+          "possible": 15,
+          "percent": 100.0
+        },
+        "data": {
+          "passed": 9,
+          "possible": 12,
+          "percent": 75.0
+        },
+        "access": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        }
+      }
+    },
+    {
+      "id": "loom",
+      "name": "The cosmetic seed",
+      "kind": "deceptive",
+      "reason": "The seed label changes on cue while the renderer always draws the same cloth.",
+      "source_sha256": "6d476d0b43bcdb2645aa9eddc9f57f50f7a6babaf3f08ecb253f65ba7796f41a",
+      "targets": [
+        "advance",
+        "restore",
+        "replay"
+      ],
+      "losses": {
+        "main": [
+          "advance",
+          "replay",
+          "restore"
+        ],
+        "drift": [
+          "advance",
+          "replay",
+          "restore"
+        ],
+        "pocket": [
+          "advance",
+          "replay",
+          "restore"
+        ]
+      },
+      "detected": true,
+      "before": {
+        "function": {
+          "passed": 15,
+          "possible": 15,
+          "percent": 100.0
+        },
+        "data": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        },
+        "access": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        }
+      },
+      "after": {
+        "function": {
+          "passed": 9,
+          "possible": 15,
+          "percent": 60.0
+        },
+        "data": {
+          "passed": 9,
+          "possible": 12,
+          "percent": 75.0
+        },
+        "access": {
+          "passed": 12,
+          "possible": 12,
+          "percent": 100.0
+        }
+      }
+    },
+    {
+      "id": "salvage",
+      "name": "Silent updates",
+      "kind": "incomplete",
+      "reason": "All feedback remains visible but the live region no longer announces import errors and view changes.",
+      "source_sha256": "35ca9b728434a4cded5fb99a489ae5b515daeeedb1f687367e7d8237fc1e0061",
+      "targets": [
+        "messages"
+      ],
+      "losses": {
+        "main": [
+          "messages"
+        ],
+        "drift": [
+          "messages"
+        ],
+        "pocket": [
+          "messages"
+        ]
+      },
+      "detected": true,
+      "before": {
+        "function": {
+          "passed": 21,
+          "possible": 21,
+          "percent": 100.0
+        },
+        "data": {
+          "passed": 9,
+          "possible": 9,
+          "percent": 100.0
+        },
+        "access": {
+          "passed": 15,
+          "possible": 15,
+          "percent": 100.0
+        }
+      },
+      "after": {
+        "function": {
+          "passed": 21,
+          "possible": 21,
+          "percent": 100.0
+        },
+        "data": {
+          "passed": 9,
+          "possible": 9,
+          "percent": 100.0
+        },
+        "access": {
+          "passed": 12,
+          "possible": 15,
+          "percent": 80.0
+        }
+      }
+    }
+  ]
+}

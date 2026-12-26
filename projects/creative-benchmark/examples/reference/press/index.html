@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket press · Print planner</title>
+<style>
+:root { --paper:#f2efe6; --black:#21261e; --rule:#b0afa3; --shadow:#d6d4c8; --muted:#56594f; --acid:#e1f67c; color:var(--black); background:var(--paper); font:16px/1.4 Arial,sans-serif }
+* { box-sizing:border-box }
+body,h1,h2,h3,p { margin:0 }
+main { max-width:1190px; padding:24px 42px 32px; margin:auto }
+header,.brand,.stamp,.sheet-label,.caption,.order,.counter,.actions,.sheet-info,.sample,.actions button { display:flex; align-items:center }
+header,.sheet-label,.order,.caption,.sheet-info { justify-content:space-between }
+header { border-bottom:2px solid; padding-bottom:18px; margin-bottom:26px }
+.brand { gap:16px }
+.stamp { border-radius:50%; background:var(--black); color:var(--paper); width:59px; height:59px; justify-content:center; transform:rotate(-12deg) }
+.stamp svg { width:39px }
+h1 { font:normal 54px/1.05 Georgia,'Times New Roman',serif; letter-spacing:-3.2px }
+h1 i { font-weight:normal }
+.code,.stock,.sheet-label,.small,.legend { font:600 11px/1.35 'Courier New',monospace; text-transform:uppercase; letter-spacing:1.1px }
+.stock { width:144px; text-align:right }
+.stock span { display:block; margin-bottom:6px; height:12px; background:repeating-linear-gradient(90deg, var(--black) 0 6px,transparent 6px 11px,var(--black) 11px 13px,transparent 13px 16px,var(--black) 16px 19px,transparent 19px 21px) }
+.workbench { display:grid; grid-template-columns:minmax(0,1.57fr) minmax(360px,1fr); gap:50px; align-items:start }
+.sheet-label { margin-bottom:12px }
+h2 { font:600 21px/1.2 Arial,sans-serif; text-transform:none; letter-spacing:-.75px }
+.paper { position:relative; padding:26px; background:#fffef9; border:1px solid var(--rule); box-shadow:3px 4px 0 var(--shadow) }
+.cross { position:absolute; width:13px; height:13px; background:linear-gradient(#484d43,#484d43) center/100% 1px no-repeat,linear-gradient(#484d43,#484d43) center/1px 100% no-repeat; border-radius:50% }
+.cross::before { content:''; position:absolute; inset:2px; border:1px solid #484d43; border-radius:50% }
+.nw { top:7px; left:7px }.ne { top:7px; right:7px }.sw { bottom:7px; left:7px }.se { bottom:7px; right:7px }
+#proof { display:grid; grid-template-columns:repeat(var(--cols),minmax(0,1fr)); grid-template-rows:repeat(var(--rows),minmax(0,1fr)); gap:6px; aspect-ratio:var(--cols) / calc(var(--rows)*1.14) }
+[data-slot] { position:relative; overflow:hidden; background:repeating-linear-gradient(135deg,#f5f3eb 0 6px,#e7e6de 6px 7px) }
+[data-slot] svg { display:block; position:absolute; inset:0; width:100%; height:100% }
+.caption { margin-top:13px; gap:10px; color:var(--muted) }
+.sample i { height:13px; width:28px }
+.caption .small { font-weight:500; font-size:10px; letter-spacing:.9px }
+.panel { padding-top:1px }
+.sheet-info { margin-bottom:12px; align-items:baseline }
+.sheet-info .code { color:var(--muted) }
+.figures { background:var(--black); color:var(--paper); display:grid; grid-template-columns:repeat(3,1fr); padding:17px 0 15px }
+.figures div { padding:0 17px; border-right:1px solid #525549 }
+.figures div:last-child { border:none; color:var(--acid) }
+.figures strong { display:block; font-size:35px; line-height:1; margin:0 0 5px; font-variant-numeric:tabular-nums; font-weight:500; letter-spacing:-1.8px }
+.figures .small { font-size:10px; letter-spacing:.35px }
+#inkmeter { display:block; width:100%; height:6px; background:#bdbdaf }
+#inkmeter span { display:block; height:100%; background:#426447 }
+.order { gap:14px; padding:19px 0; border-bottom:1px solid var(--rule) }
+.icon { flex:0 0 auto; width:38px; height:43px; display:block }
+.info { flex-grow:1 }
+.info h3 { font-size:18px; letter-spacing:-.5px }
+.info p { font-size:13px; color:var(--muted) }
+button,input { background:transparent; color:var(--black); font:600 15px Arial,sans-serif; border:none; padding:0; border-radius:0 }
+button { cursor:pointer; touch-action:manipulation }
+button:hover { background:#e3e3d2 }
+button:active { background:var(--acid) }
+button:focus-visible,input:focus-visible { outline:3px solid #305b9d; outline-offset:3px; z-index:1 }
+.counter { border:1px solid; border-radius:2px }
+.counter button { width:38px; height:40px; font-weight:400; font-size:22px }
+input { width:47px; height:40px; border-left:1px solid var(--rule); border-right:1px solid var(--rule); text-align:center; appearance:textfield; font-size:18px; font-variant-numeric:tabular-nums }
+input::-webkit-outer-spin-button,input::-webkit-inner-spin-button { appearance:none; margin:0 }
+.note { font-size:14px; margin:16px 0 14px; color:var(--muted) }
+.note b { color:var(--black) }
+#status { padding:12px 15px; font-size:15px; min-height:66px; background:#dee8c9; color:#21351d; border-left:4px solid #526e33 }
+#status.issue { background:#ffe1ca; border-color:#a73b12; color:#6a290a }
+.actions { gap:10px; margin-top:15px }
+.actions button { justify-content:center; gap:9px; border:1px solid var(--black); height:44px; flex:1 }
+#undo { background:var(--black); color:var(--paper) }
+#undo:hover { background:#41463b }
+.actions svg { width:18px; stroke:currentColor; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round; fill:none }
+@media(min-width:901px) {
+ .workbench section:first-child { width:100%; max-width:clamp(445px,calc((100vh - 310px)*var(--cols)/var(--rows)/1.14 + 54px),100%); margin:auto }
+}
+@media(max-width:900px) {
+ main { max-width:610px; padding:12px 16px }
+ header { padding-bottom:12px; margin-bottom:14px }
+ h1 { font-size:36px; letter-spacing:-2px }
+ .brand { gap:10px }
+ .stamp { width:37px; height:37px }
+ .stamp svg { width:25px }
+ .stock { font-size:9px; letter-spacing:0; width:94px }
+ .stock span { height:8px; margin-bottom:3px }
+ .workbench { grid-template-columns:1fr; gap:14px }
+ .sheet-label,.sheet-info { margin-bottom:8px }
+ h2 { font-size:18px }
+ .paper { padding:15px; box-shadow:2px 2px 0 var(--shadow) }
+ .cross { width:9px; height:9px }
+ .nw,.ne { top:3px }.nw,.sw { left:3px }.ne,.se { right:3px }.se,.sw { bottom:3px }
+ .caption { display:none }
+ #proof { gap:4px }
+ .figures { padding:9px 0 }
+ .figures div { padding:0 12px }
+ .figures strong { font-size:25px; margin-bottom:0 }
+ .figures .small,.code { font-size:10px }
+ .order { gap:9px; padding:8px 0 }
+ .info h3 { font-size:16px }
+ .info p { font-size:12px }
+ .counter button { width:34px; height:36px }
+ input { width:40px; height:36px }
+ .icon { width:32px; height:36px }
+ .note { margin:7px 0; font-size:13px }
+ #status { min-height:46px; font-size:14px; padding:8px 10px }
+ .actions { margin-top:10px }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand">
+    <div class="stamp">
+      <svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+        <path d="M3 26 22 36 41 26M3 33 22 43 41 33M8 19 22 26 36 19 22 12Z"/>
+        <path d="M18 17V8C12-1 32-1 26 8V17Z" fill="currentColor"/>
+      </svg>
+    </div>
+    <h1>Pocket <i>press</i></h1>
+  </div>
+  <div class="stock"><span></span>Edition planner</div>
+</header>
+<div class="workbench">
+  <section aria-labelledby="edition">
+    <div class="sheet-label"><h2 id="edition"></h2><span id="dimensions"></span></div>
+    <div class="paper">
+      <i class="cross ne"></i><i class="cross nw"></i><i class="cross se"></i><i class="cross sw"></i>
+      <div id="proof" role="img"></div>
+    </div>
+    <div class="caption">
+      <div class="sample" aria-hidden="true"></div>
+      <span class="small">Single sheet · Trim at the edges</span>
+    </div>
+  </section>
+  <section class="panel" aria-label="Edition quantities">
+    <div class="sheet-info"><h2>Print run</h2><span class="code" id="budget"></span></div>
+    <div class="figures">
+      <div><strong id="copies"></strong><span class="small">Copies</span></div>
+      <div><strong id="free"></strong><span class="small">Free slots</span></div>
+      <div><strong id="ink"></strong><span class="small">Ink left</span></div>
+    </div>
+    <div id="inkmeter" aria-hidden="true"><span></span></div>
+    <div id="orders"></div>
+    <p class="note"><b id="fee"></b> for each edition on the sheet. Set a quantity to zero to recover its setup ink.</p>
+    <p id="status" role="status"></p>
+    <div class="actions">
+      <button id="undo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 10 9 16M4 10H14A5 5 0 0 1 14 20H9"/></svg>Undo</button>
+      <button id="reset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3V10H12M5 10A8 8 0 1 1 6 18"/></svg>Reset</button>
+    </div>
+  </section>
+</div>
+</main>
+<script>
+const $ = selector => document.querySelector(selector);
+const colors = {eclipse:'#ff633b', foliage:'#b7df53', ripples:'#a598f5'};
+const black = '#21261e';
+function drawing(motif) {
+  const shapes = [];
+  if (motif === 'eclipse') {
+    shapes.push('<circle cx="50" cy="39" r="30" fill="#ffdc8b"/>');
+    for (let i=0; i<13; i++) {
+      const y = 25 + i*4, dx = Math.sqrt(26**2 - (y-49)**2);
+      shapes.push('<path d="M' + (55-dx) + ' ' + y + 'h' + 2*dx +
+                  '" stroke="currentColor" stroke-width="2.8"/>');
+    }
+    shapes.push('<circle cx="40" cy="40" r="14"/><path d="M77 11v17m-8.5-8.5h17" stroke="currentColor" stroke-width="1.6"/>');
+  } else if (motif === 'foliage') {
+    shapes.push('<path d="M50 81V28" stroke="currentColor" stroke-width="2.5"/><path d="M50 40Q27 19 50 6Q73 19 50 40"/>');
+    for (let i=0; i<3; i++) {
+      for (const side of [-1,1]) {
+        shapes.push('<path d="M0 0Q-4 -20 32 -24Q31 -3 0 0Z" transform="translate(50 ' +
+          (50+15*i) + ') scale(' + side*(1-i*.12) + ' ' + (1-i*.06) + ')"/>');
+      }
+    }
+    shapes.push('<circle cx="19" cy="15" r="6" fill="#fdf5bc"/>');
+  } else {
+    shapes.push('<circle cx="67" cy="23" r="15" fill="#f4f0da"/>');
+    for (let i=0; i<8; i++) {
+      shapes.push('<path fill="none" stroke="currentColor" stroke-width="4" d="M10 ' +
+        (23+i*7) + 'q 15 -16 34 0 t 45 0"/>');
+    }
+  }
+  return shapes.join('');
+}
+function art(job, thumbnail=false) {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('viewBox','0 0 100 114');
+  svg.setAttribute('preserveAspectRatio','none');
+  svg.setAttribute('aria-hidden','true');
+  svg.style.background = colors[job.motif];
+  svg.setAttribute('fill',black);
+  svg.innerHTML = drawing(job.motif);
+  const name = document.createElementNS(svg.namespaceURI,'text');
+  name.setAttribute('x','50');
+  name.setAttribute('y','102');
+  name.setAttribute('text-anchor','middle');
+  name.setAttribute('font-family','Georgia,serif');
+  name.setAttribute('font-size','16');
+  name.setAttribute('font-style','italic');
+  name.textContent = job.title;
+  svg.append(name);
+  if (thumbnail) svg.setAttribute('class','icon');
+  return svg;
+}
+
+window.render = fixture => {
+  const {jobs, rows, columns, setup, budget, name} = fixture;
+  const proof = $('#proof'), capacity = rows*columns;
+  const original = jobs.map(job => job.copies);
+  let quantities = original;
+  const history = [], fields = [];
+  $('#edition').textContent = name;
+  $('#dimensions').textContent = columns + ' × ' + rows + ' proof';
+  $('#budget').textContent = budget + ' ink units';
+  $('#fee').textContent = 'Setup costs ' + setup + ' ink units';
+  proof.closest('section').style.setProperty('--cols',columns);
+  proof.closest('section').style.setProperty('--rows',rows);
+  proof.replaceChildren();
+  for (let i=0; i<capacity; i++) {
+    const slot = document.createElement('div');
+    slot.dataset.slot = i;
+    proof.append(slot);
+  }
+  $('.sample').replaceChildren();
+  for (const swatch of [black,...Object.values(colors)]) {
+    const tag = document.createElement('i');
+    tag.style.background = swatch;
+    $('.sample').append(tag);
+  }
+  function totals(counts) {
+    const used = counts.reduce((sum,n,i) => sum + (n ? setup + n*jobs[i].cost : 0),0);
+    const copies = counts.reduce((sum,n) => sum+n,0);
+    return {copies, free:capacity-copies, ink:budget-used};
+  }
+  function update(message,issue=false) {
+    const values = totals(quantities);
+    fields.forEach((field,i) => { field.value = quantities[i]; });
+    for (const [key,value] of Object.entries(values)) $('#'+key).textContent = value;
+    $('#inkmeter span').style.width = (100*values.ink/budget) + '%';
+    const prints = jobs.flatMap((job,i) => Array(quantities[i]).fill(job));
+    [...proof.children].forEach((slot,i) => {
+      const job = prints[i];
+      slot.dataset.job = job?.id || '';
+      slot.replaceChildren(...(job ? [art(job)] : []));
+    });
+    proof.setAttribute('aria-label','Proof in reading order. ' +
+      jobs.map((job,i) => quantities[i] + ' ' + job.title).join(', ') + ', ' + values.free + ' free slots.');
+    $('#status').textContent = message;
+    $('#status').classList.toggle('issue',issue);
+  }
+  function change(i,raw) {
+    const job = jobs[i], value = Number(raw);
+    if (raw === '' || !Number.isInteger(value) || value < 0 || value > job.limit) {
+      return update('Range exceeded. Choose a whole number from 0 to ' + job.limit + ' for ' + job.title + '.',true);
+    }
+    if (value === quantities[i]) return;
+    const next = quantities.slice();
+    next[i] = value;
+    const {ink,free} = totals(next);
+    if (free < 0) return update('Sheet too small. Free ' + (-free) + ' more slots before adding these prints.',true);
+    if (ink < 0) return update('Ink is short by ' + (-ink) + ' units. Try reducing another edition.',true);
+    history.push(quantities);
+    quantities = next;
+    update('Updated ' + job.title + ' to ' + value + (value===1 ? ' copy.' : ' copies.') +
+           (free ? ' The proof reflects your changes.' : ' The sheet is full.'));
+  }
+  $('#orders').replaceChildren();
+  jobs.forEach((job,i) => {
+    const row = document.createElement('div');
+    row.className = 'order';
+    row.dataset.order = job.id;
+    row.innerHTML = '<div class="info"><h3></h3><p></p></div><div class="counter">' +
+      '<button data-step="less">−</button><input type="number" min="0" step="1" inputmode="numeric">' +
+      '<button data-step="more">+</button></div>';
+    row.prepend(art(job,true));
+    row.querySelector('h3').textContent = job.title;
+    row.querySelector('p').textContent = job.cost + ' ink each · Max ' + job.limit;
+    const field = row.querySelector('input');
+    field.max = job.limit;
+    field.setAttribute('aria-label',job.title + ' copies');
+    field.onblur = () => change(i,field.value);
+    field.onkeydown = event => {
+      if (event.key === 'Enter') {
+        event.preventDefault();
+        change(i,field.value);
+      }
+    };
+    fields.push(field);
+    for (const direction of ['more','less']) {
+      const button = row.querySelector('[data-step='+direction+']');
+      button.setAttribute('aria-label',direction + ' ' + job.title + ' copies');
+      button.onclick = () => change(i,quantities[i] + (direction==='more' ? 1 : -1));
+    }
+    $('#orders').append(row);
+  });
+  $('#undo').onclick = () => {
+    if (!history.length) return;
+    quantities = history.pop();
+    update('Undone. The previous print run is back on the sheet.');
+  };
+  function reset() {
+    history.length = 0;
+    quantities = original;
+    update('Ready. Tap + or −, or enter a quantity.');
+  }
+  $('#reset').onclick = reset;
+  reset();
+};
+if (location.protocol === 'file:') render({"name":"Sunroom series","rows":3,"columns":4,"budget":40,"setup":3,"jobs":[{"id":"orb","title":"Orbit","motif":"eclipse","copies":4,"limit":8,"cost":1},{"id":"leaf","title":"Canopy","motif":"foliage","copies":3,"limit":7,"cost":4},{"id":"sea","title":"Current","motif":"ripples","copies":2,"limit":6,"cost":3}]});
+</script>
+</body>
+</html>

@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seed ledger · Stock reconciliation</title>
+<style>
+:root { --leaf:#184e3c; --ink:#17392f; --grass:#26755a; --quiet:#506960; --line:#d1dfd4; --canvas:#eef4ed; --rust:#953e21 }
+* { box-sizing:border-box }
+body { margin:0; background:var(--canvas); color:var(--ink); font:16px/1.45 Arial,sans-serif }
+main { max-width:1210px; margin:auto; padding:24px 36px 32px }
+h1,h2,p { margin:0 }
+header { background:#164a39; color:#fbfff6; border-radius:20px 20px 0 0; display:flex; align-items:center; justify-content:space-between; overflow:hidden; position:relative; padding-left:34px }
+.brand { position:relative; z-index:1; padding:20px 0 }
+.kicker { color:#bbdfb6; font-size:11px; font-weight:700; letter-spacing:2.2px; text-transform:uppercase }
+h1 { font:normal 56px/1.08 Georgia,serif; letter-spacing:-2.8px; margin:3px 0 5px }
+#branch { font-size:15px; color:#e0efdc }
+.botanical { flex:0 0 auto; width:40%; max-width:450px }
+.figures { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); border:1px solid var(--line); border-top:0; padding:16px 0; border-radius:0 0 20px 20px; background:#fff }
+.figure { display:flex; flex-direction:column; padding:0 32px; border-right:1px solid var(--line); gap:2px }
+.figure:last-child { border:none }
+.figure b { font-size:31px; line-height:1.1; font-weight:600; letter-spacing:-1px; font-variant-numeric:tabular-nums }
+.figure span { font-size:13px; color:var(--quiet); font-weight:500 }
+#invalid { color:var(--rust) }
+.layout { display:grid; grid-template-columns:minmax(0,1.75fr) minmax(340px,1fr); gap:22px; margin-top:20px; align-items:start }
+section { background:white; border:1px solid var(--line); padding:22px 24px 20px; border-radius:18px; min-width:0 }
+h2 { font-size:21px; letter-spacing:-.6px }
+.toolbar,.search,.buttons,#sort,.buttons button,.legend { display:flex; align-items:center }
+.toolbar { justify-content:space-between; gap:15px; margin-bottom:15px }
+.search { gap:10px }
+.search label { font-size:14px; font-weight:600 }
+.find { position:relative }
+.find svg { position:absolute; top:10px; left:11px; width:18px; height:18px; color:var(--quiet) }
+input,textarea,button { font:inherit; color:inherit }
+input,textarea { display:block; border:1px solid #a6beb2; border-radius:9px; background:#f9fbf8 }
+input { width:228px; height:39px; font-size:15px; padding:7px 11px 7px 35px }
+input::placeholder { color:#576e64 }
+input:focus,textarea:focus,button:focus-visible { outline:3px solid #297858; outline-offset:3px }
+table { width:100%; border-collapse:collapse; table-layout:fixed; font-size:15px }
+th,td { padding:13px 9px; text-align:left; border-bottom:1px solid #dbe6dc; line-height:1.3; font-variant-numeric:tabular-nums; overflow-wrap:anywhere }
+th { background:#edf5ed; font-size:13px; font-weight:600; color:#375b4c; padding:5px 9px; border-bottom:0 }
+th:first-child { border-radius:8px 0 0 8px; width:18% }
+th:nth-child(2) { width:37% }
+th:nth-child(3),td:nth-child(3) { width:12%; text-align:center }
+th:last-child { border-radius:0 8px 8px 0; width:33% }
+td[data-key=count] { text-align:right; font-weight:600; position:relative }
+td[data-key=count]::before { content:""; position:absolute; left:10px; top:calc(50% - 4px); height:8px; width:calc(100% - 77px); background:linear-gradient(to right,#479473 var(--fill),#e3eee4 var(--fill)); border-radius:4px }
+td[data-key=code] { font:600 14px/1.3 'Courier New',monospace; color:var(--grass) }
+td[data-key=rev] { color:var(--quiet) }
+tbody tr:hover { background:#f2f7ef }
+tbody tr:last-child td { border-bottom:none }
+button { cursor:pointer; touch-action:manipulation; border:none; background:none; border-radius:8px; font-weight:600 }
+button:hover { background:#e3f0e5 }
+#sort { padding:0 4px; min-width:62px; margin-left:auto; gap:6px; height:34px; font-size:13px }
+#sort svg { width:14px; height:14px; stroke:currentColor; stroke-linecap:round; stroke-linejoin:round; stroke-width:1.9; fill:none }
+[aria-sort=ascending] #sort svg { transform:rotate(180deg) }
+#empty { background:#fafbf7; border:1px dashed var(--line); padding:30px 14px; border-radius:10px; color:var(--quiet); text-align:center; margin:12px 0 }
+.legend { font-size:13px; color:var(--quiet); padding:15px 0 0; gap:8px; border-top:1px solid var(--line) }
+.legend i { width:16px; height:7px; border-radius:4px; background:#479473 }
+.explain { font-size:14px; color:var(--quiet); line-height:1.45; margin:6px 0 15px }
+textarea { width:100%; height:154px; color:#1e4234; background:#f5f8ef; padding:12px; font:13px/1.44 'Courier New',monospace; overflow-wrap:anywhere; resize:vertical; min-height:78px }
+.buttons { gap:10px; margin:14px 0 }
+.buttons button { min-height:42px; flex:1; justify-content:center; gap:7px; font-size:14px; border:1px solid var(--leaf) }
+.buttons svg { width:17px; height:17px; stroke:currentColor; fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round }
+#import { background:var(--leaf); color:white }
+#import:hover { background:#0f3e2e }
+#status { min-height:58px; padding:10px 13px; border-radius:9px; background:#e0efde; font-size:14px; color:#1a4b35 }
+#status.error { color:#782d14; background:#ffeadc }
+details { margin-top:15px; font-size:14px; color:var(--quiet) }
+summary { cursor:pointer; font-weight:600; color:var(--leaf) }
+details p { margin-top:8px }
+#skipped { margin:9px 0 0; padding:0; list-style:none }
+#skipped li { padding:7px 0; border-top:1px solid var(--line); font-size:13px }
+@media(max-width:980px) {
+ main { max-width:710px; padding:15px }
+ .layout { grid-template-columns:1fr; gap:13px; margin-top:13px }
+ .figure { padding:0 15px }
+ h1 { font-size:42px }
+ header { padding-left:20px }
+ .kicker { letter-spacing:1.3px; font-size:10px }
+ #branch { font-size:14px }
+}
+@media(max-width:570px) {
+ main { padding:10px }
+ .brand { padding:11px 0 12px }
+ .botanical { position:absolute; width:245px; right:-65px; bottom:0 }
+ h1 { font-size:38px; letter-spacing:-1.8px }
+ #branch { font-size:13px }
+ .figures { padding:12px 0 }
+ .figure { padding:0 5px; align-items:center }
+ .figure span { font-size:11px; white-space:nowrap }
+ .figure b { font-size:22px }
+ .layout { gap:10px; margin-top:10px }
+ section { padding:12px; border-radius:15px }
+ h2 { font-size:19px }
+ .toolbar { flex-wrap:wrap; gap:10px; margin-bottom:10px }
+ .search { width:100% }
+ .find { flex-grow:1 }
+ input { width:100%; font-size:16px }
+ th,td { padding:9px 4px }
+ td { font-size:14px }
+ th { font-size:12px; padding:2px 4px }
+ th:first-child { width:21% }
+ th:nth-child(2) { width:45% }
+ th:nth-child(3) { width:12% }
+ th:last-child { width:22% }
+ td[data-key=code] { font-size:13px }
+ td[data-key=count]::before,.legend { display:none }
+ #sort { font-size:12px; padding:0; gap:3px; min-width:54px; justify-content:flex-end }
+ .explain { margin-bottom:9px; font-size:13px }
+ textarea { height:112px }
+ .buttons { margin:10px 0 }
+ #status { min-height:48px; font-size:13px; padding:7px 10px }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand">
+    <div class="kicker">Community seed library</div>
+    <h1>Seed ledger</h1>
+    <p id="branch"></p>
+  </div>
+  <svg class="botanical" viewBox="0 0 438 145" aria-hidden="true">
+    <circle cx="325" cy="90" r="62" fill="#f0cf88"/>
+    <path d="M110 145C171 56 212 104 291 114S389 47 438 76V145Z" fill="#347052"/>
+    <path d="M159 145Q280 67 438 112V145Z" fill="#94bc82"/>
+    <path d="M195 145Q289 87 435 117M247 145Q332 103 438 125M305 145Q370 118 438 133" stroke="#408158" stroke-width="2" fill="none"/>
+    <g transform="translate(145 29) rotate(-13)">
+      <path d="M0 146Q-14 91 27 19M4 75Q-23 46 -59 51M2 87Q31 69 65 71M1 100Q-57 82 -72 93" stroke="#c5df99" stroke-width="3.6" fill="none"/>
+      <path d="M24 30Q13 -1 62 -9Q56 22 24 30M4 73Q-2 29 -79 47Q-58 75 4 73M13 53Q40 10 95 26Q72 57 13 53M-2 103Q-31 67 -95 87Q-50 114 -2 103" fill="#90c38e"/>
+      <path d="M9 70Q36 40 88 71Q27 105 9 70" fill="#cfe59a"/>
+      <g fill="#659c60">
+        <circle cx="28" cy="69" r="7"/><circle cx="46" cy="67" r="8"/><circle cx="65" cy="69" r="6"/>
+      </g>
+      <path d="M3 72Q-22 53 -60 52M17 51Q45 31 70 32M-4 101Q-28 92 -70 91" fill="none" stroke="#27583b" stroke-width="1.5"/>
+    </g>
+    <g fill="#f1d696">
+      <circle cx="53" cy="49" r="4"/><circle cx="89" cy="27" r="2"/><circle cx="220" cy="14" r="3"/><circle cx="395" cy="36" r="3"/>
+    </g>
+  </svg>
+</header>
+<div class="figures">
+  <div class="figure"><b id="visible"></b><span>Lots in view</span></div>
+  <div class="figure"><b id="stock"></b><span>Seeds in view</span></div>
+  <div class="figure"><b id="invalid"></b><span>Invalid rows</span></div>
+  <div class="figure"><b id="replaced"></b><span>Superseded</span></div>
+</div>
+<div class="layout">
+  <section aria-labelledby="inventory">
+    <div class="toolbar">
+      <h2 id="inventory">Current lots</h2>
+      <div class="search">
+        <label for="filter">Filter</label>
+        <div class="find">
+          <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true">
+            <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+          </svg>
+          <input id="filter" type="search" placeholder="Code or variety" autocomplete="off">
+        </div>
+      </div>
+    </div>
+    <table id="ledger" aria-labelledby="inventory">
+      <thead>
+        <tr>
+          <th scope="col" id="bycode">Code</th>
+          <th scope="col">Variety</th>
+          <th scope="col">Rev</th>
+          <th scope="col" id="bycount">
+            <button id="sort">Count
+              <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2V16M4 11 9 16 14 11"/></svg>
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p id="empty" hidden></p>
+    <p class="legend"><i></i>Bar length compares each lot with the largest lot in view.</p>
+  </section>
+  <section aria-labelledby="importHeading">
+    <h2 id="importHeading"><label for="source">Import JSON</label></h2>
+    <p class="explain">Paste an array of seed records. The newest valid revision of each code wins. The last row breaks ties.</p>
+    <textarea id="source" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+    <div class="buttons">
+      <button id="import">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3V15M6 9 12 15 18 9M4 15V20H20V15"/></svg>Import
+      </button>
+      <button id="restore">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3V10H11M4 10A8 8 0 1 1 6 18"/></svg>Restore
+      </button>
+    </div>
+    <p id="status" role="status"></p>
+    <details id="review">
+      <summary id="review-title">Review skipped records</summary>
+      <ul id="skipped"></ul>
+    </details>
+    <details>
+      <summary>Which records qualify?</summary>
+      <p>Use a code such as AB-12, a nonempty name, an integer count from 0 to 9999 and a numeric revision (rev) from 0 to 99. Counts may also be strings of up to four digits.</p>
+      <p>Invalid rows never displace valid ones. Restore reloads the original source and clears the search.</p>
+    </details>
+  </section>
+</div>
+</main>
+<script>
+const $ = selector => document.querySelector(selector);
+const clean = value => value.trim().replace(/\s+/g,' ');
+function validated(item) {
+  if (!item || typeof item !== 'object' || Array.isArray(item)) return 'Expected a record object.';
+  const {code, name, rev} = item;
+  if (typeof code !== 'string' || !/^[a-zA-Z]{2}-[0-9]{2}$/.test(code.trim())) return 'Invalid code.';
+  if (typeof name !== 'string' || !clean(name)) return 'Missing or invalid variety.';
+  if (!Number.isInteger(rev) || rev < 0 || rev > 99) return 'Invalid revision.';
+  let count = item.count;
+  if (typeof count === 'string' && /^[0-9]{1,4}$/.test(count.trim())) count = Number(count);
+  if (!Number.isInteger(count) || count < 0 || count > 9999) return 'Invalid count.';
+  return {code:code.trim().toUpperCase(), name:clean(name), rev, count};
+}
+function reconcile(records) {
+  let invalid = 0, replaced = 0;
+  const accepted = new Map(), skipped = [];
+  records.forEach((row,index) => {
+    const valid = validated(row);
+    if (typeof valid === 'string') {
+      invalid++;
+      skipped.push({index, reason:valid});
+      return;
+    }
+    const older = accepted.get(valid.code);
+    const wins = !older || older.rev <= valid.rev;
+    if (older) {
+      replaced++;
+      skipped.push({index:wins ? older.index : index, code:valid.code});
+    }
+    if (wins) accepted.set(valid.code,{...valid,index});
+  });
+  const review = skipped.sort((a,b) => a.index-b.index).map(entry => {
+    const reason = entry.reason || entry.code + ' superseded by record ' +
+      (accepted.get(entry.code).index + 1) + '.';
+    return 'Record ' + (entry.index + 1) + ' · ' + reason;
+  });
+  return {lots:[...accepted.values()], invalid, replaced, review};
+}
+
+window.render = ({branch, records}) => {
+  const source = $('#source'), filter = $('#filter'), status = $('#status');
+  const original = '[\n' + records.map(row => '  ' + JSON.stringify(row)).join(',\n') + '\n]';
+  let data, order;
+  $('#branch').textContent = branch;
+  function announce(message,error=false) {
+    status.textContent = message;
+    status.classList.toggle('error',error);
+    if (error) status.scrollIntoView({block:'nearest'});
+  }
+  function draw() {
+    const query = clean(filter.value).toLowerCase();
+    const lots = data.lots.filter(row =>
+      row.code.toLowerCase().includes(query) || row.name.toLowerCase().includes(query));
+    lots.sort((a,b) => order*(a.count-b.count) || (a.code < b.code ? -1 : 1));
+    const most = lots.reduce((max,row) => Math.max(max,row.count),1);
+    $('#visible').textContent = lots.length;
+    $('#stock').textContent = lots.reduce((total,row) => total+row.count,0);
+    $('#invalid').textContent = data.invalid;
+    $('#replaced').textContent = data.replaced;
+    $('#bycode').removeAttribute('aria-sort');
+    $('#bycount').removeAttribute('aria-sort');
+    $(order ? '#bycount' : '#bycode').setAttribute('aria-sort',order < 0 ? 'descending' : 'ascending');
+    $('#sort').setAttribute('aria-label',order === 1 ? 'Count, sort descending' : 'Count, sort ascending');
+    const table = $('#ledger tbody');
+    const body = document.createDocumentFragment();
+    for (const lot of lots) {
+      const row = document.createElement('tr');
+      row.dataset.code = lot.code;
+      for (const key of ['code','name','rev','count']) {
+        const cell = document.createElement('td');
+        cell.dataset.key = key;
+        cell.textContent = lot[key];
+        if (key === 'count') cell.style.setProperty('--fill', 100*lot.count/most + '%');
+        row.append(cell);
+      }
+      body.append(row);
+    }
+    table.replaceChildren(body);
+    $('#empty').hidden = lots.length > 0;
+    $('#empty').textContent = data.lots.length ? 'No matches. Clear the filter to see all lots.' :
+      'No valid lots in this import. Check your JSON or restore the original list.';
+    return lots.length;
+  }
+  function replace(rows, action) {
+    data = reconcile(rows);
+    $('#review').open = false;
+    $('#review').hidden = !data.review.length;
+    $('#review-title').textContent = 'Review skipped records (' + data.review.length + ')';
+    $('#skipped').replaceChildren(...data.review.slice(0,100).map(reason => {
+      const entry = document.createElement('li');
+      entry.textContent = reason;
+      return entry;
+    }));
+    if (data.review.length > 100) $('#review-title').textContent += ' · First 100 shown';
+    order = 0;
+    filter.value = '';
+    const n = draw();
+    announce(action + '. Kept ' + n + ' lots from ' + rows.length + ' rows. ' +
+      data.invalid + ' invalid and ' + data.replaced + ' superseded.');
+  }
+  filter.oninput = () => {
+    const n = draw();
+    announce('Filtered to ' + n + ' of ' + data.lots.length + ' lots. Import totals stay fixed.');
+  };
+  $('#sort').onclick = () => {
+    order = order === 1 ? -1 : 1;
+    draw();
+    announce('Sorted by count, ' + (order === 1 ? 'lowest first.' : 'highest first.'));
+  };
+  $('#import').onclick = () => {
+    let rows;
+    try {
+      rows = JSON.parse(source.value);
+    } catch {
+      return announce('Error. Fix the JSON syntax and try again. The ledger is unchanged.',true);
+    }
+    if (!Array.isArray(rows)) {
+      return announce('Error. The source must be a JSON array. The ledger is unchanged.',true);
+    }
+    replace(rows,'Imported');
+  };
+  function restore(action) {
+    source.value = original;
+    source.scrollTop = 0;
+    replace(records,action);
+  }
+  $('#restore').onclick = () => restore('Restored');
+  restore('Ready');
+};
+if (location.protocol === 'file:') render({"branch":"Juniper Lane exchange","records":[{"code":"BL-08","name":"Blue flax","count":42,"rev":1},{"code":"pe-02","name":"Pea   shoots","count":" 0080 ","rev":3},{"code":"LK-04","name":"Early leek","count":16,"rev":2},{"code":" BL-08 ","name":"  Blue   flax  ","count":"052","rev":2},{"code":"PE-02","name":"Old pea lot","count":97,"rev":1},{"code":"TH-11","name":"Thyme [A]","count":12,"rev":5},{"code":"CS-41","name":"Cress","count":34,"rev":2},{"code":"CS-41","name":"Garden cress","count":"80","rev":2},{"code":"RG-01","name":"\u003cb>Rye\u003c/b>","count":0,"rev":3},{"code":"LK-04","name":"Winter leek","count":-5,"rev":7},{"code":"Z-7","name":"Aster","count":10,"rev":4},{"code":"BA-20","name":"  ","count":17,"rev":3},null,{"code":"TH-11","name":"No revision","count":36,"rev":"6"}]});
+</script>
+</body>
+</html>

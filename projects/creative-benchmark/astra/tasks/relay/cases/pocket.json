@@ -1,0 +1,70 @@
+{
+  "title": "Road case",
+  "steps": [
+    {
+      "id": "w",
+      "label": "Pack",
+      "minutes": 19
+    },
+    {
+      "id": "t",
+      "label": "Drive",
+      "minutes": 24
+    },
+    {
+      "id": "c",
+      "label": "Check in",
+      "minutes": 8
+    },
+    {
+      "id": "v",
+      "label": "Rig",
+      "minutes": 11
+    },
+    {
+      "id": "a",
+      "label": "Tune",
+      "minutes": 7
+    },
+    {
+      "id": "b",
+      "label": "Light",
+      "minutes": 13
+    },
+    {
+      "id": "g",
+      "label": "Open",
+      "minutes": 5
+    }
+  ],
+  "edges": [
+    [
+      "w",
+      "t"
+    ],
+    [
+      "t",
+      "c"
+    ],
+    [
+      "c",
+      "v"
+    ],
+    [
+      "v",
+      "a"
+    ],
+    [
+      "v",
+      "b"
+    ],
+    [
+      "a",
+      "g"
+    ],
+    [
+      "b",
+      "g"
+    ]
+  ]
+}

@@ -1,0 +1,8 @@
+include LICENSE README.md README.zh-CN.md requirements.txt SECURITY.md CONTRIBUTING.md
+include Dockerfile .dockerignore .gitattributes .github/workflows/verify.yml
+recursive-include astra *.py *.json *.js *.html *.css
+recursive-include examples *.py *.json *.html *.md
+recursive-include tests *.py
+recursive-include docs *.md *.json *.png
+recursive-include tools *.py *.html
+global-exclude *.py[cod]

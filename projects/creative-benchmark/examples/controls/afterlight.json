@@ -1,0 +1,10 @@
+{
+  "name": "Midnight quietly disappears",
+  "kind": "corrupt",
+  "reason": "A plausible closing time omits the day change, affecting late openings only.",
+  "find": "(end>=1440?' (+1 day)':'')",
+  "replace": "''",
+  "fails": [
+    "schedule"
+  ]
+}

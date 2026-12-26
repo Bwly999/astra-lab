@@ -1,0 +1,12 @@
+**
+!requirements.txt
+!pyproject.toml
+!README.md
+!LICENSE
+!astra/
+!astra/**
+!examples/
+!examples/**
+**/__pycache__
+**/*.pyc
+**/.env*

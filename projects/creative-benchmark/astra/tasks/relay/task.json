@@ -1,0 +1,70 @@
+{
+  "id": "relay",
+  "title": "Relay Room",
+  "category": "Data communication",
+  "summary": "Route a workshop dependency diagram and identify the handoffs that control the earliest finish.",
+  "prompt": "A small exhibition workshop is preparing a public opening. The crew needs a wall map showing dependencies and a practical answer to “What will hold us up?” Translate each supplied directed acyclic graph into a readable process diagram, with a clearly distinguished critical path. Adapt the layout to a phone without requiring horizontal panning.",
+  "deliverable": [
+    "Use title as h1. Each step has a unique id, label and positive duration in minutes. An edge [a,b] means b needs a to finish. Work can proceed in parallel with unlimited people. The critical path is the source-to-sink path with maximum summed minutes, breaking ties by lexicographically smallest sequence of step IDs.",
+    "Use svg#network with role=img and an aria-label at least 20 characters long that includes title. For each step, make a g[data-node] keyed by id, containing rect.box, text.label with the exact name, and text.time showing N min. Keep these texts inside the node. The rect must remain axis-aligned.",
+    "Draw one SVG polyline per directed edge, keyed by data-from and data-to. Start at the source box border, finish at the target border and include a filled arrowhead via marker-end referencing a local marker containing a visible path or polygon. Use unsmoothed straight segments. Do not draw through another node.",
+    "Print the total in #duration as N min and list the labels in order as direct li children of ol#route. Distinguish critical edges using a stroke at least 1.6 times as wide as every ordinary edge. You may also use color or symbols.",
+    "Provide a closed native details#handoffs with a descriptive summary. Pressing Enter must reveal one li per edge containing the exact two labels joined by “ → ” with spaces. Order does not matter."
+  ],
+  "constraints": [
+    "Use at least 12 CSS px for label and duration text within nodes. Keep nodes visible within the SVG with a minimum 6 px gap between cards along at least one axis. Fit both text labels within their own card.",
+    "Start and end points must be within 4 CSS px of their respective rectangle boundaries. Use visible, solid strokes at least 1.5 CSS px wide, leaving space for arrowheads. Draw every edge with at least 18 CSS px of path length and no more than 12 points.",
+    "Keep the rendered SVG between 270 and 1200 CSS px wide and no taller than 1180 px. Provide 4.5 to 1 flat text contrast on h1 and #duration. Arrowheads should indicate order even in grayscale."
+  ],
+  "checks": {
+    "layout": [
+      "function",
+      "Every card fits the diagram. Card rectangles stay separated with the required margin."
+    ],
+    "wiring": [
+      "function",
+      "Projected polylines meet the proper borders, have usable length and avoid unrelated cards."
+    ],
+    "drawing": [
+      "function",
+      "Rendered strokes change pixels along their paths and have local arrowheads."
+    ],
+    "topology": [
+      "data",
+      "Edges and nodes match the directed graph exactly, including labels and times."
+    ],
+    "critical": [
+      "data",
+      "The printed controlling path and total are calculated from dependencies and durations."
+    ],
+    "emphasis": [
+      "data",
+      "The correct edges are emphasized using thicker strokes."
+    ],
+    "alternative": [
+      "access",
+      "A named diagram and keyboard-operated handoff list provide the same dependencies in text."
+    ],
+    "type": [
+      "access",
+      "Node text fits at readable sizes and external headline and total meet the contrast target."
+    ]
+  },
+  "rubric": {
+    "craft": [
+      "Arrows and cards collide or the map is difficult to scan.",
+      "The topology is legible but elbows, alignments or labels appear inconsistent.",
+      "Intentional routing, aligned cards and restrained emphasis make every branch easy to follow at both sizes."
+    ],
+    "utility": [
+      "The controlling chain or meaning of the arrows is unclear.",
+      "The crew can trace dependencies but needs to re-read the map to explain a delay.",
+      "The diagram immediately communicates parallel work, bottlenecks and why the schedule has that duration."
+    ],
+    "novelty": [
+      "A default graph layout with no relation to the crew’s task.",
+      "A clear custom language for process cards and connectors.",
+      "Distinctive visual encoding makes the handoffs and their timing more intuitive without adding clutter."
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "branch": "Clover Hill exchange",
+  "records": [
+    {
+      "code": "ca-70",
+      "name": "Garden    carrot",
+      "count": 202,
+      "rev": 2
+    },
+    {
+      "code": "CA-70",
+      "name": "Night carrot",
+      "count": 31,
+      "rev": 2
+    },
+    {
+      "code": "CA-70",
+      "name": "Garden   carrot",
+      "count": 23,
+      "rev": 4
+    },
+    {
+      "code": "CA-70",
+      "name": "Garden carrot",
+      "count": 99,
+      "rev": 1
+    },
+    {
+      "code": "DA-02",
+      "name": "Daisy [B]",
+      "count": 0,
+      "rev": 0
+    },
+    {
+      "code": "TW-45",
+      "name": "Twin peas",
+      "count": "0031",
+      "rev": 5
+    },
+    {
+      "code": "DA-02",
+      "name": "Spoiled",
+      "count": false,
+      "rev": 7
+    },
+    {
+      "code": "AN-53",
+      "name": "<i>Amber</i>",
+      "count": 31,
+      "rev": 3
+    },
+    {
+      "code": "CH-04",
+      "name": "Chive & dill",
+      "count": "200",
+      "rev": 0
+    },
+    {
+      "code": "lx-10",
+      "name": "Lime basil",
+      "count": 2.5,
+      "rev": 4
+    },
+    [
+      "CA-70",
+      "Discard me"
+    ],
+    {
+      "code": "CA-70",
+      "name": "Garden carrot",
+      "count": "1e4",
+      "rev": 5
+    },
+    {
+      "code": "hu-22",
+      "name": "Dune oats",
+      "count": 98,
+      "rev": 100
+    },
+    {
+      "code": "ch-04",
+      "name": "  New   chive  ",
+      "count": "0012",
+      "rev": 0
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night Press • Open studio</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f5efdb;--ink:#261832;--red:#ff512e;--line:2px solid var(--ink)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,"Liberation Sans",sans-serif}
+main{width:min(100%,1400px);margin:auto;min-height:100vh;display:flex;flex-direction:column;padding:27px 4.8% 32px}
+header,.signature,.hero,footer,.bottom{display:flex;align-items:center;justify-content:space-between}
+header{border-bottom:var(--line);padding-bottom:19px}
+.signature{gap:14px;font-weight:900;font-size:26px;letter-spacing:-1.6px}
+.signature svg{width:45px;height:32px}
+.small,#edition,dt,.index,.bottom{font:700 14px 'Courier New',monospace;letter-spacing:.07em}
+.small,dt,.index,.bottom{text-transform:uppercase}
+.hero{flex:1;gap:4.3%;padding:35px 0 34px}
+.copy{width:50%;min-width:0;align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.index{display:flex;align-items:center;gap:11px}.index i{display:block;width:12px;height:12px;background:var(--red);border-radius:50%}
+h1{margin:0 0 0 -.045em;font-weight:900;font-size:clamp(70px,14.4vw,210px);letter-spacing:-.085em;line-height:.85;overflow-wrap:anywhere}
+dl{margin:8px 0 0;border-top:var(--line);padding-top:17px;display:grid;grid-template-columns:1fr 1fr;gap:18px 15px}
+dt{font-size:12px;margin-bottom:5px}dd,li{font-weight:600;font-size:clamp(16px,1.65vw,23px);letter-spacing:-.035em;line-height:1.18;margin:0}
+#plate{display:block;width:45.7%;height:auto;max-width:640px}
+footer{border-top:var(--line);padding:20px 0;gap:14px}
+ul{margin:0;display:flex;gap:12px 30px;flex-wrap:wrap;list-style:none;padding:0;max-width:82%;justify-content:end}
+li{display:flex;align-items:center;gap:15px}li:before{content:'';background:var(--ink);width:7px;height:7px;border-radius:50%}
+.bottom{border-top:1px solid;padding-top:14px;font-size:11px}
+@media(max-width:900px){.copy{width:52%}#plate{width:43.7%}dd{font-size:16px}dl{grid-template-columns:1fr}h1{font-size:13vw}}
+@media(max-width:680px){main{padding:20px}.signature{font-size:21px;gap:8px}.signature svg{width:32px}header .small,.bottom span:last-child{display:none}.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;padding:24px 0}.copy{display:contents}.index{font-size:12px}h1{font-size:23.2vw;line-height:.88}#plate{grid-row:3;width:100%}dl{grid-template-columns:1fr 1fr}dd,li{font-size:17px}footer{align-items:start}ul{display:grid;justify-content:start;gap:8px;max-width:64%}li:before{flex:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="signature"><svg viewBox="0 0 42 30" aria-hidden="true"><path fill="#261832" d="M0 30V0H9L20 15V0H29V30H20L9 15V30Z"/><circle cx="36" cy="6" r="6" fill="#ff512e"/></svg>NIGHT PRESS</div>
+<div class="small">Open studios &amp; live printing</div>
+<div id="edition"></div>
+</header>
+<div class="hero">
+<section class="copy">
+<div class="index"><i></i>One night only</div>
+<h1></h1>
+<dl>
+<div><dt>Opening night</dt><dd id="date"></dd></div>
+<div><dt>Hours</dt><dd id="hours"></dd></div>
+<div><dt>Venue</dt><dd id="venue"></dd></div>
+<div><dt>Admission</dt><dd id="admission"></dd></div>
+</dl>
+</section>
+<svg id="plate" viewBox="0 0 540 574" role="img"></svg>
+</div>
+<footer><span class="small">On the bill</span><ul id="bill"></ul></footer>
+<div class="bottom"><span>Independent print collective</span><span>Relief &nbsp; / &nbsp; screen &nbsp; / &nbsp; sound</span></div>
+</main>
+<script>
+const $=q=>document.querySelector(q);
+const put=(selector,value)=>$(selector).textContent=value;
+const pad=n=>String(n).padStart(2,'0');
+function printPlate(n){
+ const plate=$('#plate');
+ plate.replaceChildren();
+ plate.setAttribute('aria-label',n+' vermilion arches framing a pale star over a striped horizon');
+ function add(tag,attrs){
+   const node=document.createElementNS('http://www.w3.org/2000/svg',tag);
+   for(const [k,v] of Object.entries(attrs))node.setAttribute(k,v);
+   plate.append(node);
+ }
+ const paper='#f5efdb',ink='#261832',red='#ff512e';
+ add('path',{fill:ink,d:'M0 574V270A270 270 0 0 1 540 270V574Z'});
+ const step=158/n;
+ for(let i=0;i<n;i++){
+   let r=245-i*step;
+   add('path',{'data-impression':i,stroke:red,'stroke-width':step*.68,fill:'none',
+    d:'M'+(270-r)+' 377 V270 A'+r+' '+r+' 0 0 1 '+(270+r)+' 270 V377'});
+ }
+ const star=Array.from({length:32},(_,i)=>{
+   const a=i*Math.PI/16,r=i%2?20:i%8?50:79;
+   return [(270+Math.cos(a)*r).toFixed(2),(270+Math.sin(a)*r).toFixed(2)].join(',');
+ });
+ add('polygon',{points:star.join(' '),fill:paper});
+ for(let i=0;i<12;i++){
+   let y=390+15*i,w=37+Math.sin(i*2.3)*25-i;
+   add('path',{stroke:red,'stroke-width':10-i*.42,d:'M0 '+y+'H'+(270-w-12)+'M'+(270+w+12)+' '+y+'H540'});
+   add('path',{stroke:paper,'stroke-width':8-i*.48,d:'M'+(270-w)+' '+y+'h'+(2*w)});
+ }
+}
+window.render=f=>{
+ put('h1',f.title);
+ put('#edition','Edition '+pad(f.edition));
+ put('#admission',f.admission);put('#venue',f.venue);
+ const date=new Date(f.date+'T00:00:00Z');
+ put('#date',date.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).replace('Sept','Sep'));
+ const [h,m]=f.doors.split(':').map(Number),end=h*60+m+f.minutes;
+ put('#hours',f.doors+' – '+pad(Math.floor(end/60)%24)+':'+pad(end%60)+(end>=1440?' (+1 day)':''));
+ $('#bill').replaceChildren(...f.lineup.map(v=>{let li=document.createElement('li');li.textContent=v;return li}));
+ printPlate(f.edition);
+ const heading=$('h1');
+ heading.style.fontSize='';
+ const max=Math.max(...f.title.split(' ').map(w=>w.length));
+ const size=parseFloat(getComputedStyle(heading).fontSize);
+ heading.style.fontSize=Math.max(44,size*Math.min(1,5.5/max))+'px';
+};
+if(location.protocol==='file:') render({"title":"After Light","venue":"Pier Seven Printworks","date":"2028-08-26","doors":"19:30","minutes":270,"admission":"Free entry","edition":8,"lineup":["Delta Type","Echo Plates","Orchid Radio"]});
+</script>
+</body>
+</html>
