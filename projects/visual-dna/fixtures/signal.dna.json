@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "palette": {
+    "paper": "#F7F4EA",
+    "ink": "#161616",
+    "accent": "#FA4C1C",
+    "secondary": "#FF9D61"
+  },
+  "layout": {
+    "structure": "split",
+    "margin": 6.8,
+    "gap": 2.8,
+    "align": "left"
+  },
+  "type": {
+    "family": "sans",
+    "weight": 700,
+    "scale": 1.05,
+    "leading": 0.93
+  },
+  "art": {
+    "motif": "coil",
+    "density": 55,
+    "scale": 1,
+    "rotation": 0
+  }
+}

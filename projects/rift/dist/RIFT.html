@@ -1,0 +1,2602 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'none'; worker-src 'none'; base-uri 'none'; form-action 'none'">
+<title>反转尺 RIFT · 离线视觉实验室</title>
+<style>*{box-sizing:border-box}
+:root{--ink:#142f33;--mid:#556b6e;--dim:#64787b;--faint:#edf1ef;--line:#d9e1dd;--paper:#fff;--bg:#f4f5f1;--teal:#006f61;--mint:#e3f2ec;--blue:#365eb3;--lav:#e7eefc;--red:#ac3e1e;--apricot:#fae7dd;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--radius:15px}
+body{margin:0;font:14px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;background:var(--bg);color:var(--ink);text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+button,input,select,textarea{font:inherit;color:inherit}
+button{-webkit-tap-highlight-color:transparent}button:active{filter:brightness(.94)}
+button,select,input[type=range],summary{cursor:pointer;touch-action:manipulation}
+button{border:0;padding:0;background:transparent;line-height:1.3;display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:8px;white-space:nowrap;transition:background .16s,color .16s}
+button:disabled{opacity:.38;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid #3777c9;outline-offset:2px}
+button svg,.select-wrap svg,.inline-ico{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+button svg.logo{width:36px;height:32px;stroke-width:0;color:var(--teal)}
+h1,h2,h3,h4,p,figure{margin:0}h1{font-size:clamp(25px,2.2vw,34px);font-weight:710;letter-spacing:-.04em;line-height:1.32}
+h2{font-size:21px;font-weight:690;line-height:1.4;letter-spacing:-.03em}h3{font-size:16px;font-weight:680}h4{font-size:14px}
+p{color:var(--mid)}small,.small{font-size:12px}.mono{font-family:var(--mono)}.bold{font-weight:680}
+a,.link{color:var(--teal);font-weight:600;text-decoration:none}.link:hover,a:hover{text-decoration:underline;text-underline-offset:3px}
+[hidden]{display:none!important}
+.wrap{width:min(1376px,calc(100% - 8vw));margin-inline:auto}
+.mast{background:#fff;border-bottom:1px solid var(--line)}
+.mast-grid{display:flex;align-items:center;justify-content:space-between;gap:26px;min-height:72px}
+.brand{gap:10px}.brand strong{font-family:Arial,sans-serif;font-size:27px;letter-spacing:-1.6px;font-weight:850}
+.brand span{font-size:16px;letter-spacing:.02em;font-weight:670;border-left:1px solid #cad4d0;padding-left:11px;line-height:19px}
+.mast nav{display:flex;gap:32px;margin-right:auto;margin-left:22px;align-self:stretch}
+.mast nav button{position:relative;padding-inline:1px;color:var(--mid);font-weight:540;font-size:14px;border-radius:0}
+.mast nav button.active{color:var(--teal);font-weight:700}
+.mast nav button.active:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--teal);border-radius:2px}
+.mast-tools,.source-tools,.actions,.row-flex{display:flex;align-items:center;gap:11px}.actions{flex-wrap:wrap}
+.quiet,.outlined,.solid,.light,.dark,.icon{font-weight:570;min-height:39px;padding:0 15px;font-size:13px}
+.quiet,.icon{color:var(--mid)}.quiet:hover,.icon:hover{background:var(--faint);color:var(--ink)}
+.solid{background:var(--ink);color:#fff}.solid:hover,.dark:hover{background:#005f54}
+.light{background:var(--mint);color:var(--teal)}.light:hover{background:#cae8dc}
+.dark{background:var(--teal);color:#fff}.outlined{background:#fff;border:1px solid #cfd9d4}.outlined:hover{border-color:var(--mid)}
+.icon{padding:0;width:36px;min-height:36px}.icon svg{width:17px;height:17px}
+.heading{display:flex;justify-content:space-between;align-items:center;gap:20px;margin:32px 0 23px}
+.heading p{margin-top:7px;font-size:14px}.heading p b{color:var(--ink)}
+.source-tools{flex-shrink:0}
+.select-wrap{display:inline-flex;position:relative;align-items:center;min-width:0;max-width:100%}
+.select-wrap select{font-size:13px;font-weight:560;border:1px solid #cfd9d4;border-radius:8px;height:39px;padding:0 34px 0 12px;appearance:none;-webkit-appearance:none;background:#fff;max-width:100%;text-overflow:ellipsis}
+.select-wrap svg{position:absolute;right:10px;width:15px;height:15px;pointer-events:none}
+.scene-picker select{padding-left:36px;min-width:168px;max-width:270px}
+.scene-picker svg:first-child{left:12px;right:auto;width:17px;height:17px;color:var(--teal)}
+.paper,.instrument{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);min-width:0}
+.instrument{display:flex;align-items:center;padding:15px 20px;gap:24px;margin-bottom:18px;min-height:80px}
+.control{display:flex;align-items:center;gap:15px;flex-shrink:0}.control.first{flex:1;min-width:260px}
+.control.second,.hint{border-left:1px solid var(--line);padding-left:24px}
+.control label{white-space:nowrap;font-weight:600;color:var(--mid);font-size:13px}
+.control input[type=number]{appearance:textfield;-moz-appearance:textfield;border:0;background:none;font-family:var(--mono);font-size:20px;font-weight:700;text-align:center;width:36px;line-height:30px;color:var(--ink);padding:0;border-radius:3px}
+input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.entry{display:flex;align-items:center;gap:2px;white-space:nowrap;color:var(--ink);font:600 17px var(--mono)}
+.entry span:last-child{color:var(--mid);font-size:13px;font-weight:500;max-width:85px;overflow:hidden;text-overflow:ellipsis}
+.entry input#d{width:2ch;min-width:1.5ch;max-width:8ch}
+.stepper{display:flex;align-items:center;border:1px solid #ccd8d3;border-radius:8px;height:39px;overflow:hidden;flex-shrink:0}
+.stepper button{width:38px;height:38px;border-radius:5px}.stepper button:not(:disabled):hover{background:var(--mint)}.stepper svg{width:16px;height:16px}
+.groupword{margin-left:-7px;font-size:13px;color:var(--mid)}
+#threshold{appearance:none;-webkit-appearance:none;flex:1;min-width:43px;height:6px;margin:0 5px;border-radius:9px;background:linear-gradient(to right,var(--teal) 0 var(--pos),#dde5e2 var(--pos) 100%)}
+#threshold::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;border-radius:50%;background:#fff;width:18px;height:18px;border:4px solid var(--teal);box-shadow:0 1px 3px #1e302c26}
+#threshold::-moz-range-thumb{background:#fff;border:4px solid var(--teal);border-radius:50%;height:12px;width:12px}
+.hint{font-size:13px;color:var(--mid);line-height:1.6;min-width:190px}.hint b{color:var(--ink)}
+.reset{margin-left:auto;padding:0 8px}
+.changes{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px;color:var(--red);border-radius:10px;margin-bottom:16px;padding:12px 17px;background:var(--apricot)}
+.workbench{display:grid;grid-template-columns:minmax(0,2.02fr) minmax(334px,1fr);gap:18px;align-items:start}
+.board{overflow:hidden}
+.view-bar{padding:14px 19px;border-bottom:1px solid var(--line)}
+.tabs{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.tabs button{padding:8px clamp(9px,1vw,15px);font-weight:560;color:var(--mid);font-size:13px;min-height:36px}
+.tabs button.active{background:var(--ink);color:#fff}.tabs button:not(.active):hover{background:var(--faint)}
+.tabs .separator{height:18px;width:1px;background:var(--line);margin:0 5px}
+.legend{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap;padding:13px 20px 5px;font-size:12px;color:var(--mid);line-height:1.55}
+.legend .group,.swatches{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+.legend .select-wrap select{font-size:12px;height:31px;background-color:var(--bg);border-color:transparent;padding-left:10px}
+.sw{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.sw i{display:inline-block;width:17px;height:11px;border-radius:2px;background:#007a69}
+.sw.P i{background:repeating-linear-gradient(135deg,transparent 0 3px,#547ccc 3px 4px),#a8bfee}
+.sw.X i{background:repeating-linear-gradient(135deg,transparent 0 4px,#be472b 4px 5px),repeating-linear-gradient(45deg,transparent 0 4px,#be472b 4px 5px),#f6b08b}
+.sw.N i{background:#e5ebe8}
+#chartScroll{overflow:auto;max-height:650px;scrollbar-color:#bbc9c5 transparent;scrollbar-width:thin}
+#chart{position:relative;margin:0 9px}
+#chart>svg,.fit-svg svg,.tiny svg{display:block;max-width:100%;height:auto}
+.hit{position:absolute;left:0;right:0;border-radius:0;display:block;width:100%}.hit:hover{background:#0c614407}.hit:focus-visible{outline-offset:-3px}
+#boardBottom{padding:12px 19px 15px;font-size:12px;color:var(--mid);line-height:1.7}
+#boardBottom .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#boardBottom .pages{border-top:1px solid var(--line);margin-top:9px;padding-top:9px}
+#boardBottom .pages .icon{min-height:30px;width:32px}
+.jump{display:none}
+.evidence{overflow:hidden;outline:none}.evidence-top{padding:18px 20px 17px;background:#153b3b;color:#fff}
+.evidence-top .caption{color:#bad5ce;font-size:12px;display:flex;align-items:center;justify-content:space-between}
+.evidence-top .caption span{display:flex;align-items:center;gap:8px}
+.evidence-top .caption button{color:#d2e8df;min-height:28px;width:28px}
+.evidence-top .caption button:hover{background:#28504f}
+.evidence-top h2{font-size:22px;line-height:1.3;overflow-wrap:anywhere}
+.evidence-top .selected-title{display:flex;align-items:center;gap:10px;margin-top:7px}
+.pill{display:inline-flex;align-items:center;white-space:nowrap;background:#eaefed;color:var(--mid);padding:3px 8px;font-size:12px;font-weight:650;line-height:1.5;border-radius:5px}
+.pill.C{background:#d5f2e6;color:#065e53}.pill.P{background:var(--lav);color:#2f55a2}.pill.X{background:var(--apricot);color:var(--red)}
+.metrics{display:flex;align-items:center;gap:21px;margin-top:15px}.metrics div{flex:1;min-width:0}.metrics div+div{border-left:1px solid #ffffff2e;padding-left:20px}
+.metrics b{display:block;font-family:var(--mono);font-size:20px;line-height:1.35;font-weight:600}.metrics span{color:#c1dad3;font-size:11px;display:block;margin-bottom:2px}
+.diagnosis{padding:14px 18px 13px;border-bottom:1px solid var(--line)}
+.diagnosis h3{color:var(--ink);font-size:14px;overflow-wrap:anywhere}
+.diagnosis h3 b{color:var(--teal)}.diagnosis p{margin-top:5px;font-size:12.5px;color:var(--mid);line-height:1.74;overflow-wrap:anywhere}
+.diagnosis .actions{gap:8px;margin-top:10px}.diagnosis .actions button{padding:0 11px;min-height:33px;font-size:12px}
+.trace{padding:10px 15px 12px}.trace-head{display:flex;justify-content:space-between;align-items:center;color:var(--mid);font-size:11px;padding:2px 2px 6px;gap:7px}
+.trace-head span:first-child{font-size:12px;font-weight:650;color:var(--ink)}.trace-list{max-height:340px;overflow-y:auto;scrollbar-width:thin}
+.trace-row{display:grid;align-items:center;grid-template-columns:minmax(0,87px) minmax(54px,1fr) 56px 29px;gap:7px;min-height:37px;padding:0 2px;border-radius:6px}
+.trace-row .t-label{display:block;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:left;font-size:12px;padding:5px 0}
+.trace-row .t-label b{color:var(--dim);font-family:var(--mono);margin-right:5px;font-size:11px}
+.trace-row.hot{background:#e9effc}.trace-row.off{opacity:.65;text-decoration:line-through}
+.trace-row .icon{width:29px;min-height:32px}.trace-row .icon svg{width:15px;height:15px}.trace-row .val{font:12px var(--mono);text-align:right;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.trace-row .val sup{font-size:10px;color:var(--dim)}
+.trace .link{font-size:12px;min-height:30px;margin-top:5px}
+.detail{margin-top:18px;padding:22px 25px;overflow:hidden}
+.detail-summary{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.detail-summary h2{font-size:18px}.detail-summary p{font-size:13px;margin-top:4px}
+.detail-body{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;margin-top:16px}
+.detail-body>div{min-width:0}.detail-body h4{margin-bottom:8px}.detail-body p{font-size:13px;line-height:1.75}
+.detail-body .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:11px}
+.detail-body .step{padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}.detail-body .step strong{display:block;margin-bottom:4px}
+.detail-body .step:last-child{border-bottom:0}
+.fine{margin:17px 0;font-size:12px;color:var(--mid);line-height:1.8;overflow-wrap:anywhere}
+footer.wrap{display:flex;align-items:center;justify-content:space-between;color:var(--dim);font-size:12px;border-top:1px solid var(--line);margin-top:26px;padding:18px 0 30px;gap:10px}
+footer b{font:bold 14px Arial;letter-spacing:.03em;color:var(--ink)}
+dialog{border:0;background:#fff;border-radius:18px;box-shadow:0 20px 80px #102f3645;padding:0;max-height:88vh;max-width:min(760px,calc(100vw - 28px));width:100%;color:var(--ink);overscroll-behavior:contain}
+dialog::backdrop{background:#0a222972;backdrop-filter:blur(3px)}
+.modal-head{display:flex;align-items:center;justify-content:space-between;padding:17px 24px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:1}
+#modalBody{padding:21px 24px 25px;overflow-wrap:anywhere}#modalBody p{font-size:14px;line-height:1.8;margin-bottom:12px}#modalBody h3{margin:17px 0 6px}#modalBody h3:first-child{margin-top:0}
+#modalBody .actions{margin-top:16px}.data-input{display:block;width:100%;min-height:215px;resize:vertical;font:13px/1.5 var(--mono);padding:13px;border-radius:9px;border:1px solid var(--line);margin-block:12px}
+.modal-options{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.modal-options button{white-space:normal;justify-content:flex-start;align-items:flex-start;flex-direction:column;gap:6px;text-align:left;padding:16px;background:#f3f7f5;border:1px solid var(--line);border-radius:11px;font-weight:650}
+.modal-options button:hover{border-color:var(--teal)}.modal-options small{font-size:12px;color:var(--mid);line-height:1.5;font-weight:450}
+.scroll-table{overflow:auto;max-width:100%}table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:9px 10px;vertical-align:middle;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-weight:600;color:var(--mid);background:#f4f7f5}.error{color:var(--red);font-size:13px}.good{color:var(--teal)}
+#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;border-radius:12px;padding:12px 20px;z-index:20;font-size:13px;box-shadow:0 4px 18px #092b3328;width:max-content;max-width:90vw}
+.callout{border-radius:10px;padding:15px 17px;margin-block:13px;background:#edf6f1;line-height:1.8;color:var(--ink);font-size:13px}.callout.orange{background:#fbefe7}
+code{font-family:var(--mono);background:#eff3f1;padding:2px 5px;border-radius:4px;font-size:13px;overflow-wrap:anywhere}
+
+.tiny{display:grid;place-items:center}.tiny svg{width:100%;max-height:36px}.missing-note{font-size:12px;color:var(--mid)}
+
+.kicker{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.05em;color:var(--teal);margin-bottom:9px}
+.module{padding:25px 27px}.module p{line-height:1.85;margin-top:12px}.module h2{margin-bottom:12px}.module+.module{margin-top:16px}
+.test-intro{display:grid;grid-template-columns:1.15fr 1fr;gap:18px;align-items:start}.test-intro .module{margin:0}
+.choice{display:flex;padding:14px;gap:10px;border-radius:10px;border:1px solid var(--line);margin-block:12px;align-items:flex-start;cursor:pointer}
+.choice:has(input:checked){border-color:var(--teal);background:#f4faf7}
+input[type=radio]{accent-color:var(--teal);width:17px;height:17px;flex-shrink:0;margin:3px 0 0}
+.choice small{display:block;font-size:13px;color:var(--mid);margin-top:6px;line-height:1.7}
+.test-length,.test-length label{display:flex;align-items:center;gap:8px}.test-length{gap:30px;margin:14px 0 24px}.test-length label{cursor:pointer;font-weight:600}
+.test-length input{margin:0}.setup .kicker:not(:first-child){margin-top:23px}
+.setup .fine{margin-bottom:0}
+.practice-stack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.practice-stack h3{margin:0 0 10px}
+.trial-wrap{max-width:740px;margin:38px auto}.stage{padding:42px 34px}
+.stage .dark{margin:26px 8px 0 0;height:48px}
+.progress{border-radius:8px;background:var(--faint);height:5px;margin:18px 0 28px}
+.progress i{display:block;background:var(--teal);height:100%;border-radius:8px}
+.question-line{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--mid);margin-bottom:14px}
+.trial .description{font-size:13px;color:var(--mid)}
+#trialFig{margin-block:15px}
+.answers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.answers button{font-size:16px;height:50px}
+.answers button:hover{background:var(--mint);border-color:var(--teal)}
+#skip{margin-top:13px}
+@media(max-width:900px){
+  .test-intro,.practice-stack{grid-template-columns:1fr}.practice-stack{max-width:540px;margin-inline:auto}
+  .module{padding:19px}.module p{font-size:13px}
+}
+@media(max-width:550px){
+ .module{padding:14px}.trial-wrap{margin:14px auto}.stage{padding-block:24px}
+ .trial,.stage{padding-inline:11px}.stage h2,.trial h2,.module h2{font-size:18px}
+ .trial .description{font-size:11px}.trial .swatches{gap:10px}
+ .answers{gap:6px}.answers button{font-size:14px;padding:0;height:45px}.trial .question-line{margin-bottom:8px}
+ .choice{padding:13px}.choice small{font-size:12px}.test-length label{min-height:35px}
+}
+
+@media(max-width:1190px){
+  .wrap{width:calc(100% - 52px)}
+  .workbench{grid-template-columns:minmax(0,1.9fr) minmax(330px,1fr);gap:14px}
+  .instrument{gap:17px;padding:14px 16px}.control.second,.hint{padding-left:17px}.control{gap:11px}
+  .view-bar{padding:11px}.tabs{gap:3px}.tabs button{padding:8px 10px}.tabs .separator{margin:0 3px}
+  .legend{padding-inline:15px}.legend .group,.swatches{gap:11px}
+}
+@media(max-width:989px){
+  .wrap{width:calc(100% - 32px)}
+  .mast-grid{min-height:63px;gap:16px}.mast nav{margin-left:8px;gap:21px}
+  .mast-tools{gap:5px}.mast-tools .quiet{padding-inline:9px}
+  .brand strong{font-size:24px}.brand span{font-size:14px}
+  .heading{margin:24px 0 17px;gap:14px}.heading h1{font-size:24px}.heading p{font-size:13px}
+  .source-tools{gap:8px}.scene-picker select{min-width:140px;max-width:200px}.source-tools button{padding-inline:12px}
+  .instrument{flex-wrap:wrap;gap:10px 22px}.control.first{min-width:230px}.hint{border-left:0;font-size:12px;padding-left:0;flex:1 1 72%}.hint br{display:none}.hint b{margin-right:7px}
+  .reset{min-height:30px}.workbench{grid-template-columns:minmax(0,1fr)}.view-bar{padding:12px 17px}.tabs button{padding:8px 15px}
+  .jump{display:inline-flex}.evidence{display:grid;grid-template-columns:1fr 1.15fr;align-items:start}
+  .trace{grid-row:1/3;grid-column:2}.evidence-top,.diagnosis{grid-column:1}.diagnosis{border-bottom:0}.detail-body{grid-template-columns:1fr;gap:15px}
+}
+@media(max-width:740px){
+  .mast-grid{display:grid;grid-template-columns:1fr auto;gap:0;padding-top:9px}
+  .mast nav{grid-row:2;grid-column:1/3;gap:28px;height:44px;margin:0}
+  .mast nav button{font-size:13px}.mast-tools .quiet,.mast-tools .solid{font-size:12px;min-height:34px;padding:0 11px;gap:5px}.mast-tools svg{width:16px;height:16px}
+  .brand{justify-self:start;gap:7px}.brand svg.logo{width:28px;height:26px}.brand span{font-size:14px;padding-left:8px}.brand strong{font-size:23px}
+  .heading{align-items:flex-start;flex-direction:column;gap:12px;margin:18px 0 12px}.heading h1{font-size:23px}.heading p{font-size:12px;margin-top:5px}.source-tools{width:100%}.scene-picker{flex:1}.scene-picker select{width:100%;max-width:100%}
+  .control{gap:9px}.control.first{min-width:190px}.instrument{gap:10px 12px;margin-bottom:13px;padding:13px 14px}
+  .control.second{padding-left:13px}.groupword{display:none}
+  .tabs{justify-content:space-between}.tabs button{padding:8px 10px}.tabs .separator{display:none}
+  .detail{padding:15px}.detail-summary{gap:10px;align-items:start}.detail-summary h2{font-size:16px}
+  .evidence{display:block}.diagnosis{border-bottom:1px solid var(--line)}.trace-row{grid-template-columns:99px minmax(50px,1fr) 59px 34px;min-height:43px}
+  .trace-list{max-height:410px}.trace-row .icon{width:34px;min-height:38px}.trace-row .t-label{font-size:13px}
+  .wrap{width:calc(100% - 26px)}.fine{margin:12px 1px}
+}
+@media(max-width:550px){
+  .wrap{width:calc(100% - 22px)}.paper,.instrument{border-radius:12px}
+  .source-tools button,.select-wrap select{font-size:13px;height:38px;min-height:38px}
+  .instrument{display:grid;grid-template-columns:minmax(0,1fr) auto;position:relative;gap:10px 9px;padding:12px 13px 10px}
+  .control.first{min-width:0;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:8px;row-gap:6px}
+  .control.second{display:grid;grid-template-columns:auto;gap:3px;justify-items:center;padding-left:12px}
+  .control label{font-size:12px}.entry{gap:1px;font-size:15px;min-width:0}.entry span:last-child{font-size:12px}
+  .control input[type=number]{font-size:17px;width:28px;line-height:23px}#threshold{grid-column:1/3;width:calc(100% - 13px);margin:6px 7px 7px}
+  .stepper{height:34px}.stepper button{width:34px;height:34px}
+  .hint{font-size:11.5px;grid-column:1/3;min-width:0;padding-right:31px}.hint b{margin-right:3px}.reset{position:absolute;bottom:4px;right:7px;width:33px;min-height:31px}.reset span{display:none}.reset svg{width:16px}
+  .view-bar{padding:8px}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:3px 5px}
+  .tabs button{font-size:12.5px;padding:7px 2px;min-height:33px;border-radius:6px}
+  .tabs button[data-baseline]{background:#f3f5f3}.tabs button.active{background:var(--ink);color:white}
+  .legend{font-size:11px;padding:10px 11px 1px;gap:6px}.legend .group,.swatches{gap:9px}.sw{gap:4px}.sw i{width:13px;height:10px}
+  .legend .select-wrap select{font-size:11px;min-height:31px;height:31px;padding:0 23px 0 8px}.legend .select-wrap svg{right:5px}
+  #chart{margin-inline:5px}#chartScroll{max-height:560px}
+  #boardBottom{padding:10px 12px 13px;font-size:11.5px}#boardBottom .bar{gap:6px}
+  .jump{border-radius:8px;background:var(--mint);min-height:39px;padding:0 10px;justify-content:space-between;width:100%;margin-top:5px}
+  .detail-summary{flex-wrap:wrap}.detail-summary p,.detail-body p{font-size:12px}.detail-summary .outlined{font-size:12px}
+  .detail-body{gap:12px}.detail-body h4{font-size:13px}.detail{padding:13px;margin-top:14px}
+  .evidence-top{padding:14px 17px 17px}.trace{padding:11px 13px}.trace-row{gap:4px;grid-template-columns:minmax(76px,93px) minmax(42px,1fr) 51px 34px}
+  .modal-head{padding:14px 16px}.modal-head h2{font-size:18px}#modalBody{padding:15px 16px}#modalBody p{font-size:13px}.modal-options{grid-template-columns:1fr}
+  .data-input{font-size:16px}.changes{font-size:12px;padding:10px}
+  footer.wrap{font-size:11px;flex-wrap:wrap;margin-top:18px;gap:4px}
+}
+@media(max-width:365px){
+  .mast-tools .quiet,.mast-tools .solid{padding:0 8px}.mast-tools .quiet svg{display:none}
+  .mast nav{gap:23px}.brand span{font-size:13px}.heading h1{font-size:20px}.heading p{font-size:11.5px}
+  .legend .group,.swatches{gap:7px}.sw{gap:3px}
+  .instrument{padding:9px 10px}.stepper button{width:30px}.control.second{padding-left:8px}
+  .control.first{column-gap:5px}.control label{font-size:11.5px}.hint{font-size:11px}
+  .metrics{gap:13px}.metrics div+div{padding-left:13px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.mast-tools,.mast nav,.instrument,.source-tools,.actions,.tabs,.reset,#boardBottom .pages,.jump,button.icon{display:none!important}.paper,.evidence{break-inside:avoid}body{background:#fff}#chartScroll,.trace-list{overflow:visible;max-height:none}.wrap{width:100%}}
+.heading>div:first-child,.detail-summary>div,.evidence-top,.diagnosis,.trace{min-width:0;max-width:100%;overflow-wrap:anywhere}
+#lab .jump,.diagnosis .actions button{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:left}
+.jump svg{flex-shrink:0}.changes,#modalTitle,.detail-body,.hint,.legend{overflow-wrap:anywhere}
+.entry input#d{flex-shrink:0}.entry #unit{min-width:0}
+.threshold-full{display:block;font-weight:600;color:var(--ink);margin-bottom:3px}
+@media(max-width:550px){
+.long-value .control.first label{display:none}.long-value .entry{grid-column:1 / 3}
+.long-value .entry #unit{display:none}
+}
+
+.labStory,.theory-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.story-text button{margin-top:16px}
+.puzzle{border-radius:12px;background:#f1f5f3;padding:20px}.puzzle .row-flex{flex-wrap:wrap}
+.puzzle .light{background:#d5e9df}.slotrow{display:flex;align-items:center;gap:10px;margin-block:13px}
+.slotrow b{color:var(--mid);font-size:13px;margin-right:5px}.slotrow span{width:70px;height:47px;display:grid;place-items:center;font:bold 19px var(--mono);border-radius:7px}
+.slotrow .empty{background:white;border:1.5px dashed var(--red);color:var(--red);font-size:13px}
+.slotrow .moving{color:#fff;background:var(--blue)}.slotrow .filled{background:var(--teal);color:white}
+#puzzleStatus{font-size:13px}.keylist>div{padding:14px 0;border-bottom:1px solid var(--line)}.keylist b{display:block;color:var(--teal);margin-bottom:4px}.keylist span{font-size:13px;color:var(--mid);line-height:1.75}
+.module details{margin-top:16px;border-radius:9px;background:#f5f7f5;padding:12px 15px}.module summary{font-weight:600}
+.moduleHeading{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.atlasGrid{display:grid;grid-template-columns:222px minmax(0,1fr);gap:26px;margin-top:10px}.atlasGrid nav{display:grid;height:fit-content;gap:3px}
+.atlasGrid nav button{justify-content:start;padding:9px 12px;color:var(--mid);font-size:13px}.atlasGrid nav button span{font:12px var(--mono);width:30px}
+.atlasGrid nav button:hover{background:var(--faint)}.atlasGrid nav button.active{color:white;background:var(--ink)}
+.atlasView{min-width:0;border-radius:12px;background:#f6f8f7;padding:15px}
+#prototype{display:flex;align-items:center;justify-content:safe center;min-height:310px;background:#fff;overflow:auto;border:1px solid var(--line);border-radius:9px}
+#prototype svg{flex-shrink:0;display:block}
+.atlasControls{display:flex;gap:20px;align-items:center;padding:0 0 12px;flex-wrap:wrap}
+.atlasControls label{display:flex;align-items:center;gap:10px;font-size:13px}
+.atlasControls input{accent-color:var(--teal)}
+.atlasControls select{background:#fff;border:1px solid var(--line);border-radius:6px;padding:5px}
+#prototypeCaption{padding:14px 4px 5px}#prototypeCaption p{font-size:13px;margin-top:5px}#prototypeCaption .small{color:var(--mid)}
+.table-gap{margin-top:15px}#geometrySummary{margin-top:10px}#zoomDemo{margin:18px 0}
+.summary-stats{display:flex;gap:40px;padding:13px 0;flex-wrap:wrap}
+.summary-stats b{display:block;font:bold 31px var(--mono);color:var(--teal)}.summary-stats span{font-size:12px;color:var(--mid)}
+@media(max-width:800px){
+  .labStory,.theory-grid,.atlasGrid{grid-template-columns:1fr;gap:14px}.atlasGrid nav{display:none}
+  #research .select-wrap select{font-size:12px;padding-left:10px;padding-right:26px;min-width:0}
+  #research .moduleHeading .actions{gap:6px}.atlasControls{gap:9px}.atlasControls input{width:87px}.atlasControls label{gap:6px;font-size:12px}
+  .atlasView{padding:9px}#prototype{min-height:230px}.puzzle{padding:13px}
+  .summary-stats{gap:15px}.summary-stats b{font-size:23px}
+}
+
+.br-summary{background:var(--ink);color:white;border-radius:10px;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px}
+.br-summary b{margin-left:6px}
+.br-path{display:flex;gap:6px;flex-wrap:wrap;margin:11px 0}
+.br-path span{padding:5px 9px;border-radius:5px;background:#edf2ef;font-size:12px}
+.br-head,.br-row{display:grid;align-items:center;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:6px;text-align:center}
+.br-head{font-size:12px;color:var(--mid);padding:6px 0}
+.br-head b:first-child,.br-name{text-align:left}
+.br-row{padding:7px 0;border-top:1px solid var(--line)}
+.br-name b{display:block;font-size:13px}.br-name span{color:var(--mid);font-size:11px}
+.br-choice{border-radius:7px;display:flex;flex-direction:column;gap:1px;justify-content:center;padding:5px 1px;min-height:50px;position:relative;font-size:12px;overflow-wrap:anywhere;white-space:normal;border:1px solid transparent}
+.br-choice span{font:11px var(--mono);color:var(--ink)}
+.br-choice:hover{border-color:currentColor}
+.br-C{background:#def1e9;color:var(--teal)}.br-P{background:#e4ebfc;color:var(--blue)}.br-X{background:#fbe7de;color:var(--red)}.br-N{background:#edf0ef;color:var(--mid)}
+.br-choice.marked:after{content:'';position:absolute;top:6px;right:5px;width:6px;height:6px;border-radius:50%;background:currentColor}
+.br-void{font-size:11px;color:#85928c}
+@media(max-width:420px){.br-head,.br-row{gap:4px}.br-name b,.br-head{font-size:11px}.br-summary{font-size:12px;padding:10px 9px}.br-choice.marked:after{width:4px;height:4px;top:4px;right:4px}}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden">
+<defs>
+<symbol id="i-mark" viewBox="0 0 38 32"><path fill="currentColor" stroke="none" d="M0 2h14v7H0zM0 12h14v7H0zM0 22h14v7H0zM20 2h18v7H20zM20 12h12v7H20zM20 22h5v7h-5z"/><path d="M17 0v31" stroke-width="1.6"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></symbol>
+<symbol id="i-left" viewBox="0 0 24 24"><path d="M14.5 5L8 12l6.5 7"/></symbol>
+<symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l6.5 7-6.5 7"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18L18 6"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M4 5h6l2 2h8v12H4zM12 16v-6m-3 3 3-3 3 3"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4.6 2.6c-1.1.6-1.6.9-1.6 2.4m0 2.5v.2"/></symbol>
+<symbol id="i-reset" viewBox="0 0 24 24"><path d="M5 9a7.8 7.8 0 1 1 0 6M4 4v6h6"/></symbol>
+<symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6"/></symbol>
+<symbol id="i-add" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="i-sub" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12Q12-3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-hidden" viewBox="0 0 24 24"><path d="M3 3l18 18M2 12Q12-3 22 12Q12 27 2 12Z"/></symbol>
+<symbol id="i-go" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="i-focus" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-audit" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></symbol>
+<symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 7h16m-4-4 4 4-4 4M20 17H4m4-4-4 4 4 4"/></symbol>
+</defs>
+</svg>
+<header class="mast">
+  <div class="wrap mast-grid">
+    <button class="brand" data-page="lab" aria-label="反转尺实验台"><svg class="logo"><use href="#i-mark"/></svg><strong>RIFT</strong><span>反转尺</span></button>
+    <nav aria-label="主导航"><button data-page="lab" class="active">实验台</button><button data-page="research">原理与验证</button><button data-page="blind">个人盲测</button></nav>
+    <div class="mast-tools">
+      <button class="quiet" id="help"><svg><use href="#i-help"/></svg>怎么读</button>
+      <button class="solid" id="export"><svg><use href="#i-download"/></svg>导出</button>
+    </div>
+  </div>
+</header>
+<noscript>请在支持 JavaScript 的浏览器里打开这一文件。系统的附件预览可能禁止脚本。</noscript>
+<main class="wrap">
+<section id="lab">
+  <div class="heading">
+    <div><h1 id="headline"></h1><p id="subline"></p></div>
+    <div class="source-tools">
+      <label class="select-wrap scene-picker"><svg><use href="#i-database"/></svg><select aria-label="测试情境" id="scene"></select><svg><use href="#i-down"/></svg></label>
+      <button id="import" class="outlined" title="检查、编辑或导入 JSON"><svg><use href="#i-file"/></svg>数据</button>
+    </div>
+  </div>
+  <section class="instrument" aria-label="判定规则">
+    <div class="control first">
+      <label for="d">变化门槛</label>
+      <div class="entry"><span>±</span><input id="d" inputmode="decimal" type="number" min="0" max="1000000" step="any" aria-label="变化门槛"><span id="unit">ms</span></div>
+      <input id="threshold" aria-label="拖动变化门槛" type="range" min="0" max="20" step="1" value="4">
+    </div>
+    <div class="control second">
+      <label for="r">任意剔除</label>
+      <div class="stepper"><button id="minus" aria-label="少剔除一组"><svg><use href="#i-sub"/></svg></button><input type="number" id="r" min="0" max="7" inputmode="numeric" aria-label="剔除预算"><button id="plus" aria-label="多剔除一组"><svg><use href="#i-add"/></svg></button></div>
+      <span class="groupword">组</span>
+    </div>
+    <div class="hint" id="rule"></div>
+    <button class="quiet reset" id="reset" title="恢复当前情境初始值" aria-label="恢复当前情境初始值"><svg><use href="#i-reset"/></svg><span>复位</span></button>
+  </section>
+  <div class="changes" id="changes" hidden></div>
+  <div class="workbench">
+    <section class="paper board" aria-label="图形对照">
+      <div class="view-bar">
+        <div id="view-tabs" class="tabs" role="group" aria-label="切换显示方案"></div>
+      </div>
+      <div id="legend" class="legend"></div>
+      <div id="chartScroll"><div id="chart"></div></div>
+      <div id="boardBottom"></div>
+    </section>
+    <aside id="evidence" class="paper evidence" aria-label="工况追查" tabindex="-1"></aside>
+  </div>
+  <section class="paper detail" id="detail"></section>
+  <div id="source-note" class="fine"></div>
+</section>
+<section id="research" hidden></section>
+<section id="blind" hidden></section>
+</main>
+<footer class="wrap"><span><b>RIFT</b> &nbsp; 反转尺 · 离线视觉实验室</span><span>版本 1.0 &nbsp; / &nbsp; 数据只在本机处理</span></footer>
+<dialog id="modal" aria-labelledby="modalTitle">
+  <div class="modal-head"><h2 id="modalTitle"></h2><button class="icon" id="dismiss" aria-label="关闭"><svg><use href="#i-close"/></svg></button></div>
+  <div id="modalBody"></div>
+</dialog>
+<div role="status" id="toast" hidden></div>
+<script>/* RIFT | 反转尺. MIT. No dependencies. CommonJS and plain scripts. */
+(function(root, factory) {
+  const api = factory()
+  if (typeof module === 'object' && module.exports) module.exports = api
+  else root.Rift = api
+})(typeof globalThis==='object'?globalThis:this, function(){
+  'use strict'
+  const labels = {C:'必有', P:'可有', X:'误配', N:'未达', M:'无数据'}
+  const check = (ok,why) => {if(!ok) throw new RangeError(why)}
+  const number = x=> typeof x==='number' && Number.isFinite(x) && Math.abs(x)<=1e6
+  const label = (x,n=60)=> typeof x==='string' && !!x.trim() && [...x].length<=n &&
+    !/[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069]/.test(x)
+  const desc = (a,b)=>b-a
+  const sum = a=>a.reduce((x,y)=>x+y,0)
+  function checkAt(d,r){
+    check(number(d)&&d>=0,'阈值须是 0 到 1000000 的数')
+    check(Number.isSafeInteger(r)&&r>=0&&r<512,'剔除预算须为 0 到 511 的整数')
+  }
+  function checkCells(cells) {
+    check(Array.isArray(cells)&&cells.length>0&&cells.length<=512,'每行需要 1–512 个工况')
+    for(let i=0;i<cells.length;i++){
+      const a=cells[i]
+      if(a===null) continue
+      check(Array.isArray(a) && (a.length===3||a.length===4) &&
+        number(a[0])&&number(a[1])&&number(a[2])&&a[0]<=a[1]&&a[1]<=a[2]&&
+        (a.length===3 || (Number.isSafeInteger(a[3])&&a[3]>0&&a[3]<=1e6)),
+        '第 '+(i+1)+' 个工况应为 [下界, 估计, 上界, 正整数代价]，前三项须递增，或用 null 表示缺失')
+    }
+    return cells
+  }
+  // Optional packed v1 IR. One non-negative integer per non-missing cell.
+  // A four-integer key stores scale, common low endpoint, width radix and fee radix.
+  function unpacker(p){
+    check(Array.isArray(p)&&p.length===4&&p.every(Number.isSafeInteger),'压缩键应为四个整数')
+    const [f,o,b,k]=p
+    check([1,10,100,1000,10000,100000,1000000].includes(f)&&Math.abs(o)<=1e6*f&&b>0&&b<=2e6*f+1&&k>0&&k<=1e6,'压缩键超出范围')
+    return code=>{
+      if(code===null)return null
+      check(Number.isSafeInteger(code)&&code>=0,'压缩码必须为非负安全整数或 null')
+      const fee=code%k+1,u=(code-fee+1)/k
+      const right=u%b,t=(u-right)/b,left=t%b,l=(t-left)/b+o
+      check(Number.isSafeInteger(l+left+right),'压缩码越界')
+      return [l/f,(l+left)/f,(l+left+right)/f,fee]
+    }
+  }
+  // Canonical short IR. Return a copy with only supported keys.
+  function parse(input){
+    const ir=typeof input==='string'?JSON.parse(input):input
+    check(ir && ir.v===1, '需要版本 v=1 的 RIFT JSON')
+    const {g,rows,at=[0,0],unit='u',title='自定义数据',measure='效应',view='fold',axis='auto',focus=0,source='导入 · 来源自述',note=''}=ir
+    check(label(title,64)&&label(unit,12)&&label(measure,64)&&label(source,100)&&
+      (note===''||label(note,240)),'标题、单位、指标、来源或说明长度不符')
+    check(Array.isArray(g)&&g.length>=1&&g.length<=512&&g.every(s=>label(s,48))&&new Set(g).size===g.length,'需要 1–512 个不重名的工况')
+    check(Array.isArray(rows)&&rows.length>=1&&rows.length<=500,'需要 1–500 行数据')
+    check(Array.isArray(at)&&at.length===2,'at 应为 [阈值, 剔除预算]')
+    checkAt(...at)
+    check(at[1]<g.length,'剔除预算应小于工况总数')
+    check(['fold','forest','heat','table','count','plan'].includes(view),'未知视图')
+    check(['auto','linear','log','window','rank'].includes(axis),'未知横轴')
+    check(Number.isInteger(focus)&&focus>=0&&focus<rows.length,'选中行超出范围')
+    const decode=ir.p===undefined?x=>x&&Array.isArray(x)?x.slice():x:unpacker(ir.p)
+    const copy=rows.map((row,i)=>{
+      check(Array.isArray(row)&&row.length===g.length+1&&label(row[0],60),'第 '+(i+1)+' 行名称或工况数不对')
+      try { return [row[0], ...checkCells(row.slice(1).map(decode))] }
+      catch(e) {throw new RangeError(row[0]+' · '+e.message)}
+    })
+    check(new Set(copy.map(row=>row[0])).size===rows.length,'行名需要唯一')
+    return {v:1,title,measure,unit,source,note,at:[...at],view,axis,focus,g:[...g],rows:copy}
+  }
+  function compact(input){
+    const o=parse(input)
+    for(const [key,defaultValue] of Object.entries({view:'fold',axis:'auto',focus:0,note:'',measure:'效应',title:'自定义数据',unit:'u',source:'导入 · 来源自述'}))
+      if(o[key]===defaultValue) delete o[key]
+    o.rows.forEach(row=>row.slice(1).forEach(a=>{if(a&&a[3]===1)a.pop()}))
+    return JSON.stringify(o)
+  }
+  function pack(input){
+    const plain=compact(input),ir=JSON.parse(plain)
+    const cells=ir.rows.flatMap(row=>row.slice(1)).filter(Boolean)
+    if(!cells.length)return plain
+    const f=[1,10,100,1000,10000,100000,1000000].find(f=>cells.every(a=>
+      a.slice(0,3).every(x=>Math.round(x*f)/f===x)))
+    if(!f)return plain
+    const scaled=a=>a.slice(0,3).map(x=>Math.round(x*f))
+    let o=Infinity,b=1,k=1
+    for(const a of cells){
+      const [l,x,u]=scaled(a)
+      o=Math.min(o,l);b=Math.max(b,x-l+1,u-x+1);k=Math.max(k,a[3]??1)
+    }
+    for(const row of ir.rows)for(let i=1;i<row.length;i++){
+      if(!row[i])continue
+      const [l,x,u]=scaled(row[i]),fee=row[i][3]??1
+      const code=(((l-o)*b+(x-l))*b+(u-x))*k+(fee-1)
+      if(!Number.isSafeInteger(code))return plain
+      row[i]=code
+    }
+    ir.p=[f,o,b,k]
+    const out=JSON.stringify(ir)
+    if(out.length>=plain.length||compact(out)!==plain)return plain
+    return out
+  }
+  // Per-condition alphabet. A/B are known +/−, a/b are possible one-way,
+  // ? is available to either side but may be used only ONCE.
+  function letter(a,d){
+    if(!a) return '_'
+    const [l,,u]=a
+    if(l>d) return 'A'
+    if(u< -d) return 'B'
+    if(u>d) return l< -d?'?':'a'
+    return l< -d?'b':'.'
+  }
+  // Descending projections form a reusable threshold index. No interpolation.
+  function index(cells){
+    checkCells(cells)
+    const obs=cells.filter(Boolean)
+    const rank=f=>obs.map(f).sort(desc)
+    const cp=rank(a=>a[0]),cn=rank(a=>-a[2]),pp=rank(a=>a[2]),pn=rank(a=>-a[0]),u=rank(a=>Math.max(-a[0],a[2]))
+    const kth=(s,i)=>Math.max(0,s[i]||0)
+    function slice(r){
+      checkAt(0,r)
+      const G=Math.min(kth(cp,r),kth(cn,r))
+      const S=Math.min(kth(pp,r),kth(pn,r))
+      const U=kth(u,2*r+1),P=Math.min(S,U)
+      return {r,G,P,S,U}
+    }
+    function depth(d){
+      checkAt(d,0)
+      const count=a=>{let lo=0,hi=a.length;while(lo<hi){const m=(lo+hi)>>1;if(a[m]>d)lo=m+1;else hi=m}return lo}
+      const a=count(cp),b=count(cn),p=count(pp),n=count(pn),v=count(u)
+      const g=Math.min(a,b),s=Math.min(p,n)
+      return {a,b,p,n,v,g,h:Math.min(s,Math.floor(v/2)),s}
+    }
+    const m=obs.length
+    return {slice,depth,m,missing:cells.length-m,range:u[0]||0,
+      all:(n=cells.length)=>Array.from({length:Math.min(cells.length,n)},(_,r)=>slice(r))}
+  }
+  function classify(q,d,m){
+    return !m?'M':d<q.G?'C':d<q.P?'P':d<q.S?'X':'N'
+  }
+  function inspect(cells,d=0,r=0){
+    checkAt(d,r)
+    const ix=index(cells),q=ix.slice(r),c=ix.depth(d),k=r+1
+    const marks=cells.map(a=>letter(a,d))
+    const state=classify(q,d,ix.m)
+    const critical=[]
+    if(state==='C') marks.forEach((s,i)=>{if((s==='A'&&c.a===k)||(s==='B'&&c.b===k))critical.push(i)})
+    const gap=Math.max(0,k-c.p,k-c.n,2*k-c.v)
+    return {state,d,r,k,marks,critical,gap,...c,...q,m:ix.m,missing:ix.missing,range:ix.range}
+  }
+  // A min-cost quota matching for a *favourable* resolution, not an expected utility.
+  function plan(cells,d=0,r=0){
+    const t=inspect(cells,d,r),{marks,k}=t
+    if(t.gap>0)return null
+    const ids=s=>marks.map((c,i)=>s.includes(c)?i:-1).filter(i=>i>=0)
+    const pos=ids('A').sort((i,j)=>cells[j][0]-cells[i][0]).slice(0,k)
+    const neg=ids('B').sort((i,j)=>cells[i][2]-cells[j][2]).slice(0,k)
+    const jp=k-pos.length,jn=k-neg.length,w=jn+1
+    const dp=Array((jp+1)*w).fill(null)
+    dp[0]={cost:0,prev:null}
+    if(jp+jn>0) for(const i of ids('ab?')){
+      const fee=cells[i][3]??1
+      const add=(to,from,side)=>{
+        const prev=dp[from]
+        if(prev && (!dp[to] || dp[to].cost>prev.cost+fee))
+          dp[to]={i,side,fee,cost:prev.cost+fee,prev}
+      }
+      // Descending traversal makes both transitions use the previous item set.
+      for(let p=jp;p>=0;p--) for(let n=jn;n>=0;n--){
+        const j=p*w+n
+        if(p&&marks[i]!=='b') add(j,j-w,'+')
+        if(n&&marks[i]!=='a') add(j,j-1,'-')
+      }
+    }
+    let node=dp[dp.length-1]
+    if(!node)throw new Error('不可达的配额')
+    const cost=node.cost,checks=[]
+    while(node.prev){
+      const {i,fee,side}=node
+      checks.push({i,fee,side})
+      ;(side==='+'?pos:neg).push(i)
+      node=node.prev
+    }
+    checks.sort((a,b)=>a.fee-b.fee||a.i-b.i)
+    return {cost,pos,neg,checks}
+  }
+  // Permanently remove the specified groups from the current analysis only.
+  function without(cells,removed=[]){
+    const mask=new Set(removed)
+    return cells.map((a,i)=>mask.has(i)?null:a)
+  }
+  const sym={A:'↑',B:'↓',a:'+',b:'−','?':'±','.':'·',_:'∅'}
+  const meaning={A:'确定正向',B:'确定负向',a:'仅可正向',b:'仅可负向','?':'两侧皆可，限用一次','.':'两侧均未达',_:'缺失'}
+  return {version:'1.0.0',labels,sym,meaning,parse,compact,pack,checkCells,index,letter,inspect,classify,plan,without}
+})
+
+;
+/* RIFT | Follow one measurement at a time, always at the original threshold.
+   Exact conditioning on a sign class for this fixed query. No posterior probabilities. */
+(function(root,factory){
+ if(typeof module==='object'&&module.exports)module.exports=factory(require('./rift'))
+ else root.RiftBranch=factory(root.Rift)
+})(typeof globalThis==='object'?globalThis:this,function(R){
+  'use strict'
+  const directions={a:['+','0'],b:['0','-'],'?':['+','0','-']}
+  function reveal(cells,d,i,side){
+    const a=cells[i],mark=R.letter(a,d)
+    if(!directions[mark]?.includes(side))throw Error('该工况没有这个未决方向')
+    const point=side==='+'?a[2]:side==='-'?a[0]:Math.max(a[0],Math.min(0,a[2]))
+    const next=cells.slice()
+    next[i]=[point,point,point,a[3]??1]
+    return next
+  }
+  function walk(cells,d,r,path=[]){
+    R.inspect(cells,d,r)
+    if(!Array.isArray(path))throw Error('推演路径需要数组')
+    let current=cells,spent=0
+    const history=[]
+    for(const decision of path){
+      if(!Array.isArray(decision)||decision.length!==2||!Number.isInteger(decision[0]))throw Error('需要 [工况编号, 方向]')
+      const [i,side]=decision
+      if(R.inspect(current,d,r).state!=='P')throw Error('当前结论已确定')
+      current=reveal(current,d,i,side)
+      const fee=cells[i][3]??1
+      spent+=fee
+      history.push({i,side,fee})
+    }
+    const {state}=R.inspect(current,d,r)
+    const best=R.plan(current,d,r),rows=[]
+    if(state==='P'){
+      const marks=current.map(a=>R.letter(a,d))
+      marks.forEach((mark,i)=>{
+        if(!directions[mark])return
+        const fee=current[i][3]??1
+        const outcomes=directions[mark].map(side=>{
+          const next=reveal(current,d,i,side)
+          const result=R.inspect(next,d,r)
+          const cost=R.plan(next,d,r)?.cost??null
+          return {side,state:result.state,cost,total:cost===null?null:spent+fee+cost}
+        })
+        const selected=best.checks.find(c=>c.i===i)?.side??null
+        const inert=outcomes.every(o=>o.state===state&&o.cost===best.cost)
+        rows.push({i,fee,selected,inert,outcomes})
+      })
+      rows.sort((a,b)=>Number(!!b.selected)-Number(!!a.selected)||Number(a.inert)-Number(b.inert)||a.fee-b.fee||a.i-b.i)
+    }
+    return {d,r,state,history,spent,best,rows}
+  }
+  return {walk}
+})
+
+;
+/* Independent alternatives. No calls into rift.js. Used by controls and tests. */
+(function(root,factory){
+  const api=factory()
+  if(typeof module==='object'&&module.exports)module.exports=api
+  else root.RiftRef=api
+})(typeof globalThis==='object'?globalThis:this,function(){
+  'use strict'
+  function tags(cells,d,inclusive=false){
+    const ok=inclusive?x=>x>=d:x=>x>d
+    return cells.map(a=>{
+      if(!a)return '_'
+      const [l,,u]=a
+      if(ok(l))return 'A'
+      if(ok(-u))return 'B'
+      if(ok(-l)&&ok(u))return '?'
+      if(ok(-l))return 'b'
+      if(ok(u))return 'a'
+      return '.'
+    })
+  }
+  function capacity(seq){
+    let p=0,n=0,left=0,right=0,either=0,m=0
+    for(const z of seq){
+      if(z==='_')continue
+      m++
+      if(z==='A')p++
+      if(z==='B')n++
+      if(z==='a')left++
+      if(z==='b')right++
+      if(z==='?')either++
+    }
+    const g=Math.min(p,n)
+    let x=p+left,y=n+right
+    const s=Math.min(x+either,y+either)
+    // Exchange argument: put each flexible member on the smaller side.
+    for(let i=0;i<either;i++) if(x<=y)x++;else y++
+    return {g,h:Math.min(x,y),s,m}
+  }
+  function state(c,r){
+    if(!c.m)return 'M'
+    if(c.g>=r+1)return 'C'
+    if(c.h>=r+1)return 'P'
+    if(c.s>=r+1)return 'X'
+    return 'N'
+  }
+  function prefix(a){
+    const p=[0]
+    for(const x of a.sort((a,b)=>a-b))p.push(p[p.length-1]+x)
+    return p
+  }
+  // Independent of quota DP. Enumerate counts drawn from each exclusive pool.
+  function price(z,costs,k){
+    const pools={a:[],b:[],'?':[]}
+    let p=k,n=k
+    z.forEach((a,i)=>{
+      if(a==='A')p--
+      else if(a==='B')n--
+      else if(pools[a])pools[a].push(costs[i]??1)
+    })
+    p=Math.max(p,0);n=Math.max(n,0)
+    const plus=prefix(pools.a),minus=prefix(pools.b),flex=prefix(pools['?'])
+    let best=Infinity
+    for(let i=0;i<=p&&i<plus.length;i++) for(let j=0;j<=n&&j<minus.length;j++){
+      const e=p+n-i-j
+      if(e<flex.length)best=Math.min(best,plus[i]+minus[j]+flex[e])
+    }
+    return Number.isFinite(best)?best:null
+  }
+  // Sweep descending positive boundaries, admitting tied endpoints together.
+  function frontier(cells,limit=cells.length){
+    const cuts=Array.from(new Set(cells.flatMap(a=>a?[Math.abs(a[0]),Math.abs(a[2])]:[]))).filter(x=>x>0).sort((a,b)=>b-a)
+    const band=Array.from({length:limit},(_,r)=>({r,G:0,P:0,S:0}))
+    let i=0,j=0,k=0
+    for(const t of cuts){
+      const {g,h,s}=capacity(tags(cells,t,true))
+      while(i<Math.min(limit,g))band[i++].G=t
+      while(j<Math.min(limit,h))band[j++].P=t
+      while(k<Math.min(limit,s))band[k++].S=t
+      if(i===limit)break
+    }
+    return band
+  }
+  function table(cells,d,r){
+    const z=tags(cells,d),c=capacity(z),bands=frontier(cells,Math.max(cells.length,r+1))
+    return {...c,...bands[r],state:state(c,r),cost:price(z,cells.map(a=>a&&a[3]),r+1),bands,z}
+  }
+  return {tags,capacity,state,price,frontier,table}
+})
+
+;
+/* Deterministic synthetic data. No network and no user files. */
+(function(root,factory){
+  const api=factory()
+  if(typeof module==='object'&&module.exports)module.exports=api
+  else root.RiftGen=api
+})(typeof globalThis==='object'?globalThis:this,function(){
+  'use strict'
+  function rng(seed){
+    let a=seed>>>0
+    return function(){
+      let t=a+=0x6D2B79F5
+      t=Math.imul(t^t>>>15,t|1)
+      t^=t+Math.imul(t^t>>>7,t|61)
+      return ((t^t>>>14)>>>0)/4294967296
+    }
+  }
+  const families=['symmetric','skew','heavy','bimodal','ties','wide','missing','same']
+  function sample(seed,m=8,family='symmetric',noise=1){
+    const u=rng(seed),z=()=>u()+u()+u()+u()-2,integer=n=>Math.floor(u()*n)
+    const cells=[]
+    for(let i=0;i<m;i++){
+      if(u()<(family==='missing'?.52:.045)){cells.push(null);continue}
+      let x=10*z(),w=2+u()*5,b=u()*2
+      switch(family){
+        case 'skew':x=8*(-Math.log(Math.max(u(),1e-8))-0.6);b=u()*5;break
+        case 'heavy':x=4*z()/Math.max(.055,u());if(u()<.12)w*=6;break
+        case 'bimodal':x=(u()<.48?-11:11)+4*z();break
+        case 'ties':x=(integer(7)-3)*4;w=4;b=0;break
+        case 'wide':x=5*z();w=(i%3===0?1:11)+6*u();break
+        case 'same':x=4+10*u();w=1+u()*3;break
+      }
+      x=Math.round(x)||0
+      const a=Math.round((w+b)*noise),c=Math.round(w*noise)
+      cells.push([x-a,x,x+c,1+integer(6)])
+    }
+    return cells
+  }
+  const source='合成 · 情境演示'
+  const builtins=[
+   {v:1,title:'服务延迟',measure:'改动后 − 改动前',unit:'ms',at:[4,1],source,
+    note:'同一改动在不同负载和网络下，正数表示变慢，负数表示变快。区间为给定的工程容差，代价单位为机时。每一列是一个独立查验对象。',
+    g:['近端轻载','近端高载','远端轻载','远端高载','跨区峰值','弱网重试','冷启动','长连接'],
+    rows:[
+      ['连接复用',[9,12,15,3],[7,10,12,2],[3,6,9,4],[-16,-13,-10,3],[-9,-7,-5,2],[-10,-6,-3,1],[1,2,3,2],null],
+      ['请求合并',[10,12,15,2],[2,8,11,4],[-14,-11,-9,2],[-13,-9,-6,3],[-8,-5,1,3],[-7,-2,8,1],[1,3,6,2],null],
+      ['提前预取',[8,11,14,2],[-12,-10,-7,4],[-10,1,12,3],[0,1,3,2],[-2,0,2,1],null,[-1,0,1,2],[0,2,3,4]],
+      ['动态分片',[-19,-16,-13,2],[-16,-13,-10,3],[-9,-7,-5,1],[12,15,18,3],[9,11,14,1],[6,8,11,4],[2,5,9,1],[-3,0,3,2]],
+      ['缓存预热',[-13,-9,-6,4],[-8,-7,-5,2],[-11,-8,-4,1],[6,9,13,4],[1,2,3,3],[-2,-1,1,2],[-1,0,2,2],[-3,-1,1,3]],
+      ['增量压缩',[-16,-14,-11,2],[-15,-11,-9,2],[-7,-5,-2,1],[-9,-7,-4,2],[-9,-5,1,3],[-5,-2,3,1],[-3,0,2,3],[-4,-1,2,6]],
+      ['队列限流',[7,10,13,3],[4,8,12,4],[-14,-9,-7,4],[-10,-6,-4,1],[0,2,4,5],[-3,0,3,2],[-6,0,6,3],[-1,0,2,2]]
+    ]},
+   {v:1,title:'街区降温',measure:'改造后 − 改造前',unit:'0.1℃',at:[3,0],source,
+    note:'模拟街区表面温度变化，1 单位等于 0.1℃。负数表示降温，正数表示升温。区间仅表示输入范围，复核成本为一次巡检的相对工时。无真实地理对应。',
+    g:['北街','沿河','高架下','广场','旧巷','西站'],
+    rows:[
+      ['铺面增亮',[-12,-10,-8,4],[-8,-5,-1,1],[4,5,7,2],[3,6,9,3],[-7,-6,-4,2],[0,1,3,2]],
+      ['增加树冠',[-21,-17,-14,3],[-14,-11,-6,1],[-13,-9,-4,2],[-12,-9,-6,4],[-6,-4,1,2],null],
+      ['遮阳棚',[-7,-6,-4,2],[-12,-8,-6,2],[2,5,7,4],[-4,0,6,1],null,[-1,0,1,4]],
+      ['通风廊道',[0,2,3,3],[-9,-1,8,2],[-2,-1,1,2],[0,0,2,4],null,[0,1,1,1]],
+      ['蓄水铺面',[-6,-4,-3,1],[4,7,12,2],[-7,-6,-4,1],[2,6,11,2],[-12,-10,-5,3],[6,7,12,2]]
+    ]},
+   {v:1,title:'课程练习',measure:'新练习 − 原练习',unit:'分',at:[2,1],source,
+    note:'模拟不同练习方法在六个班的变化，正数为提升，负数为下降。每次补测成本按课时计。分班差异、共同干预和测量偏差都可能改变解释。',
+    g:['甲班','乙班','丙班','丁班','戊班','己班'],
+    rows:[
+     ['交错练习',[2,4,6,3],[4,6,8,2],[1,2,5,1],[-7,-5,-3,2],[-6,-4,-2,1],[-3,0,5,1]],
+     ['分段反馈',[-7,-6,-4,1],[-5,-4,-3,2],[3,6,8,2],[5,7,10,1],[2,3,5,4],[1,3,4,1]],
+     ['课前测验',[3,4,5,1],[4,5,7,3],[1,5,9,1],[1,4,6,1],[0,4,6,2],null],
+     ['同伴点评',[-6,-4,-3,3],[4,6,9,1],null,[-1,0,1,3],[-8,-1,5,2],[-1,0,2,1]],
+     ['限时练习',[4,6,7,1],[0,3,6,2],[-7,-3,-1,2],[-8,-6,-3,3],[-2,0,2,1],[-4,0,5,4]]
+    ]},
+   {v:1,title:'边界反例',measure:'有符号变化',unit:'u',at:[4,0],source,
+    note:'特意放入相等端点、缺失、单一宽区间、匹配冲突和极端值。把预算从 0 改成 1，观察“仅三人”一行。所有判定用严格大于。',
+    g:['A','B','C','D','E','F'],
+    rows:[
+     ['单一宽窗',[-12,0,12,1],[0,0,0,2],null,null,null,null],
+     ['仅三人',[6,9,11,2],[-12,-8,-5,1],[-10,0,9,1],null,[0,0,0,1],[-2,0,2,1]],
+     ['恰好相等',[4,4,4,2],[-4,-4,-4,1],null,null,null,null],
+     ['精细边界',[4.01,4.02,4.03,1],[-4.03,-4.02,-4.01,1],[3.99,4,4,1],null,null,null],
+     ['分配陷阱',[-9,0,10,1],[3,4,9,2],[-10,-5,0,6],null,null,null],
+     ['完全缺失',null,null,null,null,null,null],
+     ['离群尺度',[-120,-115,-110,5],[6,6,7,1],[5,6,8,1],[-8,-6,-5,2],[-1,0,1,4],null],
+     ['同向变化',[5,6,9,1],[6,9,12,2],[2,5,7,2],[1,4,7,3],[0,1,2,4],null]
+    ]}
+  ]
+  function stress(seed=76337,m=32,n=40,noise=1){
+    return {v:1,title:n+' × '+m+' 压力样本',measure:'模拟变化',unit:'u',source:'合成 · seed '+seed,
+      note:'对称、偏态、重尾、双峰、并列、宽区间、缺失、同向八种机制循环出现。代价为相对单位。测量尺度保持一致。',at:[4,Math.min(2,m-1)],
+      g:Array.from({length:m},(_,i)=>'场景 '+String(i+1).padStart(2,'0')),
+      rows:Array.from({length:n},(_,i)=>[['对称','偏态','重尾','双峰','并列','宽窗','缺失','同向'][i%8]+' '+String(i+1).padStart(2,'0'),...sample(seed+i*17,m,families[i%8],noise)])}
+  }
+  return {builtins,stress,rng,families,sample}
+})
+
+;
+/* RIFT primitive display list. All dimensions are CSS pixels. */
+(function(root,factory){
+  const api=factory()
+  if(typeof module==='object'&&module.exports)module.exports=api
+  else root.RiftDraw=api
+})(typeof globalThis==='object'?globalThis:this,function(){
+  'use strict'
+  const palette={
+    ink:'#132F35', mid:'#4E6469', dim:'#65777A', line:'#DBE3E0', faint:'#EBEFED',
+    paper:'#FFFFFF',fog:'#F6F8F7', selected:'#E8F4EF',
+    C:'#007A69', P:'#365EB3',X:'#B9401F', N:'#5C6D73', M:'#718086',
+    softC:'#DEF1E9',softP:'#E4EBFC',softX:'#FBE7DE',softN:'#EDF0EF',softM:'#F4F4F1',
+    bandC:'#007A69',bandP:'#A8BFEE',bandX:'#F6B08B',hatchP:'#547CCC',hatchX:'#BE472B'
+  }
+  function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'})[c])}
+  const fix=v=>Math.round(v*10000)/10000
+  // Conservative approximation for CJK and Latin labels, applied before text reaches either backend.
+  const em=s=>[...String(s)].reduce((t,c)=>t+(/[\u0000-\u007F]/.test(c)?(/[il.,: !|]/.test(c)?.31:/[MW@]/.test(c)?.98:.64):1.02),0)
+  function fit(s,w,sz){
+    s=String(s)
+    if(em(s)*sz<=w)return s
+    let a=''
+    for(const c of s){if(em(a+c+'…')*sz>w)return a+'…';a+=c}
+    return a
+  }
+  function fmt(v,n=6){
+    const s=String(v)
+    if(s.length<=n)return s
+    return '≈'+Number(v).toPrecision(Math.max(1,n-3))
+  }
+  class Scene {
+    constructor(w,h,title='RIFT'){
+      if(!(Number.isFinite(w)&&w>0&&Number.isFinite(h)&&h>0))throw new Error('Invalid scene size')
+      this.w=w;this.h=h;this.title=title;this.e=[]
+    }
+    box(x,y,w,h,f,tag='',radius=0){
+      this.e.push({t:'r',x,y,w:Math.max(0,w),h:Math.max(0,h),f,tag,radius})
+    }
+    line(x,y,X,Y,f=palette.line,b=1,tag='',dash=false){this.e.push({t:'l',x,y,X,Y,f,b,tag,dash})}
+    dot(x,y,r,f,tag=''){this.e.push({t:'c',x,y,r,f,tag})}
+    text(x,y,s,size=13,f=palette.ink,anchor='start',weight=500,tag='',max=Infinity){
+      const value=String(s)
+      this.e.push({t:'t',x,y,s:fit(value,max,size),size,f,anchor,weight,tag})
+    }
+    hatch(x,y,w,h,cross=false){
+      const color=cross?palette.hatchX:palette.hatchP
+      for(let a=0;a<w+h;a+=cross?8:6){
+        const x0=Math.max(0,a-h),x1=Math.min(w,a)
+        if(x1<=x0)continue
+        this.line(x+x0,y+a-x0,x+x1,y+a-x1,color,cross?1.25:1)
+        if(cross)this.line(x+x0,y+h-a+x0,x+x1,y+h-a+x1,color,1.1)
+      }
+    }
+    put(s,x,y,prefix=''){
+      for(const elem of s.e){
+        const a={...elem,x:elem.x+x,y:elem.y+y,tag:elem.tag?prefix+elem.tag:''}
+        if(a.t==='l'){a.X+=x;a.Y+=y}
+        this.e.push(a)
+      }
+      return this
+    }
+    svg(opts={}){
+      const {w,h,title,e}=this
+      const head='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'" role="img" aria-label="'+esc(title)+'" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" style="font-variant-numeric:tabular-nums;'+(opts.fluid?'width:100%;height:auto;display:block;':'')+'"><title>'+esc(title)+'</title>'
+      let body=''
+      for(const p of e){
+        const tag=p.tag?' data-slot="'+esc(p.tag)+'"':''
+        const x=fix(p.x),y=fix(p.y),f=esc(p.f)
+        if(p.t==='r')body+='<rect x="'+x+'" y="'+y+'" width="'+fix(p.w)+'" height="'+fix(p.h)+'" rx="'+(p.radius||0)+'" fill="'+f+'"'+tag+'/>'
+        if(p.t==='c')body+='<circle cx="'+x+'" cy="'+y+'" r="'+fix(p.r)+'" fill="'+f+'"'+tag+'/>'
+        if(p.t==='l')body+='<line x1="'+x+'" y1="'+y+'" x2="'+fix(p.X)+'" y2="'+fix(p.Y)+'" stroke="'+f+'" stroke-width="'+fix(p.b)+'"'+(p.dash?' stroke-dasharray="3 3"':'')+tag+'/>'
+        if(p.t==='t')body+='<text x="'+x+'" y="'+y+'" text-anchor="'+p.anchor+'" font-size="'+p.size+'" font-weight="'+p.weight+'" fill="'+f+'"'+tag+'>'+esc(p.s)+'</text>'
+      }
+      return head+body+'</svg>'
+    }
+  }
+  return {Scene,palette,esc,em,fit,fmt}
+})
+
+;
+/* RIFT monotone coordinate maps plus a strict, non-metric inspection window. */
+(function(root,factory){
+  const api=factory()
+  if(typeof module==='object'&&module.exports)module.exports=api
+  else root.RiftScale=api
+})(typeof globalThis==='object'?globalThis:this,function(){
+  'use strict'
+  // Orthogonal projection onto ordered minimum-spaced anchors. The
+  // pooled adjacent violators algorithm is standard isotonic regression.
+  function align(anchors,span,max,px=2){
+    const sorted=[...new Set([0,max,...anchors])].sort((a,b)=>a-b)
+    const step=Math.min(px,span/(sorted.length-1))
+    const limit=Math.max(0,span-step*(sorted.length-1)),stack=[]
+    sorted.forEach((v,i)=>{
+      stack.push({n:1,sum:v/max*span-i*step})
+      while(stack.length>=2){
+        const a=stack.at(-2),b=stack.at(-1)
+        if(a.sum*b.n<=b.sum*a.n)break
+        a.n+=b.n;a.sum+=b.sum;stack.pop()
+      }
+    })
+    const x=[]
+    for(const block of stack){
+      const mean=Math.min(limit,Math.max(0,block.sum/block.n))
+      for(let i=0;i<block.n;i++)x.push(mean+x.length*step)
+    }
+    function at(v){
+      let i=0,j=sorted.length-1
+      while(i<j){const m=(i+j)>>1;if(sorted[m]<v)i=m+1;else j=m}
+      if(i===0||sorted[i]===v)return x[i]
+      return x[i-1]+(x[i]-x[i-1])*(v-sorted[i-1])/(sorted[i]-sorted[i-1])
+    }
+    return {sorted,x,step,at}
+  }
+  function scale(width,d,max,mode='window',events=[],windowWidth=14,anchors=[]){
+    if(!(width>=20&&max>=d&&d>=0&&max>0))throw Error('Invalid threshold scale')
+    const gap=mode==='window'||mode==='elastic'||mode==='auto'?Math.max(4,Math.min(width/3,windowWidth)):0
+    let fn=v=>v/max*(width-gap)
+    let ticks,alignment
+    if(mode==='auto'||mode==='elastic'||mode==='pin'){
+      alignment=align([d,...anchors],width-gap,max)
+      if(mode==='auto' && alignment.step<1.25){
+        const top=[...new Set(anchors)].sort((a,b)=>b-a).slice(0,2)
+        alignment=align([d,...top],width-gap,max)
+        alignment.limited=true
+      }
+      fn=alignment.at
+    }
+    if(mode==='log')fn=v=>Math.log1p(v)/Math.log1p(max)*width
+    if(mode==='rank'){
+      ticks=[...new Set([0,d,max,...events])].sort((a,b)=>a-b)
+      fn=v=>{
+        let i=0,j=ticks.length-1
+        while(i<j){const m=(i+j)>>1;if(ticks[m]<v)i=m+1;else j=m}
+        const fraction=ticks[i]===v||i===0?0:(ticks[i]-v)/(ticks[i]-ticks[i-1])
+        return (i-fraction)/(ticks.length-1)*width
+      }
+    }
+    const left=fn(d),right=left+gap
+    const x=v=>fn(v)+(v>d?gap:0)
+    return {width,d,max,mode,gap,left,right,probe:left+gap/2,x,ticks,alignment}
+  }
+  function bands(scene,q,s,x0,y,h,key='',hatching=true){
+    const {width,x}=s
+    const p={C:'#007A69',P:'#A8BFEE',X:'#F6B08B'}
+    const a=x(q.G),b=x(q.P),c=x(q.S)
+    scene.box(x0,y,width,h,'#E9EEEC')
+    // These adjacent rectangles have real visible widths. The right edges
+    // are used by the independent rendered-geometry decoder.
+    scene.box(x0,y,a,h,p.C,key+'G')
+    scene.box(x0+a,y,b-a,h,p.P,key+'P')
+    scene.box(x0+b,y,c-b,h,p.X,key+'S')
+    if(hatching){scene.hatch(x0+a,y,b-a,h);scene.hatch(x0+b,y,c-b,h,true)}
+  }
+  function gate(scene,s,x0,y,h,key=''){
+    const x=x0+s.probe
+    if(s.gap){
+      for(const off of [-s.gap/2,s.gap/2]){
+        scene.line(x+off,y,x+off,y+h,'#FFFFFF',2.6)
+        scene.line(x+off,y,x+off,y+h,'#18383A',.85)
+      }
+      scene.line(x-s.gap/2,y,x+s.gap/2,y,'#18383A',1)
+      scene.line(x-s.gap/2,y+h,x+s.gap/2,y+h,'#18383A',1)
+      scene.line(x-2.2,y-2.8,x+2.2,y-2.8,'#18383A',2,key+'cursor')
+    }else scene.line(x,y-2,x,y+h+1,'#18383A',1.6,key+'cursor')
+  }
+  return {scale,bands,gate,align}
+})
+
+;
+/* RIFT 1.0 | reusable SVG and editable display-list compiler */
+(function(root,factory){
+  if(typeof module==='object'&&module.exports)module.exports=factory(require('./rift'),require('./reference'),require('./draw'),require('./scale'))
+  else root.RiftView=factory(root.Rift,root.RiftRef,root.RiftDraw,root.RiftScale)
+})(typeof globalThis==='object'?globalThis:this,function(R,F,D,S){
+  'use strict'
+  const {Scene,palette:C,fmt,em}=D
+  const names={fold:'反转尺',count:'事件扫描',plan:'核验配额',forest:'森林图',heat:'热图',table:'精确表'}
+  const axes={auto:'保序读窗',window:'固定读窗',linear:'线性原轴',log:'对数轴',rank:'端点等距',elastic:'全量保序',pin:'只保序'}
+  const id=i=>i>=26?'#'+(i+1):String.fromCharCode(i+65)
+  const signed=n=>n>0?'+'+n:String(n)
+  const kind=z=>z==='?'?'X':z==='A'||z==='a'?'C':z==='B'||z==='b'?'P':'N'
+  function compile(input,opts={}){
+    const ir=R.parse(input),d=opts.d??ir.at[0],r=opts.r??ir.at[1]
+    if(!Number.isInteger(r)||r<0||r>=ir.g.length)throw Error('剔除预算超出工况数')
+    const view=opts.view??ir.view
+    if(!Object.hasOwn(names,view))throw Error('未知视图')
+    const omit=new Set(opts.omit||[])
+    const rows=ir.rows.map((row,i)=>{
+      const raw=row.slice(1),cells=R.without(raw,omit)
+      const ix=R.index(cells),t=R.inspect(cells,d,r)
+      const b=view==='table'?F.table(cells,d,r):null
+      const a={name:row[0],i,raw,cells,t,ix,b,miss:raw.filter(x=>!x).length}
+      if(view==='plan')a.plan=R.plan(cells,d,r)
+      return a
+    })
+    const levelCount=Math.min(4,ir.g.length)
+    const start=Math.max(0,Math.min(r-1,ir.g.length-levelCount))
+    const levels=Array.from({length:levelCount},(_,i)=>start+i)
+    const max=Math.max(1e-7,d,...rows.map(a=>a.ix.slice(0).S))||1
+    const rawMax=Math.max(1e-7,d,...rows.map(a=>a.ix.range))
+    const maxG=Math.max(0,...rows.map(a=>a.t.G))
+    return {ir,d,r,rows,view,levels,max:max===1e-7&&d===0&&!rows.some(a=>a.ix.slice(0).S)?1:max,
+      rawMax:rawMax===1e-7&&d===0&&!rows.some(a=>a.ix.range)?1:rawMax,
+      omit,winners:rows.filter(a=>a.t.m&&a.t.G===maxG).map(a=>a.i),maxG}
+  }
+  function mapFor(model,width,mode='auto'){
+    const {d,max,rows}=model
+    const events=mode==='rank'?rows.flatMap(a=>a.ix.all().flatMap(b=>[b.G,b.P,b.S])):[]
+    return S.scale(width,d,max,mode,events,14,rows.map(a=>a.t.G))
+  }
+  function axis(s,map,x,y){
+    const {max,d,width,probe}=map
+    const tick=(v,end)=>s.text(x+map.x(v),y,fmt(v,6),11,C.mid,end?'end':'middle',500,'tick'+v)
+    const label='±'+fmt(d,6)
+    const size=em(label)*11+14,center=Math.max(size/2,Math.min(width-size/2,probe))
+    // Reserve each actual label's footprint, including scientific notation.
+    const reserved=[[center-size/2,center+size/2]]
+    function fits(lo,hi){
+      if(lo<0||hi>width||reserved.some(([a,b])=>a<hi+7&&b>lo-7))return false
+      reserved.push([lo,hi]);return true
+    }
+    if(fits(0,8))s.text(x,y,'0',11,C.mid,'start')
+    if(fits(width-em(fmt(max,6))*11,width))tick(max,true)
+    if(width>=260&&max>.001){
+      const step=10**Math.floor(Math.log10(max/3))
+      const inc=[1,2,2.5,5,10].map(a=>a*step).find(a=>a>=max/(width>400?5:3))||step*10
+      let last=-20
+      for(let v=inc;v<max-1e-8;v+=inc){
+        const value=+v.toPrecision(6),u=map.x(value),half=em(fmt(value,6))*5.5
+        if(u>24&&u<width-18&&u-last>42&&fits(u-half,u+half)){tick(value);last=u}
+      }
+    }
+    s.box(x+center-size/2,y-14,size,20,C.ink,'',4)
+    s.text(x+center,y,label,11,'#fff','middle',700,'threshold')
+    s.line(x+center,y+6,x+probe,y+11,C.ink,1.3)
+  }
+  function status(s,t,x,y,k,small=false){
+    const state=t.state,txt=R.labels[state],w=small?43:54
+    s.box(x-w/2,y-12,w,24,C['soft'+state],'',5)
+    s.text(x,y+4.6,txt,small?12:13,C[state],'middle',700,k+'state')
+  }
+  function left(s,a,x,y,space,key,dens=false){
+    const size=dens?12:14
+    s.text(x,y-2,a.name,size,C.ink,'start',650,key+'name',space)
+    const label=a.t.m+'/'+a.cells.length+' 组'
+    s.text(x,y+15,label,11,C.mid,'start',500,key+'valid',space)
+  }
+  function region(s,a,y,h){
+    s.areas.push({i:a.i,y,h,label:a.name+'，'+R.labels[a.t.state]+'，保证界 '+a.t.G+'，可行界 '+a.t.P+'，可用 '+a.t.m+' 组'})
+  }
+  function background(s,a,y,h,focus){
+    region(s,a,y,h)
+    if(focus===a.i){
+      s.box(0,y,s.w,h,C.selected)
+      s.box(0,y,3,h,C.C)
+    }
+    s.line(0,y+h,s.w,y+h,C.line,.8)
+  }
+  function foldRows(model,opt,rows,W){
+    const {levels,r,d,view}=model,small=W<485,compact=W<370
+    const wantCount=view==='count'
+    const H=small?58:65,L=small?8:15,plotX=small?(compact?68:84):119
+    const valW=small?0:(W<640?78:112),right=small?55:79,plotW=W-plotX-right-valW
+    const map=mapFor(model,plotW,opt.mode||'auto'),y0=39
+    const s=new Scene(W,y0+H*rows.length+1,model.ir.title+' · '+names[view])
+    s.areas=[];s.map=map;s.plotX=plotX;s.levels=levels
+    s.box(0,0,W,s.h,C.paper)
+    s.text(L,23,'项目',12,C.mid)
+    axis(s,map,plotX,22)
+    if(!small)s.text(W-right+1-valW/2,23,wantCount?'容量  实 / 可':'界值  实 / 可',11,C.mid,'middle')
+    s.text(W-right/2,23,'判定',11,C.mid,'middle')
+    s.line(0,y0,W,y0,C.line)
+    rows.forEach((a,i)=>{
+      const y=y0+i*H,mid=y+H/2,key='r'+a.i+'-',t=a.t
+      background(s,a,y,H,opt.focus)
+      left(s,a,L,mid,plotX-L-(small?5:23),key,small)
+      if(!t.m)s.text(plotX,mid+4,'无可用工况',12,C.M,'start',400,'',plotW)
+      else if(wantCount){
+        const ymax=Math.max(1,...model.rows.map(q=>q.ix.depth(0).s),r+1)
+        const yt=c=>y+H-9-(H-20)*c/ymax
+        s.line(plotX,yt(0),plotX+plotW,yt(0),C.line)
+        s.line(plotX,yt(r+1),plotX+plotW,yt(r+1),C.mid,1,'',true)
+        const steps=a.ix.all()
+        for(const [role,color,weight] of [['S',C.X,1.4],['P',C.P,2],['G',C.C,2.2]]){
+          const nonzero=steps.filter(q=>q[role]>0).map(q=>q[role]).reverse()
+          let h=nonzero.length,last=plotX
+          for(const v of nonzero){
+            const xx=plotX+map.x(v)
+            if(xx>last)s.line(last,yt(h),xx,yt(h),color,weight)
+            s.line(xx,yt(h),xx,yt(h-1),color,weight,key+role+h)
+            h--;last=xx
+          }
+          if(last<plotX+plotW)s.line(last,yt(0),plotX+plotW,yt(0),color,weight)
+        }
+        S.gate(s,map,plotX,y+9,H-17,key)
+      }else{
+        const ys=small?8:9,gap=1.1,fullHeight=small?39:44
+        const levelH=(fullHeight-9)/levels.length
+        let yy=y+ys
+        for(const v of levels){
+          const hh=levelH+(v===r?9:0)
+          S.bands(s,a.ix.slice(v),map,plotX,yy,hh-gap,key+'k'+v+'-')
+          if(v===r){
+            if(!small)s.text(plotX-9,yy+hh/2+3.2,'r'+v,10,C.ink,'end',700,key+'active')
+            s.box(plotX-4,yy,2.2,hh-gap,C.ink)
+          }
+          yy+=hh
+        }
+        S.gate(s,map,plotX,y+ys,fullHeight-gap,key)
+      }
+      if(!small){
+        const cx=W-right-valW/2
+        const values=wantCount?[t.g,t.h]:[t.G,t.P]
+        s.text(cx-6,mid+4,fmt(values[0],W<640?4:6),13,C.C,'end',670,key+'value0',valW/2-6)
+        s.text(cx,mid+4,'/',12,C.dim,'middle')
+        s.text(cx+6,mid+4,fmt(values[1],W<640?4:6),13,C.P,'start',670,key+'value1',valW/2-6)
+      }
+      status(s,t,W-right/2,mid,key,small)
+    })
+    return s
+  }
+  function tableRows(model,opt,rows,W){
+    const tight=W<530,leftW=tight?Math.min(78,W*.22):130
+    const labels=tight?['实','可','松','破','费','判定']:['保证界','可行界','放宽界','破坏数','最低费','判定']
+    const col=(W-leftW-(tight?50:78))/5
+    const chars=Math.max(2,Math.floor((col-4)/7.3))
+    const linesNeeded=Math.max(...rows.map(a=>Math.max(...[a.b.G,a.b.P,a.b.S,a.b.g,a.b.cost??0].map(v=>Math.ceil(String(v).length/chars)))))
+    const wide=linesNeeded>1,H=wide?Math.max(66,linesNeeded*13+14):(tight?49:54),y0=38
+    const s=new Scene(W,y0+H*rows.length+1,'精确表')
+    s.areas=[]
+    s.box(0,0,W,s.h,C.paper)
+    const X=i=>i===5?W-(tight?25:39):leftW+(i+.5)*col
+    s.text(8,23,'项目',12,C.mid)
+    labels.forEach((label,i)=>s.text(X(i),23,label,tight?11:12,C.mid,'middle'))
+    s.line(0,y0,W,y0,C.line)
+    rows.forEach((a,i)=>{
+      const y=y0+i*H,mid=y+H/2,key='r'+a.i+'-',b=a.b
+      background(s,a,y,H,opt.focus)
+      left(s,a,8,mid,leftW-9,key,tight)
+      const vals=[b.G,b.P,b.S,b.g,b.cost??'—']
+      vals.forEach((v,j)=>{
+        const str=String(v),lines=wide?(str.match(new RegExp('.{1,'+chars+'}','g'))||['']):[str]
+        lines.forEach((txt,q)=>s.text(X(j),mid+4+(q-(lines.length-1)/2)*13,txt,tight?11:12,[C.C,C.P,C.X,C.ink,C.ink][j],'middle',600,key+'t'+j+'-'+q))
+      })
+      status(s,b,X(5),mid,key,tight)
+    })
+    return s
+  }
+  function heatRows(model,opt,rows,W){
+    const m=model.ir.g.length,small=W<510,leftW=small?70:115
+    const n=Math.min(m,Math.max(1,Math.floor((W-leftW-8)/27))),w=(W-leftW-8)/n
+    const H=Math.ceil(m/n)*60+8,y0=6
+    const s=new Scene(W,H*rows.length+10,'标注热图')
+    s.areas=[];s.box(0,0,W,s.h,'#FFF')
+    rows.forEach((a,i)=>{
+      const y=y0+H*i,key='r'+a.i+'-'
+      background(s,a,y,H,opt.focus)
+      left(s,a,8,y+H/2,leftW-10,key,small)
+      F.tags(a.cells,model.d).forEach((z,j)=>{
+        const x=leftW+w*(j%n),yy=y+Math.floor(j/n)*60
+        const k=kind(z),solid=z==='A'||z==='B'
+        s.text(x+w/2,yy+15,id(j),11,C.mid,'middle',500,key+'id'+j)
+        s.box(x+1,yy+20,w-2,39,solid?C[k]:C['soft'+k],'',3)
+        const tone=solid?'#FFF':C[k]
+        s.text(x+w/2,yy+38,R.sym[z],17,tone,'middle',700,key+'mark'+j)
+        s.text(x+w/2,yy+53,z==='_'?'–':(a.cells[j][3]??1),11,tone,'middle',500,key+'fee'+j,w-4)
+      })
+    })
+    return s
+  }
+  function forestRows(model,opt,rows,W){
+    const {ir,rawMax:M,d}=model,small=W<520
+    const rowH=small?26:25,head=41,H=ir.g.length*rowH+head+12
+    const s=new Scene(W,rows.length*H+1,ir.title+' · 森林图')
+    s.areas=[];s.box(0,0,W,s.h,C.paper)
+    const L=small?(ir.g.length>26?40:32):126,Rt=W-(small?141:206),x=v=>L+(Rt-L)*(.5+v/(2*M))
+    const px=j=>Rt+((W-Rt-5)/4)*(j+.5)
+    rows.forEach((a,i)=>{
+      const y=H*i,key='r'+a.i+'-'
+      background(s,a,y,H,opt.focus)
+      s.text(9,y+24,a.name,small?12:14,C.ink,'start',700,key+'name',small?77:119)
+      if(!small){
+        s.text(L,y+24,fmt(-M),11,C.mid)
+        s.text(Rt,y+24,fmt(M),11,C.mid,'end')
+      }
+      ;['下界','估计','上界','代价'].forEach((v,j)=>s.text(px(j),y+24,v,11,C.mid,'middle'))
+      s.box(x(-d),y+head-6,Math.max(0,x(d)-x(-d)),H-head-3,'#F3EEE4')
+      for(const q of [-d,0,d])s.line(x(q),y+head-7,x(q),y+H-9,q?C.X:C.mid,1,'',!!q)
+      a.cells.forEach((v,j)=>{
+        const yy=y+head+rowH*(j+.5)-5
+        s.text(8,yy+4,id(j)+(small?'':'  '+ir.g[j]),12,C.mid,'start',500,key+'id'+j,L-12)
+        if(!v){s.text(px(0),yy+4,model.omit.has(j)?'移除':'缺失',11,C.mid,'middle',500,key+'missing'+j);return}
+        s.line(x(v[0]),yy,x(v[2]),yy,C.ink,1.7,key+'range'+j)
+        for(const a of [v[0],v[2]])s.line(x(a),yy-4,x(a),yy+4,C.ink,1.5)
+        s.dot(x(v[1]),yy,3.7,C.C,key+'est'+j)
+        ;[...v.slice(0,3),v[3]??1].forEach((a,z)=>s.text(px(z),yy+4,a,small?11:12,z===1?C.ink:C.mid,'middle',z===1?680:500,key+'v'+j+'-'+z,(W-Rt-5)/4-1))
+      })
+    })
+    return s
+  }
+  function planRows(model,opt,rows,W){
+    const small=W<520,leftW=small?68:114,k=model.r+1,feeW=small?55:86
+    const half=(W-leftW-feeW)/2,n=Math.max(1,Math.floor(half/33)),cell=Math.min(47,half/Math.min(n,k))
+    const H=Math.max(63,Math.ceil(k/n)*43+12),y0=39
+    const s=new Scene(W,y0+H*rows.length+1,'核验配额')
+    s.areas=[];s.box(0,0,W,s.h,C.paper)
+    s.text(9,24,'项目',12,C.mid)
+    ;['正向  +','负向  −'].forEach((z,i)=>s.text(leftW+(i+.5)*half,24,z,12,C.mid,'middle'))
+    s.text(W-feeW/2,24,'最低费',11,C.mid,'middle')
+    s.line(0,y0,W,y0,C.line)
+    rows.forEach((a,i)=>{
+      const y=y0+H*i,mid=y+H/2,key='r'+a.i+'-'
+      background(s,a,y,H,opt.focus)
+      left(s,a,8,mid,leftW-10,key,small)
+      if(!a.plan){
+        const alert=a.t.state==='X'?'误配 · 重复占用':a.t.state==='M'?'无可用工况':'未达 · 至少缺 '+a.t.gap+' 组'
+        s.text(leftW+half,mid+4,alert,small?12:13,C[a.t.state],'middle',600,key+'alert')
+      }else{
+        for(const [j,list] of [a.plan.pos,a.plan.neg].entries())list.forEach((entry,q)=>{
+          const x=leftW+half*j+half/2+cell*(q%n-Math.min(n,k)/2)
+          const yy=y+H/2-Math.ceil(k/n)*21.5+Math.floor(q/n)*43
+          const todo=a.plan.checks.find(e=>e.i===entry)
+          const tone=todo?C.P:C.C
+          s.box(x+1,yy+2,cell-2,39,todo?C.softP:C.softC,'',4)
+          s.text(x+cell/2,yy+18,id(entry),13,tone,'middle',720,key+'id'+j+'-'+q)
+          s.text(x+cell/2,yy+33,todo?'费'+todo.fee:'有',11,tone,'middle',500,key+'fee'+j+'-'+q,cell-2)
+        })
+      }
+      s.text(W-feeW/2,mid+5,a.plan?.cost??'—',15,C.ink,'middle',700,key+'cost',feeW-3)
+    })
+    return s
+  }
+  function chart(model,opt={}){
+    opt={mode:model.ir.axis,focus:model.ir.focus,...opt}
+    const width=Math.max(260,Math.floor(opt.width??760))
+    const rows=opt.indices?opt.indices.map(i=>model.rows[i]):model.rows
+    if(!rows.length)throw Error('没有可绘制的行')
+    const f={fold:foldRows,count:foldRows,heat:heatRows,forest:forestRows,plan:planRows,table:tableRows}[model.view]
+    return f(model,opt,rows,width)
+  }
+  function render(input,opt={}){
+    const m=compile(input,opt)
+    return chart(m,opt)
+  }
+  function svg(input,opt={}){return render(input,opt).svg()}
+  return {compile,chart,render,svg,mapFor,names,axes,kind,id,signed,axis,status}
+})
+
+;
+/* Phase I. Render every mechanism to stand-alone SVG.
+   data-slot is an address only. The screen reader below takes VALUES
+   exclusively from visible <text> elements. */
+(function(root,factory){
+  if(typeof module==='object'&&module.exports)module.exports=factory(require('./rift'),require('./reference'))
+  else root.RiftAtlas=factory(root.Rift,root.RiftRef)
+})(typeof globalThis==='object'?globalThis:this,function(R,F){
+  'use strict'
+  const ink='#162d35',muted='#546972',line='#dce5e5',green='#007967',blue='#3367b4',rust='#b34225',lite='#f2f6f6',warm='#fae6da'
+  const palette={C:green,P:blue,X:rust,N:muted,M:muted}
+  const symbol={C:'实',P:'可',X:'重',N:'空',M:'缺'}
+  const inv=o=>Object.fromEntries(Object.entries(o).map(([k,v])=>[v,k]))
+  const unsym=inv(R.sym),unst=inv(symbol)
+  const titles={
+    fold:['阈值折阶','横向是门槛，向下依次多剔除一组。绿色到保证上界，蓝色到可实现上界，橙色是因复用而虚高的部分。'],
+    count:['事件扫描','从低到高扫过每个端点，观察确定、可行、分开计数的容量何时下降。表中取刚好到达端点后的值。'],
+    rank:['五轨折叠','将上下界按方向翻折并分别排序。取前四轨第 k 项，再取并集轨第 2k 项，只有后者能揭露重复占用。'],
+    flow:['共享节点','每项只有一个节点，实线通往确定方向，虚线通往可能方向。双向节点不能同时流向两端。'],
+    plan:['核验配额','用代价最小的互斥分派填满正负两队。每个框含工况编号，蓝框还要复测。'],
+    matrix:['配对矩阵','行取正向、列取负向，查找端点没有重叠的边集合。对角线仅供识别重复占用。'],
+    world:['可达格点','每个点代表一组可同时出现的正负数量。色块内表示两边都够。点数没有概率意义。'],
+    knockout:['删组分枝','从原始工况集合分出逐个删除的分支，显示每条分支还需要删几项才能破坏保证。'],
+    path:['前缀轨迹','按录入顺序逐项加入，跟踪保证、可行、分开计数的累计容量。拐点显示哪一项改变了结论。'],
+    cost:['成本边界','把每个删除预算能用的最低复测代价连成曲线。× 表示误配，— 表示未达，不能当作零。'],
+    balance:['双侧分池','拆出只能归属一侧的成员，再把双向成员作为共享池逐个分给短的一边。'],
+    mask:['阈值翻页','沿时间表一样的横轴改动门槛，保留每个工况的方向变化。每列为一个临界点后的完整状态。'],
+    forest:['森林图','共享刻度的端点、估计和容差线，虚线为正负门槛。最右列保留复测代价。'],
+    heat:['标注热图','每格用颜色与符号同时展示方向和确定性，保留复测代价。区间的绝对大小没有留下。'],
+    table:['等计算表','独立扫描端点并给出每级预算下的三个界值，同时直接列当前判定、最少破坏数与代价。']
+  }
+  const names=Object.keys(titles)
+  const taskMap={fold:'123',count:'123',rank:'123',flow:'124',plan:'124',matrix:'12',world:'12',knockout:'12',path:'12',cost:'124',balance:'12',mask:'123',forest:'12345',heat:'124',table:'1234'}
+  function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'})[c])}
+  const col=z=>({A:green,B:blue,a:green,b:blue,'?':rust,'.':muted,_:muted})[z]
+  const pick=(n,f)=>Array.from({length:n},(_,i)=>f(i))
+  const alpha=i=>i<26?String.fromCharCode(65+i):'#'+(i+1)
+  const mag=a=>Math.max(1,...a)
+  const cost=a=>a?(a[3]??1):'–'
+  function lattice(z){
+    let pts=new Set(['0,0'])
+    for(const s of z){
+      const next=new Set()
+      for(const point of pts){
+        const [p,n]=point.split(',').map(Number)
+        if('Aa?'.includes(s))next.add((p+1)+','+n)
+        if('Bb?'.includes(s))next.add(p+','+(n+1))
+        if(s!=='A'&&s!=='B')next.add(point)
+      }
+      pts=next
+    }
+    return Array.from(pts,p=>p.split(',').map(Number))
+  }
+  function render(id,cells,d=4,r=1,desired=390){
+    if(!names.includes(id))throw Error('Unknown atlas method')
+    const m=cells.length,k=r+1,positive=Array.from(new Set(cells.flatMap(a=>a?[Math.abs(a[0]),Math.abs(a[2])]:[]))).filter(t=>t>0).sort((a,b)=>a-b)
+    const cuts=[0,...positive],domain=mag([...positive,d])
+    const W=Math.max(300,desired,({matrix:m*26+68,world:m*26+88,mask:cuts.length*40+48,rank:m*39+96})[id]||0)
+    let h=170,body=''
+    const text=(x,y,s,c=ink,sz=12,anchor='middle',key='',weight=500)=>{
+      body+='<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" fill="'+c+'" font-size="'+sz+'" font-weight="'+weight+'"'+(key?' data-slot="'+key+'"':'')+'>'+esc(s)+'</text>'
+    }
+    const rect=(x,y,w,h,c,rx=0)=>body+='<rect x="'+x+'" y="'+y+'" width="'+Math.max(w,0)+'" height="'+Math.max(h,0)+'" rx="'+rx+'" fill="'+c+'"/>'
+    const dot=(x,y,r,c)=>body+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>'
+    const rule=(x,y,xx,yy,c=line,b=1,dash='')=>body+='<line x1="'+x+'" y1="'+y+'" x2="'+xx+'" y2="'+yy+'" stroke="'+c+'" stroke-width="'+b+'"'+(dash?' stroke-dasharray="'+dash+'"':'')+'/>'
+    const header=(s)=>text(13,47,s,muted,11,'start')
+    const value=(x,y,s,key,c=ink)=>text(x,y,s,c,13,'middle',key,650)
+    const stamp=(x,y,state,key='state')=>{rect(x-13,y-15,26,20,palette[state],4);value(x,y,symbol[state],key,'white')}
+    const t=R.inspect(cells,d,r),z=t.marks
+    const pr=R.plan(cells,d,r),points=R.index(cells).all()
+    const short=(x,y,tag,num,key,color)=>{text(x,y,tag,muted,11,'start');value(x+49,y,num,key,color)}
+    rect(0,0,W,30,lite)
+    text(13,20,'d = '+d+'    r = '+r+'    k = '+k,ink,12,'start')
+    text(W-45,20,'可用',muted,11,'end')
+    value(W-24,20,t.m,'m')
+    if(id==='fold'||id==='table'){
+      const B=id==='table'?F.table(cells,d,r):{...t,cost:pr?.cost??null,bands:points}
+      stamp(24,54,B.state)
+      short(56,54,'破坏',B.g,'g',green)
+      if(id==='table')short(W-101,54,'代价',B.cost??'—','cost',blue)
+      else text(W-12,54,'绿 / 蓝 / 橙 为各段右界',muted,11,'end')
+      const b=B.bands
+      h=92+24*b.length
+      const left=42,right=W-125,x=a=>left+(right-left)*a/domain
+      const cols=id==='table'?[W*.3,W*.55,W*.83]:[W-100,W-61,W-21]
+      text(17,78,'r',muted)
+      ;['保证','可行','放宽'].forEach((s,i)=>text(cols[i],78,s,[green,blue,rust][i],11))
+      b.forEach((q,i)=>{
+        const y=99+i*24
+        if(i===r)rect(5,y-17,W-10,23,'#e7efee',3)
+        text(17,y,i,i===r?ink:muted)
+        if(id==='fold'){
+          rect(left,y-13,right-left,14,'#e6ecee')
+          rect(left,y-13,x(q.G)-left,14,green)
+          rect(x(q.G),y-13,x(q.P)-x(q.G),14,'#99bde9')
+          rect(x(q.P),y-13,x(q.S)-x(q.P),14,'#e99876')
+          rule(x(d),y-18,x(d),y+6,ink,1.5)
+        }
+        ;['G','P','S'].forEach((s,j)=>value(cols[j],y,q[s],s+i,[green,blue,rust][j]))
+      })
+      h+=5
+    }else if(id==='count'||id==='path'){
+      const isCount=id==='count',seq=isCount?cuts:cells.map((_,i)=>i+1)
+      const states=seq.map(a=>isCount?R.index(cells).depth(a):R.index(cells.slice(0,a)).depth(d))
+      header(isCount?'门槛     容量随门槛变化':'前缀     容量随工况加入而变化')
+      const cols=[W-104,W-63,W-22],x=v=>52+(W-183)*v/m
+      ;['保证','可行','放宽'].forEach((s,i)=>text(cols[i],47,s,[green,blue,rust][i],11))
+      h=66+seq.length*23
+      seq.forEach((a,i)=>{
+        const y=68+i*23,at=isCount?(a<=d&&!(cuts[i+1]<=d)):i===m-1
+        if(at)rect(5,y-16,W-10,22,lite,3)
+        value(22,y,isCount?a:alpha(i),'e'+i)
+        rule(x(0),y-5,x(m),y-5)
+        ;['s','h','g'].forEach((s,j)=>{
+          const u=states[i][s],c=[rust,blue,green][j]
+          if(i)rule(x(states[i-1][s]),y-28,x(u),y-5,c,1.8)
+          dot(x(u),y-5,5-j,c)
+          value(cols[2-j],y,u,s+i,c)
+        })
+      })
+      rule(x(k),54,x(k),h-8,ink,1,'3 3')
+    }else if(id==='rank'){
+      header('框选前四轨第 k 项，并集第 2k 项')
+      const seq=[a=>a[0],a=>-a[2],a=>a[2],a=>-a[0],a=>Math.max(-a[0],a[2])]
+      seq.forEach((f,i)=>{
+        const y=80+i*35,c=i<2?green:i<4?blue:rust
+        text(12,y,['必正','必负','可正','可负','并集'][i],c,12,'start')
+        const a=cells.map(v=>v?Math.max(0,f(v)):0).sort((a,b)=>b-a)
+        a.forEach((v,j)=>{
+          const x=79+j*39,chosen=j+1===(i===4?2*k:k)
+          rect(x-18,y-19,36,28,chosen?c:lite,4)
+          rect(x-16,y+5,32*v/domain,2,chosen?'white':c)
+          value(x,y,v,'q'+i+'_'+j,chosen?'white':ink)
+        })
+      })
+      h=248
+    }else if(id==='heat'||id==='flow'||id==='forest'){
+      const zz=id==='heat'?F.tags(cells,d):z
+      if(id==='heat'){
+        header('↑ ↓ 确定  + − 可达  ± 共用  · 未达  ∅ 缺失')
+        const cols=Math.max(1,Math.floor((W-20)/44)),step=(W-20)/cols
+        zz.forEach((s,i)=>{
+          const y=69+Math.floor(i/cols)*77,x=10+step*(i%cols+.5)
+          text(x,y,alpha(i),muted)
+          const solid=s==='A'||s==='B'
+          rect(x-step/2+2,y+6,step-4,30,solid?col(s):s==='?'?warm:lite,3)
+          text(x,y+27,R.sym[s],solid?'white':col(s),19,'middle','z'+i,700)
+          value(x,y+53,cost(cells[i]),'c'+i,muted)
+        })
+        h=66+Math.ceil(m/cols)*77
+      }else if(id==='flow'){
+        header('负向                工况    性质    代价                 正向')
+        h=67+m*27
+        const mid=W/2,hy=(h+46)/2
+        zz.forEach((s,i)=>{
+          const y=70+i*27
+          if('bB?'.includes(s))rule(mid-56,y-5,27,hy,blue,1.8,s==='B'?'':'4 3')
+          if('aA?'.includes(s))rule(mid+56,y-5,W-27,hy,green,1.8,s==='A'?'':'4 3')
+          rect(mid-57,y-18,114,23,s==='?'?warm:lite,4)
+          text(mid-36,y,alpha(i))
+          value(mid,y,R.sym[s],'z'+i,col(s));value(mid+36,y,cost(cells[i]),'c'+i)
+        })
+        dot(26,hy,15,blue);dot(W-26,hy,15,green)
+        text(26,hy+5,'−','white',18);text(W-26,hy+5,'+','white',18)
+      }else{
+        const left=30,right=W-142,x=a=>left+(right-left)*(1+a/domain)/2
+        text(left,49,-domain,muted,11,'start');text(right,49,domain,muted,11,'end')
+        const cols=[W-120,W-84,W-49,W-17]
+        ;['下界','估计','上界','费'].forEach((s,j)=>text(cols[j],49,s,muted,11))
+        h=63+m*26
+        for(const v of [-d,0,d])rule(x(v),55,x(v),h-8,v?rust:muted,1,v?'3 2':'')
+        cells.forEach((a,i)=>{
+          const y=71+i*26
+          text(14,y,alpha(i),muted)
+          if(a){
+            rule(x(a[0]),y-5,x(a[2]),y-5,ink,1.7)
+            for(const e of [a[0],a[2]])rule(x(e),y-10,x(e),y,ink,1.25)
+            dot(x(a[1]),y-5,3.8,green)
+            ;[...a.slice(0,3),a[3]??1].forEach((v,j)=>value(cols[j],y,v,'v'+i+'_'+j))
+          }else value(cols[0],y,'∅','v'+i+'_0',muted)
+        })
+      }
+    }else if(id==='plan'){
+      const ncols=Math.max(1,Math.floor((W/2-30)/45))
+      stamp(24,54,t.state);short(57,54,'破坏',t.g,'g',green)
+      short(W-98,54,'代价',pr?.cost??'—','cost',blue)
+      if(pr){
+        ;[pr.pos,pr.neg].forEach((items,j)=>{
+          const mid=(j+.5)*W/2
+          text(mid,84,j?'负向配额':'正向配额',muted)
+          items.forEach((i,a)=>{
+            const check=pr.checks.find(e=>e.i===i)
+            const x=mid+(a%ncols-(Math.min(ncols,items.length)-1)/2)*45,y=117+Math.floor(a/ncols)*55
+            rect(x-20,y-20,40,43,check?blue:green,4)
+            value(x,y,alpha(i),'member'+j+'_'+a,'white')
+            text(x,y+16,check?'费 '+check.fee:'已有','white',10)
+          })
+        })
+        h=103+Math.ceil(k/ncols)*55
+      }else{
+        text(W/2,101,t.m?'至少还缺 '+t.gap+' 个可独立分配的工况':'没有可用工况',rust,13)
+        h=134
+      }
+    }else if(id==='matrix'){
+      header('行正列负   ● 确定   ○ 可行   × 重用   · 不可')
+      z.forEach((a,i)=>{
+        text(18,92+i*26,alpha(i),muted)
+        text(51+i*26,66,alpha(i),muted)
+        z.forEach((b,j)=>{
+          const yes='Aa?'.includes(a)&&'Bb?'.includes(b)
+          const s=!yes?'·':i===j?'×':a==='A'&&b==='B'?'●':'○',x=51+j*26,y=92+i*26
+          rect(x-12,y-18,24,24,i===j?warm:lite)
+          value(x,y,s,'e'+i+'_'+j,s==='×'?rust:s==='●'?green:s==='○'?blue:muted)
+        })
+      })
+      h=85+m*26
+    }else if(id==='world'){
+      header('横轴正向数   纵轴负向数   绿区为双达标')
+      h=112+m*26
+      const x=p=>46+p*26,y=n=>h-39-n*26
+      rect(x(k)-12,y(m)-12,26*(m+1-k),26*(m+1-k),'#daeee6')
+      for(let i=0;i<=m;i++){
+        text(17,y(i)+4,i,muted);text(x(i),h-13,i,muted)
+        rule(x(i),y(0)+9,x(i),y(m)-9);rule(x(0)-9,y(i),x(m)+9,y(i))
+      }
+      lattice(z).forEach(([p,n],i)=>text(x(p),y(n)+4,'●',p>=k&&n>=k?green:rust,16,'middle','pt'+i))
+    }else if(id==='knockout'){
+      header('原始判定与删除单项后的破坏数')
+      stamp(44,89,t.state)
+      stamp(44,127,R.inspect(cells,d,0).state,'base')
+      text(16,108,'当前 / r=0',muted,11,'start')
+      const y0=69
+      z.forEach((s,i)=>{
+        const y=y0+i*24,x=W*.56
+        const g=R.index(R.without(cells,[i])).depth(d).g
+        rule(70,100,x-39,y-4,muted,1)
+        text(x-17,y,'−'+alpha(i),muted)
+        rect(x,y-14,(W-x-53)*g/Math.max(1,m/2),12,green)
+        value(W-25,y,g,'drop'+i)
+      })
+      h=Math.max(155,69+m*24)
+    }else if(id==='cost'){
+      header('每级预算对应的最低核验代价')
+      const fees=pick(m,i=>R.plan(cells,d,i)?.cost??(i<t.s?'×':'—'))
+      const hi=mag(fees.filter(Number.isFinite))
+      fees.forEach((f,i)=>{
+        const y=74+i*24
+        if(i===r)rect(7,y-17,W-14,22,lite,3)
+        text(26,y,'r '+i,muted)
+        if(Number.isFinite(f)){
+          const x=53+(W-116)*f/hi
+          if(i)rule(53+(W-116)*fees[i-1]/hi,y-29,x,y-5,blue,2)
+          dot(x,y-5,4,f?blue:green)
+        }
+        value(W-29,y,f,'fee'+i,f==='×'?rust:ink)
+      })
+      h=72+m*24
+    }else if(id==='balance'){
+      header('专属正负与未分配共享池')
+      ;['A','B','a','b','?'].forEach((s,i)=>{
+        const v=z.filter(a=>a===s).length,y=78+i*27
+        text(17,y,R.sym[s],col(s),16)
+        for(let j=0;j<v;j++)dot(52+j*(W-95)/m,y-5,Math.min(7,(W-95)/m/2-1),col(s))
+        value(W-24,y,v,'pool'+i,col(s))
+      })
+      text(14,224,'共享项依次分给人数较少的一侧',muted,11,'start')
+      h=242
+    }else if(id==='mask'){
+      header('列为阈值，行是工况。± 仍只能分给一边')
+      z.forEach((s,i)=>text(16,96+i*26,alpha(i),muted))
+      cuts.forEach((v,j)=>{
+        const x=52+j*40
+        value(x,69,v,'cut'+j)
+        cells.forEach((a,i)=>{
+          const y=96+i*26,u=R.letter(a,v)
+          rect(x-18,y-18,36,24,v<=d&&!(cuts[j+1]<=d)?'#d9e9eb':lite)
+          value(x,y,R.sym[u],'mask'+j+'_'+i,col(u))
+        })
+      })
+      h=94+m*26
+    }
+    return '<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+h+'" viewBox="0 0 '+W+' '+h+'" role="img" aria-label="'+titles[id][0]+'" font-family="Arial, Noto Sans CJK SC, sans-serif"><rect width="100%" height="100%" fill="#fff"/>'+body+'</svg>'
+  }
+  return {titles,names,taskMap,render,symbol,unst,unsym}
+})
+
+;
+/* Minimal PresentationML writer for RIFT primitive lists. No external templates
+   or binaries. ZIP store mode, native text boxes, editable shapes and patterns. */
+(function(root,factory){
+  if(typeof module==='object'&&module.exports)module.exports=factory(require('./draw'))
+  else root.RiftPptx=factory(root.RiftDraw)
+})(typeof globalThis==='object'?globalThis:this,function(D){
+  'use strict'
+  const enc=new TextEncoder()
+  const crcTable=Array.from({length:256},(_,x)=>{
+    for(let i=0;i<8;i++)x=x&1?0xEDB88320^(x>>>1):x>>>1
+    return x>>>0
+  })
+  const crc=data=>{
+    let v=-1
+    for(const c of data)v=(v>>>8)^crcTable[(v^c)&255]
+    return (v^-1)>>>0
+  }
+  const u16=(v)=>[v&255,(v>>>8)&255]
+  const u32=(v)=>[...u16(v),...u16(v>>>16)]
+  function zip(entries){
+    const parts=[],directory=[]
+    let offset=0
+    for(const [path,s] of entries){
+      const name=enc.encode(path),data=enc.encode(s)
+      const common=[...u16(20),...u16(2048),...u16(0),...u16(0),...u16(0x5821),...u32(crc(data)),...u32(data.length),...u32(data.length),...u16(name.length),0,0]
+      const header=Uint8Array.from([80,75,3,4,...common,...name])
+      parts.push(header,data)
+      directory.push(Uint8Array.from([80,75,1,2,...u16(20),...common,0,0,0,0,0,0,0,0,0,0,...u32(offset),...name]))
+      offset+=header.length+data.length
+    }
+    const ds=directory.reduce((v,x)=>v+x.length,0)
+    const end=Uint8Array.from([80,75,5,6,0,0,0,0,...u16(directory.length),...u16(directory.length),...u32(ds),...u32(offset),0,0])
+    const out=new Uint8Array(offset+ds+end.length)
+    let pos=0
+    for(const a of [...parts,...directory,end]){out.set(a,pos);pos+=a.length}
+    return out
+  }
+  const prefix='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+  const doc='http://schemas.openxmlformats.org/officeDocument/2006/relationships'
+  const ns=`xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="${doc}"`
+  const mime='application/vnd.openxmlformats-officedocument.'
+  const rels=list=>`<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${list.map(([type,to],i)=>`<Relationship Id="rId${i+1}" Type="${doc}/${type}" Target="${to}"/>`).join('')}</Relationships>`
+  const start='<p:spTree><p:nvGrpSpPr><p:cNvPr id="1" name="RIFT"/><p:cNvGrpSpPr/><p:nvPr/></p:nvGrpSpPr><p:grpSpPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="0" cy="0"/><a:chOff x="0" y="0"/><a:chExt cx="0" cy="0"/></a:xfrm></p:grpSpPr>'
+  const ending='</p:spTree>'
+  const blank=`<p:cSld name="RIFT">${start}${ending}</p:cSld>`
+  const mapping='<p:clrMap bg1="lt1" tx1="dk1" bg2="lt2" tx2="dk2" accent1="accent1" accent2="accent2" accent3="accent3" accent4="accent4" accent5="accent5" accent6="accent6" hlink="hlink" folHlink="folHlink"/>'
+  const useMaster='<p:clrMapOvr><a:masterClrMapping/></p:clrMapOvr>'
+  const rgb=c=>`<a:srgbClr val="${c.slice(1).toUpperCase().replace(/^([A-F0-9])([A-F0-9])([A-F0-9])$/,'$1$1$2$2$3$3')}"/>`
+  const solid=c=>`<a:solidFill>${rgb(c)}</a:solidFill>`
+  const colors={dk1:'#132F35',lt1:'#FFFFFF',dk2:'#153B3B',lt2:'#F4F5F1',accent1:'#007A69',accent2:'#365EB3',accent3:'#B9401F',accent4:'#849994',accent5:'#D89C43',accent6:'#96ACCB',hlink:'#00594D',folHlink:'#684E91'}
+  const fonts='<a:latin typeface="Arial"/><a:ea typeface="Microsoft YaHei"/><a:cs typeface="Arial"/>'
+  function theme(){
+    const fills='<a:solidFill><a:schemeClr val="phClr"/></a:solidFill>'
+    const line=v=>`<a:ln w="${v}" cap="flat" cmpd="sng" algn="ctr">${fills}<a:prstDash val="solid"/><a:miter lim="800000"/></a:ln>`
+    return `<a:theme xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" name="RIFT"><a:themeElements><a:clrScheme name="RIFT">${Object.entries(colors).map(([k,c])=>'<a:'+k+'>'+rgb(c)+'</a:'+k+'>').join('')}</a:clrScheme><a:fontScheme name="RIFT"><a:majorFont>${fonts}</a:majorFont><a:minorFont>${fonts}</a:minorFont></a:fontScheme><a:fmtScheme name="RIFT"><a:fillStyleLst>${fills.repeat(3)}</a:fillStyleLst><a:lnStyleLst>${[9525,12700,19050].map(line).join('')}</a:lnStyleLst><a:effectStyleLst>${'<a:effectStyle><a:effectLst/></a:effectStyle>'.repeat(3)}</a:effectStyleLst><a:bgFillStyleLst>${fills.repeat(3)}</a:bgFillStyleLst></a:fmtScheme></a:themeElements><a:objectDefaults/><a:extraClrSchemeLst/></a:theme>`
+  }
+  const noFill='<a:noFill/>',noLine='<a:ln><a:noFill/></a:ln>'
+  function shape(p,idx,unit,wMax){
+    const u=v=>Math.round(unit*v)
+    const {esc,em,palette:C}=D
+    if(p.t==='l'&&(p.f===C.hatchP||p.f===C.hatchX))return ''
+    if(p.t==='r'&&(!p.w||!p.h))return ''
+    let x=p.x,y=p.y,w=p.w,h=p.h,flip='',geo='rect',body='',fill=solid(p.f),stroke=noLine
+    if(p.t==='l'){
+      x=Math.min(p.x,p.X);y=Math.min(p.y,p.Y);w=Math.abs(p.x-p.X);h=Math.abs(p.y-p.Y)
+      flip=(p.X<p.x?' flipH="1"':'')+(p.Y<p.y?' flipV="1"':'')
+      geo='line';fill=noFill
+      stroke=`<a:ln w="${Math.max(1,u(p.b))}" cap="flat">${solid(p.f)}<a:prstDash val="${p.dash?'dash':'solid'}"/></a:ln>`
+    }
+    if(p.t==='c'){geo='ellipse';x-=p.r;y-=p.r;w=h=p.r*2}
+    if(p.t==='t'){
+      const align={start:'l',middle:'ctr',end:'r'}[p.anchor]
+      w=Math.min(wMax,Math.max(p.size*1.8,(em(p.s)+.65)*p.size*1.09))
+      if(p.anchor==='middle')x-=w/2
+      if(p.anchor==='end')x-=w
+      x=Math.max(0,x);w=Math.min(w,wMax-x)
+      h=p.size*1.54;y-=p.size*1.16
+      const size=Math.max(100,Math.round(p.size*unit/127))
+      const b=p.weight>=600?1:0
+      fill=noFill
+      body=`<p:txBody><a:bodyPr wrap="none" lIns="0" tIns="0" rIns="0" bIns="0" anchor="ctr"><a:noAutofit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn="${align}"><a:lnSpc><a:spcPct val="100000"/></a:lnSpc><a:spcBef><a:spcPts val="0"/></a:spcBef><a:spcAft><a:spcPts val="0"/></a:spcAft><a:buNone/></a:pPr><a:r><a:rPr lang="zh-CN" sz="${size}" b="${b}" dirty="0">${solid(p.f)}${fonts}</a:rPr><a:t>${esc(p.s)}</a:t></a:r><a:endParaRPr lang="zh-CN" sz="${size}"/></a:p></p:txBody>`
+    }
+    if(p.t==='r'&&(p.f===C.bandP||p.f===C.bandX)){
+      const z=p.f===C.bandP
+      fill=`<a:pattFill prst="${z?'ltUpDiag':'diagCross'}"><a:fgClr>${rgb(z?C.hatchP:C.hatchX)}</a:fgClr><a:bgClr>${rgb(p.f)}</a:bgClr></a:pattFill>`
+    }
+    const name=esc(p.tag||(p.t==='t'?p.s.slice(0,45):geo))+' '+idx
+    return `<p:sp><p:nvSpPr><p:cNvPr id="${idx}" name="${name}"/><p:cNvSpPr${p.t==='t'?' txBox="1"':''}/><p:nvPr/></p:nvSpPr><p:spPr><a:xfrm${flip}><a:off x="${u(x)}" y="${u(y)}"/><a:ext cx="${u(w)}" cy="${u(h)}"/></a:xfrm><a:prstGeom prst="${geo}"><a:avLst/></a:prstGeom>${fill}${stroke}</p:spPr>${body}</p:sp>`
+  }
+  function write(scenes){
+    if(!Array.isArray(scenes)||!scenes.length||scenes.length>300)throw Error('Expected 1–300 slide scenes')
+    const files=[],types=[]
+    const put=(name,xml,type)=>{files.push([name,prefix+xml]);if(type)types.push([name,mime+(type==='theme'?type:'presentationml.'+type)+ '+xml'])}
+    const unit=12192000/scenes[0].w,cy=Math.round(scenes[0].h*unit)
+    put('_rels/.rels',rels([['officeDocument','ppt/presentation.xml']]))
+    put('ppt/theme/theme1.xml',theme(),'theme')
+    put('ppt/slideMasters/slideMaster1.xml',`<p:sldMaster ${ns}>${blank}${mapping}<p:sldLayoutIdLst><p:sldLayoutId id="2147483649" r:id="rId1"/></p:sldLayoutIdLst><p:txStyles><p:titleStyle/><p:bodyStyle/><p:otherStyle/></p:txStyles></p:sldMaster>`,'slideMaster')
+    put('ppt/slideMasters/_rels/slideMaster1.xml.rels',rels([['slideLayout','../slideLayouts/slideLayout1.xml'],['theme','../theme/theme1.xml']]))
+    put('ppt/slideLayouts/slideLayout1.xml',`<p:sldLayout ${ns} type="blank" preserve="1">${blank}${useMaster}</p:sldLayout>`,'slideLayout')
+    put('ppt/slideLayouts/_rels/slideLayout1.xml.rels',rels([['slideMaster','../slideMasters/slideMaster1.xml']]))
+    const links=[['slideMaster','slideMasters/slideMaster1.xml']]
+    scenes.forEach((s,i)=>{
+      if(s.w!==scenes[0].w||s.h!==scenes[0].h)throw Error('Slide sizes must match')
+      const path='slides/slide'+(i+1)+'.xml'
+      links.push(['slide',path])
+      const content=s.e.map((p,j)=>shape(p,j+2,unit,s.w)).join('')
+      put('ppt/'+path,`<p:sld ${ns}><p:cSld name="${D.esc(s.title)}">${start}${content}${ending}</p:cSld>${useMaster}</p:sld>`,'slide')
+      put('ppt/slides/_rels/slide'+(i+1)+'.xml.rels',rels([['slideLayout','../slideLayouts/slideLayout1.xml']]))
+    })
+    put('ppt/_rels/presentation.xml.rels',rels(links))
+    put('ppt/presentation.xml',`<p:presentation ${ns}><p:sldMasterIdLst><p:sldMasterId id="2147483648" r:id="rId1"/></p:sldMasterIdLst><p:sldIdLst>${scenes.map((s,i)=>`<p:sldId id="${256+i}" r:id="rId${i+2}"/>`).join('')}</p:sldIdLst><p:sldSz cx="12192000" cy="${cy}"/><p:notesSz cx="6858000" cy="9144000"/><p:defaultTextStyle/></p:presentation>`,'presentation.main')
+    put('[Content_Types].xml',`<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/>${types.map(([name,type])=>`<Override PartName="/${name}" ContentType="${type}"/>`).join('')}</Types>`)
+    return zip(files)
+  }
+  return {write}
+})
+
+;
+/* Standalone export API uses the same row compiler as the offline lab. */
+(function(root,factory){
+ if(typeof module==='object'&&module.exports)module.exports=factory(require('./rift'),require('./draw'),require('./view'),require('./pptx'))
+ else root.RiftFiles=factory(root.Rift,root.RiftDraw,root.RiftView,root.RiftPptx)
+})(typeof globalThis==='object'?globalThis:this,function(R,D,V,P){
+ 'use strict'
+ const C=D.palette,W=1280,H=720,L=56
+ const unit='application/vnd.openxmlformats-officedocument.presentationml.presentation'
+ const mottos={
+   fold:'各行向下逐层增加剔除预算，粗层为当前预算。实、可分别为保证界与可行界，门槛必须严格小于界值。',
+   count:'横轴表示门槛，纵轴为每侧能同时满足的工况数。绿色保证，蓝色可行，橙色放宽。虚线为每侧所需组数。',
+   heat:'↑ ↓ 确定方向　+ − 单侧可达　± 两侧皆可但不能复用　· 未达　∅ 缺失或移除　小字为代价。',
+   table:'放宽界允许同一组在两侧复用。破坏数为失去原有保证所需的最低移除数。— 表示无法补足。',
+   forest:'点为估计，线为输入区间，色带为门槛之间的范围。区间端点相等不算越过。只显示当前选中项目。',
+   plan:'绿色为已有、蓝色为待核验。代价按有利结果计算，得到的只是下界，不代表复测一定成功。'
+ }
+ function base(m,title,sub){
+   const s=new D.Scene(W,H,title)
+   s.box(0,0,W,H,'#FFFFFF')
+   s.box(L,29,29,6,C.C);s.box(L,38,23,6,C.C);s.box(L,47,16,6,C.C)
+   s.text(L+43,50,'RIFT    /    反转尺',17,C.C,'start',720)
+   s.text(W-L,49,m.ir.source+'     ·     '+m.ir.measure,15,C.mid,'end',500,'',820)
+   s.text(L,99,title,32,C.ink,'start',700,'',810)
+   s.text(W-L,96,sub,18,C.ink,'end',600,'',350)
+   s.line(L,117,W-L,117,C.line)
+   return s
+ }
+ function foot(s,m,i,t){
+   s.line(L,656,W-L,656,C.line,1)
+   const omit=m.omit.size?'　临时移除 '+[...m.omit].map(V.id).join('、'):''
+   s.text(L,686,'仅就可用工况判断。同一工况限用一次。区间可独立取值，不代表概率或因果。'+omit,14,C.mid,'start',450,'',1050)
+   s.text(W-L,686,(i+1)+' / '+t,15,C.mid,'end',650)
+ }
+ function scope(m){return '门槛 ±'+m.d+' '+m.ir.unit+'　·　任意剔除 '+m.r+' 组'}
+ function evidence(m,a,slice){
+   const t=a.t,pr=R.plan(a.cells,m.d,m.r)
+   const s=base(m,a.name+'  /  工况依据',scope(m))
+   const tr=slice.map(i=>({i,v:a.cells[i]})),leftW=748,sep=815
+   const M=m.rawMax
+   const px=v=>274+(1+v/M)*147
+   s.text(L,151,'工况与输入区间',17,C.ink,'start',650)
+   s.text(274,151,D.fmt(-M),13,C.mid)
+   s.text(568,151,D.fmt(M),13,C.mid,'end')
+   ;['下界','估计','上界','代价'].forEach((v,j)=>s.text(605+56*j,151,v,13,C.mid,'middle'))
+   const h=Math.min(54,460/tr.length)
+   s.box(px(-m.d),164,px(m.d)-px(-m.d),tr.length*h,'#F3F2EB')
+   for(const v of [-m.d,0,m.d])s.line(px(v),164,px(v),164+tr.length*h,v?C.X:C.mid,1,'',v!==0)
+   tr.forEach(({i,v},k)=>{
+     const y=164+h*(k+.5)
+     const hot=pr?.checks.some(c=>c.i===i)
+     if(hot)s.box(L,y-h*.43,4,h*.86,C.P)
+     s.text(L+11,y+5,V.id(i),14,C.mid)
+     s.text(L+49,y+5,m.ir.g[i],15,hot?C.P:C.ink,'start',hot?700:500,'',156)
+     if(v){
+       s.line(px(v[0]),y,px(v[2]),y,C.ink,2)
+       for(const u of [v[0],v[2]])s.line(px(u),y-5,px(u),y+5,C.ink,1.6)
+       s.dot(px(v[1]),y,4.5,hot?C.P:C.C)
+       ;[...v.slice(0,3),v[3]??1].forEach((q,j)=>s.text(605+56*j,y+5,q,14,C.ink,'middle',500,'cell'+i+'-'+j,53))
+     }else s.text(632,y+5,m.omit.has(i)?'已移除':'缺失',14,C.dim)
+     s.line(L,y+h/2,leftW+49,y+h/2,C.line,.85)
+   })
+   s.box(sep+20,146,388,472,'#F1F6F3','',13)
+   const x=sep+45
+   s.text(x,186,'当前判定',15,C.mid)
+   s.text(x,227,R.labels[t.state],30,C[t.state],'start',700)
+   const rows=[['所需组数','每侧 '+t.k+' 组'],['确定正向 / 负向',t.a+' / '+t.b],['可达正向 / 负向',t.p+' / '+t.n],['去重后工况',t.v],['保证 / 可行界',t.G+' / '+t.P],['破坏数',t.g],['核验代价下界',pr?.cost??'无解']]
+   rows.forEach(([v,q],i)=>{
+     const y=265+i*36
+     s.text(x,y,v,15,C.mid)
+     s.text(W-L-25,y,q,16,C.ink,'end',650,'',188)
+   })
+   s.line(x,510,W-L-25,510,C.line)
+   let label,detail
+   if(t.state==='P'){
+     label='有利复测方向'
+     detail=pr.checks.map(e=>V.id(e.i)+' '+(e.side==='+'?'> +':'< −')+t.d).join('，')
+   }else if(t.state==='C'){
+     label='再少一组就会改变判定的工况'
+     detail=t.critical.map(V.id).join('、')||'没有单点依赖'
+   }else{
+     label=t.m?'补充独立工况':'缺乏可用证据'
+     detail=t.m?'至少还需 '+t.gap+' 组方向合适的新工况':'先核查输入中的缺失项'
+   }
+   s.text(x,543,label,16,C.ink,'start',650)
+   s.text(x,574,detail,15,C.mid,'start',500,'',338)
+   s.text(L,643,'正向 > +'+t.d+'　负向 < −'+t.d+'　·　复测建议假设结果有利，不描述成功概率。长字段以原始 JSON 为准。',13,C.mid)
+   return s
+ }
+ function pages(input,opt={}){
+   const m=V.compile(input,opt),v=m.view
+   const focus=opt.focus??m.ir.focus,a=m.rows[focus]
+   if(!a)throw Error('选中行不存在')
+   const ids=opt.indices??m.rows.map((_,i)=>i)
+   const slides=[],mode=opt.mode||m.ir.axis
+   if(v!=='forest'){
+     let step=7
+     const sample=V.chart(m,{width:1168,focus,mode,indices:[ids[0]]})
+     if(sample.areas[0].h>456)throw Error('单项工况过多，演示图版装不下。请改用 svg() 单独输出图形或切换到精确表。')
+     if(sample.areas[0].h>66)step=Math.max(1,Math.floor(456/sample.areas[0].h))
+     for(let offset=0;offset<ids.length;offset+=step){
+       const indices=ids.slice(offset,offset+step)
+       const chart=V.chart(m,{width:1168,mode,focus,indices})
+       const s=base(m,m.ir.title+'  /  '+V.names[v],scope(m))
+       s.put(chart,L,123)
+       if(v==='fold'){
+         const cs=[['必有',C.bandC],['可有',C.bandP],['误配',C.bandX],['未达','#E9EEEC']]
+         cs.forEach(([label,c],i)=>{
+           const x=W-L-78*(4-i)
+           s.box(x,79,20,13,c)
+           if(i===1||i===2)s.hatch(x,79,20,13,i===2)
+           s.text(x+28,91,label,14,C.ink)
+         })
+         // Keep the threshold separate from the swatches.
+         const entry=s.e.find(e=>e.t==='t'&&e.s===scope(m))
+         entry.x=W-L-334
+         const title=s.e.find(e=>e.t==='t'&&e.s===s.title)
+         if(title)title.s=D.fit(title.s,490,32)
+       }
+       const distortion=chart.map?(mode==='linear'?' 线性轴。':' '+V.axes[mode]+'，长度不代表精确比例。'):''
+       s.text(L,643,mottos[v]+distortion,14,C.mid,'start',500,'',1162)
+       slides.push(s)
+     }
+   }
+   if(opt.details!==false||v==='forest'){
+     for(let i=0;i<a.cells.length;i+=11)slides.push(evidence(m,a,Array.from({length:Math.min(11,a.cells.length-i)},(_,j)=>i+j)))
+   }
+   slides.forEach((s,i)=>foot(s,m,i,slides.length))
+   return slides
+ }
+ function stack(pages){
+   const sheet=new D.Scene(W,H*pages.length,'RIFT · 可编辑图版')
+   pages.forEach((s,i)=>sheet.put(s,0,i*H,'p'+i+'-'))
+   return sheet.svg()
+ }
+ function svg(input,opt={}){return stack(pages(input,opt))}
+ function pptx(input,opt={}){return P.write(pages(input,opt))}
+ function csv(m){
+   const quote=v=>{
+     let s=String(v)
+     if(typeof v==='string'&&/^[\s]*[=+@-]/.test(s))s="'"+s
+     return '"'+s.replaceAll('"','""')+'"'
+   }
+   const rows=[['项目','工况','下界','点估计','上界','核验代价','移除','门槛','剔除预算','判定','保证界','可行界','放宽界','误配缺口','最低代价','方向','单位','来源']]
+   for(const a of m.rows){
+     const pr=R.plan(a.cells,m.d,m.r)
+     a.raw.forEach((c,i)=>{
+       const t=a.t
+       rows.push([a.name,m.ir.g[i],...(c?[...c.slice(0,3),c[3]??1]:['','','','']),m.omit.has(i)?1:0,m.d,m.r,R.labels[t.state],t.G,t.P,t.S,t.gap,pr?.cost??'',m.omit.has(i)?'已移除':R.meaning[t.marks[i]],m.ir.unit,m.ir.source])
+     })
+   }
+   return '\uFEFF'+rows.map(row=>row.map(quote).join(',')).join('\r\n')
+ }
+ return {unit,pages,svg,pptx,stack,csv}
+})
+
+;
+/* Reproducible, within-person, method-name-masked trials. */
+(function(root,factory){
+  if(typeof module==='object'&&module.exports)module.exports=factory(require('./generate'),require('./reference'),require('./rift'),require('./scale'),require('./draw'),require('./view'))
+  else root.RiftTrialCore=factory(root.RiftGen,root.RiftRef,root.Rift,root.RiftScale,root.RiftDraw,root.RiftView)
+})(typeof globalThis==='object'?globalThis:this,function(G,F,R,S,D,V){
+  'use strict'
+  const C=D.palette
+  const methods={fold:'反转尺 · 保序读窗',forest:'森林图',table:'精确表',linear:'原轴折阶',rank:'等序折阶'}
+  const tasks={T1:'当前反转状态',T2:'最少破坏数',T6:'最高保证界'}
+  const labels=['甲','乙','丙']
+  const setups={applied:['fold','forest','table'],geometry:['fold','linear','rank']}
+  const shuffle=(x,u)=>{
+    const a=[...x]
+    for(let i=a.length-1;i>0;i--){const j=Math.floor(u()*(i+1));[a[i],a[j]]=[a[j],a[i]]}
+    return a
+  }
+  function truth({rows,task,d,r}){
+    const a=rows.map(c=>F.table(c,d,r))
+    if(task==='T1')return R.labels[a[0].state]
+    if(task==='T2')return String(a[0].g)
+    const v=Math.max(...a.map(q=>q.G)),top=a.flatMap((q,i)=>q.G===v?[labels[i]]:[])
+    return top.length>1?'并列':top[0]
+  }
+  // Each method receives a different instance. The task, threshold, group
+  // count and deletion budget match inside each 3-trial block.
+  function make(seed,mode='applied',blocks=1){
+    if(!Object.hasOwn(setups,mode)||![1,2].includes(blocks))throw Error('Invalid study arm')
+    const u=G.rng(seed),int=n=>Math.floor(u()*n),fraction=()=>Math.round((u()-.5)*100)/1000
+    const deck=[]
+    const cell=z=>{
+      const a=5+int(5),b=2+int(3),near=mode==='geometry'&&int(3)!==0
+      const n=near?4.01+int(4)*.01:a
+      return ({A:[n,a+1,a+b],B:[-a-b,-a-1,-n],a:[int(4),a-2,n+2],b:[-n-2,-a+2,-int(4)],'?':[-a-b,0,a+1],'.':[-2,0,2]})[z]
+    }
+    const point=(z)=>{const a=cell(z);a[1]=Math.min(a[2],Math.max(a[0],a[1]));return a.map(v=>+(v.toFixed(3)))}
+    for(let block=0;block<blocks;block++){
+      const order=shuffle(Object.keys(tasks),u),arms=shuffle(setups[mode],u)
+      const flip=int(2)?1:2
+      for(let p=0;p<3;p++){
+        const task=order[p],r=task==='T1'?1:0,d=4
+        for(let b=0;b<3;b++){
+          const method=arms[(b+flip*p)%3]
+          let rows,options
+          if(task==='T1'){
+            const seq=shuffle(['AABB?.','AABBa.','AABb?.','ABab..','AB?...','A?B...','AAaB..','bbB?A.'][int(8)],u)
+            rows=[seq.map(point)];options=['必有','可有','误配','未达']
+          }else if(task==='T2'){
+            const g=int(4)
+            const chars='A'.repeat(g)+'B'.repeat(g)+Array.from({length:6-2*g},()=>['a','b','?','.'][int(4)]).join('')
+            rows=[shuffle(chars,u).map(point)];options=['0','1','2','3']
+          }else{
+            const base=3+int(5),gap=mode==='geometry'?.02:1
+            const xs=shuffle([base,+(base+gap).toFixed(2),int(4)===0?+(base+gap).toFixed(2):base-1],u)
+            rows=xs.map(v=>shuffle([[v,v+1,v+3],[-v-4,-v-2,-v-1],[-3,0,3],[0,2,mode==='geometry'?50+int(20):10]],u))
+            options=[...labels,'并列']
+          }
+          const item={block,task,mode,method,d,r,rows,options:shuffle(options,u)}
+          item.expected=truth(item);deck.push(item)
+        }
+      }
+    }
+    return deck
+  }
+  function practice(){
+    const rows=[[[6,8,9],[-11,-8,-6],[-9,0,10],[-1,1,3],[-2,-1,1],[0,0,2]]]
+    return {rows,task:'T1',d:4,r:1,mode:'applied',expected:'误配'}
+  }
+  function draw(item,width){
+    const W=Math.max(254,Math.floor(width)),{method,d,r,rows,task,mode}=item
+    const n=rows[0].length,m=rows.length,byItem=task==='T6'
+    const keys=byItem?labels:Array.from({length:n/2},(_,i)=>'删 '+i)
+    const values=rows.map(c=>F.table(c,d,r)),q=byItem?values:values[0].bands.slice(0,n/2)
+    const highlight=task==='T1'?r:-1
+    if(method==='forest'){
+      const mx=Math.max(d,...rows.flatMap(row=>row.flatMap(c=>[Math.abs(c[0]),Math.abs(c[2])])))
+      const L=30,B=W-119,H=31+(n*25+9)*m,pt=v=>L+(B-L)*(1+v/mx)/2
+      const s=new D.Scene(W,H,'试题')
+      s.box(0,0,W,H,'#FFFFFF')
+      s.text(L,16,'−'+mx,11,C.mid);s.text(B,16,mx,11,C.mid,'end')
+      ;['下界','估计','上界'].forEach((label,j)=>s.text(W-98+38*j,16,label,11,C.mid,'middle'))
+      for(let j=0;j<m;j++){
+        const y=30+j*(n*25+9)
+        s.box(pt(-d),y,pt(d)-pt(-d),n*25,'#F4EEE3')
+        for(const v of [-d,d,0])s.line(pt(v),y,pt(v),y+n*25,v?C.X:C.mid,1,'',!!v)
+        for(let i=0;i<n;i++){
+          const a=rows[j][i],cy=y+12+25*i
+          s.text(6,cy+4,byItem?labels[j]:V.id(i),12,C.ink)
+          s.line(pt(a[0]),cy,pt(a[2]),cy,C.ink,1.75)
+          for(const v of [a[0],a[2]])s.line(pt(v),cy-4,pt(v),cy+4,C.ink,1.5)
+          s.dot(pt(a[1]),cy,3.7,C.C)
+          a.forEach((v,i)=>s.text(W-98+38*i,cy+4,v,12,C.ink,'middle'))
+        }
+        s.line(0,y+n*25+4,W,y+n*25+4,C.line)
+      }
+      return s
+    }
+    const H=50+q.length*45
+    const s=new D.Scene(W,H,'试题')
+    s.box(0,0,W,H,'#fff')
+    const nums=mode==='applied'
+    const L=46,pw=method==='table'?0:W-L-(nums?121:12),Y=45
+    const cols=(W-L-pw)/3,tx=j=>L+pw+cols*(.5+j)
+    if(nums)['保证','可行','放宽'].forEach((k,j)=>s.text(tx(j),23,k,11,C.mid,'middle'))
+    const max=Math.max(...q.map(a=>a.S),d+1)
+    const axis=method==='table'?null:S.scale(pw,d,max,method==='fold'?'auto':method,q.flatMap(a=>[a.G,a.P,a.S]),14,q.map(a=>a.G))
+    if(axis)V.axis(s,axis,L,24)
+    q.forEach((b,i)=>{
+      const y=Y+i*45
+      if(i===highlight)s.box(0,y-3,W,42,C.fog)
+      s.text(6,y+22,keys[i],13,i===highlight?C.C:C.ink,'start',i===highlight?700:500)
+      if(axis){S.bands(s,b,axis,L,y+6,23,'q'+i);S.gate(s,axis,L,y+6,23)}
+      if(nums)[b.G,b.P,b.S].forEach((v,j)=>s.text(tx(j),y+22,v,13,C.ink,'middle',650))
+      s.line(0,y+39,W,y+39,C.line,.8)
+    })
+    return s
+  }
+  return {methods,tasks,setups,make,truth,draw,practice}
+})
+;window.RIFT_PUBLIC={"v":1,"title":"月度温差","source":"公开月值 · NASA GISTEMP v4，2012–2024，另加演示容差","measure":"各月全球陆海气温距平同比差","unit":"0.01℃","at":[5,1],"note":"用本年减上年同月。人为设置 ±1 单位的容差和统一代价 1，不代表 NASA 观测误差。月份可能相关，不用于趋势判断。GISTEMP Team，2026-12-26 访问 data.giss.nasa.gov/gistemp/。Lenssen 等 (2024)，doi.org/10.1029/2023JD040179。","g":["1 月","2 月","3 月","4 月","5 月","6 月","7 月","8 月","9 月","10 月","11 月","12 月"],"rows":[["2013 年",[22,23,24],[12,13,14],[9,10,11],[-21,-20,-19],[-20,-19,-18],[4,5,6],[0,1,2],[4,5,6],[3,4,5],[-11,-10,-9],[5,6,7],[17,18,19]],["2014 年",[5,6,7],[-8,-7,-6],[10,11,12],[27,28,29],[26,27,28],[-4,-3,-2],[-2,-1,0],[11,12,13],[10,11,12],[9,10,11],[-17,-16,-15],[8,9,10]],["2015 年",[9,10,11],[35,36,37],[17,18,19],[-7,-6,-5],[-8,-7,-6],[13,14,15],[14,15,16],[-4,-3,-2],[-5,-4,-3],[27,28,29],[37,38,39],[37,38,39]],["2016 年",[30,31,32],[44,45,46],[38,39,40],[33,34,35],[15,16,17],[-1,0,1],[9,10,11],[21,22,23],[6,7,8],[-22,-21,-20],[-15,-14,-13],[-32,-31,-30]],["2017 年",[-17,-16,-15],[-24,-23,-22],[-21,-20,-19],[-16,-15,-14],[-6,-5,-4],[-11,-10,-9],[-3,-2,-1],[-16,-15,-14],[-16,-15,-14],[0,1,2],[-6,-5,-4],[6,7,8]],["2018 年",[-21,-20,-19],[-29,-28,-27],[-28,-27,-26],[-6,-5,-4],[-10,-9,-8],[5,6,7],[1,2,3],[-10,-9,-8],[4,5,6],[13,14,15],[-5,-4,-3],[-2,-1,0]],["2019 年",[10,11,12],[9,10,11],[28,29,30],[11,12,13],[3,4,5],[12,13,14],[9,10,11],[16,17,18],[12,13,14],[-3,-2,-1],[15,16,17],[19,20,21]],["2020 年",[24,25,26],[28,29,30],[0,1,2],[10,11,12],[12,13,14],[0,1,2],[-6,-5,-4],[-10,-9,-8],[2,3,4],[-14,-13,-12],[9,10,11],[-33,-32,-31]],["2021 年",[-38,-37,-36],[-61,-60,-59],[-30,-29,-28],[-37,-36,-35],[-21,-20,-19],[-7,-6,-5],[2,3,4],[-6,-5,-4],[-5,-4,-3],[10,11,12],[-17,-16,-15],[7,8,9]],["2022 年",[9,10,11],[24,25,26],[14,15,16],[6,7,8],[4,5,6],[6,7,8],[1,2,3],[12,13,14],[-5,-4,-3],[-2,-1,0],[-21,-20,-19],[-9,-8,-7]],["2023 年",[-5,-4,-3],[6,7,8],[18,19,20],[15,16,17],[9,10,11],[15,16,17],[24,25,26],[24,25,26],[59,60,61],[36,37,38],[66,67,68],[54,55,56]],["2024 年",[37,38,39],[46,47,48],[15,16,17],[32,33,34],[21,22,23],[14,15,16],[0,1,2],[10,11,12],[-28,-27,-26],[-1,0,1],[-12,-11,-10],[-10,-9,-8]]]};
+;window.RIFT_DATA={"core":{"bruteQueries":4950,"worlds":603343,"deletionSubsetsChecked":2003872,"largeMatchingQueries":6463,"bandsChecked":46084,"validPlans":4751,"queries":11413,"states":{"C":1840,"N":6179,"P":2911,"X":440,"M":43},"families":{"symmetric":324,"skew":324,"heavy":324,"bimodal":324,"ties":324,"wide":324,"missing":324,"same":324},"sizes":{"2":288,"3":288,"4":288,"6":288,"8":288,"12":288,"24":288,"32":288,"64":288},"monotonicityChecks":43427,"seed":640133,"errors":0},"screen":{"rows":156,"decodes":6708,"summaries":[{"id":"fold","name":"阈值折阶","tasks":"123","metrics":{"1":{"reads":1,"tests":0,"trials":0,"n":156},"2":{"reads":1,"tests":0,"trials":0,"n":156},"3":{"reads":2,"tests":0,"trials":0,"n":156}},"h":241,"over":0,"ok":468},{"id":"count","name":"事件扫描","tasks":"123","metrics":{"1":{"reads":6.22,"tests":6.22,"trials":0,"n":156},"2":{"reads":3.92,"tests":2.92,"trials":0,"n":156},"3":{"reads":8.02,"tests":6.02,"trials":0,"n":156}},"h":250,"over":0,"ok":468},{"id":"rank","name":"五轨折叠","tasks":"123","metrics":{"1":{"reads":5.78,"tests":3.3,"trials":0,"n":156},"2":{"reads":2.03,"tests":2.03,"trials":0,"n":156},"3":{"reads":4.85,"tests":0,"trials":0,"n":156}},"h":248,"over":124,"ok":468},{"id":"flow","name":"共享节点","tasks":"124","metrics":{"1":{"reads":7.1,"tests":9.4,"trials":0,"n":156},"2":{"reads":6.18,"tests":6.18,"trials":0,"n":156},"4":{"reads":9.12,"tests":11.14,"trials":2.7,"n":156}},"h":229,"over":0,"ok":468},{"id":"plan","name":"核验配额","tasks":"124","metrics":{"1":{"reads":1,"tests":0,"trials":0,"n":156},"2":{"reads":1,"tests":0,"trials":0,"n":156},"4":{"reads":1,"tests":0,"trials":0,"n":156}},"h":134,"over":0,"ok":468},{"id":"matrix","name":"配对矩阵","tasks":"12","metrics":{"1":{"reads":40.69,"tests":42.99,"trials":318.58,"n":156},"2":{"reads":40.15,"tests":0,"trials":58.56,"n":156}},"h":241,"over":0,"ok":312},{"id":"world","name":"可达格点","tasks":"12","metrics":{"1":{"reads":18.38,"tests":3.3,"trials":8.69,"n":156},"2":{"reads":17.41,"tests":0,"trials":8.71,"n":156}},"h":268,"over":0,"ok":312},{"id":"knockout","name":"删组分枝","tasks":"12","metrics":{"1":{"reads":1,"tests":0,"trials":0,"n":156},"2":{"reads":2.88,"tests":1,"trials":0,"n":156}},"h":213,"over":0,"ok":312},{"id":"path","name":"前缀轨迹","tasks":"12","metrics":{"1":{"reads":3.3,"tests":3.3,"trials":0,"n":156},"2":{"reads":1,"tests":0,"trials":0,"n":156}},"h":204,"over":0,"ok":312},{"id":"cost","name":"成本边界","tasks":"124","metrics":{"1":{"reads":1.99,"tests":3.4,"trials":0,"n":156},"2":{"reads":1.42,"tests":1.42,"trials":0,"n":156},"4":{"reads":1,"tests":0,"trials":0,"n":156}},"h":216,"over":0,"ok":468},{"id":"balance","name":"双侧分池","tasks":"12","metrics":{"1":{"reads":5.94,"tests":3.3,"trials":0,"n":156},"2":{"reads":2,"tests":0,"trials":0,"n":156}},"h":242,"over":0,"ok":312},{"id":"mask","name":"阈值翻页","tasks":"123","metrics":{"1":{"reads":10.02,"tests":12.32,"trials":0,"n":156},"2":{"reads":9.1,"tests":9.1,"trials":0,"n":156},"3":{"reads":29.51,"tests":33.53,"trials":0,"n":156}},"h":250,"over":107,"ok":468},{"id":"forest","name":"森林图","tasks":"12345","metrics":{"1":{"reads":12.45,"tests":26.79,"trials":0,"n":156},"2":{"reads":11.53,"tests":23.57,"trials":0,"n":156},"3":{"reads":11.53,"tests":44.44,"trials":0,"n":156},"4":{"reads":14.46,"tests":28.53,"trials":2.7,"n":156},"5":{"reads":2.68,"tests":0,"trials":0,"n":156}},"h":219,"over":0,"ok":780},{"id":"heat","name":"标注热图","tasks":"124","metrics":{"1":{"reads":7.1,"tests":9.4,"trials":0,"n":156},"2":{"reads":6.18,"tests":6.18,"trials":0,"n":156},"4":{"reads":9.12,"tests":11.14,"trials":2.7,"n":156}},"h":143,"over":0,"ok":468},{"id":"table","name":"等计算表","tasks":"1234","metrics":{"1":{"reads":1,"tests":0,"trials":0,"n":156},"2":{"reads":1,"tests":0,"trials":0,"n":156},"3":{"reads":2,"tests":0,"trials":0,"n":156},"4":{"reads":1,"tests":0,"trials":0,"n":156}},"h":241,"over":0,"ok":624}]},"study":{"seed":731599,"panels":544,"rows":4352,"decodes":104448,"totals":{"generated":{"112":{"linear":{"n":3840,"errors":0,"clashes":0,"panels":480,"rankErrors":0,"crowded":234},"log":{"n":3840,"errors":0,"clashes":4,"panels":480,"rankErrors":0,"crowded":214},"rank":{"n":3840,"errors":0,"clashes":0,"panels":480,"rankErrors":0,"crowded":219},"window":{"n":3840,"errors":0,"clashes":0,"panels":480,"rankErrors":0,"crowded":0},"pin":{"n":3840,"errors":0,"clashes":0,"panels":480,"rankErrors":0,"crowded":217},"elastic":{"n":3840,"errors":0,"clashes":0,"panels":480,"rankErrors":0,"crowded":0}},"156":{"linear":{"n":3840,"errors":0,"clashes":2,"panels":480,"rankErrors":0,"crowded":222},"log":{"n":3840,"errors":0,"clashes":0,"panels":480,"rankErrors":0,"crowded":214},"rank":{"n":3840,"errors":0,"clashes":1,"panels":480,"rankErrors":0,"crowded":218},"window":{"n":3840,"errors":0,"clashes":0,"panels":480,"rankErrors":0,"crowded":0},"pin":{"n":3840,"errors":0,"clashes":2,"panels":480,"rankErrors":0,"crowded":219},"elastic":{"n":3840,"errors":0,"clashes":0,"panels":480,"rankErrors":0,"crowded":0}},"320":{"linear":{"n":3840,"errors":0,"clashes":1,"panels":480,"rankErrors":0,"crowded":214},"log":{"n":3840,"errors":0,"clashes":1,"panels":480,"rankErrors":0,"crowded":214},"rank":{"n":3840,"errors":0,"clashes":0,"panels":480,"rankErrors":0,"crowded":214},"window":{"n":3840,"errors":0,"clashes":0,"panels":480,"rankErrors":0,"crowded":0},"pin":{"n":3840,"errors":0,"clashes":1,"panels":480,"rankErrors":0,"crowded":214},"elastic":{"n":3840,"errors":0,"clashes":0,"panels":480,"rankErrors":0,"crowded":0}},"560":{"linear":{"n":3840,"errors":0,"clashes":1,"panels":480,"rankErrors":0,"crowded":214},"log":{"n":3840,"errors":0,"clashes":0,"panels":480,"rankErrors":0,"crowded":214},"rank":{"n":3840,"errors":0,"clashes":0,"panels":480,"rankErrors":0,"crowded":214},"window":{"n":3840,"errors":0,"clashes":0,"panels":480,"rankErrors":0,"crowded":0},"pin":{"n":3840,"errors":0,"clashes":1,"panels":480,"rankErrors":0,"crowded":214},"elastic":{"n":3840,"errors":0,"clashes":0,"panels":480,"rankErrors":0,"crowded":0}}},"adversarial":{"112":{"linear":{"n":512,"errors":376,"clashes":407,"panels":64,"rankErrors":0,"crowded":438},"log":{"n":512,"errors":126,"clashes":268,"panels":64,"rankErrors":0,"crowded":436},"rank":{"n":512,"errors":0,"clashes":2,"panels":64,"rankErrors":0,"crowded":54},"window":{"n":512,"errors":0,"clashes":0,"panels":64,"rankErrors":0,"crowded":0},"pin":{"n":512,"errors":0,"clashes":0,"panels":64,"rankErrors":0,"crowded":63},"elastic":{"n":512,"errors":0,"clashes":0,"panels":64,"rankErrors":0,"crowded":0}},"156":{"linear":{"n":512,"errors":324,"clashes":393,"panels":64,"rankErrors":0,"crowded":432},"log":{"n":512,"errors":95,"clashes":249,"panels":64,"rankErrors":0,"crowded":426},"rank":{"n":512,"errors":0,"clashes":0,"panels":64,"rankErrors":0,"crowded":54},"window":{"n":512,"errors":0,"clashes":0,"panels":64,"rankErrors":0,"crowded":0},"pin":{"n":512,"errors":0,"clashes":0,"panels":64,"rankErrors":0,"crowded":62},"elastic":{"n":512,"errors":0,"clashes":0,"panels":64,"rankErrors":0,"crowded":0}},"320":{"linear":{"n":512,"errors":319,"clashes":376,"panels":64,"rankErrors":0,"crowded":422},"log":{"n":512,"errors":114,"clashes":227,"panels":64,"rankErrors":0,"crowded":391},"rank":{"n":512,"errors":0,"clashes":2,"panels":64,"rankErrors":0,"crowded":54},"window":{"n":512,"errors":0,"clashes":0,"panels":64,"rankErrors":0,"crowded":0},"pin":{"n":512,"errors":0,"clashes":0,"panels":64,"rankErrors":0,"crowded":66},"elastic":{"n":512,"errors":0,"clashes":0,"panels":64,"rankErrors":0,"crowded":0}},"560":{"linear":{"n":512,"errors":312,"clashes":352,"panels":64,"rankErrors":0,"crowded":413},"log":{"n":512,"errors":95,"clashes":195,"panels":64,"rankErrors":0,"crowded":355},"rank":{"n":512,"errors":0,"clashes":0,"panels":64,"rankErrors":0,"crowded":54},"window":{"n":512,"errors":0,"clashes":0,"panels":64,"rankErrors":0,"crowded":0},"pin":{"n":512,"errors":0,"clashes":0,"panels":64,"rankErrors":0,"crowded":62},"elastic":{"n":512,"errors":0,"clashes":0,"panels":64,"rankErrors":0,"crowded":0}}}},"misuse":{"symmetric":{"n":480,"accepted":327,"invalid":1,"missing":0},"skew":{"n":480,"accepted":322,"invalid":2,"missing":0},"heavy":{"n":480,"accepted":328,"invalid":5,"missing":0},"bimodal":{"n":480,"accepted":403,"invalid":1,"missing":0},"ties":{"n":480,"accepted":341,"invalid":0,"missing":0},"wide":{"n":480,"accepted":348,"invalid":11,"missing":0},"missing":{"n":480,"accepted":244,"invalid":36,"missing":23},"same":{"n":480,"accepted":61,"invalid":1,"missing":2},"needle":{"n":512,"accepted":499,"invalid":0,"missing":0}}},"precision":{"seed":4162276,"panels":144,"rows":3456,"decodes":82944,"scores":{"all":{"112":{"linear":{"n":3456,"errors":83,"clashes":156,"panels":144,"rankErrors":35,"crowded":563,"events":8755,"meanDisplacementPct":0},"log":{"n":3456,"errors":44,"clashes":104,"panels":144,"rankErrors":39,"crowded":385,"events":8755,"meanDisplacementPct":23.203},"rank":{"n":3456,"errors":12,"clashes":39,"panels":144,"rankErrors":18,"crowded":200,"events":8755,"meanDisplacementPct":31.716},"window":{"n":3456,"errors":0,"clashes":0,"panels":144,"rankErrors":39,"crowded":0,"events":8755,"meanDisplacementPct":5.083},"pin":{"n":3456,"errors":48,"clashes":96,"panels":144,"rankErrors":0,"crowded":376,"events":8755,"meanDisplacementPct":2.987},"elastic":{"n":3456,"errors":0,"clashes":0,"panels":144,"rankErrors":0,"crowded":0,"events":8755,"meanDisplacementPct":7.763}},"156":{"linear":{"n":3456,"errors":59,"clashes":117,"panels":144,"rankErrors":35,"crowded":419,"events":8755,"meanDisplacementPct":0},"log":{"n":3456,"errors":42,"clashes":84,"panels":144,"rankErrors":32,"crowded":288,"events":8755,"meanDisplacementPct":23.203},"rank":{"n":3456,"errors":5,"clashes":23,"panels":144,"rankErrors":19,"crowded":148,"events":8755,"meanDisplacementPct":31.716},"window":{"n":3456,"errors":0,"clashes":0,"panels":144,"rankErrors":34,"crowded":0,"events":8755,"meanDisplacementPct":3.649},"pin":{"n":3456,"errors":35,"clashes":65,"panels":144,"rankErrors":0,"crowded":268,"events":8755,"meanDisplacementPct":1.521},"elastic":{"n":3456,"errors":0,"clashes":0,"panels":144,"rankErrors":0,"crowded":0,"events":8755,"meanDisplacementPct":4.814}},"320":{"linear":{"n":3456,"errors":27,"clashes":52,"panels":144,"rankErrors":18,"crowded":208,"events":8755,"meanDisplacementPct":0},"log":{"n":3456,"errors":17,"clashes":47,"panels":144,"rankErrors":22,"crowded":150,"events":8755,"meanDisplacementPct":23.203},"rank":{"n":3456,"errors":1,"clashes":6,"panels":144,"rankErrors":8,"crowded":47,"events":8755,"meanDisplacementPct":31.716},"window":{"n":3456,"errors":0,"clashes":0,"panels":144,"rankErrors":17,"crowded":0,"events":8755,"meanDisplacementPct":1.779},"pin":{"n":3456,"errors":17,"clashes":32,"panels":144,"rankErrors":0,"crowded":127,"events":8755,"meanDisplacementPct":0.424},"elastic":{"n":3456,"errors":0,"clashes":0,"panels":144,"rankErrors":0,"crowded":0,"events":8755,"meanDisplacementPct":2.004}},"560":{"linear":{"n":3456,"errors":16,"clashes":30,"panels":144,"rankErrors":10,"crowded":131,"events":8755,"meanDisplacementPct":0},"log":{"n":3456,"errors":14,"clashes":26,"panels":144,"rankErrors":17,"crowded":85,"events":8755,"meanDisplacementPct":23.203},"rank":{"n":3456,"errors":1,"clashes":1,"panels":144,"rankErrors":3,"crowded":26,"events":8755,"meanDisplacementPct":31.716},"window":{"n":3456,"errors":0,"clashes":0,"panels":144,"rankErrors":8,"crowded":0,"events":8755,"meanDisplacementPct":1.017},"pin":{"n":3456,"errors":9,"clashes":21,"panels":144,"rankErrors":0,"crowded":76,"events":8755,"meanDisplacementPct":0.183},"elastic":{"n":3456,"errors":0,"clashes":0,"panels":144,"rankErrors":0,"crowded":0,"events":8755,"meanDisplacementPct":1.099}}},"smooth":{"112":{"linear":{"n":1152,"errors":7,"clashes":19,"panels":48,"rankErrors":1,"crowded":93,"events":2828,"meanDisplacementPct":0},"log":{"n":1152,"errors":8,"clashes":21,"panels":48,"rankErrors":1,"crowded":81,"events":2828,"meanDisplacementPct":25.962},"rank":{"n":1152,"errors":6,"clashes":13,"panels":48,"rankErrors":1,"crowded":52,"events":2828,"meanDisplacementPct":25.115},"window":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":0,"events":2828,"meanDisplacementPct":5.33},"pin":{"n":1152,"errors":4,"clashes":12,"panels":48,"rankErrors":0,"crowded":72,"events":2828,"meanDisplacementPct":1.115},"elastic":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":0,"events":2828,"meanDisplacementPct":6.446}},"156":{"linear":{"n":1152,"errors":7,"clashes":18,"panels":48,"rankErrors":2,"crowded":61,"events":2828,"meanDisplacementPct":0},"log":{"n":1152,"errors":9,"clashes":16,"panels":48,"rankErrors":1,"crowded":59,"events":2828,"meanDisplacementPct":25.962},"rank":{"n":1152,"errors":3,"clashes":5,"panels":48,"rankErrors":2,"crowded":36,"events":2828,"meanDisplacementPct":25.115},"window":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":1,"crowded":0,"events":2828,"meanDisplacementPct":3.827},"pin":{"n":1152,"errors":4,"clashes":12,"panels":48,"rankErrors":0,"crowded":47,"events":2828,"meanDisplacementPct":0.293},"elastic":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":0,"events":2828,"meanDisplacementPct":3.988}},"320":{"linear":{"n":1152,"errors":4,"clashes":8,"panels":48,"rankErrors":0,"crowded":32,"events":2828,"meanDisplacementPct":0},"log":{"n":1152,"errors":3,"clashes":11,"panels":48,"rankErrors":0,"crowded":31,"events":2828,"meanDisplacementPct":25.962},"rank":{"n":1152,"errors":1,"clashes":4,"panels":48,"rankErrors":1,"crowded":12,"events":2828,"meanDisplacementPct":25.115},"window":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":0,"events":2828,"meanDisplacementPct":1.866},"pin":{"n":1152,"errors":2,"clashes":4,"panels":48,"rankErrors":0,"crowded":24,"events":2828,"meanDisplacementPct":0.034},"elastic":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":0,"events":2828,"meanDisplacementPct":1.871}},"560":{"linear":{"n":1152,"errors":3,"clashes":5,"panels":48,"rankErrors":0,"crowded":19,"events":2828,"meanDisplacementPct":0},"log":{"n":1152,"errors":4,"clashes":6,"panels":48,"rankErrors":0,"crowded":17,"events":2828,"meanDisplacementPct":25.962},"rank":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":7,"events":2828,"meanDisplacementPct":25.115},"window":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":0,"events":2828,"meanDisplacementPct":1.066},"pin":{"n":1152,"errors":2,"clashes":4,"panels":48,"rankErrors":0,"crowded":14,"events":2828,"meanDisplacementPct":0.01},"elastic":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":0,"events":2828,"meanDisplacementPct":1.068}}},"spike":{"112":{"linear":{"n":1152,"errors":53,"clashes":101,"panels":48,"rankErrors":2,"crowded":338,"events":2768,"meanDisplacementPct":0},"log":{"n":1152,"errors":11,"clashes":30,"panels":48,"rankErrors":1,"crowded":126,"events":2768,"meanDisplacementPct":35.748},"rank":{"n":1152,"errors":3,"clashes":9,"panels":48,"rankErrors":5,"crowded":47,"events":2768,"meanDisplacementPct":53.507},"window":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":1,"crowded":0,"events":2768,"meanDisplacementPct":7.89},"pin":{"n":1152,"errors":44,"clashes":84,"panels":48,"rankErrors":0,"crowded":303,"events":2768,"meanDisplacementPct":4.078},"elastic":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":0,"events":2768,"meanDisplacementPct":12.688}},"156":{"linear":{"n":1152,"errors":34,"clashes":68,"panels":48,"rankErrors":2,"crowded":259,"events":2768,"meanDisplacementPct":0},"log":{"n":1152,"errors":11,"clashes":25,"panels":48,"rankErrors":1,"crowded":94,"events":2768,"meanDisplacementPct":35.748},"rank":{"n":1152,"errors":0,"clashes":4,"panels":48,"rankErrors":6,"crowded":26,"events":2768,"meanDisplacementPct":53.507},"window":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":3,"crowded":0,"events":2768,"meanDisplacementPct":5.664},"pin":{"n":1152,"errors":31,"clashes":53,"panels":48,"rankErrors":0,"crowded":220,"events":2768,"meanDisplacementPct":1.63},"elastic":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":0,"events":2768,"meanDisplacementPct":7.538}},"320":{"linear":{"n":1152,"errors":15,"clashes":31,"panels":48,"rankErrors":1,"crowded":125,"events":2768,"meanDisplacementPct":0},"log":{"n":1152,"errors":2,"clashes":10,"panels":48,"rankErrors":0,"crowded":44,"events":2768,"meanDisplacementPct":35.748},"rank":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":1,"crowded":12,"events":2768,"meanDisplacementPct":53.507},"window":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":1,"crowded":0,"events":2768,"meanDisplacementPct":2.761},"pin":{"n":1152,"errors":15,"clashes":28,"panels":48,"rankErrors":0,"crowded":103,"events":2768,"meanDisplacementPct":0.087},"elastic":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":0,"events":2768,"meanDisplacementPct":2.841}},"560":{"linear":{"n":1152,"errors":7,"clashes":18,"panels":48,"rankErrors":1,"crowded":75,"events":2768,"meanDisplacementPct":0},"log":{"n":1152,"errors":4,"clashes":10,"panels":48,"rankErrors":1,"crowded":23,"events":2768,"meanDisplacementPct":35.748},"rank":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":1,"crowded":4,"events":2768,"meanDisplacementPct":53.507},"window":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":0,"events":2768,"meanDisplacementPct":1.578},"pin":{"n":1152,"errors":7,"clashes":17,"panels":48,"rankErrors":0,"crowded":62,"events":2768,"meanDisplacementPct":0.018},"elastic":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":0,"events":2768,"meanDisplacementPct":1.588}}},"cluster":{"112":{"linear":{"n":1152,"errors":23,"clashes":36,"panels":48,"rankErrors":32,"crowded":132,"events":3159,"meanDisplacementPct":0},"log":{"n":1152,"errors":25,"clashes":53,"panels":48,"rankErrors":37,"crowded":178,"events":3159,"meanDisplacementPct":9.741},"rank":{"n":1152,"errors":3,"clashes":17,"panels":48,"rankErrors":12,"crowded":101,"events":3159,"meanDisplacementPct":18.529},"window":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":38,"crowded":0,"events":3159,"meanDisplacementPct":2.402},"pin":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":1,"events":3159,"meanDisplacementPct":3.706},"elastic":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":0,"events":3159,"meanDisplacementPct":4.626}},"156":{"linear":{"n":1152,"errors":18,"clashes":31,"panels":48,"rankErrors":31,"crowded":99,"events":3159,"meanDisplacementPct":0},"log":{"n":1152,"errors":22,"clashes":43,"panels":48,"rankErrors":30,"crowded":135,"events":3159,"meanDisplacementPct":9.741},"rank":{"n":1152,"errors":2,"clashes":14,"panels":48,"rankErrors":11,"crowded":86,"events":3159,"meanDisplacementPct":18.529},"window":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":30,"crowded":0,"events":3159,"meanDisplacementPct":1.724},"pin":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":1,"events":3159,"meanDisplacementPct":2.525},"elastic":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":0,"events":3159,"meanDisplacementPct":3.167}},"320":{"linear":{"n":1152,"errors":8,"clashes":13,"panels":48,"rankErrors":17,"crowded":51,"events":3159,"meanDisplacementPct":0},"log":{"n":1152,"errors":12,"clashes":26,"panels":48,"rankErrors":22,"crowded":75,"events":3159,"meanDisplacementPct":9.741},"rank":{"n":1152,"errors":0,"clashes":2,"panels":48,"rankErrors":6,"crowded":23,"events":3159,"meanDisplacementPct":18.529},"window":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":16,"crowded":0,"events":3159,"meanDisplacementPct":0.841},"pin":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":0,"events":3159,"meanDisplacementPct":1.068},"elastic":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":0,"events":3159,"meanDisplacementPct":1.391}},"560":{"linear":{"n":1152,"errors":6,"clashes":7,"panels":48,"rankErrors":9,"crowded":37,"events":3159,"meanDisplacementPct":0},"log":{"n":1152,"errors":6,"clashes":10,"panels":48,"rankErrors":16,"crowded":45,"events":3159,"meanDisplacementPct":9.741},"rank":{"n":1152,"errors":1,"clashes":1,"panels":48,"rankErrors":2,"crowded":15,"events":3159,"meanDisplacementPct":18.529},"window":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":8,"crowded":0,"events":3159,"meanDisplacementPct":0.48},"pin":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":0,"events":3159,"meanDisplacementPct":0.481},"elastic":{"n":1152,"errors":0,"clashes":0,"panels":48,"rankErrors":0,"crowded":0,"events":3159,"meanDisplacementPct":0.697}}}}},"holdout":{"seed":913864271,"widths":[112,320],"methods":["linear","log","rank","focusRank","pin","window","elastic","table"],"stats":{"112":{"7":{"linear":{"panels":12,"rows":84,"T1":5,"T6":5,"pinches":0,"points":252,"lossPct":0},"log":{"panels":12,"rows":84,"T1":15,"T6":4,"pinches":0,"points":252,"lossPct":13.442},"rank":{"panels":12,"rows":84,"T1":0,"T6":0,"pinches":0,"points":252,"lossPct":14.487},"focusRank":{"panels":12,"rows":84,"T1":0,"T6":0,"pinches":0,"points":252,"lossPct":15.345},"pin":{"panels":12,"rows":84,"T1":0,"T6":0,"pinches":0,"points":252,"lossPct":0.501},"window":{"panels":12,"rows":84,"T1":0,"T6":3,"pinches":0,"points":252,"lossPct":3.087},"elastic":{"panels":12,"rows":84,"T1":0,"T6":0,"pinches":0,"points":252,"lossPct":3.355},"table":{"panels":12,"rows":84,"T1":0,"T6":0,"pinches":0,"points":0,"lossPct":null}},"24":{"linear":{"panels":12,"rows":288,"T1":37,"T6":3,"pinches":0,"points":861,"lossPct":0},"log":{"panels":12,"rows":288,"T1":37,"T6":5,"pinches":0,"points":861,"lossPct":15.133},"rank":{"panels":12,"rows":288,"T1":1,"T6":1,"pinches":0,"points":861,"lossPct":16.618},"focusRank":{"panels":12,"rows":288,"T1":6,"T6":0,"pinches":0,"points":861,"lossPct":21.49},"pin":{"panels":12,"rows":288,"T1":0,"T6":0,"pinches":0,"points":861,"lossPct":4.3},"window":{"panels":12,"rows":288,"T1":0,"T6":3,"pinches":0,"points":861,"lossPct":3.445},"elastic":{"panels":12,"rows":288,"T1":0,"T6":0,"pinches":0,"points":861,"lossPct":7.75},"table":{"panels":12,"rows":288,"T1":0,"T6":0,"pinches":0,"points":0,"lossPct":null}},"48":{"linear":{"panels":12,"rows":576,"T1":70,"T6":4,"pinches":0,"points":1722,"lossPct":0},"log":{"panels":12,"rows":576,"T1":74,"T6":5,"pinches":0,"points":1722,"lossPct":14.748},"rank":{"panels":12,"rows":576,"T1":3,"T6":1,"pinches":0,"points":1722,"lossPct":16.074},"focusRank":{"panels":12,"rows":576,"T1":36,"T6":0,"pinches":0,"points":1722,"lossPct":21.034},"pin":{"panels":12,"rows":576,"T1":0,"T6":0,"pinches":0,"points":1722,"lossPct":16.512},"window":{"panels":12,"rows":576,"T1":0,"T6":4,"pinches":0,"points":1722,"lossPct":3.364},"elastic":{"panels":12,"rows":576,"T1":0,"T6":0,"pinches":0,"points":1722,"lossPct":20.348},"table":{"panels":12,"rows":576,"T1":0,"T6":0,"pinches":0,"points":0,"lossPct":null}},"96":{"linear":{"panels":12,"rows":1152,"T1":165,"T6":5,"pinches":0,"points":3441,"lossPct":0},"log":{"panels":12,"rows":1152,"T1":140,"T6":8,"pinches":0,"points":3441,"lossPct":15.292},"rank":{"panels":12,"rows":1152,"T1":8,"T6":4,"pinches":0,"points":3441,"lossPct":16.642},"focusRank":{"panels":12,"rows":1152,"T1":96,"T6":0,"pinches":0,"points":3441,"lossPct":22.431},"pin":{"panels":12,"rows":1152,"T1":96,"T6":0,"pinches":0,"points":3441,"lossPct":22.431},"window":{"panels":12,"rows":1152,"T1":0,"T6":5,"pinches":0,"points":3441,"lossPct":3.454},"elastic":{"panels":12,"rows":1152,"T1":0,"T6":0,"pinches":0,"points":3441,"lossPct":21.946},"table":{"panels":12,"rows":1152,"T1":0,"T6":0,"pinches":0,"points":0,"lossPct":null}},"180":{"linear":{"panels":12,"rows":2160,"T1":314,"T6":5,"pinches":0,"points":6454,"lossPct":0},"log":{"panels":12,"rows":2160,"T1":85,"T6":6,"pinches":0,"points":6454,"lossPct":15.143},"rank":{"panels":12,"rows":2160,"T1":21,"T6":2,"pinches":0,"points":6454,"lossPct":16.367},"focusRank":{"panels":12,"rows":2160,"T1":48,"T6":11,"pinches":0,"points":6454,"lossPct":22.306},"pin":{"panels":12,"rows":2160,"T1":48,"T6":11,"pinches":12,"points":6454,"lossPct":22.306},"window":{"panels":12,"rows":2160,"T1":0,"T6":5,"pinches":0,"points":6454,"lossPct":3.444},"elastic":{"panels":12,"rows":2160,"T1":0,"T6":11,"pinches":12,"points":6454,"lossPct":21.847},"table":{"panels":12,"rows":2160,"T1":0,"T6":0,"pinches":0,"points":0,"lossPct":null}}},"320":{"7":{"linear":{"panels":12,"rows":84,"T1":2,"T6":3,"pinches":0,"points":252,"lossPct":0},"log":{"panels":12,"rows":84,"T1":3,"T6":4,"pinches":0,"points":252,"lossPct":13.442},"rank":{"panels":12,"rows":84,"T1":0,"T6":0,"pinches":0,"points":252,"lossPct":14.487},"focusRank":{"panels":12,"rows":84,"T1":0,"T6":0,"pinches":0,"points":252,"lossPct":15.345},"pin":{"panels":12,"rows":84,"T1":0,"T6":0,"pinches":0,"points":252,"lossPct":0.131},"window":{"panels":12,"rows":84,"T1":0,"T6":2,"pinches":0,"points":252,"lossPct":1.08},"elastic":{"panels":12,"rows":84,"T1":0,"T6":0,"pinches":0,"points":252,"lossPct":1.141},"table":{"panels":12,"rows":84,"T1":0,"T6":0,"pinches":0,"points":0,"lossPct":null}},"24":{"linear":{"panels":12,"rows":288,"T1":18,"T6":2,"pinches":0,"points":861,"lossPct":0},"log":{"panels":12,"rows":288,"T1":29,"T6":3,"pinches":0,"points":861,"lossPct":15.133},"rank":{"panels":12,"rows":288,"T1":0,"T6":0,"pinches":0,"points":861,"lossPct":16.618},"focusRank":{"panels":12,"rows":288,"T1":0,"T6":0,"pinches":0,"points":861,"lossPct":21.49},"pin":{"panels":12,"rows":288,"T1":0,"T6":0,"pinches":0,"points":861,"lossPct":0.509},"window":{"panels":12,"rows":288,"T1":0,"T6":3,"pinches":0,"points":861,"lossPct":1.206},"elastic":{"panels":12,"rows":288,"T1":0,"T6":0,"pinches":0,"points":861,"lossPct":1.549},"table":{"panels":12,"rows":288,"T1":0,"T6":0,"pinches":0,"points":0,"lossPct":null}},"48":{"linear":{"panels":12,"rows":576,"T1":45,"T6":3,"pinches":0,"points":1722,"lossPct":0},"log":{"panels":12,"rows":576,"T1":63,"T6":4,"pinches":0,"points":1722,"lossPct":14.748},"rank":{"panels":12,"rows":576,"T1":0,"T6":1,"pinches":0,"points":1722,"lossPct":16.074},"focusRank":{"panels":12,"rows":576,"T1":5,"T6":0,"pinches":0,"points":1722,"lossPct":21.034},"pin":{"panels":12,"rows":576,"T1":0,"T6":0,"pinches":0,"points":1722,"lossPct":1.444},"window":{"panels":12,"rows":576,"T1":0,"T6":3,"pinches":0,"points":1722,"lossPct":1.178},"elastic":{"panels":12,"rows":576,"T1":0,"T6":0,"pinches":0,"points":1722,"lossPct":2.408},"table":{"panels":12,"rows":576,"T1":0,"T6":0,"pinches":0,"points":0,"lossPct":null}},"96":{"linear":{"panels":12,"rows":1152,"T1":101,"T6":3,"pinches":0,"points":3441,"lossPct":0},"log":{"panels":12,"rows":1152,"T1":133,"T6":4,"pinches":0,"points":3441,"lossPct":15.292},"rank":{"panels":12,"rows":1152,"T1":1,"T6":2,"pinches":0,"points":3441,"lossPct":16.642},"focusRank":{"panels":12,"rows":1152,"T1":34,"T6":0,"pinches":0,"points":3441,"lossPct":22.431},"pin":{"panels":12,"rows":1152,"T1":0,"T6":0,"pinches":0,"points":3441,"lossPct":8.32},"window":{"panels":12,"rows":1152,"T1":0,"T6":4,"pinches":0,"points":3441,"lossPct":1.209},"elastic":{"panels":12,"rows":1152,"T1":0,"T6":0,"pinches":0,"points":3441,"lossPct":9.585},"table":{"panels":12,"rows":1152,"T1":0,"T6":0,"pinches":0,"points":0,"lossPct":null}},"180":{"linear":{"panels":12,"rows":2160,"T1":186,"T6":1,"pinches":0,"points":6454,"lossPct":0},"log":{"panels":12,"rows":2160,"T1":266,"T6":1,"pinches":0,"points":6454,"lossPct":15.143},"rank":{"panels":12,"rows":2160,"T1":13,"T6":1,"pinches":0,"points":6454,"lossPct":16.367},"focusRank":{"panels":12,"rows":2160,"T1":0,"T6":0,"pinches":0,"points":6454,"lossPct":22.306},"pin":{"panels":12,"rows":2160,"T1":0,"T6":0,"pinches":0,"points":6454,"lossPct":22.306},"window":{"panels":12,"rows":2160,"T1":0,"T6":1,"pinches":0,"points":6454,"lossPct":1.205},"elastic":{"panels":12,"rows":2160,"T1":0,"T6":0,"pinches":0,"points":6454,"lossPct":22.119},"table":{"panels":12,"rows":2160,"T1":0,"T6":0,"pinches":0,"points":0,"lossPct":null}}}}},"adaptive":{"seed":197610135,"queries":32880,"panels":240,"t1":0,"t6":0,"limited":66,"protectedPairs":9808,"unprotectedTies":10308,"scope":"direct synthetic bounds, geometry only"},"round2":{"queries":1112,"exactSummaryFields":11120,"planEntries":4136,"plans":682,"firstFailures":3318,"overlapTraps":34,"activeLayers":1106,"errors":0},"transfer":{"dataset":"NASA GISTEMP v4, monthly global LOTI, release through 2026-11, 2012-2024 subset","sha256":"b5e1f2fb97a5c753eaba0983e6e9a4cfb316205ba62eae7755ac85916003947a","scope":"12 year-on-year rows. ±1 and costs added by experimenter. No analysis of climate trends.","rawValues":156,"differences":144,"queries":192,"states":{"C":65,"P":10,"X":0,"N":117,"M":0},"mismatches":0,"defaults":[{"year":2013,"state":"C","g":3,"G":17,"P":19,"S":19},{"year":2014,"state":"C","g":2,"G":6,"P":8,"S":8},{"year":2015,"state":"P","g":1,"G":5,"P":7,"S":7},{"year":2016,"state":"C","g":3,"G":20,"P":22,"S":22},{"year":2017,"state":"N","g":1,"G":0,"P":2,"S":2},{"year":2018,"state":"P","g":1,"G":5,"P":7,"S":7},{"year":2019,"state":"N","g":0,"G":0,"P":0,"S":0},{"year":2020,"state":"C","g":3,"G":12,"P":14,"S":14},{"year":2021,"state":"C","g":2,"G":7,"P":9,"S":9},{"year":2022,"state":"C","g":2,"G":7,"P":9,"S":9},{"year":2023,"state":"N","g":0,"G":0,"P":0,"S":0},{"year":2024,"state":"C","g":3,"G":10,"P":12,"S":12}],"geometry":{"112":{"linear":{"panels":16,"queries":192,"errors":0,"rankErrors":0},"auto":{"panels":16,"queries":192,"errors":0,"rankErrors":0}},"320":{"linear":{"panels":16,"queries":192,"errors":0,"rankErrors":0},"auto":{"panels":16,"queries":192,"errors":0,"rankErrors":0}}}},"ir":{"scenes":1210,"packed":987,"fallback":223,"cells":53097,"comparisons":3070,"invalidRejected":19,"errors":0},"tokens":{"version":"gpt-tokenizer@4.1.2","kind":"reference BPEs; no model-specific claims","data":[{"name":"服务延迟","cells":56,"o200k_base":{"ir":620,"packed":347,"savedVsFlatPct":43.3,"longObjects":1755,"flatTuples":612,"dataOnly":554,"savedVsLongPct":64.7},"cl100k_base":{"ir":623,"packed":380,"savedVsFlatPct":41.1,"longObjects":1826,"flatTuples":645,"dataOnly":541,"savedVsLongPct":65.9}},{"name":"街区降温","cells":30,"o200k_base":{"ir":390,"packed":256,"savedVsFlatPct":34.5,"longObjects":970,"flatTuples":391,"dataOnly":306,"savedVsLongPct":59.8},"cl100k_base":{"ir":421,"packed":299,"savedVsFlatPct":31.1,"longObjects":1038,"flatTuples":434,"dataOnly":308,"savedVsLongPct":59.4}},{"name":"课程练习","cells":30,"o200k_base":{"ir":363,"packed":236,"savedVsFlatPct":37.9,"longObjects":941,"flatTuples":380,"dataOnly":306,"savedVsLongPct":61.4},"cl100k_base":{"ir":412,"packed":295,"savedVsFlatPct":32.8,"longObjects":1061,"flatTuples":439,"dataOnly":315,"savedVsLongPct":61.2}},{"name":"边界反例","cells":48,"o200k_base":{"ir":387,"packed":387,"savedVsFlatPct":17.3,"longObjects":1146,"flatTuples":468,"dataOnly":331,"savedVsLongPct":66.2},"cl100k_base":{"ir":413,"packed":413,"savedVsFlatPct":17.7,"longObjects":1227,"flatTuples":502,"dataOnly":336,"savedVsLongPct":66.3}},{"name":"40 × 32 压力样本","cells":1280,"o200k_base":{"ir":10263,"packed":4277,"savedVsFlatPct":58.1,"longObjects":38305,"flatTuples":10203,"dataOnly":10560,"savedVsLongPct":73.2},"cl100k_base":{"ir":9651,"packed":4338,"savedVsFlatPct":57.7,"longObjects":38197,"flatTuples":10264,"dataOnly":9926,"savedVsLongPct":74.7}}]},"branch":{"seed":120091,"inputs":876,"undecided":573,"choices":2950,"branches":7651,"assignments":2375178,"inert":133,"alternatives":1339,"errors":0},"raster":{"source":"data/precision.json and independent truth in results/precision.csv","browser":"Chromium 143.0.7499.0","DPR":1,"activeHeight":15.4,"scores":{"112":{"linear":{"n":3456,"panels":144,"t1":null,"t6":42,"classes":{"C":1321,"P":1621,"N":495,"X":19}},"window":{"n":3456,"panels":144,"t1":0,"t6":42,"classes":{"C":1321,"P":1621,"N":495,"X":19}},"auto":{"n":3456,"panels":144,"t1":0,"t6":0,"classes":{"C":1321,"P":1621,"N":495,"X":19}}},"320":{"linear":{"n":3456,"panels":144,"t1":null,"t6":21,"classes":{"C":1321,"P":1621,"N":495,"X":19}},"window":{"n":3456,"panels":144,"t1":0,"t6":20,"classes":{"C":1321,"P":1621,"N":495,"X":19}},"auto":{"n":3456,"panels":144,"t1":0,"t6":0,"classes":{"C":1321,"P":1621,"N":495,"X":19}}}},"note":"Synthetic pixel QA only. One scanline finds T6 in all modes. T1 median of 7 by 7 known-position interior pixels, unavailable with linear cursor."}};
+/* UI glue. Everything is local and ephemeral. No persistence or fetch. */
+(function(){
+'use strict'
+const R=Rift,V=RiftView,S=RiftScale,D=RiftDraw,C=D.palette,G=RiftGen,F=RiftRef,A=RiftAtlas
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s))
+const esc=D.esc,ico=n=>`<svg aria-hidden="true"><use href="#i-${n}"/></svg>`,option=(v,s,checked)=>`<option value="${esc(v)}"${checked?' selected':''}>${esc(s)}</option>`
+const chip=state=>`<span class="pill ${state}">${R.labels[state]}</span>`
+const scenarios=[...G.builtins,G.stress(),window.RIFT_PUBLIC]
+const sceneNames=['服务延迟','街区降温','课程练习','边界反例','40 × 32 压力样本','月度温差']
+const headings=['哪些改动在不同工况下效果相反？','哪些改造让街区有升温也有降温？','同一种练习，哪些班级表现相反？','一条宽区间，能算作两份证据吗？','40 个项目，哪些经得住剔除？','同一年中，哪些月份同比升温或降温？']
+const sublines=['改动后的延迟减去改动前的延迟。正值表示变慢，负值表示变快。','比较各街区改造前后的地表温度。正值表示升温，负值表示降温。','比较新旧练习下的得分。正值表示提高，负值表示降低。','试着切换到“一组也不删”，再看单一宽窗、精细边界与恰好相等。','八种合成分布依次出现。可调整阈值、剔除预算，或换成精确表检查并列。','NASA 全球月度距平的同比差，正值为升温。额外的 ±0.01℃ 容差仅作演示。']
+const state={scene:0,ir:null,d:4,r:1,focus:1,omit:[],sim:null,view:'fold',mode:'auto',page:'lab',offset:0}
+let model,current,toastTimer
+const go=(el)=>el.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+const notice=s=>{clearTimeout(toastTimer);$('#toast').textContent=s;$('#toast').hidden=false;toastTimer=setTimeout(()=>$('#toast').hidden=true,3200)}
+function modal(title,body){
+  $('#modalTitle').textContent=title;$('#modalBody').innerHTML=body
+  if(!$('#modal').open)$('#modal').showModal()
+  $('#modal').scrollTop=0
+}
+function download(name,bytes,mime='application/octet-stream'){
+  const blob=bytes instanceof Blob?bytes:new Blob([bytes],{type:mime})
+  const a=document.createElement('a'),url=URL.createObjectURL(blob)
+  a.download=name;a.href=url;document.body.append(a);a.click();a.remove()
+  setTimeout(()=>URL.revokeObjectURL(url),60000)
+}
+const fmtCell=a=>a?`${V.signed(a[1])} [${a[0]}, ${a[2]}]`:'缺失'
+const nameAt=i=>esc(state.ir.g[i])
+function activeInput(){
+  const ir=R.parse(state.ir)
+  if(state.sim)for(const e of state.sim.checks){
+    const a=ir.rows[state.sim.row][e.i+1],v=e.side==='+'?a[2]:a[0]
+    ir.rows[state.sim.row][e.i+1]=[v,v,v,a[3]??1]
+  }
+  if(state.sim)ir.source='模拟复测 · '+ir.source.slice(0,84)
+  ir.view=state.view;ir.at=[state.d,state.r];ir.axis=state.mode;ir.focus=state.focus
+  return ir
+}
+function setup(i){
+  state.scene=i;state.ir=R.parse(scenarios[i])
+  state.focus=i===0?1:state.ir.focus;state.offset=0;state.omit=[];state.sim=null;state.mode=state.ir.axis
+  ;[state.d,state.r]=state.ir.at
+  state.view=state.ir.view
+  $('#scene').innerHTML=scenarios.map((s,j)=>option(j,j<5?'合成 · '+sceneNames[j]:j===5?'公开 · '+sceneNames[j]:'导入 · '+s.title,j===i)).join('')
+  $('#headline').textContent=headings[i]??state.ir.title
+  $('#subline').innerHTML=esc(sublines[i]??state.ir.measure)+' <span style="white-space:nowrap">'+state.ir.rows.length+' 项 × '+state.ir.g.length+' 组</span>'
+  $('#unit').textContent=state.ir.unit
+  $('#r').max=state.ir.g.length-1
+  const M=Math.max(state.d,...state.ir.rows.map(row=>R.index(row.slice(1)).range),.001)
+  const step=M>=50?1:M>=10?.5:M>=1?.1:Math.max(1e-8,M/100)
+  $('#threshold').max=Math.min(1e6,Math.ceil(M/step)*step);$('#threshold').step=step
+  $('#source-note').innerHTML=`<b>${esc(state.ir.source)}</b>　${esc(state.ir.note||state.ir.measure)} 区间支持的结论仅限可用工况，不推断概率或因果。`
+  refresh(true)
+}
+function refresh(resetScroll=false){
+  const {d,r,ir}=state
+  model=V.compile(activeInput(),{omit:state.omit})
+  const data=$('#d')
+  data.value=d;data.style.width=Math.min(8,Math.max(1.5,String(d).length+.4))+'ch'
+  $('#r').value=r;$('#minus').disabled=r===0;$('#plus').disabled=r>=ir.g.length-1
+  const slide=$('#threshold')
+  if(d>+slide.max)slide.max=d
+  slide.value=d;slide.style.setProperty('--pos',100*d/(+slide.max||1)+'%')
+  const longValue=String(d).length>6||[...ir.unit].length>5
+  data.title='±'+d+' '+ir.unit
+  $('.instrument').classList.toggle('long-value',longValue)
+  $('#rule').innerHTML=(longValue?'<span class="threshold-full">门槛 ±'+d+' '+esc(ir.unit)+'</span>':'')+`<b>正负各需 ${r+1} 个不同工况</b><br> 同一工况只计一次，等于门槛不算。`
+  const changed=!!state.omit.length||state.sim
+  $('#changes').hidden=!changed
+  if(changed){
+    const list=state.omit.length?'全表暂时移除 '+state.omit.map(nameAt).join('、')+'。':''
+    const sim=state.sim?'模拟复测成功，'+esc(ir.rows[state.sim.row][0])+'的 '+state.sim.checks.map(c=>nameAt(c.i)).join('、')+' 暂取有利端点。':''
+    $('#changes').innerHTML=`<span>${list}${sim}</span><button id="revert" class="link">撤销模拟</button>`
+  }
+  $('#view-tabs').innerHTML=Object.entries(V.names).map(([id,n],i)=>`${i===3?'<span class="separator"></span>':''}<button data-view="${id}" ${i>=3?'data-baseline="true"':''} aria-pressed="${state.view===id}" class="${state.view===id?'active':''}">${n}</button>`).join('')
+  legend()
+  drawChart(resetScroll)
+  evidence()
+  detail()
+}
+const swatches=`<span class="swatches"><span class="sw C"><i></i>必有</span><span class="sw P"><i></i>可有</span><span class="sw X"><i></i>误配</span><span class="sw N"><i></i>未达</span></span>`
+function selector(){
+  return `<label class="select-wrap"><select aria-label="横轴类型" id="axisMode">${['auto','window','linear','rank','log'].map(k=>option(k,V.axes[k],k===state.mode)).join('')}</select>${ico('down')}</label>`
+}
+function legend(){
+  const v=state.view
+  $('#legend').innerHTML=({
+    fold:swatches+selector(),
+    count:`<span><b class="good">绿色保证</b>　<span style="color:var(--blue)">蓝色可行</span>　<span class="error">橙色放宽</span>　虚线为每侧所需组数</span>`+selector(),
+    forest:`<span>横线是区间，点是估计，色带在 ±${state.d} ${esc(state.ir.unit)} 之间。</span><button class="link" data-action="raw">工况编号</button>`,
+    heat:`<span>↑ ↓ 确定方向　+ − 可达方向　± 两侧均可　· 未达　∅ 缺失或移除　小字为代价</span><button class="link" data-action="raw">工况编号</button>`,
+    plan:`<span>每侧需 ${state.r+1} 组。绿色已有，蓝色待复测。字母为工况编号。</span><button class="link" data-action="raw">工况编号</button>`,
+    table:'<span>实、可、松依次是保证界、可行界和放宽界。破是破坏数，费为最低核验代价。— 表示无解。</span>'
+  })[v]
+}
+function drawChart(resetScroll=false){
+  const host=$('#chart')
+  const {ir,view,levels}=model,n=ir.rows.length
+  const per=view==='forest'?Math.max(2,Math.min(12,Math.floor(120/ir.g.length))):view==='plan'||view==='heat'?16:24
+  state.offset=Math.floor(state.focus/per)*per
+  const indices=Array.from({length:Math.min(n-state.offset,per)},(_,j)=>state.offset+j)
+  current=V.chart(model,{width:Math.floor(host.clientWidth)||750,mode:state.mode,focus:state.focus,indices})
+  host.innerHTML=current.svg({fluid:true})+current.areas.map(a=>`<button class="hit" data-row="${a.i}" aria-label="${esc(a.label)}" aria-pressed="${state.focus===a.i}" style="top:${100*a.y/current.h}%;height:${100*a.h/current.h}%"></button>`).join('')
+  const a=model.rows[state.focus]
+  const axisNote=state.mode==='auto'?(current.map?.alignment?.limited?'仅优先分开前两档，其余请查表。':'邻近保证界会错开，长度不代表精确比例。'):state.mode==='window'?'窗内不计长度，两侧同尺度。':state.mode==='rank'?'不同端点等距，长度不表示差值。':state.mode==='log'?'按 log(1 + 幅度) 压缩。':'横轴与数值成正比。'
+  const note={
+    fold:`各行从上到下容许剔除 ${levels.join('、')} 组，粗层为当前预算。${current.map?.gap?'框内读当前门槛。':''}${axisNote}`,
+    count:'横轴是门槛，纵轴是每侧能同时满足的工况数。重合时绿色盖住蓝色，蓝色盖住橙色。'+axisNote,
+    plan:'在所有待查工况都得到所需结果时，这是一组最低代价分配。它不保证成功，也未估计各方向的概率。',
+    forest:'所有行共用同一线性刻度。区间越过门槛只代表可能，整段越过才算确定。省略的长值可在明细查看。',
+    heat:'颜色和符号共同编码。± 不能在正负两边同时使用。每个工况至多贡献一个方向。',
+    table:'界值是开边界。例如门槛等于保证界时，不再保证成立。表格由独立端点扫描得到。'
+  }[view]
+  $('#boardBottom').innerHTML=`<div class="bar"><span>${esc(note)}</span><button class="link jump" data-action="jump">追查 · ${esc(a.name)}　${R.labels[a.t.state]} ${ico('go')}</button></div>${n>per?`<div class="bar pages"><span>第 ${state.offset+1}–${state.offset+indices.length} 项，共 ${n} 项</span><div class="row-flex"><button class="icon" data-to="${state.offset-per}" ${state.offset===0?'disabled':''}>${ico('left')}</button><button class="icon" data-to="${state.offset+per}" ${state.offset+per>=n?'disabled':''}>${ico('right')}</button></div></div>`:''}`
+  if(resetScroll){
+    const area=current.areas.find(a=>a.i===state.focus)
+    $('#chartScroll').scrollTop=area&&area.y+area.h>$('#chartScroll').clientHeight?Math.max(0,area.y-18):0
+  }
+}
+function miniature(cell,max,d,removed,hot){
+  const s=new D.Scene(128,25,'区间位置'),x=v=>64+60*v/max
+  s.box(x(-d),3,Math.max(.5,x(d)-x(-d)),19,'#E8ECEB')
+  s.line(64,2,64,23,'#9CAFAD',1)
+  s.line(2,12.5,126,12.5,'#D2DBD9',1)
+  if(!cell)return '<span class="missing-note">缺失</span>'
+  else{
+    const col=removed?C.dim:hot?(state.sim?C.C:model.rows[state.focus].t.state==='X'?C.X:C.P):C.ink
+    s.line(x(cell[0]),12.5,x(cell[2]),12.5,col,2.2)
+    for(const v of [cell[0],cell[2]])s.line(x(v),8,x(v),17,col,1.5)
+    s.dot(x(cell[1]),12.5,4,col)
+  }
+  return s.svg({fluid:true})
+}
+function diagnosis(a,plan){
+  const t=a.t,s=t.state,k=t.k,uu=esc(state.ir.unit)
+  let title='',desc='',actions=''
+  if(s==='C'){
+    title=t.r?`移除任意 ${t.r} 组后，仍有相反方向`:'确定存在相反方向'
+    desc=t.critical.length?`若先单独移除${t.critical.map(nameAt).join('、')}中的任一组，再按当前预算检验，就不能保证。`:`需至少拿掉 ${t.g} 组才会失去原有保证。当前预算之外还可再少 ${t.g-1-t.r} 组。`
+    if(t.critical.length)actions=`<button class="outlined" data-omit="${t.critical[0]}">试移除 ${nameAt(t.critical[0])}</button>`
+  }else if(s==='P'){
+    const e=plan.checks[0]
+    const descs=plan.checks.map(c=>`${nameAt(c.i)} ${c.side==='+'?'&gt; +':'&lt; −'}${t.d} ${uu}`)
+    title=`低成本复测 · <b>${nameAt(e.i)}${plan.checks.length>1?' 等 '+plan.checks.length+' 组':''}</b>`
+    desc=`若${descs.join('，且')}，即可补足。代价下界 ${plan.cost}${state.scene===0?' 机时':''}，不代表最可能成功。`
+    actions=`<button class="light" data-action="branch">逐次复测</button><button class="outlined" data-action="confirm">模拟全部证实</button><button class="outlined" data-omit="${e.i}">试移除 ${V.id(e.i)}</button>`
+  }else if(s==='X'){
+    const repeat=t.marks.flatMap((z,i)=>z==='?'?[nameAt(i)]:[])
+    title=`同一组被算了两次`
+    desc=`正负分别可用 ${t.p} 和 ${t.n} 组，实际只有 ${t.v} 个不同工况，需 ${2*k} 个。${repeat.join('、')}只能选一边。应补充至少 ${t.gap} 个合适的新工况。`
+    if(t.r)actions='<button class="light" data-action="easier">少剔除一组再看</button>'
+  }else if(s==='N'){
+    title='现有工况不足以配对'
+    desc=`每侧要 ${k} 组，正向最多 ${t.p} 组，负向最多 ${t.n} 组。至少还缺 ${t.gap} 个方向合适的独立工况。${a.miss?'先核查缺失项。':''}`
+    if(t.r)actions='<button class="outlined" data-action="easier">少剔除一组再看</button>'
+  }else{title='暂无可判断的工况';desc='先补齐有效区间或恢复已移除的工况。缺失项不作零值处理。'}
+  return `<h3>${title}</h3><p>${desc}</p>${actions?'<div class="actions">'+actions+'</div>':''}`
+}
+function evidence(){
+  const a=model.rows[state.focus],t=a.t,pr=R.plan(a.cells,t.d,t.r),k=t.k,sel=state.focus
+  const trace=a.raw.map((cell,j)=>{
+    const off=state.omit.includes(j),hot=pr?.checks.some(c=>c.i===j)||t.state==='X'&&t.marks[j]==='?'
+    return `<div class="trace-row ${off?'off':''} ${hot?'hot':''}"><button data-action="raw" class="t-label" title="${nameAt(j)}"><b>${V.id(j)}</b>${nameAt(j)}</button><div class="tiny" title="${esc(fmtCell(cell))}">${miniature(cell,Math.max(1e-7,model.rawMax,...a.raw.filter(Boolean).map(c=>Math.max(-c[0],c[2]))),t.d,off,hot)}</div><span class="val" title="${esc(fmtCell(cell))}">${cell?esc(V.signed(cell[1])):'—'}${hot&&cell?'<sup>＊</sup>':''}</span><button class="icon" data-omit="${j}" aria-label="${off?'恢复':'移除'}${nameAt(j)}" title="${off?'恢复':'从全部项目移除'}${nameAt(j)}" ${!cell&&!off?'disabled':''}>${ico(off?'hidden':'eye')}</button></div>`
+  }).join('')
+  $('#evidence').innerHTML=`<div class="evidence-top"><div class="caption"><span>${ico('focus').replace('<svg','<svg class="inline-ico"')}证据追溯</span><span><button aria-label="上一项" class="icon" data-step="-1">${ico('left')}</button><b class="mono">${String(sel+1).padStart(2,'0')} / ${String(model.rows.length).padStart(2,'0')}</b><button aria-label="下一项" class="icon" data-step="1">${ico('right')}</button></span></div>
+    <div class="selected-title"><h2>${esc(a.name)}</h2>${chip(t.state)}</div>
+    <div class="metrics"><div><span>确定正向 / 需</span><b>${t.a} / ${k}</b></div><div><span>确定负向 / 需</span><b>${t.b} / ${k}</b></div><div><span>双向可选</span><b>${t.p+t.n-t.v} 组</b></div></div></div>
+    <div class="diagnosis">${diagnosis(a,pr)}</div>
+    <div class="trace"><div class="trace-head"><span>工况</span><span>← 负　区间　正 →</span><span>估计 / 移除</span></div><div class="trace-list">${trace}</div><button class="link" data-action="raw">查看区间和代价 ${ico('right')}</button></div>`
+}
+function detail(){
+  const a=model.rows[state.focus],t=a.t,k=t.k,pr=R.plan(a.cells,t.d,t.r)
+  const band=depthDiagram(a,model,Math.max(260,Math.round(($('#detail').clientWidth-40)*(innerWidth>989?.53:1))))
+  const support=pr?['pos','neg'].map((side,j)=>`<div class="step"><strong>${j?'负':'正'}向需要 ${k} 组</strong>${pr[side].map(i=>nameAt(i)+(pr.checks.some(v=>v.i===i)?'（待测）':'')).join('、')}</div>`).join(''):`<div class="step"><strong>无法同时满足</strong>正负分别可达 ${t.p} / ${t.n} 组。合并去重只有 ${t.v} 组，需要至少 ${2*k} 组。</div>`
+  $('#detail').innerHTML=`<div class="detail-summary"><div><h2>${esc(a.name)}的判定依据</h2><p>给定门槛 ±${t.d} ${esc(model.ir.unit)}，可保证 ${t.g} 对，最多能配成 ${t.h} 对。</p></div><button class="outlined" data-action="allLevels">完整预算表 ${ico('right')}</button></div><div class="detail-body"><div><h4>删除预算与开边界</h4><div class="fit-svg">${band.svg({fluid:true})}</div><p>实为保证界，可为可行界，松为允许复用的放宽界。门槛须严格小于相应界值。${t.m?'':'该行没有可用区间。'}</p></div><div><h4>${pr?'一组不重复的分配':'容量检查'}</h4>${support}<div class="step"><strong>失去保证至少需移除 ${t.g} 组</strong>${t.g?'由确定正向和确定负向中较少的一侧决定。':'当前门槛下尚无保证。'} 点估计供追查参考，判定仅用区间端点。</div></div></div>`
+}
+function depthDiagram(a,m,w){
+  const W=w,small=W<390,n=Math.min(6,m.ir.g.length),first=Math.max(0,Math.min(m.r-2,m.ir.g.length-n)),H=n*25+36
+  const scene=new D.Scene(W,H,'按预算查看三个端点'),left=34,cols=small?100:150,plot=W-left-cols-6
+  const x=v=>left+plot*v/m.max,px=i=>W-cols+(i+.5)*cols/3
+  scene.text(12,17,'r',12,C.mid)
+  ;['实','可','松'].forEach((v,j)=>scene.text(px(j),17,v,11,C.mid,'middle'))
+  scene.text(left,17,'0',11,C.mid)
+  scene.text(left+plot,17,D.fmt(m.max),11,C.mid,'end')
+  const map=S.scale(plot,m.d,m.max,'linear')
+  for(let i=0;i<n;i++){
+    const r=first+i,t=a.ix.slice(r),y=27+i*25
+    if(r===m.r)scene.box(0,y-4,W,24,C.selected,'',4)
+    scene.text(13,y+12,r,12,C.ink,'middle',r===m.r?750:500)
+    S.bands(scene,t,map,left,y,15,'depth'+r)
+    ;[t.G,t.P,t.S].forEach((v,j)=>scene.text(px(j),y+12,D.fmt(v,5),12,[C.C,C.P,C.X][j],'middle',650,'',cols/3-1))
+  }
+  scene.line(x(m.d),24,x(m.d),H-10,C.ink,1.5)
+  return scene
+}
+
+function raw(){
+  const a=model.rows[state.focus],t=a.t
+  modal(a.name+' · 工况明细',`<p>${esc(state.ir.measure)}，单位 ${esc(state.ir.unit)}。正负判断均为严格越过 ±${t.d}。</p><div class="scroll-table"><table><thead><tr><th>工况</th><th>下界</th><th>估计</th><th>上界</th><th>代价</th><th>条件</th></tr></thead><tbody>${a.raw.map((c,j)=>`<tr><td>${V.id(j)}　${nameAt(j)}</td>${c?[...c.slice(0,3),c[3]??1].map(n=>'<td class="mono">'+n+'</td>').join(''):'<td colspan="4">缺失</td>'}<td>${state.omit.includes(j)?'暂时移除':R.meaning[t.marks[j]]}</td></tr>`).join('')}</tbody></table></div><div class="fine">${state.sim?'模拟生效中。复测成功项暂用有利端点作确定值。':''} 区间内的实际值未知，不能把覆盖正负两端的一个工况重复计算。</div>`)
+}
+function levels(){
+  const a=model.rows[state.focus]
+  const rows=F.frontier(a.cells),c=F.capacity(F.tags(a.cells,state.d))
+  modal(a.name+' · 完整预算表',`<p>若门槛等于表中界值，该项不通过。点预算可直接切换到对应层。</p><div class="scroll-table"><table><thead><tr><th>任意剔除</th><th>保证界</th><th>可行界</th><th>放宽界</th><th>判定</th></tr></thead><tbody>${rows.map((q,i)=>`<tr ${i===state.r?'style="background:#edf6f1"':''}><td><button class="link" data-r="${i}">${i} 组</button></td><td>${q.G}</td><td>${q.P}</td><td>${q.S}</td><td>${chip(F.state(c,i))}</td></tr>`).join('')}</tbody></table></div>`)
+}
+function explain(){
+  modal('一分钟读懂反转尺',`<h3>先看一项改动，再看不同工况。</h3><p>每个工况有一个估计和一段可能范围。只有在<b>不同工况</b>中既出现大于门槛的正值，又出现小于负门槛的负值，才叫反转。相等不算。</p>
+  <div class="callout"><b>试读默认的“提前预取”</b><br>门槛为 ±4 ms。若要拿掉任意一组后仍有反转，最初至少要有两组变慢、两组变快。A 与 B 各能站一边。C 的范围为 [−10, 12]，它能加入任一边，却不能同时加入两边。只有三组，不能算成四组。</div>
+  <h3>横向看门槛，向下多删一组</h3><p>每行有最多四层。粗层对应当前剔除预算，门槛框内的颜色给出判断。右端点越远，能承受的门槛越高。保序读窗把相邻保证界错开，框内宽度不计数。需要比较真实距离时请切换到“线性原轴”。</p>
+  ${swatches}
+  <p style="margin-top:12px"><b>必有</b>　区间内无论如何取值都满足。<br><b>可有</b>　存在一种同时成立的取值，当前仍不确定。<br><b>误配</b>　分开数够了，合在一起会重复使用同一工况。<br><b>未达</b>　至少一侧工况不足。没有可用区间另记为无数据。</p>
+  <h3>从判定回到验证</h3><p>点一行追查正负方向和未决项。眼睛图标会从全表临时移除该工况。逐次复测可推演不利结果和备用方案。模拟证实只改本行，按最有利端点演示，需要复测的项目用星号标出。代价假设可相加，不表示成功概率。复位或切换情境即可还原。</p>
+  <p>只分析可用工况，缺失不填零。固定其他区间，允许每个工况在自己的范围内取值。如果区间有关联，某些“可有”可能无法同时发生。这里不检验统计显著性，也不推断因果。</p>
+  <div class="actions"><button class="dark" id="tryExample">打开误配反例</button><button class="outlined" data-page="research">看实验记录</button></div>`)
+  $('#tryExample').onclick=()=>{$('#modal').close();setPage('lab');setup(0);selectRow(2);if(innerWidth<990)go($('#evidence'))}
+}
+function editData(){
+  modal('检查或导入数据',`<p>使用 RIFT v1 JSON。每个工况写成 <code>[下界,估计,上界,代价]</code>，代价是正整数，省略时为 1。缺失写 <code>null</code>。所有行使用同一个单位。也可打开带 p 键的无损短码。导入只在当前页内存中生效。</p>
+    <div class="actions"><label class="outlined" style="display:inline-flex;align-items:center;border-radius:8px;cursor:pointer">打开 JSON<input id="fileIn" type="file" accept=".json,application/json" hidden></label><button id="minimal" class="quiet">最小示例</button><button id="resetInput" class="quiet">当前原始数据</button></div>
+    <textarea spellcheck="false" id="rawInput" class="data-input" aria-label="RIFT 数据"></textarea>
+    <div class="small">实验台支持 1–240 行、1–64 个工况、至多 2 MB。完整库支持更大输入。长值可到明细查看。</div><div class="error" role="alert" id="parseError"></div>
+    <div class="actions"><button id="loadInput" class="dark">加载到实验台</button><button class="outlined" id="saveInput">下载原始 JSON</button></div>`)
+  const box=$('#rawInput'),original=R.compact(state.ir)
+  box.value=original
+  $('#minimal').onclick=()=>box.value=R.compact({v:1,g:['A','B','C'],at:[4,0],rows:[['独占',[-8,1,8],null,[0,2,3]],['成对',[7,9,11],[-8,-6,-5],null]],source:'合成 · 最小示例'})
+  $('#resetInput').onclick=()=>box.value=original
+  $('#saveInput').onclick=()=>download('rift-source.json',original,'application/json')
+  $('#fileIn').onchange=async e=>{
+    const f=e.target.files[0];if(!f)return
+    try{if(f.size>2e6)throw Error('文件需要小于 2 MB');box.value=await f.text();$('#parseError').textContent=''}catch(err){$('#parseError').textContent='未能读取文件。可打开 JSON 文本，复制并粘贴到上方。'+err.message}
+  }
+  $('#loadInput').onclick=()=>{
+    try{
+      if(new Blob([box.value]).size>2e6)throw Error('文件需要小于 2 MB')
+      const ir=R.parse(box.value)
+      if(ir.g.length>64||ir.rows.length>240)throw Error('超过本页容量，请分批加载，或使用源码中的库。')
+      scenarios[6]=ir;$('#modal').close();setup(6)
+    }catch(err){$('#parseError').textContent='请检查输入。'+err.message}
+  }
+}
+function selectRow(i,scroll=false){
+  if(!Number.isInteger(i)||i<0||i>=model.rows.length)return
+  state.focus=i;drawChart(scroll);evidence();detail()
+}
+function update(param,value){
+  if(!Number.isFinite(value))return
+  state[param]=param==='r'?Math.max(0,Math.min(state.ir.g.length-1,Math.floor(value))):Math.max(0,Math.min(1e6,value))
+  state.sim=null;refresh()
+}
+function setPage(p){
+  if($('#modal').open)$('#modal').close()
+  if(state.page==='blind'&&p!=='blind'&&window.RiftTrial?.busy()){
+    if(!confirm('离开会结束这轮盲测，已答记录只保留到本页关闭。继续离开？'))return
+    window.RiftTrial.stop()
+  }
+  state.page=p
+  for(const id of ['lab','research','blind'])$('#'+id).hidden=id!==p
+  for(const btn of all('nav [data-page]')){btn.classList.toggle('active',btn.dataset.page===p);if(btn.dataset.page===p)btn.setAttribute('aria-current','page');else btn.removeAttribute('aria-current')}
+  $('#export').hidden=p!=='lab'
+  $('#help').hidden=p==='blind'
+  if(p==='lab')refresh(true)
+  if(p==='research')window.RiftResearch?.render()
+  if(p==='blind')window.RiftTrial?.render()
+  window.scrollTo(0,0)
+}
+$('#dismiss').onclick=()=>$('#modal').close()
+$('#modal').addEventListener('click',e=>{if(e.target===$('#modal')&&e.clientX<$('#modal').getBoundingClientRect().left)$('#modal').close()})
+$('#scene').onchange=e=>setup(+e.target.value)
+$('#threshold').oninput=e=>update('d',+e.target.value)
+for(const key of ['d','r'])$('#'+key).onchange=e=>update(key,e.target.value===''?state[key]:+e.target.value)
+$('#plus').onclick=()=>update('r',state.r+1)
+$('#minus').onclick=()=>update('r',state.r-1)
+$('#reset').onclick=()=>setup(state.scene)
+$('#help').onclick=explain
+$('#import').onclick=editData
+$('#export').onclick=()=>window.RiftExport?.menu()
+document.addEventListener('change',e=>{
+  if(e.target.id==='axisMode'){state.mode=e.target.value;drawChart()}
+})
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button')
+  if(!b||b.disabled)return
+  const data=b.dataset
+  if(data.page){setPage(data.page);return}
+  if(data.view){state.view=data.view;refresh(true);return}
+  if(data.r!==undefined){$('#modal').close();update('r',+data.r);return}
+  if(data.row!==undefined){
+    const top=$('#chartScroll').scrollTop
+    selectRow(+data.row);$('#chartScroll').scrollTop=top
+    if(e.detail===0)$('#chart [data-row="'+data.row+'"]')?.focus({preventScroll:true})
+    return
+  }
+  if(data.step){selectRow((state.focus+model.rows.length+ +data.step)%model.rows.length,true);return}
+  if(data.to!==undefined){selectRow(+data.to,true);go($('.board'));return}
+  if(data.omit!==undefined){
+    const j=+data.omit
+    state.omit=state.omit.includes(j)?state.omit.filter(i=>i!==j):[...state.omit,j]
+    state.sim=null;refresh();return
+  }
+  if(b.id==='revert'){state.omit=[];state.sim=null;refresh();return}
+  if(data.action==='jump'){go($('#evidence'));return}
+  if(data.action==='raw'){raw();return}
+  if(data.action==='allLevels'){levels();return}
+  if(data.action==='easier'){update('r',state.r-1);return}
+  if(data.action==='branch'){window.RiftBranchUI.open();return}
+  if(data.action==='confirm'){
+    const a=model.rows[state.focus],plan=R.plan(a.cells,state.d,state.r)
+    if(!plan?.checks.length)return
+    state.sim={row:a.i,checks:plan.checks}
+    refresh();notice('模拟已生效。原始数据保持不变。')
+  }
+})
+let resizing=0
+window.addEventListener('resize',()=>{
+  clearTimeout(resizing)
+  resizing=setTimeout(()=>{
+    if(state.page==='lab'){drawChart();detail()}
+    if(state.page==='research')window.RiftResearch?.resize()
+    if(state.page==='blind')window.RiftTrial?.resize()
+  },90)
+})
+window.Lab={$,all,esc,ico,option,chip,swatches,modal,download,notice,state,setup,setPage,
+  get model(){return model},get scene(){return current},activeInput,depthDiagram}
+setup(0)
+})()
+
+;(function(){
+'use strict'
+const {modal,esc,chip,$,download}=Lab
+function open(){
+ const a=Lab.model.rows[Lab.state.focus],{d,r,ir}=Lab.state,history=[]
+ const label=i=>esc(ir.g[i])
+ const sign=s=>s==='+'?'正':s==='-'?'负':'中'
+ const fee=n=>n===null?'无解':n
+ function render(){
+   const result=RiftBranch.walk(a.cells,d,r,history),{spent,rows,state,best}=result
+   const path=result.history.map(c=>`<span>${RiftView.id(c.i)} · ${label(c.i)} → ${sign(c.side)} / 费 ${c.fee}</span>`).join('')
+   const detail=state==='C'?'已证实足够的正负工况。':state!=='P'?'这条路径上，继续确认旧工况也无法补足。可回退查看其他结果。':
+      '一条最省的有利路径是 '+best.checks.map(c=>label(c.i)+' 为'+sign(c.side)).join('、')+'。表中小圆点标出这组结果。'
+   const choices=rows.map(row=>{
+     const {i,outcomes,selected}=row
+     return `<div class="br-row ${selected?'suggested':''}"><div class="br-name"><b>${RiftView.id(i)}　${label(i)}</b><span>费 ${row.fee}${row.inert?' · 不改下界':''}</span></div>${['+','0','-'].map(side=>{
+        const o=outcomes.find(v=>v.side===side)
+        if(!o)return '<span class="br-void" aria-label="不可能">—</span>'
+        return `<button class="br-choice br-${o.state} ${side===row.selected?'marked':''}" data-probe="${i}" data-side="${side}" aria-label="${label(i)}为${sign(side)}，${Rift.labels[o.state]}，后续${fee(o.cost)}"><b>${Rift.labels[o.state]}</b><span>${o.cost===null?'无解':'余 '+o.cost}</span></button>`
+     }).join('')}</div>`
+   }).join('')
+   modal(a.name+' · 逐次复测',`<div class="br-summary"><div>${chip(state)} <b>已花 ${spent}</b></div><div>后续最低费 <b>${fee(best?.cost??null)}</b></div></div>
+    <div class="br-path">${path}</div><p>${detail}</p>
+    ${rows.length?`<p>选一个假设结果，继续推演。正向 &gt; ${d}，负向 &lt; −${d}，中间包含等号。格内“余”指本次付费后，若后续都顺利，最少还需多少。横线表示原区间不允许。</p><div class="br-head"><b>工况 / 本次费</b><b>正向</b><b>中间</b><b>负向</b></div>${choices}`:''}
+    <div class="actions"><button id="brUndo" class="outlined" ${path?'':'disabled'}>回退一步</button><button class="quiet" id="brRestart" ${path?'':'disabled'}>从头开始</button><button id="brSave" class="link">保存推演</button></div>
+    <div class="fine">固定门槛 ±${d} ${esc(ir.unit)}，任意剔除 ${r} 组。每项只能复测一次，代价相加。模拟仅限本窗口，不改原表，不假定结果的概率。</div>`)
+   for(const button of document.querySelectorAll('[data-probe]'))button.onclick=()=>{
+      history.push([+button.dataset.probe,button.dataset.side]);render()
+   }
+   $('#brUndo').onclick=()=>{history.pop();render()}
+   $('#brRestart').onclick=()=>{history.length=0;render()}
+   $('#brSave').onclick=()=>download('rift-branch.json',JSON.stringify({format:'RIFT/branch/1',source:ir.source,note:'假设路径。各工况只能确认一次。未估计概率。',unit:ir.unit,groups:ir.g,row:a.name,cells:a.cells,d,r,path:history,result},null,2),'application/json')
+ }
+ render()
+}
+window.RiftBranchUI={open}
+})()
+
+;(function(){
+ 'use strict'
+ const {modal,$,state,download}=Lab
+ function menu(){
+   const m=Lab.model
+   const size=Lab.scene.areas.length
+   const scope=state.view==='forest'?'森林图导出当前选中行的全部工况。':'图版包含当前页的 '+size+' 行及选中行的工况依据。'
+   modal('导出当前实验',`<p>${scope} SVG 和 PowerPoint 使用同一套可编辑矢量图元。CSV 保留整表和当前判定。JSON 会把暂时移除项存成缺失，保留当前模拟。</p>
+     <div class="modal-options"><button data-file="svg">可编辑 SVG<small>纵向排布图版，点、线、字和色块独立。</small></button>
+     <button data-file="pptx">PowerPoint 演示文稿<small>16∶9 原生形状和文本框，含工况依据。</small></button>
+     <button data-file="json">可读 JSON<small>完整场景，可用“数据”重新载入。</small></button>
+     <button data-file="packed">无损短码 JSON<small>适合传递给脚本。若超出精确编码范围，自动保存可读版。</small></button>
+     <button data-file="csv">明细 CSV<small>整表展开，每个项目和工况一行。</small></button></div><div class="fine">超长数值或名称在图版中可能省略。请用 JSON 核查完整精度。文件在本机生成。</div>
+     <div class="error" role="alert" id="exportError"></div>`)
+   for(const b of document.querySelectorAll('[data-file]'))b.onclick=()=>{
+     try{
+       const ext=b.dataset.file,opt={focus:state.focus,mode:state.mode,omit:state.omit,indices:Lab.scene.areas.map(a=>a.i)},ir=Lab.activeInput()
+       const name='RIFT-'+state.view+'-r'+state.r+'.'+(ext==='packed'?'packed.json':ext)
+       if(ext==='json'||ext==='packed'){
+         for(const row of ir.rows)for(const i of state.omit)row[i+1]=null
+         if(state.omit.length)ir.note=('已将移除的 '+state.omit.map(RiftView.id).join('、')+' 记作 null。'+ir.note).slice(0,240)
+         download(name,ext==='packed'?Rift.pack(ir):Rift.compact(ir),'application/json')
+       }
+       if(ext==='svg')download(name,RiftFiles.svg(ir,opt),'image/svg+xml;charset=utf-8')
+       if(ext==='pptx')download(name,RiftFiles.pptx(ir,opt),RiftFiles.unit)
+       if(ext==='csv')download(name,RiftFiles.csv(m),'text/csv;charset=utf-8')
+     }catch(e){$('#exportError').textContent=e.message}
+   }
+ }
+ window.RiftExport={menu}
+})()
+
+;(function(){
+'use strict'
+const {$,esc,ico,option,download,chip,swatches}=Lab
+const R=Rift,V=RiftView,S=RiftScale,D=RiftDraw,A=RiftAtlas,G=RiftGen,C=D.palette,B=window.RIFT_DATA
+const remember={id:'fold',sample:2,gate:4,r:1,width:112,set:'precision',side:'neg',extra:false}
+const labels={fold:'保留总览，读数与精确表打平。加入读窗后继续检验几何。',count:'保留。门槛变化时可直接定位容量下降的位置。',rank:'仅四轨还无法识别重用，加入第五轨后窄屏常需横滚。',flow:'不保留。节点数与热图类似，连线仍要逐项追踪。',plan:'保留。能在最低费用之外给出可复核的名单。',matrix:'不保留。候选数量随工况数近似平方增长，还需排除共享端点。',world:'不保留。能显示所有联合可能性，却失去了工况身份。',knockout:'不保留整棵树。分枝过多，仅把单项移除带入成品。',path:'不保留。受录入次序影响，无法反查原门槛。',cost:'不保留。代价可直接读出，具体核验名单却消失了。',balance:'不保留。当前门槛下清晰，改动门槛需要重新分池。',mask:'不保留。保留方向轨迹的代价是列数随端点数扩张。',forest:'原始值对照。能读点与区间，最适合逐项核查。',heat:'离散方向对照。丢失了绝对端点，不能从静态图反推精确阈值。',table:'同样的预计算，独立实现。读数少、数值准，几何没有独占优势。'}
+const methodNames={linear:'线性原轴',log:'对数轴',rank:'端点等距',window:'只加读窗',pin:'只做保序',elastic:'保序 + 读窗'}
+const methodIds=Object.keys(methodNames)
+const fieldNames=['','判断状态','破坏数','两条界值','最低代价','原始值']
+const select=(id,choices,v)=>`<label class="select-wrap"><select aria-label="${id==='samples'?'样本类别':id==='plotWidth'?'虚拟绘图区宽度':id==='diagramSample'?'候选案例':'候选机制'}" id="${id}">${Object.entries(choices).map(([a,b])=>option(a,b,String(v)===a)).join('')}</select>${ico('down')}</label>`
+function render(){
+ const attempt=B.screen
+ $('#research').innerHTML=`<div class="heading"><div><h1>一种工况，不能站在两边。</h1><p>从一个会误导工程判断的反例，走到一把能反查证据的尺。</p></div><button class="outlined" id="saveMetrics">${ico('download')}导出实验摘要</button></div>
+ <section class="paper module labStory">
+   <div class="story-text"><div class="kicker">01　关键约束</div><h2>三个工况，填不满四个位置</h2>
+    <p>门槛是 4，剔除预算是 1。A 一定为正，B 一定为负。C 的范围是 [−10,12]，两边都可以选它。若各自数，正向有 A、C，负向有 B、C。</p>
+    <p>把 C 实际放进其中一队，另一队就空出一个位置。接着加上一个确定为正的 D，再试一次。</p>
+    <button class="link" data-page="lab">回到实验台 ${ico('go')}</button></div>
+   <div class="puzzle"><div class="row-flex"><button id="toggleC" class="outlined">${ico('swap')}把 C 换边</button><button id="toggleD" class="light"></button></div><div id="slots"></div><div id="puzzleStatus"></div></div>
+ </section>
+ <section class="paper module"><div class="kicker">02　把约束编成图形</div><h2>每一层有三条边界</h2>
+  <div class="theory-grid"><div><div class="fit-svg" id="lesson"></div>${swatches}<p>横向从 0 扫过效果门槛。向下每多删一组，两侧就各多需要一份证据。读窗把门槛两侧分开，附近数值不会被挤到同一条线上。读窗本身没有量值。</p></div>
+  <div class="keylist"><div><b>实 · 保证界 G</b><span>把正向下界和翻折后的负向下界分别从高到低排。取两边第 k 个，再取较小值。</span></div>
+    <div><b>松 · 放宽界 S</b><span>把下界换为各自能达到的最远端。这一步还允许两侧使用相同工况。</span></div>
+    <div><b>可 · 可行界 P</b><span>每组只保留绝对值最大的端点，找第 2k 个，与 S 取较小值。P 到 S 之间就是重复占用形成的虚高区。</span></div>
+  </div></div>
+  <details><summary>为什么只检查这三个数就足够？</summary><p>设 k = 1 + 剔除预算。一次选定每个工况的真实值后，要经受任意剔除，正负必须各有至少 k 个。假如正向候选共 p 个、负向候选共 n 个、去重后共 u 个，那么分配可行当且仅当 p ≥ k、n ≥ k、u ≥ 2k。先用只能归一侧的工况，再把两边缺口交给共用项。三个条件正好保证缺口填得满。将条件改写成第 k 或第 2k 大端点，就得到上面的边界。</p><p>任一侧的排名不足或小于零时，界值记为 0。严格比较门槛 d 与界值。所有推理只覆盖有值工况，且需要区间允许的值能自由组合。若用边际置信区间作为输入，不能把结果当成同置信度的联合结论。</p></details>
+ </section>
+ <section class="paper module"><div class="moduleHeading"><div><div class="kicker">03　原型档案</div><h2>12 个候选，3 个对照</h2></div>
+ <div class="actions">${select('diagramSample',{'1':'请求合并','2':'提前预取'},remember.sample)}${select('diagramID',Object.fromEntries(A.names.map((k,i)=>[k,(i<12?String(i+1).padStart(2,'0'):'对照')+' · '+A.titles[k][0]])),remember.id)}</div></div>
+ <div class="atlasGrid"><nav id="choices" aria-label="候选方案">${A.names.map((k,i)=>`<button data-candidate="${k}"><span>${i<12?String(i+1).padStart(2,'0'):'B'+(i-11)}</span>${A.titles[k][0]}</button>`).join('')}</nav>
+ <div class="atlasView"><div class="atlasControls"><label>门槛 <input id="protoD" type="range" min="0" max="14" value="${remember.gate}"> <b id="protoValue"></b></label><label>剔除 <select id="protoR">${[0,1,2,3].map(i=>option(i,i+' 组',i===remember.r)).join('')}</select></label></div>
+ <div id="prototype"></div><div id="prototypeCaption"></div></div></div>
+ <div class="fine">A–H 按工况顺序编号。实 / 可 / 重 / 空 / 缺 对应必有、可有、误配、未达、无数据。图中的 ↑ ↓ 为确定方向，+ − 为单向可达，± 表示两边都可但只能用一次，· 表示未达，∅ 表示缺失。小图过宽时可横向滑动。</div>
+ </section>
+ <section class="paper module"><div class="kicker">04　程序解码</div><h2>减少读数，精确表同样做得到</h2>
+ <p>对 ${attempt.rows} 组查询，按已实现的路径从 SVG 的可见文字、符号或坐标反向解码，共 ${attempt.decodes.toLocaleString('en')} 题。每读一个字段计一次，已知行列的定位免费。横杠表示此读法不支持。未把程序步骤换算成人的秒数。</p>
+ <div class="scroll-table table-gap"><table><thead><tr><th>首轮原型</th>${fieldNames.slice(1).map(n=>'<th>'+n+'</th>').join('')}<th>超出 320 px</th></tr></thead><tbody>${['fold','count','plan','forest','heat','table'].map(id=>{
+  const a=attempt.summaries.find(b=>b.id===id)
+  return `<tr><td>${a.name}</td>${[1,2,3,4,5].map(t=>'<td>'+ (a.metrics[t]?.reads??'—')+'</td>').join('')}<td>${a.over} / ${attempt.rows}</td></tr>`
+ }).join('')}</tbody></table></div>
+ <p>每种画法背后的计算量不同。折阶把结果预先写在图上，常规森林图需要读各组端点再计算。精确表得到相同的预计算，因此前三项和折阶打平。汇总图不能单独恢复每个原始点，成品用联动明细补回。</p></section>
+ <section class="paper module"><div class="moduleHeading"><div><div class="kicker">05　拆开检验几何贡献</div><h2>拿掉文字，边界还读得清吗？</h2></div>
+ <div class="actions">${select('samples',{generated:'常规整数',adversarial:'极端反例',precision:'连续小数'},remember.set)}${select('plotWidth',{112:'图宽 112 px',156:'图宽 156 px',320:'图宽 320 px',560:'图宽 560 px'},remember.width)}</div></div>
+ <div id="geometrySummary"></div><div class="scroll-table" id="geometryTable"></div>
+ <div id="zoomDemo"></div>
+ <p>程序把 SVG 横坐标四舍五入到最近整数像素。第一个问题看判定是否变了，第二个问题要求保证界最高的所有行一个不漏。直接标注或同计算精确表可避免这些几何读数错误。此处没有录入人的结果。</p>
+ <details><summary>密度极限、保留集与代价</summary>
+ <p>保序读窗先让门槛和各个不同的保证界尽量留在原来的线性位置，近邻理想间距 2 px，再插入 14 px 的非量值带。连续小数样本 112 px 下，非零界值对线性原位的平均偏移为 7.763% 图宽。比较绝对差距应切到线性轴或看数字。</p>
+ <p>独立保留集上，112 px 宽、180 行时，全量保序读错了 12 组中的 11 组最高项。成品在最小间距不足 1.25 px 时只保护门槛和最高两档。合成边界压力测试里 240 张面板的最高项集合均正确，但仍有 10,308 对未保护的相邻名次在取整后重合。</p>
+ </details></section>
+ <section class="paper module"><div class="kicker">06　证据边界</div><h2>计算核验了什么？</h2>
+ <div class="summary-stats"><div><b>11,413</b><span>独立计算核对</span></div><div><b>603,343</b><span>小规模取值组合</span></div><div><b>2,003,872</b><span>逐组合检查删除子集</span></div></div>
+ <p>整数样本中，若分开数两侧，2,374 项会被接受，其中 57 项无法同时满足。严格区分工况避免了这 57 项算法误报。这是对错误算法的消融，不能推断森林图的使用者会犯同样的错。</p>
+ <p>基本部件都有前例，包括 Gail 与 Simon 的定性交互、森林图、UpSet 集合交叠、删组稳健性、Table Lens 焦点显示和单调回归。这里的尝试是把工况独占、三层边界、门槛读窗和具名复测组合成同一套可回溯的语法。未主张世界首创。</p>
+ <p>原型和压力测试均为合成。另取 NASA GISTEMP v4 公开月值计算同月同比差，人为加 ±0.01℃ 容差。192 项判定、16 组最高项集合在 112 和 320 px 上，线性和保序读窗均无取整错误。这次没有观测到几何优势。完整来源、假设、失败记录、测试输入和脚本见源码包的 research、data、tests 和 results 目录。</p>
+ <div class="actions"><button data-page="blind" class="dark">做一次个人盲测 ${ico('go')}</button><button class="outlined" data-page="lab">返回实验台</button></div></section>`
+ $('#saveMetrics').onclick=()=>download('rift-benchmarks.json',JSON.stringify(B,null,2),'application/json')
+ $('#toggleC').onclick=()=>{remember.side=remember.side==='pos'?'neg':'pos';puzzle()}
+ $('#toggleD').onclick=()=>{remember.extra=!remember.extra;puzzle()}
+ $('#samples').onchange=e=>{remember.set=e.target.value;geometry()}
+ $('#plotWidth').onchange=e=>{remember.width=+e.target.value;geometry()}
+ $('#diagramSample').onchange=e=>{remember.sample=+e.target.value;atlas()}
+ $('#diagramID').onchange=e=>{remember.id=e.target.value;atlas()}
+ $('#protoD').oninput=e=>{remember.gate=+e.target.value;atlas()}
+ $('#protoR').onchange=e=>{remember.r=+e.target.value;atlas()}
+ for(const b of document.querySelectorAll('[data-candidate]'))b.onclick=()=>{remember.id=b.dataset.candidate;atlas()}
+ puzzle();lesson();atlas();geometry()
+}
+function puzzle(){
+ const {extra,side}=remember
+ const plus=['A',...(extra?['D']:[]),...(side==='pos'?['C']:[])],minus=['B',...(side==='neg'?['C']:[])]
+ const row=(l,ids)=>`<div class="slotrow"><b>${l}</b>${Array.from({length:Math.max(ids.length,2)},(_,i)=>`<span class="${ids[i]?(ids[i]==='C'?'moving':'filled'):'empty'}">${ids[i]??'缺 1'}</span>`).join('')}</div>`
+ $('#slots').innerHTML=row('正向',plus)+row('负向',minus)
+ $('#toggleD').textContent=extra?'移除 D':'增加 D'
+ $('#puzzleStatus').innerHTML=extra?(side==='neg'?chip('P')+' 四个位置填满了，还需证实 C 为负。':chip('P')+' 这次摆法缺负向。把 C 移到负向就可行。'):chip('X')+' 无论 C 在哪边，总有一边缺一组。'
+}
+function lesson(){
+ const ir=G.builtins[0],a=V.compile(ir).rows[2],w=$('#lesson').clientWidth
+ $('#lesson').innerHTML=Lab.depthDiagram(a,V.compile(ir),Math.max(260,w)).svg({fluid:true})
+}
+function atlas(){
+ const {id,sample,gate,r}=remember
+ $('#diagramID').value=id
+ for(const b of document.querySelectorAll('[data-candidate]'))b.classList.toggle('active',b.dataset.candidate===id)
+ const c=G.builtins[0].rows[sample].slice(1),el=$('#prototype')
+ $('#protoValue').textContent=gate
+ const v=A.render(id,c,gate,r,Math.max(320,Math.min(510,el.clientWidth-12)))
+ el.innerHTML=v
+ const a=B.screen.summaries.find(q=>q.id===id)
+ $('#prototypeCaption').innerHTML=`<h3>${A.titles[id][0]}</h3><p>${A.titles[id][1]}</p><div class="callout">${labels[id]}</div><div class="small">已解码任务　${[...a.tasks].map(t=>fieldNames[t]).join(' · ')}　｜　超宽 ${a.over} / 156</div>`
+}
+function geometry(){
+ const {width:w,set:k}=remember
+ const group=k==='precision'?B.precision.scores.all[w]:B.study.totals[k][w]
+ const base=group.linear,win=group.elastic
+ $('#geometrySummary').innerHTML=`<div class="callout">在 ${w} px 图宽下，${base.n} 次阈值判断的取整错误由 <b>${base.errors}</b> 变为 <b>${win.errors}</b>。${base.panels} 个面板中，最高项集合的错误由 <b>${base.rankErrors}</b> 变为 <b>${win.rankErrors}</b>。${base.errors===0&&base.rankErrors===0?'这批数据未显示优势。':''}</div>`
+ $('#geometryTable').innerHTML=`<table><thead><tr><th>同一组端点</th><th>判定读错</th><th>最高集合读错</th><th>距门槛 &lt; 2 px</th>${k==='precision'?'<th>位置偏移</th>':''}</tr></thead><tbody>${methodIds.map(m=>{
+  const v=group[m]
+  return `<tr ${m==='elastic'?'style="background:#e9f5ef"':''}><td>${methodNames[m]}</td><td>${v.errors} / ${v.n}</td><td>${v.rankErrors} / ${v.panels}</td><td>${v.crowded} / ${v.n}</td>${k==='precision'?'<td>'+v.meanDisplacementPct+'%</td>':''}</tr>`
+ }).join('')}</tbody></table>`
+ const s=new D.Scene(w+118,103,'临界示意')
+ s.box(0,0,s.w,s.h,C.paper)
+ const q={G:4.01,P:4.03,S:12}
+ for(const [i,mode] of ['linear','window','elastic'].entries()){
+   const map=S.scale(w,4,120,mode,[],14,[4,4.01,4.02])
+   s.text(6,23+i*33,methodNames[mode],12,C.mid)
+   S.bands(s,q,map,105,9+i*33,19)
+   S.gate(s,map,105,9+i*33,19)
+ }
+ $('#zoomDemo').innerHTML='<div class="fine">单独的临界示意　门槛 4，保证界 4.01，横轴到 120。图宽随上面的控件改变。</div><div class="scroll-table">'+s.svg()+'</div>'
+}
+window.RiftResearch={render,resize:()=>{atlas();lesson()}}
+})()
+
+;(function(){
+'use strict'
+const {$,esc,ico,download,notice,swatches}=Lab,T=RiftTrialCore
+const intro='正式题不会显示方法名或答案，图形外观仍可辨认。练习不计分。'
+const hint={T1:'任意少 1 组后，是否仍有正负都超过 4 的反转？',T2:'门槛为 4，最少移除几组能破坏原有保证？',T6:'一组也不删，谁的保证界最高？'}
+const defs={T1:'每侧至少两组。分开够数但同一组必须用两次，是误配。',T2:'数一数保证界严格大于 4 的层数。原本就没有保证时选 0。',T6:'每项取最强确定正向与最强确定负向幅度中较小的一个。最高值相同选并列。'}
+let trial=null,practiceMode=false,screen='intro',nextFrame=0
+const container=$('#blind')
+function resetScroll(){window.scrollTo(0,0)}
+const med=values=>{
+  const a=[...values].sort((x,y)=>x-y)
+  return a.length?((a[(a.length-1)>>1]+a[a.length>>1])/2000).toFixed(2):'—'
+}
+function introPage(){
+  screen='intro';practiceMode=false
+  container.innerHTML=`<div class="heading"><div><h1>你能更快读出反转吗？</h1><p>用自己的表现检验读法。${intro}</p></div>${trial?.records.length?'<button class="outlined" id="resumeResults">上一轮记录</button>':''}</div>
+  <div class="test-intro"><section class="paper module setup"><div class="kicker">01　选择对照</div><h2>同一个判断，三种表示</h2>
+   <label class="choice"><input name="arm" type="radio" checked value="applied"><span><b>实际使用</b><small>比较反转尺、森林图、精确表。三者都不直接给出判定。前两种汇总读法与原始区间的信息量有差异。</small></span></label>
+   <label class="choice"><input name="arm" type="radio" value="geometry"><span><b>只换横轴</b><small>比较保序读窗、线性和等序轴。保留相同的区间分段，隐藏界值数字，提高相近值的辨别要求。</small></span></label>
+   <div class="kicker">02　选择长度</div><div class="test-length"><label><input type="radio" name="length" value="1" checked> 9 题</label><label><input type="radio" name="length" value="2"> 18 题</label></div>
+   <div class="actions"><button class="dark" id="train">开始练习 ${ico('go')}</button><button class="outlined" id="begin">直接开始</button></div>
+   <div class="fine">每题从题图呈现到选择答案计时。换页、切到后台或改变窗口大小会标记该题。仅本次会话保存，关闭前可导出 JSON 或 CSV。</div>
+  </section><section class="paper module primer"><div class="kicker">读图备忘</div><h2>先确定两边够不够</h2>
+  <p>如果拿掉任意一组后仍要有反转，开始就需要两个正向和两个负向工况。一个工况只能用一次。端点等于门槛不算越过。</p>
+  <div class="callout">绿色或保证界表示所有允许的取值都够。蓝色到可行界，表示有一种取值能同时满足。橙色到放宽界，表示分开计数够、去重后不够。灰色未达。</div>${swatches}
+  <p>原始区间图的横线是给定范围，点是估计。左端大于 +4 才确定为正，右端小于 −4 才确定为负。仅有一端越过门槛表示可能。不要按点的正负判定。</p>
+  <p>每个模式按任务配平三种表示的出现次数。不同题目来自合成数据，每种方法的具体难度不一定相等。不会上传个人记录。</p>
+  </section></div>`
+  if($('#resumeResults'))$('#resumeResults').onclick=results
+  const config=()=>({mode:$('input[name="arm"]:checked').value,blocks:+$('input[name="length"]:checked').value})
+  $('#begin').onclick=()=>start(config())
+  $('#train').onclick=()=>training(config())
+}
+function training(config){
+  practiceMode=true;screen='practice'
+  container.innerHTML=`<div class="heading"><div><h1>先用同一个例子练习</h1><p>固定门槛 4，任意剔除 1 组。每侧至少两组。</p></div></div>
+  <section class="paper module"><div class="practice-stack">${T.setups[config.mode].map((method,i)=>`<div><h3>读法 ${i+1}</h3><div id="practice${i}" class="fit-svg"></div></div>`).join('')}</div>
+    <div class="callout"><b>这里是误配。</b> 前两组一正一负。第三组的区间 [−9,10] 能向任一边补位，却不能同时补两边。看“删 1”这行，4 没有小于可行界，却小于放宽界。图中读粗框或细线所在的分段。</div>
+    <p>正式题还有两类。找“最少破坏数”时，看门槛下有几层保证，或数原始图中确定正负两侧较少的人数。找“最高保证界”时，看哪一行的绿色段最远，或比较保证界数值。</p>
+    <div class="actions"><button id="begin" class="dark">进入正式盲测 ${ico('go')}</button><button class="quiet" id="back">返回设置</button></div></section>`
+  T.setups[config.mode].forEach((method,i)=>{
+    const el=$('#practice'+i)
+    el.innerHTML=T.draw({...T.practice(),mode:config.mode,method},el.clientWidth).svg({fluid:true})
+  })
+  $('#back').onclick=introPage;$('#begin').onclick=()=>start(config)
+  resetScroll()
+}
+function start({mode,blocks}){
+  const seed=crypto.getRandomValues(new Uint32Array(1))[0]
+  trial={version:'1.0',seed,mode,blocks,deck:T.make(seed,mode,blocks),records:[],complete:false}
+  practiceMode=false;prepare()
+}
+function prepare(){
+  screen='ready'
+  const n=trial.records.length
+  if(n===trial.deck.length){trial.complete=true;results();return}
+  const item=trial.deck[n]
+  container.innerHTML=`<div class="trial-wrap"><section class="paper module stage"><div class="kicker">第 ${n+1} / ${trial.deck.length} 题　·　未计时</div><div class="progress"><i style="width:${100*n/trial.deck.length}%"></i></div><h2>${hint[item.task]}</h2><p>${defs[item.task]}</p><button class="dark" id="reveal">显示题图并计时 ${ico('go')}</button><button class="quiet" id="stopTrial">结束本轮</button></section></div>`
+  $('#reveal').onclick=showItem;$('#stopTrial').onclick=stop
+  resetScroll()
+}
+let active=null
+function showItem(){
+  const i=trial.records.length,item=trial.deck[i]
+  screen='show'
+  active={interrupted:false,resized:false,started:0,viewport:[innerWidth,innerHeight],dpr:devicePixelRatio}
+  container.innerHTML=`<div class="trial-wrap"><section class="paper module trial"><div class="question-line"><span>第 ${i+1} / ${trial.deck.length} 题</span><button id="stopTrial" class="link">结束本轮</button></div><h2>${hint[item.task]}</h2>
+    <div class="description">${item.method==='forest'?'线段为范围，点为估计。灰带为 [−4, 4]。':item.method==='table'?'严格小于界值才通过。':swatches}</div>
+    <div class="fit-svg" id="trialFig" style="visibility:hidden"></div>
+    <div class="answers">${item.options.map((s,j)=>`<button class="outlined" disabled data-choice="${j}">${s}</button>`).join('')}</div><button id="skip" disabled class="quiet">无法判断，跳过</button></section></div>`
+  const fig=$('#trialFig')
+  const chart=T.draw(item,fig.clientWidth)
+  fig.innerHTML=chart.svg({fluid:true})
+  active.figure=[chart.w,chart.h]
+  resetScroll()
+  $('#stopTrial').onclick=stop
+  nextFrame=requestAnimationFrame(()=>{nextFrame=requestAnimationFrame(()=>{
+    if(screen!=='show')return
+    fig.style.visibility='visible'
+    active.started=performance.now()
+    for(const b of document.querySelectorAll('[data-choice]')){
+      b.disabled=false;b.onclick=()=>answer(item.options[+b.dataset.choice])
+    }
+    $('#skip').disabled=false;$('#skip').onclick=()=>answer(null)
+  })})
+}
+function answer(given){
+  if(screen!=='show'||!active?.started)return
+  const ms=+(performance.now()-active.started).toFixed(2)
+  const item=trial.deck[trial.records.length],{started,...context}=active
+  const rec={index:trial.records.length+1,...item,given,correct:given===item.expected,ms,...context}
+  trial.records.push(rec);active=null
+  prepare()
+}
+function stop(){
+  cancelAnimationFrame(nextFrame);active=null
+  if(trial?.records.length)results()
+  else introPage()
+}
+function results(){
+  screen='done'
+  const a=trial.records
+  const data=T.setups[trial.mode].map(m=>{
+    const rows=a.filter(v=>v.method===m)
+    const ok=rows.filter(v=>v.correct)
+    const usable=ok.filter(v=>!v.interrupted&&!v.resized)
+    return `<tr><td>${T.methods[m]}</td><td>${ok.length} / ${rows.length}</td><td>${med(usable.map(v=>v.ms))}</td><td>${usable.length}</td></tr>`
+  }).join('')
+  container.innerHTML=`<div class="heading"><div><h1>${trial.complete?'本轮完成':'已结束本轮'} · ${a.filter(v=>v.correct).length} / ${a.length} 答对</h1><p>本机个人记录，题量很小，不推断哪种方法对其他人更快。</p></div></div>
+    <section class="paper module"><div class="scroll-table"><table><thead><tr><th>揭晓方法</th><th>正确 / 已答</th><th>正确题中位秒</th><th>计时题数</th></tr></thead><tbody>${data}</tbody></table></div>
+    <div class="fine">不确定跳过计入已答，按未答对处理。时间只统计答对且未切出或调整窗口的题。秒数包含阅读与操作，不含题前等待。</div>
+    <div class="actions"><button class="dark" id="trialJSON">${ico('download')}导出 JSON</button><button class="outlined" id="trialCSV">导出 CSV</button><button class="quiet" id="again">返回设置</button></div>
+    <h3 style="margin:24px 0 10px">逐题核查</h3><div class="scroll-table"><table><thead><tr><th>题号</th><th>任务</th><th>方法</th><th>作答</th><th>正确值</th><th>秒</th><th>备注</th></tr></thead><tbody>${a.map((v,i)=>`<tr><td><button class="link" data-review="${i}">${v.index} ↗</button></td><td>${T.tasks[v.task]}</td><td>${T.methods[v.method]}</td><td class="${v.correct?'good':'error'}">${v.given??'跳过'}</td><td>${v.expected}</td><td>${(v.ms/1000).toFixed(2)}</td><td>${v.interrupted?'切出 ':''}${v.resized?'缩放':''}</td></tr>`).join('')}</tbody></table></div>
+    <div class="fine">种子 ${trial.seed}。开始下一轮会覆盖本轮记录。可导出题目、答案、窗口尺寸与计时标记。</div></section>`
+  for(const b of document.querySelectorAll('[data-review]'))b.onclick=()=>{
+    const item=a[+b.dataset.review]
+    Lab.modal('第 '+item.index+' 题 · '+T.methods[item.method],`<p>${hint[item.task]}</p><div class="fit-svg">${T.draw(item,item.figure[0]).svg({fluid:true})}</div><p>正确值为 ${item.expected}。${defs[item.task]}</p>`)
+  }
+  $('#trialJSON').onclick=()=>{
+    const {deck,...data}=trial
+    download('rift-trial-'+trial.seed+'.json',JSON.stringify({...data,planned:deck.length},null,2),'application/json')
+  }
+  $('#trialCSV').onclick=()=>{
+    const keys=Object.keys(a[0])
+    const quoted=v=>'"'+String(typeof v==='object'?JSON.stringify(v):v).replaceAll('"','""')+'"'
+    download('rift-trial-'+trial.seed+'.csv','\uFEFF'+['seed,'+keys.join(','),...a.map(row=>trial.seed+','+keys.map(k=>quoted(row[k])).join(','))].join('\r\n'),'text/csv;charset=utf-8')
+  }
+  $('#again').onclick=()=>{introPage();resetScroll()}
+  resetScroll()
+}
+function interrupt(){if(active)active.interrupted=true}
+window.addEventListener('blur',interrupt)
+document.addEventListener('visibilitychange',()=>{if(document.hidden)interrupt()})
+window.addEventListener('resize',()=>{if(active)active.resized=true})
+window.RiftTrial={render:introPage,busy:()=>screen==='show'||screen==='ready',stop,resize:()=>{if(active)active.resized=true}}
+})()
+</script>
+</body></html>

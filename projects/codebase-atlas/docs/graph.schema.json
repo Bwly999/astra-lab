@@ -1,0 +1,501 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:codebase-atlas:graph:1",
+  "title": "Codebase Atlas graph v1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "codebase-atlas/1"
+    },
+    "generator": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "max_files": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "total_bytes": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": ["max_files", "max_bytes", "total_bytes"]
+    },
+    "filtered": {
+      "type": "boolean"
+    },
+    "base": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/snapshot"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "head": {
+      "$ref": "#/$defs/snapshot"
+    },
+    "changes": {
+      "anyOf": [
+        {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/change"
+          }
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "otherChanges": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 0
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema",
+    "generator",
+    "name",
+    "limits",
+    "filtered",
+    "base",
+    "head",
+    "changes",
+    "otherChanges"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "base": {
+            "type": "null"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "changes": {
+            "type": "null"
+          },
+          "otherChanges": {
+            "type": "null"
+          },
+          "head": {
+            "properties": {
+              "commit": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "base": {
+            "properties": {
+              "commit": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{40}$"
+              }
+            }
+          },
+          "head": {
+            "properties": {
+              "commit": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{40}$"
+              }
+            }
+          },
+          "changes": {
+            "type": "array"
+          },
+          "otherChanges": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "change": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024,
+          "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.?(/|$))[^\\u0000-\\u001f\\\\]+$"
+        },
+        "status": {
+          "enum": ["added", "modified", "deleted"]
+        }
+      },
+      "required": ["path", "status"]
+    },
+    "snapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "commit": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{40}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "files": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/file"
+          }
+        },
+        "omitted": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "required": ["commit", "files", "omitted"]
+    },
+    "file": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024,
+          "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.?(/|$))[^\\u0000-\\u001f\\\\]+$"
+        },
+        "module": {
+          "type": "string"
+        },
+        "language": {
+          "enum": ["TypeScript", "Python", "JavaScript"]
+        },
+        "lines": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "bytes": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "enum": [
+            "ok",
+            "binary",
+            "encoding",
+            "unreadable",
+            "too-large",
+            "budget",
+            "syntax-limit",
+            "parse-error"
+          ]
+        },
+        "symbols": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/symbol"
+          }
+        },
+        "imports": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/import"
+          }
+        },
+        "calls": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/call"
+          }
+        },
+        "unlinkedCalls": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "path",
+        "module",
+        "language",
+        "lines",
+        "bytes",
+        "status",
+        "symbols",
+        "imports",
+        "calls",
+        "unlinkedCalls"
+      ],
+      "if": {
+        "properties": {
+          "status": {
+            "const": "ok"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "lines": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "unlinkedCalls": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "imports": {
+            "maxItems": 0
+          },
+          "symbols": {
+            "maxItems": 0
+          },
+          "calls": {
+            "maxItems": 0
+          },
+          "unlinkedCalls": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    "symbol": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": ["class", "function", "method", "variable", "type", "enum", "signature", "interface"]
+        },
+        "line": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "parent": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "exports": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": ["name", "kind", "line", "end", "parent", "exports"]
+    },
+    "binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "local": {
+          "type": "string"
+        },
+        "typeOnly": {
+          "type": "boolean"
+        },
+        "namespace": {
+          "type": "boolean"
+        }
+      },
+      "required": ["name", "local", "typeOnly"]
+    },
+    "import": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "specifier": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "kind": {
+          "enum": ["import", "re-export", "dynamic", "require", "from"]
+        },
+        "line": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "bindings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/binding"
+          }
+        },
+        "typeOnly": {
+          "type": "boolean"
+        },
+        "target": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1024,
+              "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.?(/|$))[^\\u0000-\\u001f\\\\]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "resolution": {
+          "enum": ["local", "external", "missing", "unknown", "redacted", "outside", "ambiguous"]
+        }
+      },
+      "required": ["specifier", "kind", "line", "bindings", "typeOnly", "target", "resolution"],
+      "if": {
+        "properties": {
+          "resolution": {
+            "const": "local"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "target": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1024,
+            "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.?(/|$))[^\\u0000-\\u001f\\\\]+$"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "target": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    "call": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "confidence": {
+          "const": "inferred"
+        },
+        "from": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "line": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "name": {
+          "type": "string"
+        },
+        "target": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024,
+          "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.?(/|$))[^\\u0000-\\u001f\\\\]+$"
+        },
+        "to": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "via": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": ["confidence", "from", "line", "name", "target", "to", "via"]
+    }
+  }
+}

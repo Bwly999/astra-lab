@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a1425">
+<title>请求延迟评审 · ASTRA 幻灯实验室</title>
+<style>
+*{box-sizing:border-box}
+:root{--night:#0a1425;--ink:#122138;--line:#d3dce4;--cyan:#6af2ea;--amber:#ffb56e;--fog:#f1f4f6;color-scheme:light}
+html{scroll-behavior:smooth;scroll-padding-top:18px}
+body{margin:0;color:var(--ink);background:var(--fog);font:16px/1.55 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+button,a{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+button{background:none;border:0;padding:0}
+a{text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid #d77522;outline-offset:4px}
+img{max-width:100%;display:block}
+h1,h2,p,figure{margin:0}
+main{overflow:clip}
+.wrap{width:min(1140px,91%);margin:auto}
+.dark{background:var(--night);color:white}
+nav,.bar,.actions,.lockup,.metric,.brand,.stepper{display:flex;align-items:center}
+nav,.bar,.metric{justify-content:space-between}
+nav{min-height:78px;border-bottom:1px solid #ffffff25;gap:16px}
+.brand{font-size:18px;letter-spacing:.16em;font-weight:850;gap:13px}
+.mark{display:inline-block;width:24px;height:23px;transform:skewX(-22deg);background:linear-gradient(90deg,var(--cyan) 0 22%,transparent 22% 36%,var(--cyan) 36% 58%,transparent 58% 72%,var(--cyan) 72%);margin-left:5px}
+nav a,.arena{font-size:15px;font-weight:600;padding:12px 0}
+nav .actions{gap:32px}
+.arena{color:var(--cyan)}
+.hero{display:grid;grid-template-columns:1.05fr 1.2fr;gap:2%;align-items:center;padding:64px 0 70px}
+.label,.mono,.metric strong,.count{font-variant-numeric:tabular-nums}
+.label{font-size:13px;font-weight:650;letter-spacing:.12em}
+.lead .label{color:#a0bad0}
+h1{font-size:clamp(48px,5.8vw,80px);letter-spacing:-.055em;line-height:1.18;margin:20px 0 14px}
+h1:after{content:"";display:inline-block;width:.17em;height:.17em;border-radius:50%;background:var(--amber);margin-left:.13em}
+.lead p{font-size:clamp(17px,1.65vw,22px);color:#deebf6}
+.metrics{margin:32px 0 30px;border-top:1px solid #ffffff32}
+.metric{font-size:clamp(15px,1.45vw,18px);padding:14px 0;border-bottom:1px solid #ffffff28;gap:8px}
+.metric .mono{font-weight:500;white-space:nowrap;color:#dae5f1}
+.metric strong{color:var(--cyan);min-width:4.6em;text-align:right;font-size:1.16em}
+.metric+.metric strong{color:var(--amber)}
+.lead .actions,.bar .actions{gap:14px;flex-wrap:wrap}
+.cta{display:inline-flex;align-items:center;justify-content:center;font-size:15px;background:var(--cyan);color:var(--night);font-weight:700;padding:13px 23px;border-radius:7px;min-height:49px}
+.cta:hover{filter:brightness(1.06)}
+.ghost{border:1px solid #aec6df80;background:transparent;color:white}
+.visual{position:relative;text-align:center}
+.visual:before{content:"";position:absolute;inset:-10% -14%;background:radial-gradient(ellipse,#1c496d85 0%,transparent 68%);pointer-events:none}
+.visual img{position:relative;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
+figcaption{color:#a4bdd5;font-size:13px;letter-spacing:.035em;margin-top:12px}
+.bar{margin-bottom:24px;gap:15px}
+h2{font-size:clamp(24px,2.8vw,37px);line-height:1.32;letter-spacing:-.035em;margin:8px 0}
+section.wrap{padding:54px 0}
+.slides .label,.studio .label{color:#526a7f}
+.stepper{gap:12px}
+.stepper button{height:46px;width:46px;font-size:24px;border:1px solid #acbdcb;border-radius:50%}
+.stepper button:hover{background:white}
+.stepper button:disabled{opacity:.27}
+.count{font-family:ui-monospace,monospace;font-size:15px;white-space:nowrap}
+.reel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:20px;overscroll-behavior-inline:contain;border-radius:6px;scrollbar-width:none}
+.reel::-webkit-scrollbar{display:none}
+.reel figure{flex:0 0 100%;min-width:0;scroll-snap-align:start}
+.reel img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+.details{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-top:18px;font-size:15px;color:#41566b}
+.details a{color:#03626a;font-weight:650;white-space:nowrap;padding:10px 0}
+.studio{border-top:1px solid var(--line)}
+.gallery{display:grid;grid-template-columns:repeat($gallery_count,minmax(0,1fr));gap:18px}
+.gallery figure{background:var(--night);margin:0;padding:14px;border-radius:6px}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:contain}
+.gallery figcaption{color:white;text-align:center;padding-bottom:6px}
+.battle{padding:54px 0}
+.battle .bar{margin:0;flex-wrap:wrap}
+.battle p{color:#b8cce1;margin:12px 0}
+.battle .label{color:var(--cyan)}
+dialog{padding:0;border:0;margin:0;width:100vw;height:100%;max-height:100%;max-width:100%;background:var(--night);color:white;overscroll-behavior:contain}
+dialog .wrap{display:flex;align-items:center;justify-content:space-between;height:54px}
+dialog button{min-height:44px;color:var(--cyan)}
+iframe{display:block;width:100%;height:calc(100% - 54px);background:white;border:0}
+.reel img,.gallery img,.visual img{cursor:zoom-in}
+#zoom .canvas{height:calc(100% - 54px);overflow:auto;overscroll-behavior:contain;touch-action:pan-x pan-y pinch-zoom;display:flex}
+#zoom img{max-width:none;align-self:flex-start;margin:auto}
+#zoom .wrap{gap:12px}
+#zoom b{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:14px}
+#zoom button{font-size:15px;min-width:44px;white-space:nowrap}
+#enlarge{display:inline-flex;gap:8px;align-items:center;min-height:44px;color:#03626a;font-weight:650;white-space:nowrap}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:850px){
+ .hero{grid-template-columns:1fr;padding:36px 0 30px;gap:24px}
+ .lead{max-width:600px;width:100%;margin:auto}
+ .visual{max-width:490px;margin:auto;width:100%}
+ .visual img{max-height:320px}
+ .metrics{margin:22px 0 24px}
+ .lead .actions a,.lead .actions button{flex:1;padding:12px 8px}
+ .gallery{gap:10px}
+ .gallery figure{padding:7px}
+ .gallery figcaption{font-size:12px}
+ .details{align-items:flex-start;flex-direction:column;gap:6px}
+ section.wrap,.battle{padding:36px 0}
+}
+@media(max-width:560px){
+ .wrap{width:90%}
+ nav{min-height:62px}
+ nav .actions{gap:18px}
+ .brand{font-size:16px;gap:10px}
+ .mark{width:20px;height:20px}
+ .label{font-size:12px}
+ nav a,.arena{font-size:14px}
+ .hero{padding:30px 0 24px;gap:16px}
+ h1{margin-top:14px}
+ .metric{font-size:15px;gap:5px;padding:13px 0}
+ .lead p{font-size:17px}
+ .visual img{max-height:240px}
+ .bar{margin-bottom:16px}
+ .slides .bar{align-items:flex-end}
+ .stepper{gap:7px}
+ .stepper button{width:44px;height:44px;font-size:21px}
+ .count{font-size:13px}
+ .gallery{grid-template-columns:1fr}
+ .gallery img{max-height:235px}
+ .gallery figcaption{font-size:14px}
+ .gallery figure{padding:16px}
+ .battle .cta{width:100%}
+}
+@media(max-width:355px){
+ .lead .actions{gap:6px}
+ .lead .cta{font-size:14px}
+ .metric{font-size:13px}
+ .stepper{gap:5px}
+ .stepper button{width:44px;height:44px}
+ .count{font-size:12px}
+ nav .actions{gap:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<div class="dark">
+<nav class="wrap" aria-label="项目导航">
+<div class="brand"><i class="mark" aria-hidden="true"></i>ASTRA</div>
+<div class="actions"><a href="#pages">看样页</a><button class="arena" data-arena>设计竞技场 ↗</button></div>
+</nav>
+<div class="wrap hero">
+<div class="lead">
+<div class="label">请求延迟评审　/　合成数据</div>
+<h1>暂不合并</h1>
+<p>常规请求变快，超大请求待复测。</p>
+<div class="metrics">$metrics</div>
+<div class="actions">$download<a class="cta ghost" href="#pages">浏览 $pages 页幻灯片 ↓</a></div>
+</div>
+<figure class="visual">
+<img src="$hero" alt="Blender 原创计算封装分层示意图" width="1200" height="900">
+<figcaption>计算封装概念图　/　Blender 原创</figcaption>
+</figure>
+</div>
+</div>
+<section class="wrap slides" id="pages">
+<div class="bar">
+<div><div class="label">01　/　PPTX</div><h2>评审样页</h2></div>
+<div class="stepper"><button id="prev" aria-label="上一页" disabled>←</button><span class="count" aria-live="polite">01 / $total</span><button id="next" aria-label="下一页">→</button></div>
+</div>
+<div class="reel" tabindex="0" aria-label="幻灯片预览，可左右滑动">$slides</div>
+<div class="details"><button id="enlarge">放大查看 ↗</button><span>幻灯片由 LibreOffice 渲染。PPTX 中的文字、图形和图表可编辑，3D 插图可替换。</span>$pdf</div>
+</section>
+$gallery
+<div class="dark battle" id="arena">
+<div class="wrap bar">
+<div><div class="label">03　/　ARENA</div><h2>同一组数据，哪一页更清楚？</h2>
+<p>比较两种设计，选出更容易看懂的一页。超大请求的回退必须讲清楚。</p></div>
+<button class="cta" data-arena>进入设计竞技场 ↗</button>
+</div>
+</div>
+</main>
+<dialog id="zoom" aria-label="查看大图">
+<div class="wrap"><b></b><button id="fit">适宽</button><button id="exit">关闭　×</button></div>
+<div class="canvas" tabindex="0"><img alt=""></div>
+</dialog>
+<dialog id="player" aria-label="设计竞技场">
+<div class="wrap"><strong>设计竞技场</strong><button id="close">返回样页　×</button></div>
+<iframe title="设计竞技场"></iframe>
+</dialog>
+<template id="arena-source">$arena</template>
+<script>
+const reel=document.querySelector('.reel'), cards=Array.from(reel.children);
+const prev=document.querySelector('#prev'), next=document.querySelector('#next');
+function current(){return Math.max(0, Math.min(cards.length-1, Math.round(reel.scrollLeft / (reel.clientWidth + 20))))}
+function sync(){
+ const index=current();
+ document.querySelector('.count').textContent=String(index+1).padStart(2,'0')+' / $total';
+ prev.disabled=index===0; next.disabled=index===cards.length-1;
+}
+function move(by){reel.scrollTo({left:(current()+by)*(reel.clientWidth+20), behavior:'instant'});sync()}
+prev.onclick=()=>move(-1); next.onclick=()=>move(1);
+reel.addEventListener('scroll',sync,{passive:true}); window.addEventListener('resize',sync);
+reel.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();move(e.key==='ArrowLeft'?-1:1)}});
+sync();
+const zoom=document.getElementById('zoom'), large=zoom.querySelector('img'), fit=document.getElementById('fit');
+function scaleImage(full){
+ large.style.width=(full ? Math.max(window.innerWidth,Math.min(1600,Number(large.dataset.w)||1600))+'px':'100%');
+ fit.textContent=full ? '适宽':'原图';
+ zoom.querySelector('.canvas').scrollTo(0,0);
+}
+function openImage(img){
+ large.src=img.src;large.alt=img.alt;large.dataset.w=String(img.naturalWidth);
+ zoom.querySelector('b').textContent=img.alt;
+ zoom.showModal();
+ scaleImage(true);
+}
+document.querySelectorAll('main img').forEach(img=>{
+ img.tabIndex=0;img.setAttribute('role','button');
+ img.onclick=()=>openImage(img);
+ img.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openImage(img)}};
+});
+document.getElementById('enlarge').onclick=()=>openImage(cards[current()].querySelector('img'));
+document.getElementById('exit').onclick=()=>zoom.close();
+fit.onclick=()=>scaleImage(fit.textContent==='原图');
+const player=document.querySelector('#player'), target=player.querySelector('iframe');
+for(const link of document.querySelectorAll('[data-arena]')) link.onclick=()=>{
+ player.showModal();
+ if(!target.hasAttribute('srcdoc')) target.srcdoc=document.querySelector('#arena-source').content.textContent;
+};
+document.querySelector('#close').onclick=()=>player.close();
+</script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+{
+  "unit": "UTF-8 bytes, not tokenizer counts",
+  "data": [
+    {
+      "name": "服务延迟",
+      "cells": 56,
+      "irBytes": 1209,
+      "verbose": 5706,
+      "savedPct": 78.8
+    },
+    {
+      "name": "街区降温",
+      "cells": 30,
+      "irBytes": 821,
+      "verbose": 3027,
+      "savedPct": 72.9
+    },
+    {
+      "name": "课程练习",
+      "cells": 30,
+      "irBytes": 764,
+      "verbose": 3009,
+      "savedPct": 74.6
+    },
+    {
+      "name": "边界反例",
+      "cells": 48,
+      "irBytes": 848,
+      "verbose": 3806,
+      "savedPct": 77.7
+    },
+    {
+      "name": "40 × 32 压力样本",
+      "cells": 1280,
+      "irBytes": 15574,
+      "verbose": 114487,
+      "savedPct": 86.4
+    }
+  ]
+}

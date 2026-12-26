@@ -1,0 +1,28 @@
+{
+  "collection": "AXIS / Engineering Studies",
+  "notice": "原创概念示意。所有尺寸、用色及几何层次仅用于视觉表达，不代表真实产品、规格、物理模拟或实测结论。",
+  "render": {"width": 2048, "height": 1536, "samples": 48, "margin": 0.055, "exposure": 0.15, "backdrop": "#0A1425"},
+  "palette": {
+    "silver": ["#BECFE1", 0.84, 0.22], "edge": ["#E9F3FF", 0.91, 0.14],
+    "titanium": ["#6986A5", 0.84, 0.26], "slate": ["#334C6D", 0.74, 0.24],
+    "case": ["#264465", 0.82, 0.30], "black": ["#080E1C", 0.34, 0.22],
+    "graphite": ["#18273A", 0.54, 0.33], "polymer": ["#293A4B", 0.23, 0.41],
+    "pcb": ["#074256", 0.44, 0.30], "copper": ["#F38843", 0.79, 0.22],
+    "gold": ["#FFD480", 0.82, 0.22], "lens": ["#051633", 0.52, 0.075],
+    "glass": ["#0A4369", 0.50, 0.12], "teal": ["#0E9EAD", 0.63, 0.25],
+    "cyan": ["#4AE9FF", 0.24, 0.21, 1.35], "glow": ["#80FFF1", 0.20, 0.22, 2.0],
+    "amber": ["#FF9A38", 0.26, 0.22, 1.3], "ceramic": ["#DFEAF1", 0.22, 0.27]
+  },
+  "studio": [
+    {"name":"Key", "pos":[-4,-6,10], "size":[8,5], "watts":1550, "color":"#FFFFFA"},
+    {"name":"Grazing strip", "pos":[-8,3,3], "size":[2,10], "watts":1160, "color":"#ABD9FF"},
+    {"name":"Rim", "pos":[5,6,6], "size":[8,2], "watts":1850, "color":"#D4F5FF"},
+    {"name":"Front strip", "pos":[6,-7,1], "size":[2,8], "watts":860, "color":"#FFE2C5"},
+    {"name":"Bounce", "pos":[-1,0,-7], "size":[10,8], "watts":620, "color":"#BAD5FF"}
+  ],
+  "assets": {
+    "fold": {"title":"折叠手机的柔性屏与双轴铰链", "geometry":"fold", "camera":[9.25,-15,10.2], "tilt_deg":15, "display_lift":4.08, "cover_gap":0.88, "coil_turns":12},
+    "compute": {"title":"异构计算封装与数据通路", "geometry":"compute", "camera":[9,-14,18], "tiers":4, "lanes":6, "pitch":0.11},
+    "drive": {"title":"轴向磁通电驱的转子与定子", "geometry":"drive", "camera":[11.3,-18,12.5], "windings":12, "magnets":10, "spread":1.16}
+  }
+}

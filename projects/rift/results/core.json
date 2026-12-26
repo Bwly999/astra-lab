@@ -1,0 +1,40 @@
+{
+  "bruteQueries": 4950,
+  "worlds": 603343,
+  "deletionSubsetsChecked": 2003872,
+  "largeMatchingQueries": 6463,
+  "bandsChecked": 46084,
+  "validPlans": 4751,
+  "queries": 11413,
+  "states": {
+    "C": 1840,
+    "N": 6179,
+    "P": 2911,
+    "X": 440,
+    "M": 43
+  },
+  "families": {
+    "symmetric": 324,
+    "skew": 324,
+    "heavy": 324,
+    "bimodal": 324,
+    "ties": 324,
+    "wide": 324,
+    "missing": 324,
+    "same": 324
+  },
+  "sizes": {
+    "2": 288,
+    "3": 288,
+    "4": 288,
+    "6": 288,
+    "8": 288,
+    "12": 288,
+    "24": 288,
+    "32": 288,
+    "64": 288
+  },
+  "monotonicityChecks": 43427,
+  "seed": 640133,
+  "errors": 0
+}

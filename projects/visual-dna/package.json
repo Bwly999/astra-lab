@@ -1,0 +1,29 @@
+{
+  "name": "astra-visual-dna",
+  "version": "1.0.0",
+  "description": "Measure visual references and compose original, constraint-aware layouts offline.",
+  "license": "MIT",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test tests/*.test.js",
+    "test:browser": "node tests/browser.js",
+    "bench": "node scripts/benchmark.js",
+    "fixtures": "node scripts/fixtures.js",
+    "check": "npm run build && npm test && npm run test:browser && npm run bench -- --check",
+    "build": "node scripts/build.js",
+    "render": "node scripts/render.js",
+    "schema": "node scripts/schema.js",
+    "examples": "node scripts/examples.js",
+    "test:pptx": "python3 tests/verify_pptx.py"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@babel/parser": "7.29.21",
+    "axe-core": "4.14.1",
+    "playwright": "1.66.1"
+  }
+}

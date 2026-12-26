@@ -1,0 +1,11 @@
+{
+  "seed": 197610135,
+  "queries": 32880,
+  "panels": 240,
+  "t1": 0,
+  "t6": 0,
+  "limited": 66,
+  "protectedPairs": 9808,
+  "unprotectedTies": 10308,
+  "scope": "direct synthetic bounds, geometry only"
+}

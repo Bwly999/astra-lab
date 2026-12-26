@@ -1,0 +1,2288 @@
+{
+  "seed": 731599,
+  "panels": 544,
+  "rows": 4352,
+  "decodes": 104448,
+  "totals": {
+    "generated": {
+      "112": {
+        "linear": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 234
+        },
+        "log": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 4,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 214
+        },
+        "rank": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 219
+        },
+        "window": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 217
+        },
+        "elastic": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "156": {
+        "linear": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 2,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 222
+        },
+        "log": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 214
+        },
+        "rank": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 1,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 218
+        },
+        "window": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 2,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 219
+        },
+        "elastic": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "320": {
+        "linear": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 1,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 214
+        },
+        "log": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 1,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 214
+        },
+        "rank": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 214
+        },
+        "window": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 1,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 214
+        },
+        "elastic": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "560": {
+        "linear": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 1,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 214
+        },
+        "log": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 214
+        },
+        "rank": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 214
+        },
+        "window": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 1,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 214
+        },
+        "elastic": {
+          "n": 3840,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 480,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      }
+    },
+    "adversarial": {
+      "112": {
+        "linear": {
+          "n": 512,
+          "errors": 376,
+          "clashes": 407,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 438
+        },
+        "log": {
+          "n": 512,
+          "errors": 126,
+          "clashes": 268,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 436
+        },
+        "rank": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 2,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 54
+        },
+        "window": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 63
+        },
+        "elastic": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "156": {
+        "linear": {
+          "n": 512,
+          "errors": 324,
+          "clashes": 393,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 432
+        },
+        "log": {
+          "n": 512,
+          "errors": 95,
+          "clashes": 249,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 426
+        },
+        "rank": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 54
+        },
+        "window": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 62
+        },
+        "elastic": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "320": {
+        "linear": {
+          "n": 512,
+          "errors": 319,
+          "clashes": 376,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 422
+        },
+        "log": {
+          "n": 512,
+          "errors": 114,
+          "clashes": 227,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 391
+        },
+        "rank": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 2,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 54
+        },
+        "window": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 66
+        },
+        "elastic": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "560": {
+        "linear": {
+          "n": 512,
+          "errors": 312,
+          "clashes": 352,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 413
+        },
+        "log": {
+          "n": 512,
+          "errors": 95,
+          "clashes": 195,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 355
+        },
+        "rank": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 54
+        },
+        "window": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 62
+        },
+        "elastic": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      }
+    }
+  },
+  "misuse": {
+    "symmetric": {
+      "n": 480,
+      "accepted": 327,
+      "invalid": 1,
+      "missing": 0
+    },
+    "skew": {
+      "n": 480,
+      "accepted": 322,
+      "invalid": 2,
+      "missing": 0
+    },
+    "heavy": {
+      "n": 480,
+      "accepted": 328,
+      "invalid": 5,
+      "missing": 0
+    },
+    "bimodal": {
+      "n": 480,
+      "accepted": 403,
+      "invalid": 1,
+      "missing": 0
+    },
+    "ties": {
+      "n": 480,
+      "accepted": 341,
+      "invalid": 0,
+      "missing": 0
+    },
+    "wide": {
+      "n": 480,
+      "accepted": 348,
+      "invalid": 11,
+      "missing": 0
+    },
+    "missing": {
+      "n": 480,
+      "accepted": 244,
+      "invalid": 36,
+      "missing": 23
+    },
+    "same": {
+      "n": 480,
+      "accepted": 61,
+      "invalid": 1,
+      "missing": 2
+    },
+    "needle": {
+      "n": 512,
+      "accepted": 499,
+      "invalid": 0,
+      "missing": 0
+    }
+  },
+  "splits": {
+    "symmetric": {
+      "112": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 36
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 36
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 36
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 36
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "156": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 36
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 36
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 36
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 36
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "320": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 1,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 36
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 36
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 36
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 1,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 36
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "560": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 36
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 36
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 36
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 36
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      }
+    },
+    "skew": {
+      "112": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 46
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 3,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 46
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 46
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 46
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "156": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 46
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 46
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 46
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 46
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "320": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 46
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 46
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 46
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 46
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "560": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 46
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 46
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 46
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 46
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      }
+    },
+    "heavy": {
+      "112": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 48
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 28
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 33
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 31
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "156": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 36
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 28
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 32
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 33
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "320": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 28
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 1,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 28
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 28
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 28
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "560": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 1,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 28
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 28
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 28
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 1,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 28
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      }
+    },
+    "bimodal": {
+      "112": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 17
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 17
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 17
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 17
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "156": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 17
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 17
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 17
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 17
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "320": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 17
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 17
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 17
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 17
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "560": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 17
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 17
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 17
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 17
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      }
+    },
+    "ties": {
+      "112": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 33
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 33
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 33
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 33
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "156": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 33
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 33
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 33
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 33
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "320": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 33
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 33
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 33
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 33
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "560": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 33
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 33
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 33
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 33
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      }
+    },
+    "wide": {
+      "112": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 23
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 23
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 23
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 23
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "156": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 23
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 23
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 23
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 23
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "320": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 23
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 23
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 23
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 23
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "560": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 23
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 23
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 23
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 23
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      }
+    },
+    "missing": {
+      "112": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 22
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 1,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 22
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 22
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 22
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "156": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 2,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 22
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 22
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 1,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 22
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 2,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 22
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "320": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 22
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 22
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 22
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 22
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "560": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 22
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 22
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 22
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 22
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      }
+    },
+    "same": {
+      "112": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 9
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 9
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 9
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 9
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "156": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 9
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 9
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 9
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 9
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "320": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 9
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 9
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 9
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 9
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "560": {
+        "linear": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 9
+        },
+        "log": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 9
+        },
+        "rank": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 9
+        },
+        "window": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 9
+        },
+        "elastic": {
+          "n": 480,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 60,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      }
+    },
+    "needle": {
+      "112": {
+        "linear": {
+          "n": 512,
+          "errors": 376,
+          "clashes": 407,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 438
+        },
+        "log": {
+          "n": 512,
+          "errors": 126,
+          "clashes": 268,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 436
+        },
+        "rank": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 2,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 54
+        },
+        "window": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 63
+        },
+        "elastic": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "156": {
+        "linear": {
+          "n": 512,
+          "errors": 324,
+          "clashes": 393,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 432
+        },
+        "log": {
+          "n": 512,
+          "errors": 95,
+          "clashes": 249,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 426
+        },
+        "rank": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 54
+        },
+        "window": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 62
+        },
+        "elastic": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "320": {
+        "linear": {
+          "n": 512,
+          "errors": 319,
+          "clashes": 376,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 422
+        },
+        "log": {
+          "n": 512,
+          "errors": 114,
+          "clashes": 227,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 391
+        },
+        "rank": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 2,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 54
+        },
+        "window": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 66
+        },
+        "elastic": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      },
+      "560": {
+        "linear": {
+          "n": 512,
+          "errors": 312,
+          "clashes": 352,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 413
+        },
+        "log": {
+          "n": 512,
+          "errors": 95,
+          "clashes": 195,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 355
+        },
+        "rank": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 54
+        },
+        "window": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 0
+        },
+        "pin": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 62
+        },
+        "elastic": {
+          "n": 512,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 64,
+          "rankErrors": 0,
+          "crowded": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+.labStory,.theory-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.story-text button{margin-top:16px}
+.puzzle{border-radius:12px;background:#f1f5f3;padding:20px}.puzzle .row-flex{flex-wrap:wrap}
+.puzzle .light{background:#d5e9df}.slotrow{display:flex;align-items:center;gap:10px;margin-block:13px}
+.slotrow b{color:var(--mid);font-size:13px;margin-right:5px}.slotrow span{width:70px;height:47px;display:grid;place-items:center;font:bold 19px var(--mono);border-radius:7px}
+.slotrow .empty{background:white;border:1.5px dashed var(--red);color:var(--red);font-size:13px}
+.slotrow .moving{color:#fff;background:var(--blue)}.slotrow .filled{background:var(--teal);color:white}
+#puzzleStatus{font-size:13px}.keylist>div{padding:14px 0;border-bottom:1px solid var(--line)}.keylist b{display:block;color:var(--teal);margin-bottom:4px}.keylist span{font-size:13px;color:var(--mid);line-height:1.75}
+.module details{margin-top:16px;border-radius:9px;background:#f5f7f5;padding:12px 15px}.module summary{font-weight:600}
+.moduleHeading{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.atlasGrid{display:grid;grid-template-columns:222px minmax(0,1fr);gap:26px;margin-top:10px}.atlasGrid nav{display:grid;height:fit-content;gap:3px}
+.atlasGrid nav button{justify-content:start;padding:9px 12px;color:var(--mid);font-size:13px}.atlasGrid nav button span{font:12px var(--mono);width:30px}
+.atlasGrid nav button:hover{background:var(--faint)}.atlasGrid nav button.active{color:white;background:var(--ink)}
+.atlasView{min-width:0;border-radius:12px;background:#f6f8f7;padding:15px}
+#prototype{display:flex;align-items:center;justify-content:safe center;min-height:310px;background:#fff;overflow:auto;border:1px solid var(--line);border-radius:9px}
+#prototype svg{flex-shrink:0;display:block}
+.atlasControls{display:flex;gap:20px;align-items:center;padding:0 0 12px;flex-wrap:wrap}
+.atlasControls label{display:flex;align-items:center;gap:10px;font-size:13px}
+.atlasControls input{accent-color:var(--teal)}
+.atlasControls select{background:#fff;border:1px solid var(--line);border-radius:6px;padding:5px}
+#prototypeCaption{padding:14px 4px 5px}#prototypeCaption p{font-size:13px;margin-top:5px}#prototypeCaption .small{color:var(--mid)}
+.table-gap{margin-top:15px}#geometrySummary{margin-top:10px}#zoomDemo{margin:18px 0}
+.summary-stats{display:flex;gap:40px;padding:13px 0;flex-wrap:wrap}
+.summary-stats b{display:block;font:bold 31px var(--mono);color:var(--teal)}.summary-stats span{font-size:12px;color:var(--mid)}
+@media(max-width:800px){
+  .labStory,.theory-grid,.atlasGrid{grid-template-columns:1fr;gap:14px}.atlasGrid nav{display:none}
+  #research .select-wrap select{font-size:12px;padding-left:10px;padding-right:26px;min-width:0}
+  #research .moduleHeading .actions{gap:6px}.atlasControls{gap:9px}.atlasControls input{width:87px}.atlasControls label{gap:6px;font-size:12px}
+  .atlasView{padding:9px}#prototype{min-height:230px}.puzzle{padding:13px}
+  .summary-stats{gap:15px}.summary-stats b{font-size:23px}
+}

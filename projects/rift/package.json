@@ -1,0 +1,17 @@
+{
+  "name": "rift-visual-lab",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "description": "RIFT 反转尺 · Signed effects, exclusive witnesses and uncertainty",
+  "license": "MIT",
+  "engines": {"node": ">=18"},
+  "scripts": {
+    "test": "node tests/core.js && node tests/ir.js && node tests/public.js && node tests/branch.js",
+    "study": "node scripts/data.js && node scripts/screen.js && node scripts/study.js && node scripts/precision.js && node scripts/holdout.js && node tests/adaptive.js && node tests/round2.js && node scripts/transfer.js",
+    "build": "node scripts/examples.js && node scripts/build.js",
+    "verify": "python3 tests/browser.py && python3 tests/extremes.py && python3 tests/raster.py && python3 tests/slides.py",
+    "report": "node scripts/report.js && python3 scripts/print.py && python3 scripts/preview.py",
+    "bundle": "python3 scripts/bundle.py"
+  }
+}

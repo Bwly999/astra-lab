@@ -1,0 +1,149 @@
+{
+  "input": "dist/RIFT.html via file://",
+  "offline": true,
+  "scope": "synthetic browser QA only, no human results",
+  "screens": [
+    {
+      "viewport": [
+        320,
+        730
+      ],
+      "touch": 1,
+      "chartWidth": 286,
+      "dataWidth": 163,
+      "windowWidth": 14,
+      "activeLayerHeight": 15.4000244140625,
+      "thinnestLayerHeight": 6.4000244140625,
+      "chartRows": 7,
+      "fullRowsWithinScrollableBoard": 7,
+      "fullRowsInFirstViewport": 3,
+      "minRowHitHeight": 58,
+      "marks": 14781,
+      "text": 6031,
+      "shortenedText": 0,
+      "clippedText": 0,
+      "labelCollisions": 0,
+      "horizontalOverflow": 0,
+      "rowsWithoutVerticalScroll": {
+        "fold": 7,
+        "count": 7,
+        "plan": 7,
+        "heat": 4,
+        "forest": 2,
+        "table": 7
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": 1,
+      "chartWidth": 356,
+      "dataWidth": 233,
+      "windowWidth": 14,
+      "activeLayerHeight": 15.4000244140625,
+      "thinnestLayerHeight": 6.4000244140625,
+      "chartRows": 7,
+      "fullRowsWithinScrollableBoard": 7,
+      "fullRowsInFirstViewport": 5,
+      "minRowHitHeight": 58,
+      "marks": 15357,
+      "text": 6033,
+      "shortenedText": 0,
+      "clippedText": 0,
+      "labelCollisions": 0,
+      "horizontalOverflow": 0,
+      "rowsWithoutVerticalScroll": {
+        "fold": 7,
+        "count": 7,
+        "plan": 7,
+        "heat": 7,
+        "forest": 2,
+        "table": 7
+      }
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "touch": 0,
+      "chartWidth": 716,
+      "dataWidth": 406,
+      "windowWidth": 14,
+      "activeLayerHeight": 16.6500244140625,
+      "thinnestLayerHeight": 7.6500244140625,
+      "chartRows": 7,
+      "fullRowsWithinScrollableBoard": 7,
+      "fullRowsInFirstViewport": 7,
+      "minRowHitHeight": 65,
+      "marks": 17342,
+      "text": 6585,
+      "shortenedText": 0,
+      "clippedText": 0,
+      "labelCollisions": 0,
+      "horizontalOverflow": 0,
+      "rowsWithoutVerticalScroll": {
+        "fold": 7,
+        "count": 7,
+        "plan": 7,
+        "heat": 7,
+        "forest": 2,
+        "table": 7
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        1000
+      ],
+      "touch": 0,
+      "chartWidth": 854.078125,
+      "dataWidth": 544,
+      "windowWidth": 14,
+      "activeLayerHeight": 16.65106201171875,
+      "thinnestLayerHeight": 7.65045166015625,
+      "chartRows": 7,
+      "fullRowsWithinScrollableBoard": 7,
+      "fullRowsInFirstViewport": 7,
+      "minRowHitHeight": 65,
+      "marks": 18427,
+      "text": 6587,
+      "shortenedText": 0,
+      "clippedText": 0,
+      "labelCollisions": 0,
+      "horizontalOverflow": 0,
+      "rowsWithoutVerticalScroll": {
+        "fold": 7,
+        "count": 7,
+        "plan": 7,
+        "heat": 7,
+        "forest": 2,
+        "table": 7
+      }
+    }
+  ],
+  "scenes": 24,
+  "renderedBoards": 144,
+  "exports": {
+    "decision-path": 4,
+    "svg": 4,
+    "pptx": 4,
+    "json": 4,
+    "packed": 4,
+    "csv": 4,
+    "omitted-simulation": 4,
+    "benchmarks": 4,
+    "trialJSON": 4,
+    "trialCSV": 4
+  },
+  "axisChoices": 20,
+  "archiveViews": 60,
+  "trialAnswersVerified": 54,
+  "trialSets": 4,
+  "longListRowsVerifiedOn390": 40,
+  "errors": [],
+  "engine": "Chromium 143.0.7499.0",
+  "networkGuard": "HTTP(S) blocked plus offline mode throughout"
+}

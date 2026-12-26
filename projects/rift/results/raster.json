@@ -1,0 +1,85 @@
+{
+  "source": "data/precision.json and independent truth in results/precision.csv",
+  "browser": "Chromium 143.0.7499.0",
+  "DPR": 1,
+  "activeHeight": 15.4,
+  "scores": {
+    "112": {
+      "linear": {
+        "n": 3456,
+        "panels": 144,
+        "t1": null,
+        "t6": 42,
+        "classes": {
+          "C": 1321,
+          "P": 1621,
+          "N": 495,
+          "X": 19
+        }
+      },
+      "window": {
+        "n": 3456,
+        "panels": 144,
+        "t1": 0,
+        "t6": 42,
+        "classes": {
+          "C": 1321,
+          "P": 1621,
+          "N": 495,
+          "X": 19
+        }
+      },
+      "auto": {
+        "n": 3456,
+        "panels": 144,
+        "t1": 0,
+        "t6": 0,
+        "classes": {
+          "C": 1321,
+          "P": 1621,
+          "N": 495,
+          "X": 19
+        }
+      }
+    },
+    "320": {
+      "linear": {
+        "n": 3456,
+        "panels": 144,
+        "t1": null,
+        "t6": 21,
+        "classes": {
+          "C": 1321,
+          "P": 1621,
+          "N": 495,
+          "X": 19
+        }
+      },
+      "window": {
+        "n": 3456,
+        "panels": 144,
+        "t1": 0,
+        "t6": 20,
+        "classes": {
+          "C": 1321,
+          "P": 1621,
+          "N": 495,
+          "X": 19
+        }
+      },
+      "auto": {
+        "n": 3456,
+        "panels": 144,
+        "t1": 0,
+        "t6": 0,
+        "classes": {
+          "C": 1321,
+          "P": 1621,
+          "N": 495,
+          "X": 19
+        }
+      }
+    }
+  },
+  "note": "Synthetic pixel QA only. One scanline finds T6 in all modes. T1 median of 7 by 7 known-position interior pixels, unavailable with linear cursor."
+}

@@ -1,0 +1,14 @@
+.venv/
+.work/
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.py[co]
+.ruff_cache/
+.pytest_cache/
+.coverage
+atlas.html
+atlas.json
+/map.html
+/graph.json

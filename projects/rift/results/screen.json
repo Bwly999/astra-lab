@@ -1,0 +1,414 @@
+{
+  "rows": 156,
+  "decodes": 6708,
+  "summaries": [
+    {
+      "id": "fold",
+      "name": "阈值折阶",
+      "tasks": "123",
+      "metrics": {
+        "1": {
+          "reads": 1,
+          "tests": 0,
+          "trials": 0,
+          "n": 156
+        },
+        "2": {
+          "reads": 1,
+          "tests": 0,
+          "trials": 0,
+          "n": 156
+        },
+        "3": {
+          "reads": 2,
+          "tests": 0,
+          "trials": 0,
+          "n": 156
+        }
+      },
+      "h": 241,
+      "over": 0,
+      "ok": 468
+    },
+    {
+      "id": "count",
+      "name": "事件扫描",
+      "tasks": "123",
+      "metrics": {
+        "1": {
+          "reads": 6.22,
+          "tests": 6.22,
+          "trials": 0,
+          "n": 156
+        },
+        "2": {
+          "reads": 3.92,
+          "tests": 2.92,
+          "trials": 0,
+          "n": 156
+        },
+        "3": {
+          "reads": 8.02,
+          "tests": 6.02,
+          "trials": 0,
+          "n": 156
+        }
+      },
+      "h": 250,
+      "over": 0,
+      "ok": 468
+    },
+    {
+      "id": "rank",
+      "name": "五轨折叠",
+      "tasks": "123",
+      "metrics": {
+        "1": {
+          "reads": 5.78,
+          "tests": 3.3,
+          "trials": 0,
+          "n": 156
+        },
+        "2": {
+          "reads": 2.03,
+          "tests": 2.03,
+          "trials": 0,
+          "n": 156
+        },
+        "3": {
+          "reads": 4.85,
+          "tests": 0,
+          "trials": 0,
+          "n": 156
+        }
+      },
+      "h": 248,
+      "over": 124,
+      "ok": 468
+    },
+    {
+      "id": "flow",
+      "name": "共享节点",
+      "tasks": "124",
+      "metrics": {
+        "1": {
+          "reads": 7.1,
+          "tests": 9.4,
+          "trials": 0,
+          "n": 156
+        },
+        "2": {
+          "reads": 6.18,
+          "tests": 6.18,
+          "trials": 0,
+          "n": 156
+        },
+        "4": {
+          "reads": 9.12,
+          "tests": 11.14,
+          "trials": 2.7,
+          "n": 156
+        }
+      },
+      "h": 229,
+      "over": 0,
+      "ok": 468
+    },
+    {
+      "id": "plan",
+      "name": "核验配额",
+      "tasks": "124",
+      "metrics": {
+        "1": {
+          "reads": 1,
+          "tests": 0,
+          "trials": 0,
+          "n": 156
+        },
+        "2": {
+          "reads": 1,
+          "tests": 0,
+          "trials": 0,
+          "n": 156
+        },
+        "4": {
+          "reads": 1,
+          "tests": 0,
+          "trials": 0,
+          "n": 156
+        }
+      },
+      "h": 134,
+      "over": 0,
+      "ok": 468
+    },
+    {
+      "id": "matrix",
+      "name": "配对矩阵",
+      "tasks": "12",
+      "metrics": {
+        "1": {
+          "reads": 40.69,
+          "tests": 42.99,
+          "trials": 318.58,
+          "n": 156
+        },
+        "2": {
+          "reads": 40.15,
+          "tests": 0,
+          "trials": 58.56,
+          "n": 156
+        }
+      },
+      "h": 241,
+      "over": 0,
+      "ok": 312
+    },
+    {
+      "id": "world",
+      "name": "可达格点",
+      "tasks": "12",
+      "metrics": {
+        "1": {
+          "reads": 18.38,
+          "tests": 3.3,
+          "trials": 8.69,
+          "n": 156
+        },
+        "2": {
+          "reads": 17.41,
+          "tests": 0,
+          "trials": 8.71,
+          "n": 156
+        }
+      },
+      "h": 268,
+      "over": 0,
+      "ok": 312
+    },
+    {
+      "id": "knockout",
+      "name": "删组分枝",
+      "tasks": "12",
+      "metrics": {
+        "1": {
+          "reads": 1,
+          "tests": 0,
+          "trials": 0,
+          "n": 156
+        },
+        "2": {
+          "reads": 2.88,
+          "tests": 1,
+          "trials": 0,
+          "n": 156
+        }
+      },
+      "h": 213,
+      "over": 0,
+      "ok": 312
+    },
+    {
+      "id": "path",
+      "name": "前缀轨迹",
+      "tasks": "12",
+      "metrics": {
+        "1": {
+          "reads": 3.3,
+          "tests": 3.3,
+          "trials": 0,
+          "n": 156
+        },
+        "2": {
+          "reads": 1,
+          "tests": 0,
+          "trials": 0,
+          "n": 156
+        }
+      },
+      "h": 204,
+      "over": 0,
+      "ok": 312
+    },
+    {
+      "id": "cost",
+      "name": "成本边界",
+      "tasks": "124",
+      "metrics": {
+        "1": {
+          "reads": 1.99,
+          "tests": 3.4,
+          "trials": 0,
+          "n": 156
+        },
+        "2": {
+          "reads": 1.42,
+          "tests": 1.42,
+          "trials": 0,
+          "n": 156
+        },
+        "4": {
+          "reads": 1,
+          "tests": 0,
+          "trials": 0,
+          "n": 156
+        }
+      },
+      "h": 216,
+      "over": 0,
+      "ok": 468
+    },
+    {
+      "id": "balance",
+      "name": "双侧分池",
+      "tasks": "12",
+      "metrics": {
+        "1": {
+          "reads": 5.94,
+          "tests": 3.3,
+          "trials": 0,
+          "n": 156
+        },
+        "2": {
+          "reads": 2,
+          "tests": 0,
+          "trials": 0,
+          "n": 156
+        }
+      },
+      "h": 242,
+      "over": 0,
+      "ok": 312
+    },
+    {
+      "id": "mask",
+      "name": "阈值翻页",
+      "tasks": "123",
+      "metrics": {
+        "1": {
+          "reads": 10.02,
+          "tests": 12.32,
+          "trials": 0,
+          "n": 156
+        },
+        "2": {
+          "reads": 9.1,
+          "tests": 9.1,
+          "trials": 0,
+          "n": 156
+        },
+        "3": {
+          "reads": 29.51,
+          "tests": 33.53,
+          "trials": 0,
+          "n": 156
+        }
+      },
+      "h": 250,
+      "over": 107,
+      "ok": 468
+    },
+    {
+      "id": "forest",
+      "name": "森林图",
+      "tasks": "12345",
+      "metrics": {
+        "1": {
+          "reads": 12.45,
+          "tests": 26.79,
+          "trials": 0,
+          "n": 156
+        },
+        "2": {
+          "reads": 11.53,
+          "tests": 23.57,
+          "trials": 0,
+          "n": 156
+        },
+        "3": {
+          "reads": 11.53,
+          "tests": 44.44,
+          "trials": 0,
+          "n": 156
+        },
+        "4": {
+          "reads": 14.46,
+          "tests": 28.53,
+          "trials": 2.7,
+          "n": 156
+        },
+        "5": {
+          "reads": 2.68,
+          "tests": 0,
+          "trials": 0,
+          "n": 156
+        }
+      },
+      "h": 219,
+      "over": 0,
+      "ok": 780
+    },
+    {
+      "id": "heat",
+      "name": "标注热图",
+      "tasks": "124",
+      "metrics": {
+        "1": {
+          "reads": 7.1,
+          "tests": 9.4,
+          "trials": 0,
+          "n": 156
+        },
+        "2": {
+          "reads": 6.18,
+          "tests": 6.18,
+          "trials": 0,
+          "n": 156
+        },
+        "4": {
+          "reads": 9.12,
+          "tests": 11.14,
+          "trials": 2.7,
+          "n": 156
+        }
+      },
+      "h": 143,
+      "over": 0,
+      "ok": 468
+    },
+    {
+      "id": "table",
+      "name": "等计算表",
+      "tasks": "1234",
+      "metrics": {
+        "1": {
+          "reads": 1,
+          "tests": 0,
+          "trials": 0,
+          "n": 156
+        },
+        "2": {
+          "reads": 1,
+          "tests": 0,
+          "trials": 0,
+          "n": 156
+        },
+        "3": {
+          "reads": 2,
+          "tests": 0,
+          "trials": 0,
+          "n": 156
+        },
+        "4": {
+          "reads": 1,
+          "tests": 0,
+          "trials": 0,
+          "n": 156
+        }
+      },
+      "h": 241,
+      "over": 0,
+      "ok": 624
+    }
+  ]
+}

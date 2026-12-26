@@ -1,0 +1,12 @@
+'use strict';
+const V = require('..');
+const fs = require('node:fs');
+const path = require('node:path');
+const out = path.join(__dirname, '..', 'fixtures');
+const write = (name, value) => fs.writeFileSync(path.join(out, name), value + '\n');
+fs.mkdirSync(out, { recursive: true });
+V.samples.forEach((sample, i) => write(sample.id + '.svg', V.referenceSVG(i)));
+write('briefs.json', JSON.stringify(V.briefs, null, 2));
+write('signal.dna.json', JSON.stringify(V.samples[0].dna, null, 2));
+const model = V.compose(V.samples[0].dna, V.briefs.exhibition);
+write('phase-shift.svg', V.toSVG(model));

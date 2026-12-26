@@ -1,0 +1,10 @@
+{
+  "queries": 1112,
+  "exactSummaryFields": 11120,
+  "planEntries": 4136,
+  "plans": 682,
+  "firstFailures": 3318,
+  "overlapTraps": 34,
+  "activeLayers": 1106,
+  "errors": 0
+}

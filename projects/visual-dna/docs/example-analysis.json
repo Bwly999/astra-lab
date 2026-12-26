@@ -1,0 +1,424 @@
+{
+  "report": {
+    "measured": {
+      "kind": "SVG",
+      "width": 1200,
+      "height": 750,
+      "sample": [
+        400,
+        250
+      ],
+      "colors": [
+        {
+          "hex": "#F7F4EA",
+          "coverage": 83.65,
+          "border": 100
+        },
+        {
+          "hex": "#FF9D61",
+          "coverage": 4.73,
+          "border": 0
+        },
+        {
+          "hex": "#FA4C1C",
+          "coverage": 4.51,
+          "border": 0
+        },
+        {
+          "hex": "#161616",
+          "coverage": 3.51,
+          "border": 0
+        },
+        {
+          "hex": "#605F5C",
+          "coverage": 0.59,
+          "border": 0
+        },
+        {
+          "hex": "#9C9A94",
+          "coverage": 0.41,
+          "border": 0
+        },
+        {
+          "hex": "#7A7975",
+          "coverage": 0.36,
+          "border": 0
+        },
+        {
+          "hex": "#FCC29B",
+          "coverage": 0.36,
+          "border": 0
+        },
+        {
+          "hex": "#DDDBD2",
+          "coverage": 0.27,
+          "border": 0
+        },
+        {
+          "hex": "#F8E5D3",
+          "coverage": 0.27,
+          "border": 0
+        },
+        {
+          "hex": "#ADABA4",
+          "coverage": 0.23,
+          "border": 0
+        },
+        {
+          "hex": "#4C4C49",
+          "coverage": 0.2,
+          "border": 0
+        }
+      ],
+      "mask": {
+        "color": "#F7F4EA",
+        "threshold": 30,
+        "borderSupport": 100
+      },
+      "margins": {
+        "left": 4.25,
+        "right": 4.25,
+        "top": 8,
+        "bottom": 6.8
+      },
+      "inset": 6.8,
+      "columnGaps": [
+        {
+          "start": 39,
+          "width": 13.75
+        }
+      ],
+      "rowGaps": [
+        {
+          "start": 82.4,
+          "width": 8.8
+        },
+        {
+          "start": 10,
+          "width": 7.6
+        },
+        {
+          "start": 76.8,
+          "width": 5.2
+        }
+      ],
+      "whitespace": 83.75,
+      "edgeDensity": 2.98,
+      "balance": {
+        "x": 51.36,
+        "y": 48.48,
+        "quadrants": [
+          17.21,
+          33.27,
+          21.66,
+          27.87
+        ]
+      },
+      "blocks": {
+        "count": 29,
+        "hierarchy": [
+          {
+            "x": 52.75,
+            "y": 17.6,
+            "width": 37,
+            "height": 59.2,
+            "area": 5.007,
+            "share": 25.21
+          },
+          {
+            "x": 60.75,
+            "y": 26.8,
+            "width": 26,
+            "height": 41.2,
+            "area": 3.44,
+            "share": 21.94
+          },
+          {
+            "x": 69,
+            "y": 35.6,
+            "width": 14.5,
+            "height": 23.6,
+            "area": 1.744,
+            "share": 11.13
+          }
+        ],
+        "regions": [
+          {
+            "x": 52.75,
+            "y": 17.6,
+            "width": 37,
+            "height": 59.2,
+            "area": 5.007,
+            "share": 25.21
+          },
+          {
+            "x": 60.75,
+            "y": 26.8,
+            "width": 26,
+            "height": 41.2,
+            "area": 3.44,
+            "share": 21.94
+          },
+          {
+            "x": 69,
+            "y": 35.6,
+            "width": 14.5,
+            "height": 23.6,
+            "area": 1.744,
+            "share": 11.13
+          },
+          {
+            "x": 16.5,
+            "y": 46.4,
+            "width": 7,
+            "height": 16,
+            "area": 0.662,
+            "share": 4.86
+          },
+          {
+            "x": 11.75,
+            "y": 30.4,
+            "width": 7.25,
+            "height": 12,
+            "area": 0.53,
+            "share": 3.91
+          },
+          {
+            "x": 8.75,
+            "y": 50.4,
+            "width": 6.5,
+            "height": 11.6,
+            "area": 0.505,
+            "share": 3.77
+          },
+          {
+            "x": 28,
+            "y": 30.4,
+            "width": 6.75,
+            "height": 12,
+            "area": 0.503,
+            "share": 3.68
+          },
+          {
+            "x": 20.25,
+            "y": 30.4,
+            "width": 6.75,
+            "height": 11.6,
+            "area": 0.502,
+            "share": 3.75
+          }
+        ],
+        "repeats": [
+          {
+            "count": 4,
+            "width": 6.63,
+            "height": 11.8,
+            "axis": "y",
+            "pitch": 0
+          },
+          {
+            "count": 2,
+            "width": 7.25,
+            "height": 11.6,
+            "axis": "y",
+            "pitch": 20.4
+          }
+        ],
+        "anchors": [
+          {
+            "axis": "x",
+            "at": 4.25,
+            "count": 5
+          },
+          {
+            "axis": "x",
+            "at": 11.75,
+            "count": 3
+          },
+          {
+            "axis": "y",
+            "at": 30.4,
+            "count": 3
+          },
+          {
+            "axis": "y",
+            "at": 50.4,
+            "count": 3
+          },
+          {
+            "axis": "x",
+            "at": 27.25,
+            "count": 2
+          },
+          {
+            "axis": "y",
+            "at": 8,
+            "count": 2
+          }
+        ],
+        "periods": []
+      },
+      "typography": {
+        "runs": 8,
+        "levels": [
+          {
+            "px": 160,
+            "count": 2,
+            "baselineStep": 150.4,
+            "family": "Arial, Helvetica, sans-serif",
+            "weight": 700,
+            "x": 4.25,
+            "anchor": "start"
+          },
+          {
+            "px": 27,
+            "count": 1,
+            "baselineStep": null,
+            "family": "Arial, Helvetica, sans-serif",
+            "weight": 400,
+            "x": 4.25,
+            "anchor": "start"
+          },
+          {
+            "px": 22,
+            "count": 1,
+            "baselineStep": null,
+            "family": "Arial, Helvetica, sans-serif",
+            "weight": 700,
+            "x": 4.25,
+            "anchor": "start"
+          },
+          {
+            "px": 20,
+            "count": 4,
+            "baselineStep": null,
+            "family": "\"Courier New\", Courier, monospace",
+            "weight": 400,
+            "x": 95.75,
+            "anchor": "end"
+          }
+        ],
+        "declaredFamilies": [
+          "Arial, Helvetica, sans-serif",
+          "\"Courier New\", Courier, monospace"
+        ],
+        "declaredColor": "#161616",
+        "ratio": 8
+      }
+    },
+    "inferred": {
+      "columns": 2,
+      "structure": "split",
+      "reason": "A central vertical clearance",
+      "alignment": "left",
+      "roleSource": {
+        "paper": "border vote",
+        "ink": "declared text fill",
+        "accent": "sample chroma",
+        "secondary": "sample chroma"
+      },
+      "contrast": 16.444,
+      "caution": []
+    },
+    "dna": {
+      "version": 1,
+      "palette": {
+        "paper": "#F7F4EA",
+        "ink": "#161616",
+        "accent": "#FA4C1C",
+        "secondary": "#FF9D61"
+      },
+      "layout": {
+        "structure": "split",
+        "margin": 6.8,
+        "gap": 7,
+        "align": "left"
+      },
+      "type": {
+        "family": "sans",
+        "weight": 700,
+        "scale": 1.12,
+        "leading": 0.94
+      },
+      "art": {
+        "motif": "orbits",
+        "density": 29,
+        "scale": 0.96,
+        "rotation": 0
+      }
+    },
+    "notes": []
+  },
+  "match": {
+    "dna": {
+      "version": 1,
+      "palette": {
+        "paper": "#F7F4EA",
+        "ink": "#161616",
+        "accent": "#FA4C1C",
+        "secondary": "#FF9D61"
+      },
+      "layout": {
+        "structure": "split",
+        "margin": 6.8,
+        "gap": 7,
+        "align": "left"
+      },
+      "type": {
+        "family": "sans",
+        "weight": 700,
+        "scale": 1.12,
+        "leading": 0.94
+      },
+      "art": {
+        "motif": "orbits",
+        "density": 29,
+        "scale": 0.9,
+        "rotation": 0
+      }
+    },
+    "target": 83.75,
+    "before": {
+      "scale": 0.96,
+      "whitespace": 82.25,
+      "error": 1.5
+    },
+    "best": {
+      "scale": 0.9,
+      "whitespace": 83.39,
+      "error": 0.36
+    },
+    "samples": [
+      {
+        "scale": 0.96,
+        "whitespace": 82.25,
+        "error": 1.5
+      },
+      {
+        "scale": 0.6,
+        "whitespace": 88.23,
+        "error": 4.48
+      },
+      {
+        "scale": 0.76,
+        "whitespace": 85.95,
+        "error": 2.2
+      },
+      {
+        "scale": 0.9,
+        "whitespace": 83.39,
+        "error": 0.36
+      },
+      {
+        "scale": 1.04,
+        "whitespace": 80.53,
+        "error": 3.22
+      },
+      {
+        "scale": 1.16,
+        "whitespace": 78.68,
+        "error": 5.07
+      }
+    ]
+  }
+}

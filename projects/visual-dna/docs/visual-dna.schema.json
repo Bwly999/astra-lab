@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Visual DNA version 1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "palette",
+    "layout",
+    "type",
+    "art"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "palette": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "paper",
+        "ink",
+        "accent",
+        "secondary"
+      ],
+      "properties": {
+        "paper": {
+          "type": "string",
+          "pattern": "^#[a-fA-F0-9]{6}$",
+          "default": "#F5F2E9"
+        },
+        "ink": {
+          "type": "string",
+          "pattern": "^#[a-fA-F0-9]{6}$",
+          "default": "#171714"
+        },
+        "accent": {
+          "type": "string",
+          "pattern": "^#[a-fA-F0-9]{6}$",
+          "default": "#FE4D1D"
+        },
+        "secondary": {
+          "type": "string",
+          "pattern": "^#[a-fA-F0-9]{6}$",
+          "default": "#F49958"
+        }
+      }
+    },
+    "layout": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "structure",
+        "margin",
+        "gap",
+        "align"
+      ],
+      "properties": {
+        "structure": {
+          "enum": [
+            "split",
+            "stack",
+            "center",
+            "columns",
+            "modular",
+            "rail"
+          ],
+          "default": "split"
+        },
+        "margin": {
+          "type": "number",
+          "minimum": 3,
+          "maximum": 12,
+          "default": 6
+        },
+        "gap": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 7,
+          "default": 3
+        },
+        "align": {
+          "enum": [
+            "left",
+            "center",
+            "right"
+          ],
+          "default": "left"
+        }
+      }
+    },
+    "type": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "family",
+        "weight",
+        "scale",
+        "leading"
+      ],
+      "properties": {
+        "family": {
+          "enum": [
+            "sans",
+            "serif",
+            "mono",
+            "humanist"
+          ],
+          "default": "sans"
+        },
+        "weight": {
+          "enum": [
+            400,
+            700
+          ],
+          "default": 700
+        },
+        "scale": {
+          "type": "number",
+          "minimum": 0.6,
+          "maximum": 1.4,
+          "default": 1
+        },
+        "leading": {
+          "type": "number",
+          "minimum": 0.88,
+          "maximum": 1.3,
+          "default": 0.94
+        }
+      }
+    },
+    "art": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "motif",
+        "density",
+        "scale",
+        "rotation"
+      ],
+      "properties": {
+        "motif": {
+          "enum": [
+            "coil",
+            "fans",
+            "petals",
+            "terrain",
+            "blocks",
+            "rays",
+            "ribbon",
+            "weave",
+            "lenses",
+            "steps",
+            "tide",
+            "orbits"
+          ],
+          "default": "coil"
+        },
+        "density": {
+          "type": "integer",
+          "minimum": 8,
+          "maximum": 90,
+          "default": 54
+        },
+        "scale": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 1.4,
+          "default": 1
+        },
+        "rotation": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180,
+          "default": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'none'; worker-src 'none'; base-uri 'none'; form-action 'none'">
+<title>反转尺 RIFT · 离线视觉实验室</title>
+<style>/*__STYLE__*/</style>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden">
+<defs>
+<symbol id="i-mark" viewBox="0 0 38 32"><path fill="currentColor" stroke="none" d="M0 2h14v7H0zM0 12h14v7H0zM0 22h14v7H0zM20 2h18v7H20zM20 12h12v7H20zM20 22h5v7h-5z"/><path d="M17 0v31" stroke-width="1.6"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></symbol>
+<symbol id="i-left" viewBox="0 0 24 24"><path d="M14.5 5L8 12l6.5 7"/></symbol>
+<symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l6.5 7-6.5 7"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18L18 6"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M4 5h6l2 2h8v12H4zM12 16v-6m-3 3 3-3 3 3"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4.6 2.6c-1.1.6-1.6.9-1.6 2.4m0 2.5v.2"/></symbol>
+<symbol id="i-reset" viewBox="0 0 24 24"><path d="M5 9a7.8 7.8 0 1 1 0 6M4 4v6h6"/></symbol>
+<symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6"/></symbol>
+<symbol id="i-add" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="i-sub" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12Q12-3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-hidden" viewBox="0 0 24 24"><path d="M3 3l18 18M2 12Q12-3 22 12Q12 27 2 12Z"/></symbol>
+<symbol id="i-go" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="i-focus" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-audit" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></symbol>
+<symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 7h16m-4-4 4 4-4 4M20 17H4m4-4-4 4 4 4"/></symbol>
+</defs>
+</svg>
+<header class="mast">
+  <div class="wrap mast-grid">
+    <button class="brand" data-page="lab" aria-label="反转尺实验台"><svg class="logo"><use href="#i-mark"/></svg><strong>RIFT</strong><span>反转尺</span></button>
+    <nav aria-label="主导航"><button data-page="lab" class="active">实验台</button><button data-page="research">原理与验证</button><button data-page="blind">个人盲测</button></nav>
+    <div class="mast-tools">
+      <button class="quiet" id="help"><svg><use href="#i-help"/></svg>怎么读</button>
+      <button class="solid" id="export"><svg><use href="#i-download"/></svg>导出</button>
+    </div>
+  </div>
+</header>
+<noscript>请在支持 JavaScript 的浏览器里打开这一文件。系统的附件预览可能禁止脚本。</noscript>
+<main class="wrap">
+<section id="lab">
+  <div class="heading">
+    <div><h1 id="headline"></h1><p id="subline"></p></div>
+    <div class="source-tools">
+      <label class="select-wrap scene-picker"><svg><use href="#i-database"/></svg><select aria-label="测试情境" id="scene"></select><svg><use href="#i-down"/></svg></label>
+      <button id="import" class="outlined" title="检查、编辑或导入 JSON"><svg><use href="#i-file"/></svg>数据</button>
+    </div>
+  </div>
+  <section class="instrument" aria-label="判定规则">
+    <div class="control first">
+      <label for="d">变化门槛</label>
+      <div class="entry"><span>±</span><input id="d" inputmode="decimal" type="number" min="0" max="1000000" step="any" aria-label="变化门槛"><span id="unit">ms</span></div>
+      <input id="threshold" aria-label="拖动变化门槛" type="range" min="0" max="20" step="1" value="4">
+    </div>
+    <div class="control second">
+      <label for="r">任意剔除</label>
+      <div class="stepper"><button id="minus" aria-label="少剔除一组"><svg><use href="#i-sub"/></svg></button><input type="number" id="r" min="0" max="7" inputmode="numeric" aria-label="剔除预算"><button id="plus" aria-label="多剔除一组"><svg><use href="#i-add"/></svg></button></div>
+      <span class="groupword">组</span>
+    </div>
+    <div class="hint" id="rule"></div>
+    <button class="quiet reset" id="reset" title="恢复当前情境初始值" aria-label="恢复当前情境初始值"><svg><use href="#i-reset"/></svg><span>复位</span></button>
+  </section>
+  <div class="changes" id="changes" hidden></div>
+  <div class="workbench">
+    <section class="paper board" aria-label="图形对照">
+      <div class="view-bar">
+        <div id="view-tabs" class="tabs" role="group" aria-label="切换显示方案"></div>
+      </div>
+      <div id="legend" class="legend"></div>
+      <div id="chartScroll"><div id="chart"></div></div>
+      <div id="boardBottom"></div>
+    </section>
+    <aside id="evidence" class="paper evidence" aria-label="工况追查" tabindex="-1"></aside>
+  </div>
+  <section class="paper detail" id="detail"></section>
+  <div id="source-note" class="fine"></div>
+</section>
+<section id="research" hidden></section>
+<section id="blind" hidden></section>
+</main>
+<footer class="wrap"><span><b>RIFT</b> &nbsp; 反转尺 · 离线视觉实验室</span><span>版本 1.0 &nbsp; / &nbsp; 数据只在本机处理</span></footer>
+<dialog id="modal" aria-labelledby="modalTitle">
+  <div class="modal-head"><h2 id="modalTitle"></h2><button class="icon" id="dismiss" aria-label="关闭"><svg><use href="#i-close"/></svg></button></div>
+  <div id="modalBody"></div>
+</dialog>
+<div role="status" id="toast" hidden></div>
+<script>/*__CODE__*/</script>
+</body></html>

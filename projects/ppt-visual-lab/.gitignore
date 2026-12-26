@@ -1,0 +1,13 @@
+/deliverables/
+/blender/renders/
+/blender/scenes/
+/blender/work/
+/blender/manifest.json
+/blender/verification.json
+/blender/previews/*
+!/blender/previews/overview.jpg
+/compiler/dist*/
+/arena/.browser/
+/arena/proof/*
+!/arena/proof/checks.json
+/compiler/.work-*/

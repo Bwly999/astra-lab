@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src '{{JS_HASH}}'; style-src '{{CSS_HASH}}'; img-src data:; form-action 'none'">
+  <meta name="color-scheme" content="dark">
+  <title>{{TITLE}} · Codebase Atlas</title>
+  <style>{{CSS}}</style>
+</head>
+<body>
+  <header id="top">
+    <button type="button" id="open-tree" class="icon-button mobile-only"></button>
+    <div class="brand">
+      <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">
+        <path fill="#71f2cf" d="M16 1.7 30.2 9.5 16 17.4 1.8 9.5z"/>
+        <path fill="#39c8ab" d="m2 13 14 7.8L30 13v4.1l-14 7.8-14-7.8z"/>
+        <path fill="#258e84" d="m2 20.4 14 7.8 14-7.8V24l-14 7.7L2 24z"/>
+        <path fill="#0c161c" d="M16 6.3 22 9.5 16 12.8 10 9.5z"/>
+      </svg>
+      <strong>Codebase <span>Atlas</span></strong>
+    </div>
+    <button type="button" id="repo" class="bare"></button>
+    <div class="spacer"></div>
+    <div id="revision"></div>
+    <span class="divider"></span>
+    <button id="locale" type="button" class="bare"></button>
+    <button id="help" type="button" class="icon-button"></button>
+    <button id="download" type="button" class="icon-button desktop-only"></button>
+  </header>
+  <main>
+    <div id="scrim" hidden></div>
+    <aside id="explorer">
+      <div id="tree-head"></div>
+      <div class="search">
+        <span id="search-icon"></span>
+        <input id="filter" type="search" autocomplete="off" spellcheck="false" maxlength="180">
+        <kbd>/</kbd>
+      </div>
+      <div id="filters"></div>
+      <nav id="tree"></nav>
+      <button type="button" id="coverage"></button>
+    </aside>
+    <section id="workspace">
+      <div class="workspace-bar">
+        <nav id="modes"></nav>
+        <div id="dimensions" class="switch"></div>
+      </div>
+      <section id="stage">
+        <canvas id="scene" tabindex="0"></canvas>
+        <div id="scene-top">
+          <div id="levels" class="switch"></div>
+          <button type="button" id="layers"></button>
+        </div>
+        <div id="layer-menu" class="popover" hidden></div>
+        <div id="active-filter" hidden></div>
+        <div id="map-note" hidden></div>
+        <div id="tooltip" hidden></div>
+        <div id="empty" hidden></div>
+        <div id="zoom"></div>
+        <div id="legend"></div>
+        <button type="button" id="open-inspector" class="mobile-only"></button>
+      </section>
+    </section>
+    <aside id="inspector">
+      <div id="inspect-head"></div>
+      <div id="details"></div>
+    </aside>
+  </main>
+  <footer id="status"></footer>
+  <dialog id="dialog">
+    <div id="dialog-header"></div>
+    <div id="dialog-content"></div>
+  </dialog>
+  <div id="announce" role="status" class="sr-only"></div>
+  <noscript>Enable JavaScript to use this offline atlas. 无需联网，请启用 JavaScript。</noscript>
+  <script id="metadata" type="application/json">{{DATA}}</script>
+  <script>{{JS}}</script>
+</body>
+</html>

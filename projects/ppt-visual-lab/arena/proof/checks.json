@@ -1,0 +1,379 @@
+{
+  "entry": "index.html",
+  "sha256": "a7d16e4c96d681e286dfcd6023b348cde30d0cde14cf9ee9e6e1ffb79037aec5",
+  "offline": true,
+  "profiles": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "touch": false,
+      "pair": [
+        "dial-speed",
+        "diverge-scope"
+      ],
+      "flow": "pass",
+      "clipboard": "copy reported success",
+      "offlineJSON": "parsed",
+      "offlineSVG": "font + content passed"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "pair": [
+        "dial-speed",
+        "diverge-scope"
+      ],
+      "flow": "pass",
+      "clipboard": "copy reported success",
+      "offlineJSON": "parsed",
+      "offlineSVG": "font + content passed"
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "touch": true,
+      "flow": "vote + gallery + details + rank / bounds"
+    },
+    {
+      "viewport": [
+        360,
+        800
+      ],
+      "touch": true,
+      "flow": "vote + gallery + details + rank / bounds"
+    },
+    {
+      "viewport": [
+        412,
+        915
+      ],
+      "touch": true,
+      "flow": "vote + gallery + details + rank / bounds"
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "flow": "vote + gallery + details + rank / bounds"
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "touch": true,
+      "flow": "vote + gallery + details + rank / bounds"
+    },
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "touch": false,
+      "flow": "vote + gallery + details + rank / bounds"
+    }
+  ],
+  "browser": "Chromium 143.0.7499.0",
+  "storageDisabled": "in-memory vote and JSON download passed",
+  "roundRobin": "190 unique pairs, 19 complete rounds",
+  "checks": {
+    "diverge-folio": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 5.89,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "diverge-grid": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 5.75,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "diverge-scope": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 8.18,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "diverge-speed": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 6.96,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "poster-folio": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 6.31,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "poster-grid": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 5.13,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "poster-scope": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 7.05,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "poster-speed": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 6.96,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "slope-folio": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 5.89,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "slope-grid": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 5.75,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "slope-scope": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 8.18,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "slope-speed": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 6.96,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "bars-folio": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 5.89,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "bars-grid": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 5.75,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "bars-scope": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 8.18,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "bars-speed": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 6.96,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "dial-folio": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 5.89,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "dial-grid": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 5.75,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "dial-scope": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 8.18,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    },
+    "dial-speed": {
+      "pass": true,
+      "tests": {
+        "facts": true,
+        "bounds": true,
+        "size": true,
+        "contrast": true
+      },
+      "minFont": 24,
+      "minContrast": 6.96,
+      "missing": [],
+      "outside": [],
+      "overlap": []
+    }
+  },
+  "negativeControls": [
+    "wrong fact",
+    "out of bounds",
+    "small text",
+    "insufficient contrast"
+  ],
+  "verifiedScenes": 20,
+  "pageErrors": [],
+  "httpRequests": []
+}

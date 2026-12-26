@@ -1,0 +1,119 @@
+{
+  "browser": "Chromium 158.0.8127.0",
+  "development": {
+    "references": 12,
+    "fixed": {
+      "layoutHits": 2,
+      "marginMAE": 0.6,
+      "roleDistance": 157.63,
+      "typeHits": 4,
+      "whitespaceMAE": 12.48,
+      "centerError": 12.56,
+      "validOutputs": 12
+    },
+    "palette": {
+      "layoutHits": 2,
+      "marginMAE": 0.6,
+      "roleDistance": 21.29,
+      "typeHits": 4,
+      "whitespaceMAE": 12.36,
+      "centerError": 12.58,
+      "validOutputs": 12
+    },
+    "raster": {
+      "layoutHits": 12,
+      "marginMAE": 0.05,
+      "roleDistance": 32.11,
+      "typeHits": null,
+      "whitespaceMAE": 3.31,
+      "centerError": 6.13,
+      "validOutputs": 12
+    },
+    "vector": {
+      "layoutHits": 12,
+      "marginMAE": 0.1,
+      "roleDistance": 21.29,
+      "typeHits": 12,
+      "whitespaceMAE": 2.4,
+      "centerError": 4.62,
+      "validOutputs": 12
+    },
+    "matched": {
+      "layoutHits": 12,
+      "marginMAE": 0.1,
+      "roleDistance": 21.29,
+      "typeHits": 12,
+      "whitespaceMAE": 0.72,
+      "centerError": 4.96,
+      "validOutputs": 12
+    },
+    "layoutMisses": {
+      "raster": [],
+      "vector": []
+    }
+  },
+  "additional": {
+    "references": 24,
+    "fixed": {
+      "layoutHits": 4,
+      "marginMAE": 1.88,
+      "roleDistance": 145.9,
+      "typeHits": 6,
+      "whitespaceMAE": 8.29,
+      "centerError": 15.63,
+      "validOutputs": 24
+    },
+    "palette": {
+      "layoutHits": 4,
+      "marginMAE": 1.88,
+      "roleDistance": 0,
+      "typeHits": 6,
+      "whitespaceMAE": 8.3,
+      "centerError": 15.88,
+      "validOutputs": 24
+    },
+    "raster": {
+      "layoutHits": 22,
+      "marginMAE": 0.3,
+      "roleDistance": 0,
+      "typeHits": null,
+      "whitespaceMAE": 4.47,
+      "centerError": 9.76,
+      "validOutputs": 24
+    },
+    "vector": {
+      "layoutHits": 24,
+      "marginMAE": 0.05,
+      "roleDistance": 0,
+      "typeHits": 24,
+      "whitespaceMAE": 4.56,
+      "centerError": 5.57,
+      "validOutputs": 24
+    },
+    "matched": {
+      "layoutHits": 24,
+      "marginMAE": 0.05,
+      "roleDistance": 0,
+      "typeHits": 24,
+      "whitespaceMAE": 2.44,
+      "centerError": 4.89,
+      "validOutputs": 24
+    },
+    "layoutMisses": {
+      "raster": [
+        "stack-2 → center",
+        "stack-3 → center"
+      ],
+      "vector": []
+    }
+  },
+  "layouts": {
+    "total": 360,
+    "fixedBoxOverflow": 165,
+    "solverOverflow": 0,
+    "missingFields": 0,
+    "belowContrast": 0,
+    "reflows": 2,
+    "sameInkAndPaperCorrected": 360
+  }
+}

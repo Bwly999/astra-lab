@@ -1,0 +1,763 @@
+{
+  "seed": 913864271,
+  "widths": [
+    112,
+    320
+  ],
+  "methods": [
+    "linear",
+    "log",
+    "rank",
+    "focusRank",
+    "pin",
+    "window",
+    "elastic",
+    "table"
+  ],
+  "stats": {
+    "112": {
+      "7": {
+        "linear": {
+          "panels": 12,
+          "rows": 84,
+          "T1": 5,
+          "T6": 5,
+          "pinches": 0,
+          "points": 252,
+          "lossPct": 0
+        },
+        "log": {
+          "panels": 12,
+          "rows": 84,
+          "T1": 15,
+          "T6": 4,
+          "pinches": 0,
+          "points": 252,
+          "lossPct": 13.442
+        },
+        "rank": {
+          "panels": 12,
+          "rows": 84,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 252,
+          "lossPct": 14.487
+        },
+        "focusRank": {
+          "panels": 12,
+          "rows": 84,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 252,
+          "lossPct": 15.345
+        },
+        "pin": {
+          "panels": 12,
+          "rows": 84,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 252,
+          "lossPct": 0.501
+        },
+        "window": {
+          "panels": 12,
+          "rows": 84,
+          "T1": 0,
+          "T6": 3,
+          "pinches": 0,
+          "points": 252,
+          "lossPct": 3.087
+        },
+        "elastic": {
+          "panels": 12,
+          "rows": 84,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 252,
+          "lossPct": 3.355
+        },
+        "table": {
+          "panels": 12,
+          "rows": 84,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 0,
+          "lossPct": null
+        }
+      },
+      "24": {
+        "linear": {
+          "panels": 12,
+          "rows": 288,
+          "T1": 37,
+          "T6": 3,
+          "pinches": 0,
+          "points": 861,
+          "lossPct": 0
+        },
+        "log": {
+          "panels": 12,
+          "rows": 288,
+          "T1": 37,
+          "T6": 5,
+          "pinches": 0,
+          "points": 861,
+          "lossPct": 15.133
+        },
+        "rank": {
+          "panels": 12,
+          "rows": 288,
+          "T1": 1,
+          "T6": 1,
+          "pinches": 0,
+          "points": 861,
+          "lossPct": 16.618
+        },
+        "focusRank": {
+          "panels": 12,
+          "rows": 288,
+          "T1": 6,
+          "T6": 0,
+          "pinches": 0,
+          "points": 861,
+          "lossPct": 21.49
+        },
+        "pin": {
+          "panels": 12,
+          "rows": 288,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 861,
+          "lossPct": 4.3
+        },
+        "window": {
+          "panels": 12,
+          "rows": 288,
+          "T1": 0,
+          "T6": 3,
+          "pinches": 0,
+          "points": 861,
+          "lossPct": 3.445
+        },
+        "elastic": {
+          "panels": 12,
+          "rows": 288,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 861,
+          "lossPct": 7.75
+        },
+        "table": {
+          "panels": 12,
+          "rows": 288,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 0,
+          "lossPct": null
+        }
+      },
+      "48": {
+        "linear": {
+          "panels": 12,
+          "rows": 576,
+          "T1": 70,
+          "T6": 4,
+          "pinches": 0,
+          "points": 1722,
+          "lossPct": 0
+        },
+        "log": {
+          "panels": 12,
+          "rows": 576,
+          "T1": 74,
+          "T6": 5,
+          "pinches": 0,
+          "points": 1722,
+          "lossPct": 14.748
+        },
+        "rank": {
+          "panels": 12,
+          "rows": 576,
+          "T1": 3,
+          "T6": 1,
+          "pinches": 0,
+          "points": 1722,
+          "lossPct": 16.074
+        },
+        "focusRank": {
+          "panels": 12,
+          "rows": 576,
+          "T1": 36,
+          "T6": 0,
+          "pinches": 0,
+          "points": 1722,
+          "lossPct": 21.034
+        },
+        "pin": {
+          "panels": 12,
+          "rows": 576,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 1722,
+          "lossPct": 16.512
+        },
+        "window": {
+          "panels": 12,
+          "rows": 576,
+          "T1": 0,
+          "T6": 4,
+          "pinches": 0,
+          "points": 1722,
+          "lossPct": 3.364
+        },
+        "elastic": {
+          "panels": 12,
+          "rows": 576,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 1722,
+          "lossPct": 20.348
+        },
+        "table": {
+          "panels": 12,
+          "rows": 576,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 0,
+          "lossPct": null
+        }
+      },
+      "96": {
+        "linear": {
+          "panels": 12,
+          "rows": 1152,
+          "T1": 165,
+          "T6": 5,
+          "pinches": 0,
+          "points": 3441,
+          "lossPct": 0
+        },
+        "log": {
+          "panels": 12,
+          "rows": 1152,
+          "T1": 140,
+          "T6": 8,
+          "pinches": 0,
+          "points": 3441,
+          "lossPct": 15.292
+        },
+        "rank": {
+          "panels": 12,
+          "rows": 1152,
+          "T1": 8,
+          "T6": 4,
+          "pinches": 0,
+          "points": 3441,
+          "lossPct": 16.642
+        },
+        "focusRank": {
+          "panels": 12,
+          "rows": 1152,
+          "T1": 96,
+          "T6": 0,
+          "pinches": 0,
+          "points": 3441,
+          "lossPct": 22.431
+        },
+        "pin": {
+          "panels": 12,
+          "rows": 1152,
+          "T1": 96,
+          "T6": 0,
+          "pinches": 0,
+          "points": 3441,
+          "lossPct": 22.431
+        },
+        "window": {
+          "panels": 12,
+          "rows": 1152,
+          "T1": 0,
+          "T6": 5,
+          "pinches": 0,
+          "points": 3441,
+          "lossPct": 3.454
+        },
+        "elastic": {
+          "panels": 12,
+          "rows": 1152,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 3441,
+          "lossPct": 21.946
+        },
+        "table": {
+          "panels": 12,
+          "rows": 1152,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 0,
+          "lossPct": null
+        }
+      },
+      "180": {
+        "linear": {
+          "panels": 12,
+          "rows": 2160,
+          "T1": 314,
+          "T6": 5,
+          "pinches": 0,
+          "points": 6454,
+          "lossPct": 0
+        },
+        "log": {
+          "panels": 12,
+          "rows": 2160,
+          "T1": 85,
+          "T6": 6,
+          "pinches": 0,
+          "points": 6454,
+          "lossPct": 15.143
+        },
+        "rank": {
+          "panels": 12,
+          "rows": 2160,
+          "T1": 21,
+          "T6": 2,
+          "pinches": 0,
+          "points": 6454,
+          "lossPct": 16.367
+        },
+        "focusRank": {
+          "panels": 12,
+          "rows": 2160,
+          "T1": 48,
+          "T6": 11,
+          "pinches": 0,
+          "points": 6454,
+          "lossPct": 22.306
+        },
+        "pin": {
+          "panels": 12,
+          "rows": 2160,
+          "T1": 48,
+          "T6": 11,
+          "pinches": 12,
+          "points": 6454,
+          "lossPct": 22.306
+        },
+        "window": {
+          "panels": 12,
+          "rows": 2160,
+          "T1": 0,
+          "T6": 5,
+          "pinches": 0,
+          "points": 6454,
+          "lossPct": 3.444
+        },
+        "elastic": {
+          "panels": 12,
+          "rows": 2160,
+          "T1": 0,
+          "T6": 11,
+          "pinches": 12,
+          "points": 6454,
+          "lossPct": 21.847
+        },
+        "table": {
+          "panels": 12,
+          "rows": 2160,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 0,
+          "lossPct": null
+        }
+      }
+    },
+    "320": {
+      "7": {
+        "linear": {
+          "panels": 12,
+          "rows": 84,
+          "T1": 2,
+          "T6": 3,
+          "pinches": 0,
+          "points": 252,
+          "lossPct": 0
+        },
+        "log": {
+          "panels": 12,
+          "rows": 84,
+          "T1": 3,
+          "T6": 4,
+          "pinches": 0,
+          "points": 252,
+          "lossPct": 13.442
+        },
+        "rank": {
+          "panels": 12,
+          "rows": 84,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 252,
+          "lossPct": 14.487
+        },
+        "focusRank": {
+          "panels": 12,
+          "rows": 84,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 252,
+          "lossPct": 15.345
+        },
+        "pin": {
+          "panels": 12,
+          "rows": 84,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 252,
+          "lossPct": 0.131
+        },
+        "window": {
+          "panels": 12,
+          "rows": 84,
+          "T1": 0,
+          "T6": 2,
+          "pinches": 0,
+          "points": 252,
+          "lossPct": 1.08
+        },
+        "elastic": {
+          "panels": 12,
+          "rows": 84,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 252,
+          "lossPct": 1.141
+        },
+        "table": {
+          "panels": 12,
+          "rows": 84,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 0,
+          "lossPct": null
+        }
+      },
+      "24": {
+        "linear": {
+          "panels": 12,
+          "rows": 288,
+          "T1": 18,
+          "T6": 2,
+          "pinches": 0,
+          "points": 861,
+          "lossPct": 0
+        },
+        "log": {
+          "panels": 12,
+          "rows": 288,
+          "T1": 29,
+          "T6": 3,
+          "pinches": 0,
+          "points": 861,
+          "lossPct": 15.133
+        },
+        "rank": {
+          "panels": 12,
+          "rows": 288,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 861,
+          "lossPct": 16.618
+        },
+        "focusRank": {
+          "panels": 12,
+          "rows": 288,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 861,
+          "lossPct": 21.49
+        },
+        "pin": {
+          "panels": 12,
+          "rows": 288,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 861,
+          "lossPct": 0.509
+        },
+        "window": {
+          "panels": 12,
+          "rows": 288,
+          "T1": 0,
+          "T6": 3,
+          "pinches": 0,
+          "points": 861,
+          "lossPct": 1.206
+        },
+        "elastic": {
+          "panels": 12,
+          "rows": 288,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 861,
+          "lossPct": 1.549
+        },
+        "table": {
+          "panels": 12,
+          "rows": 288,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 0,
+          "lossPct": null
+        }
+      },
+      "48": {
+        "linear": {
+          "panels": 12,
+          "rows": 576,
+          "T1": 45,
+          "T6": 3,
+          "pinches": 0,
+          "points": 1722,
+          "lossPct": 0
+        },
+        "log": {
+          "panels": 12,
+          "rows": 576,
+          "T1": 63,
+          "T6": 4,
+          "pinches": 0,
+          "points": 1722,
+          "lossPct": 14.748
+        },
+        "rank": {
+          "panels": 12,
+          "rows": 576,
+          "T1": 0,
+          "T6": 1,
+          "pinches": 0,
+          "points": 1722,
+          "lossPct": 16.074
+        },
+        "focusRank": {
+          "panels": 12,
+          "rows": 576,
+          "T1": 5,
+          "T6": 0,
+          "pinches": 0,
+          "points": 1722,
+          "lossPct": 21.034
+        },
+        "pin": {
+          "panels": 12,
+          "rows": 576,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 1722,
+          "lossPct": 1.444
+        },
+        "window": {
+          "panels": 12,
+          "rows": 576,
+          "T1": 0,
+          "T6": 3,
+          "pinches": 0,
+          "points": 1722,
+          "lossPct": 1.178
+        },
+        "elastic": {
+          "panels": 12,
+          "rows": 576,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 1722,
+          "lossPct": 2.408
+        },
+        "table": {
+          "panels": 12,
+          "rows": 576,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 0,
+          "lossPct": null
+        }
+      },
+      "96": {
+        "linear": {
+          "panels": 12,
+          "rows": 1152,
+          "T1": 101,
+          "T6": 3,
+          "pinches": 0,
+          "points": 3441,
+          "lossPct": 0
+        },
+        "log": {
+          "panels": 12,
+          "rows": 1152,
+          "T1": 133,
+          "T6": 4,
+          "pinches": 0,
+          "points": 3441,
+          "lossPct": 15.292
+        },
+        "rank": {
+          "panels": 12,
+          "rows": 1152,
+          "T1": 1,
+          "T6": 2,
+          "pinches": 0,
+          "points": 3441,
+          "lossPct": 16.642
+        },
+        "focusRank": {
+          "panels": 12,
+          "rows": 1152,
+          "T1": 34,
+          "T6": 0,
+          "pinches": 0,
+          "points": 3441,
+          "lossPct": 22.431
+        },
+        "pin": {
+          "panels": 12,
+          "rows": 1152,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 3441,
+          "lossPct": 8.32
+        },
+        "window": {
+          "panels": 12,
+          "rows": 1152,
+          "T1": 0,
+          "T6": 4,
+          "pinches": 0,
+          "points": 3441,
+          "lossPct": 1.209
+        },
+        "elastic": {
+          "panels": 12,
+          "rows": 1152,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 3441,
+          "lossPct": 9.585
+        },
+        "table": {
+          "panels": 12,
+          "rows": 1152,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 0,
+          "lossPct": null
+        }
+      },
+      "180": {
+        "linear": {
+          "panels": 12,
+          "rows": 2160,
+          "T1": 186,
+          "T6": 1,
+          "pinches": 0,
+          "points": 6454,
+          "lossPct": 0
+        },
+        "log": {
+          "panels": 12,
+          "rows": 2160,
+          "T1": 266,
+          "T6": 1,
+          "pinches": 0,
+          "points": 6454,
+          "lossPct": 15.143
+        },
+        "rank": {
+          "panels": 12,
+          "rows": 2160,
+          "T1": 13,
+          "T6": 1,
+          "pinches": 0,
+          "points": 6454,
+          "lossPct": 16.367
+        },
+        "focusRank": {
+          "panels": 12,
+          "rows": 2160,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 6454,
+          "lossPct": 22.306
+        },
+        "pin": {
+          "panels": 12,
+          "rows": 2160,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 6454,
+          "lossPct": 22.306
+        },
+        "window": {
+          "panels": 12,
+          "rows": 2160,
+          "T1": 0,
+          "T6": 1,
+          "pinches": 0,
+          "points": 6454,
+          "lossPct": 1.205
+        },
+        "elastic": {
+          "panels": 12,
+          "rows": 2160,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 6454,
+          "lossPct": 22.119
+        },
+        "table": {
+          "panels": 12,
+          "rows": 2160,
+          "T1": 0,
+          "T6": 0,
+          "pinches": 0,
+          "points": 0,
+          "lossPct": null
+        }
+      }
+    }
+  }
+}

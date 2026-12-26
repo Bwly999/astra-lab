@@ -1,0 +1,33 @@
+.kicker{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.05em;color:var(--teal);margin-bottom:9px}
+.module{padding:25px 27px}.module p{line-height:1.85;margin-top:12px}.module h2{margin-bottom:12px}.module+.module{margin-top:16px}
+.test-intro{display:grid;grid-template-columns:1.15fr 1fr;gap:18px;align-items:start}.test-intro .module{margin:0}
+.choice{display:flex;padding:14px;gap:10px;border-radius:10px;border:1px solid var(--line);margin-block:12px;align-items:flex-start;cursor:pointer}
+.choice:has(input:checked){border-color:var(--teal);background:#f4faf7}
+input[type=radio]{accent-color:var(--teal);width:17px;height:17px;flex-shrink:0;margin:3px 0 0}
+.choice small{display:block;font-size:13px;color:var(--mid);margin-top:6px;line-height:1.7}
+.test-length,.test-length label{display:flex;align-items:center;gap:8px}.test-length{gap:30px;margin:14px 0 24px}.test-length label{cursor:pointer;font-weight:600}
+.test-length input{margin:0}.setup .kicker:not(:first-child){margin-top:23px}
+.setup .fine{margin-bottom:0}
+.practice-stack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.practice-stack h3{margin:0 0 10px}
+.trial-wrap{max-width:740px;margin:38px auto}.stage{padding:42px 34px}
+.stage .dark{margin:26px 8px 0 0;height:48px}
+.progress{border-radius:8px;background:var(--faint);height:5px;margin:18px 0 28px}
+.progress i{display:block;background:var(--teal);height:100%;border-radius:8px}
+.question-line{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--mid);margin-bottom:14px}
+.trial .description{font-size:13px;color:var(--mid)}
+#trialFig{margin-block:15px}
+.answers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.answers button{font-size:16px;height:50px}
+.answers button:hover{background:var(--mint);border-color:var(--teal)}
+#skip{margin-top:13px}
+@media(max-width:900px){
+  .test-intro,.practice-stack{grid-template-columns:1fr}.practice-stack{max-width:540px;margin-inline:auto}
+  .module{padding:19px}.module p{font-size:13px}
+}
+@media(max-width:550px){
+ .module{padding:14px}.trial-wrap{margin:14px auto}.stage{padding-block:24px}
+ .trial,.stage{padding-inline:11px}.stage h2,.trial h2,.module h2{font-size:18px}
+ .trial .description{font-size:11px}.trial .swatches{gap:10px}
+ .answers{gap:6px}.answers button{font-size:14px;padding:0;height:45px}.trial .question-line{margin-bottom:8px}
+ .choice{padding:13px}.choice small{font-size:12px}.test-length label{min-height:35px}
+}

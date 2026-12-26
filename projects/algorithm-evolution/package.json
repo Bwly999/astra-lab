@@ -1,0 +1,18 @@
+{
+  "name": "astra-algorithm-evolution",
+  "version": "1.0.0",
+  "description": "A reproducible genetic search lab for single-machine dispatch rules.",
+  "private": true,
+  "license": "MIT",
+  "main": "src/lab.js",
+  "bin": { "algorithm-evolution": "cli.js" },
+  "scripts": {
+    "test": "node --test tests/cli.test.js tests/diagnostics.test.js tests/experiment.test.js tests/solver.test.js",
+    "run": "node cli.js run",
+    "demo": "node tools/bundle.js",
+    "figure": "node tools/figure.js",
+    "check:evidence": "node tools/check-evidence.js",
+    "verify": "node cli.js verify demo/reference.json"
+  },
+  "engines": { "node": ">=18" }
+}

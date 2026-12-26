@@ -1,0 +1,10 @@
+{
+  "title": "请求延迟评审",
+  "source": "合成数据",
+  "unit": "ms",
+  "rows": [
+    {"name":"常规请求", "before":"5.30", "after":"1.18", "display":"−77.7%"},
+    {"name":"超大请求", "before":"1.00", "after":"1.40", "display":"+40%"}
+  ],
+  "decision": "超大请求待复测，暂不合并"
+}

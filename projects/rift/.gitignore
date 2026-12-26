@@ -1,0 +1,15 @@
+.test-runtime/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+/data/deep.json
+/data/precision.json
+/results/*.csv
+/examples/*.svg
+/examples/phase-*/
+/dist/*
+!/dist/RIFT.html
+!/dist/RIFT-preview.png
+/preview/
+/research/report.html

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'">
+  <meta name="theme-color" content="#ffffff">
+  <title>Visual DNA — Design workbench</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="src/studio.css">
+  <script defer src="src/schema.js"></script>
+  <script defer src="src/motifs.js"></script>
+  <script defer src="src/compose.js"></script>
+  <script defer src="src/analysis.js"></script>
+  <script defer src="src/samples.js"></script>
+  <script defer src="src/zip.js"></script>
+  <script defer src="src/import.js"></script>
+  <script defer src="src/slides.js"></script>
+  <script defer src="src/pptx.js"></script>
+  <script defer src="src/icons.js"></script>
+  <script defer src="src/locale.js"></script>
+  <script defer src="src/studio.js"></script>
+</head>
+<body>
+  <noscript>This workbench needs JavaScript enabled. All processing stays in this browser.</noscript>
+  <header class="topbar">
+    <div class="wordmark"><img src="assets/mark.svg" alt="" width="33" height="33"><h1>Visual DNA</h1></div>
+    <span class="subtitle">Design workbench</span>
+    <div class="spacer"></div>
+    <span class="local" title="Files stay in this tab"><i data-icon="shield"></i>Local only</span>
+    <button class="ghost" id="toggle-ui" title="切换到中文">中文</button>
+    <button class="ghost" id="help" title="How it works" aria-label="How it works"><i data-icon="help"></i></button>
+    <div class="divider"></div>
+    <button id="undo" class="ghost" aria-label="Undo" title="Undo (Ctrl or ⌘ Z)" disabled><i data-icon="undo"></i></button>
+    <button id="redo" class="ghost" aria-label="Redo" title="Redo (Ctrl or ⌘ Shift Z)" disabled><i data-icon="redo"></i></button>
+    <div class="export-wrap">
+      <button class="primary" id="export" aria-expanded="false" aria-controls="exports"><i data-icon="download"></i>Export<i data-icon="down"></i></button>
+      <div id="exports" class="flyout" hidden>
+        <strong>Export composition</strong>
+        <button data-file="svg"><i data-icon="vector"></i><span>SVG<small>Editable vector</small></span></button>
+        <button data-file="png"><i data-icon="image"></i><span>PNG<small id="png-size">High resolution</small></span></button>
+        <button data-file="html"><i data-icon="browser"></i><span>HTML<small>Standalone page</small></span></button>
+        <button data-file="pptx"><i data-icon="slides"></i><span>PowerPoint<small>Editable text · PNG art</small></span></button>
+        <button data-file="jsx"><i data-icon="code"></i><span>JSX<small>React component</small></span></button>
+        <button data-file="json"><i data-icon="braces"></i><span>DNA JSON<small>Reusable style only</small></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <aside class="library panel" id="library" aria-label="References and style library">
+      <div class="section-head"><h2>References</h2><button class="ghost compact" id="file-help" title="Supported files" aria-label="Supported files"><i data-icon="info"></i></button></div>
+      <input type="file" id="input-files" multiple accept=".png,.jpg,.jpeg,.webp,.svg,.pptx" hidden>
+      <button id="dropzone"><i data-icon="upload"></i><span>Add references</span><small>Images, SVG or PPTX</small></button>
+      <div id="imports" hidden></div>
+      <div class="section-head collection"><h2>Style library</h2><span class="count" id="count">12</span></div>
+      <div id="presets" class="presets"></div>
+    </aside>
+    <section class="desk" aria-label="Design canvas">
+      <div class="toolbar">
+        <div class="view-tabs" aria-label="Canvas view">
+          <button data-view="design" aria-pressed="true">Preview</button>
+          <button data-view="reference" aria-pressed="false">Reference</button>
+          <button data-view="compare" aria-pressed="false">Compare</button>
+        </div>
+        <div class="spacer"></div>
+        <label class="format flat-select"><i data-icon="frame"></i>
+          <select id="format" aria-label="Canvas size">
+            <option value="landscape">16:10</option><option value="widescreen">16:9</option>
+            <option value="square">1:1</option><option value="portrait">3:4</option>
+            <option value="story">9:16</option><option value="mobile">Mobile</option>
+          </select><i data-icon="down"></i>
+        </label>
+        <button id="grid" class="ghost" title="Show guides (G)" aria-label="Show guides" aria-pressed="false"><i data-icon="grid"></i></button>
+        <button id="focus" class="ghost" title="Focus canvas (F)" aria-label="Focus canvas" aria-pressed="false"><i data-icon="expand"></i></button>
+      </div>
+      <div class="workarea">
+        <div id="viewport" tabindex="0" aria-label="Preview area">
+          <div id="sheets"><figure id="source-sheet" hidden><div class="sheet" id="source"></div><figcaption>Reference</figcaption></figure>
+            <figure id="output-sheet"><div class="sheet" id="output"></div><figcaption>Composition</figcaption></figure>
+          </div>
+        </div>
+        <div id="canvas-status">
+          <span class="dimensions" id="dimensions"></span>
+          <span id="issue" role="status" hidden></span>
+          <div class="zoom">
+            <button class="ghost compact" id="minus" aria-label="Zoom out" title="Zoom out"><i data-icon="minus"></i></button>
+            <button id="fit" aria-label="Fit to canvas" title="Fit to canvas">Fit</button>
+            <button class="ghost compact" id="plus" aria-label="Zoom in" title="Zoom in"><i data-icon="plus"></i></button>
+          </div>
+        </div>
+      </div>
+      <section class="copy-panel" id="copy-panel" aria-label="Composition content">
+        <div class="section-head">
+          <h2><i data-icon="text"></i>Content</h2>
+          <label class="flat-select brief-select">
+            <select aria-label="Example content" id="brief">
+              <option value="exhibition">Exhibition</option>
+              <option value="research">Research</option>
+              <option value="workshop">Workshop</option>
+              <option value="bilingual">Bilingual</option>
+              <option value="custom" disabled>Custom</option>
+            </select><i data-icon="down"></i>
+          </label>
+          <div class="spacer"></div>
+          <button id="edit-content" class="quiet">All fields<i data-icon="arrow"></i></button>
+        </div>
+        <div class="copy-fields">
+          <label>Title<textarea id="title" rows="2" maxlength="200" spellcheck="false"></textarea></label>
+          <label>Summary<textarea id="summary" rows="2" maxlength="640"></textarea></label>
+        </div>
+      </section>
+    </section>
+    <aside class="inspector panel" id="inspector" aria-label="Design inspector">
+      <div class="section-head inspector-heading">
+        <h2>Design DNA</h2>
+        <button id="reset" class="ghost compact" title="Reset style" aria-label="Reset style"><i data-icon="reset"></i></button>
+      </div>
+      <div class="tabs" aria-label="Inspector view">
+        <button data-tab="adjust" aria-pressed="true">Adjust</button>
+        <button data-tab="evidence" aria-pressed="false">Analysis</button>
+        <button data-tab="code" aria-pressed="false">Code</button>
+      </div>
+      <div class="tabpage" id="adjust"></div>
+      <div class="tabpage" id="evidence" hidden></div>
+      <div class="tabpage" id="code" hidden>
+        <div class="section-head codehead">
+          <label class="flat-select"><select id="language" aria-label="Inspect source"><option value="json">DNA JSON</option><option value="jsx">React JSX</option><option value="svg">SVG markup</option></select><i data-icon="down"></i></label>
+          <div class="spacer"></div><button id="copy" class="quiet"><i data-icon="copy"></i>Copy</button>
+          <button id="big-code" class="ghost compact" title="Expand code" aria-label="Expand code"><i data-icon="expand"></i></button>
+        </div>
+        <textarea id="editor" aria-label="Composition source" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+        <div class="edit-actions"><button id="load" class="outline">Load JSON</button><button id="apply" class="primary">Apply DNA</button></div>
+        <input id="load-file" type="file" accept=".json" hidden>
+        <p id="code-status" role="status"></p><button class="quiet" id="discard" hidden>Discard JSON edits</button>
+      </div>
+    </aside>
+  </main>
+
+  <nav class="mobile-bar" aria-label="Workspace panels">
+    <button data-panel="library"><i data-icon="library"></i>Styles</button>
+    <button data-panel="canvas" aria-pressed="true"><i data-icon="frame"></i>Canvas</button>
+    <button data-panel="content"><i data-icon="text"></i>Content</button>
+    <button data-panel="adjust"><i data-icon="tune"></i>Design</button>
+    <button data-panel="evidence"><i data-icon="analysis"></i>Analysis</button>
+    <button data-panel="code"><i data-icon="code"></i>Code</button>
+  </nav>
+
+  <dialog id="content-dialog" aria-labelledby="content-label">
+    <div class="section-head"><h2 id="content-label">Edit content</h2><button class="ghost" data-close aria-label="Cancel edits"><i data-icon="close"></i></button></div>
+    <form id="content-form">
+      <div id="all-fields"></div>
+      <p id="content-error" role="alert"></p>
+      <div class="dialog-actions"><button class="outline" type="button" data-close>Cancel</button><button class="primary" type="submit">Update preview</button></div>
+    </form>
+  </dialog>
+  <dialog id="guide" aria-labelledby="guide-label">
+    <div class="section-head"><h2 id="guide-label">How Visual DNA works</h2><button class="ghost" data-close aria-label="Close guide"><i data-icon="close"></i></button></div>
+    <h3>1. Choose a visual starting point</h3>
+    <p>Pick a curated style, or add up to six references you own or have permission to use. Each library style has an independent reference plate. Preview and Reference show different content.</p>
+    <p>Use still PNG, JPEG or WebP up to 24 MP, simple SVG up to 2 MB, or PPTX up to 16 MB. Slide support covers basic shapes and positioned text. Export complex pages as images for more faithful measurements.</p>
+    <h3>2. Inspect the evidence</h3>
+    <p>Analysis separates pixel measurements and declared type from proposed color roles, layout and type choices. Raster images provide no font data. Multiple references use median spacing, majority choices and a single representative palette.</p>
+    <h3>3. Recompose and export</h3>
+    <p>Change the words in Content. Adjust the geometry or edit DNA JSON in Code. If words need more space, the page can grow. The exported text color is corrected when contrast falls below 4.5:1.</p>
+    <p>Save a JSON recipe for reuse. The recipe excludes reference imagery and draft content. SVG, JSX, HTML, PNG and PowerPoint contain your new composition.</p>
+    <div class="privacy"><i data-icon="shield"></i><span>Files stay in this tab. Reloading clears imports and edits. Save your exports first.</span></div>
+    <div class="shortcuts"><kbd>G</kbd> Guides <kbd>F</kbd> Focus <kbd>Esc</kbd> Exit</div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

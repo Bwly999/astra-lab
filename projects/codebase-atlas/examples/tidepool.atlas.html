@@ -1,0 +1,5204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'sha256-Alu1Qih3kaFoWVg0S6RIEtKCFD7HqFiZzZODVv6+IC8='; style-src 'sha256-bsQ8RuStFKwkxI65Mjz6pFXnXYy41v3b96eOXTmIy64='; img-src data:; form-action 'none'">
+  <meta name="color-scheme" content="dark">
+  <title>Tidepool · Codebase Atlas</title>
+  <style>* {
+  box-sizing: border-box;
+}
+:root {
+  color-scheme: dark;
+  --bg: #0b0f15;
+  --panel: #10151d;
+  --bar: #10141c;
+  --lift: #181f29;
+  --hover: #1a2330;
+  --line: #252e3a;
+  --weak: #1c2531;
+  --fg: #ecf1f8;
+  --sub: #a2afc1;
+  --muted: #8695ab;
+  --mint: #71edcc;
+  --teal: #2dc7a6;
+  --amber: #ffbc70;
+  --blue: #82baff;
+  --rose: #ff899c;
+  --mono: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  --ui:
+    Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial,
+    sans-serif;
+  --side: clamp(232px, 17.8vw, 284px);
+  --details: clamp(294px, 22.5vw, 356px);
+}
+html,
+body {
+  margin: 0;
+  height: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--fg);
+  font: 13px/1.45 var(--ui);
+}
+body {
+  display: flex;
+  flex-direction: column;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button {
+  border: none;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  text-align: left;
+  border-radius: 7px;
+  min-width: 0;
+  transition:
+    background-color 0.13s,
+    color 0.13s,
+    box-shadow 0.13s;
+}
+button:not(:disabled):hover {
+  background: var(--hover);
+  color: var(--fg);
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+button:active:not(:disabled) {
+  filter: brightness(1.22);
+}
+:focus-visible {
+  outline: 2px solid var(--mint);
+  outline-offset: 2px;
+}
+svg {
+  display: block;
+  flex: none;
+}
+svg.icon {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+strong,
+b {
+  font-weight: 600;
+}
+input {
+  width: 100%;
+  min-width: 0;
+}
+input::-webkit-search-cancel-button {
+  cursor: pointer;
+}
+input::placeholder {
+  color: #8290a3;
+}
+button svg {
+  pointer-events: none;
+}
+[hidden] {
+  display: none !important;
+}
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #344050 transparent;
+}
+.spacer {
+  flex: 1;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.mobile-only {
+  display: none;
+}
+.icon-button {
+  width: 31px;
+  height: 31px;
+  flex: none;
+  justify-content: center;
+  color: var(--sub);
+}
+.icon-button svg {
+  width: 17px;
+  height: 17px;
+}
+.bare {
+  height: 33px;
+  padding: 0 10px;
+  color: var(--sub);
+  font-size: 12px;
+}
+.ellipsis {
+  min-width: 0;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.mono,
+code,
+kbd {
+  font-family: var(--mono);
+}
+.muted {
+  color: var(--muted);
+}
+.accent {
+  color: var(--mint);
+}
+.warning {
+  color: var(--amber);
+}
+.eyebrow {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: 1.35px;
+  text-transform: uppercase;
+}
+kbd {
+  font-size: 11px;
+  border: 1px solid #303b48;
+  padding: 1px 5px;
+  border-radius: 4px;
+  line-height: 1.25;
+  color: var(--sub);
+}
+#top {
+  height: 59px;
+  flex: none;
+  background: var(--bar);
+  display: flex;
+  align-items: center;
+  padding: 0 17px 0 20px;
+  border-bottom: 1px solid var(--line);
+  gap: 5px;
+  z-index: 5;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+  padding-right: 22px;
+  margin-right: 6px;
+  border-right: 1px solid #303947;
+}
+.brand > svg {
+  width: 29px;
+  height: 29px;
+}
+.brand strong {
+  font-size: 17px;
+  letter-spacing: -0.55px;
+  font-weight: 650;
+}
+.brand span {
+  color: var(--mint);
+}
+#repo {
+  font-weight: 550;
+  font-size: 14px;
+  max-width: 32vw;
+  color: var(--fg);
+  gap: 9px;
+}
+#repo svg {
+  color: var(--muted);
+}
+#revision {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--muted);
+  font: 11px var(--mono);
+}
+#revision button {
+  font: 12px var(--mono);
+  border: 1px solid transparent;
+  padding: 6px 9px;
+}
+#revision button.active {
+  color: var(--mint);
+  background: #172f2e;
+  border-color: #21524c;
+}
+#revision .icon {
+  width: 14px;
+  height: 14px;
+}
+.divider {
+  display: block;
+  height: 21px;
+  width: 1px;
+  background: var(--line);
+  margin: 0 7px;
+}
+#locale {
+  font-weight: 550;
+  font-size: 12px;
+}
+main {
+  display: grid;
+  grid-template-columns: var(--side) minmax(0, 1fr) var(--details);
+  flex: 1;
+  min-height: 0;
+  position: relative;
+}
+aside {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+  background: var(--panel);
+}
+#explorer {
+  border-right: 1px solid var(--line);
+}
+#inspector {
+  border-left: 1px solid var(--line);
+}
+#tree-head,
+#inspect-head {
+  display: flex;
+  align-items: center;
+  height: 51px;
+  flex: none;
+  padding: 0 13px 0 18px;
+  gap: 8px;
+}
+#inspect-head {
+  border-bottom: 1px solid var(--line);
+}
+#tree-head > svg,
+#inspect-head > svg {
+  color: var(--sub);
+  width: 15px;
+}
+#tree-head h2,
+#inspect-head h2 {
+  font-size: 13px;
+  font-weight: 600;
+}
+#tree-head .icon-button,
+#inspect-head .icon-button {
+  width: 26px;
+  height: 27px;
+}
+#tree-head .icon,
+#inspect-head .icon {
+  width: 15px;
+}
+.search {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 13px;
+  border: 1px solid #2a3441;
+  padding: 0 9px;
+  height: 35px;
+  flex: none;
+  border-radius: 7px;
+  background: #0a0f16;
+}
+.search:focus-within {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 2px #21c6a01a;
+}
+.search input {
+  border: none;
+  background: transparent;
+  font-size: 12px;
+  outline: 0;
+  padding: 6px 0;
+}
+.search input:not(:placeholder-shown) + kbd {
+  display: none;
+}
+.search svg {
+  color: var(--muted);
+  width: 15px;
+}
+#filters {
+  display: flex;
+  gap: 5px;
+  padding: 10px 13px 12px;
+  flex: none;
+  border-bottom: 1px solid var(--weak);
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--sub);
+  border: 1px solid #2b3542;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: #151c26;
+  white-space: nowrap;
+}
+.chip:hover,
+.chip.active {
+  color: var(--mint);
+  background: #18332f;
+  border-color: #25584f;
+}
+.chip .icon {
+  width: 13px;
+  height: 13px;
+}
+#tree {
+  overflow: auto;
+  flex: 1;
+  padding: 7px 8px 15px;
+}
+#tree > p {
+  text-align: center;
+  padding: 18px 5px;
+  color: var(--sub);
+}
+.folder,
+.file {
+  width: 100%;
+  height: 29px;
+  border-radius: 6px;
+  padding: 0 9px;
+  font-size: 12.5px;
+  gap: 8px;
+  color: #c8d2df;
+  position: relative;
+}
+.folder {
+  font-weight: 550;
+  color: #dee7f1;
+  margin-top: 4px;
+  height: 31px;
+  gap: 7px;
+}
+.folder svg:first-child {
+  width: 13px;
+  color: var(--muted);
+}
+.folder svg + svg {
+  color: var(--folder);
+  fill: color-mix(in srgb, var(--folder) 14%, transparent);
+}
+.folder .muted {
+  font-weight: 400;
+  font-size: 11px;
+}
+.file {
+  padding-left: 37px;
+  font-size: 12px;
+}
+.file::before {
+  position: absolute;
+  left: 15px;
+  content: '';
+  width: 1px;
+  top: 0;
+  bottom: 0;
+  background: #29323d;
+}
+.file.active,
+.folder.active,
+.row.active {
+  color: var(--mint);
+  background: #163632;
+  box-shadow: inset 0 0 0 1px #23504b;
+}
+.file.active::before {
+  background: var(--mint);
+  width: 2px;
+}
+.file.active:hover {
+  background: #1a443e;
+  color: var(--mint);
+}
+.lang {
+  color: var(--lang);
+  font: 700 10px/1 var(--mono);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  letter-spacing: -0.3px;
+}
+.lang.tile {
+  width: 30px;
+  height: 30px;
+  background: color-mix(in srgb, var(--lang) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--lang) 26%, transparent);
+  font-size: 13px;
+  border-radius: 8px;
+}
+.lang.tile.small {
+  width: 24px;
+  height: 24px;
+  font-size: 10px;
+  border-radius: 6px;
+}
+.TypeScript {
+  --lang: #79b9ff;
+}
+.JavaScript {
+  --lang: #f3d66e;
+}
+.Python {
+  --lang: #b1a0fe;
+}
+.change {
+  font: 600 10px var(--mono);
+}
+.change.modified {
+  color: var(--amber);
+}
+.change.added {
+  color: var(--mint);
+}
+.change.deleted {
+  color: var(--rose);
+}
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font: 500 10px/1.5 var(--ui);
+  border-radius: 5px;
+  background: #202b38;
+  padding: 2px 6px;
+  color: #b4c3d7;
+  white-space: nowrap;
+}
+.tag.modified,
+.tag.lost,
+.tag.warn {
+  color: var(--amber);
+  background: #382e23;
+}
+.tag.added,
+.tag.new {
+  color: var(--mint);
+  background: #173931;
+}
+.tag.deleted {
+  color: var(--rose);
+  background: #40262d;
+}
+#coverage {
+  border-top: 1px solid var(--line);
+  flex: none;
+  height: 45px;
+  padding: 0 17px;
+  border-radius: 0;
+  color: var(--sub);
+  font-size: 12px;
+}
+#coverage .icon:last-child {
+  width: 13px;
+}
+#coverage b {
+  font: 11px var(--mono);
+}
+#workspace {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+.workspace-bar {
+  height: 51px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  gap: 8px;
+  border-bottom: 1px solid var(--line);
+  background: #0f141d;
+}
+#modes {
+  display: flex;
+  height: 100%;
+  gap: 9px;
+}
+#modes button {
+  position: relative;
+  padding: 0 10px;
+  color: var(--sub);
+  font-size: 12px;
+  font-weight: 550;
+  border-radius: 0;
+}
+#modes button.active {
+  color: var(--mint);
+}
+#modes button.active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 2px;
+  right: 2px;
+  height: 2px;
+  background: var(--mint);
+  box-shadow: 0 -1px 10px #6ce5bd30;
+}
+#modes button:hover {
+  background: #151d28;
+}
+#modes .count {
+  font: 10px var(--mono);
+  background: #283241;
+  padding: 2px 5px;
+  border-radius: 5px;
+}
+.switch {
+  display: inline-flex;
+  align-items: stretch;
+  background: #0b1018;
+  border: 1px solid #2b3644;
+  box-shadow: 0 2px 8px #0002;
+  padding: 3px;
+  gap: 2px;
+  border-radius: 8px;
+}
+.switch button {
+  padding: 0 10px;
+  height: 25px;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 550;
+  border-radius: 5px;
+  color: var(--sub);
+  gap: 6px;
+}
+.switch button.active {
+  background: #293341;
+  color: #f1f6ff;
+  box-shadow: 0 1px 4px #0002;
+}
+.switch button .icon {
+  width: 14px;
+  height: 14px;
+}
+#dimensions button {
+  font-size: 11px;
+  padding: 0 9px;
+}
+#dimensions button.active {
+  background: #1b3b37;
+  color: var(--mint);
+}
+#stage {
+  position: relative;
+  min-height: 0;
+  flex: 1;
+  overflow: hidden;
+  isolation: isolate;
+  background: radial-gradient(ellipse at 50% 45%, #121d2b 0%, #0b121c 58%, #090e16 100%);
+}
+#scene {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  touch-action: none;
+  outline-offset: -3px;
+}
+#scene-top {
+  position: absolute;
+  top: 16px;
+  left: 17px;
+  right: 17px;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  pointer-events: none;
+}
+#scene-top > * {
+  pointer-events: auto;
+}
+#levels {
+  background: #131b26eb;
+}
+#levels button {
+  height: 27px;
+}
+#layers,
+#active-filter,
+#open-inspector {
+  height: 35px;
+  font-size: 12px;
+  font-weight: 550;
+  color: #d4dfed;
+  padding: 0 12px;
+  border: 1px solid #2b3644;
+  border-radius: 8px;
+  background: #151e2bef;
+  box-shadow: 0 2px 8px #0002;
+}
+#layers.active,
+#layers:hover {
+  border-color: #52796f;
+  color: var(--mint);
+}
+#active-filter {
+  position: absolute;
+  top: 60px;
+  left: 17px;
+  max-width: calc(100% - 34px);
+  font: 11px var(--mono);
+  display: flex;
+  align-items: center;
+  height: auto;
+  padding: 3px 5px 3px 9px;
+  gap: 5px;
+}
+#active-filter .icon-button {
+  width: 23px;
+  height: 22px;
+}
+.popover {
+  position: absolute;
+  top: 61px;
+  right: 17px;
+  padding: 8px;
+  background: #161f2c;
+  border: 1px solid #354151;
+  border-radius: 11px;
+  box-shadow: 0 12px 44px #0008;
+  z-index: 5;
+  width: min(259px, calc(100% - 34px));
+}
+.toggle {
+  display: flex;
+  gap: 12px;
+  padding: 10px 9px;
+  font-size: 12px;
+  align-items: center;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.toggle:hover {
+  background: #233044;
+}
+.toggle input {
+  width: 27px;
+  height: 16px;
+  border-radius: 20px;
+  appearance: none;
+  margin: 0;
+  background: #3a4657;
+  cursor: pointer;
+  padding: 3px;
+  flex: none;
+}
+.toggle input::after {
+  content: '';
+  width: 10px;
+  height: 10px;
+  display: block;
+  border-radius: 50%;
+  background: #dfe7ef;
+}
+.toggle input:checked {
+  background: var(--mint);
+}
+.toggle input:checked::after {
+  transform: translateX(11px);
+  background: #0c3a31;
+}
+.popover p {
+  padding: 10px;
+  border-top: 1px solid #2c3848;
+  margin-top: 6px;
+  color: var(--sub);
+  font-size: 11px;
+}
+#zoom {
+  position: absolute;
+  right: 17px;
+  bottom: 17px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #2c3949;
+  border-radius: 10px;
+  padding: 3px;
+  background: #131c27ed;
+  box-shadow: 0 2px 10px #0003;
+}
+#zoom button {
+  color: #c1cddb;
+}
+#zoom button:hover {
+  background: #293645;
+}
+#zoom button:last-child {
+  border-top: 1px solid #2c3949;
+  border-radius: 0 0 6px 6px;
+  height: 34px;
+  margin-top: 1px;
+  padding-top: 3px;
+}
+#zoom-value {
+  font: 10px var(--mono);
+  color: #bdcadc;
+  padding: 3px 1px;
+}
+#legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 15px;
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  font-size: 11px;
+  color: #a5b6cc;
+  max-width: calc(100% - 84px);
+  pointer-events: none;
+  text-shadow: 0 1px 2px #050709;
+}
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.legend-item i {
+  display: block;
+  width: 20px;
+  height: 0;
+  position: relative;
+  border-top: 2px solid #77e8cc;
+}
+.legend-item i.type {
+  border-color: #a5afcb;
+  border-top-style: dotted;
+}
+.legend-item i.inferred {
+  border-color: var(--amber);
+  border-top-style: dashed;
+}
+.legend-item i.import::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: -4px;
+  border-top: 3px solid transparent;
+  border-bottom: 3px solid transparent;
+  border-left: 5px solid var(--mint);
+}
+#map-note {
+  position: absolute;
+  bottom: 47px;
+  left: 18px;
+  font-size: 11px;
+  color: var(--amber);
+  background: #191f28ef;
+  border: 1px solid #393836;
+  border-radius: 6px;
+  padding: 5px 8px;
+  max-width: 75%;
+  pointer-events: none;
+}
+#tooltip {
+  position: absolute;
+  background: #101722f5;
+  font-size: 12px;
+  padding: 8px 10px;
+  border: 1px solid #3c4b60;
+  border-radius: 7px;
+  box-shadow: 0 5px 19px #0006;
+  max-width: min(310px, 85%);
+  overflow-wrap: anywhere;
+  pointer-events: none;
+  z-index: 4;
+}
+#tooltip small {
+  display: block;
+  margin-top: 3px;
+  color: var(--sub);
+}
+#empty {
+  position: absolute;
+  inset: 0;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  pointer-events: none;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--sub);
+  text-align: center;
+  padding: 30px;
+}
+#details {
+  overflow: auto;
+  flex: 1;
+  min-height: 0;
+}
+.section {
+  padding: 17px 18px;
+  border-bottom: 1px solid var(--line);
+}
+.section:last-child {
+  border: none;
+}
+.section + .section.compact {
+  padding-top: 13px;
+}
+.file-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.file-heading h2 {
+  font-size: 17px;
+  line-height: 1.4;
+  letter-spacing: -0.35px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.subpath {
+  font: 11px/1.5 var(--mono);
+  color: var(--muted);
+  margin-top: 8px;
+  overflow-wrap: anywhere;
+}
+.stats {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  margin: 18px 0;
+}
+.stat {
+  flex: 1;
+  border-right: 1px solid #293240;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.stat + .stat {
+  padding-left: 7px;
+}
+.stat:last-child {
+  border-right: 0;
+}
+.stat b {
+  font-size: 19px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 550;
+  letter-spacing: -0.45px;
+}
+.stat span {
+  color: var(--muted);
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+.actions {
+  display: flex;
+  gap: 7px;
+}
+.primary,
+.secondary {
+  display: flex;
+  min-height: 35px;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 12px;
+  border-radius: 7px;
+  padding: 7px 10px;
+  gap: 7px;
+}
+.primary {
+  background: var(--mint);
+  color: #092921;
+  flex: 1;
+  width: 100%;
+}
+.primary:not(:disabled):hover {
+  background: #95f6dc;
+  color: #061c16;
+}
+.secondary {
+  background: #19222e;
+  border: 1px solid #2d3949;
+  color: #cbd8ea;
+}
+.secondary:hover {
+  border-color: #465568;
+}
+.tabs {
+  display: flex;
+  align-items: stretch;
+  padding: 0 14px;
+  gap: 9px;
+  border-bottom: 1px solid var(--line);
+}
+.tabs button {
+  padding: 11px 5px;
+  border-radius: 0;
+  color: var(--sub);
+  font-size: 12px;
+  font-weight: 550;
+  justify-content: center;
+  gap: 6px;
+  border-bottom: 2px solid transparent;
+}
+.tabs button.active {
+  color: var(--mint);
+  border-color: var(--mint);
+}
+.tabs .muted {
+  font-size: 10px;
+}
+.subheading {
+  font-weight: 600;
+  font-size: 12px;
+  color: #d4dfed;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 0 9px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.subheading svg {
+  width: 14px;
+  height: 14px;
+  color: #9facbc;
+}
+.subheading .muted {
+  font: 11px var(--mono);
+  margin-left: auto;
+  color: #96a9c2;
+}
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0 -7px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 7px;
+  border-radius: 7px;
+  color: #d6e1f1;
+  min-width: 0;
+  width: 100%;
+  font-size: 12px;
+}
+.row svg {
+  color: var(--muted);
+  width: 14px;
+  height: 14px;
+}
+.stack {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 3px;
+  min-width: 0;
+}
+.stack b {
+  font-size: 12px;
+  font-weight: 500;
+  display: block;
+}
+.stack small {
+  font-size: 11px;
+  color: var(--muted);
+}
+.stack .mono {
+  font-size: 11px;
+}
+.row .line {
+  color: #94a6bd;
+  font: 10px var(--mono);
+  flex: none;
+}
+.row .tag {
+  font-size: 10px;
+}
+.row.symbol .stack b {
+  color: var(--mint);
+}
+.row .folder-mark {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  flex: none;
+}
+.fine {
+  font-size: 12px;
+  color: var(--sub);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.fine + .fine {
+  margin-top: 7px;
+}
+.fine + .list,
+.fine + .actions,
+.list + .fine,
+.fine + .primary {
+  margin-top: 10px;
+}
+.fine.warning {
+  color: var(--amber);
+}
+.notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  font-size: 11.5px;
+  color: #b7c5d9;
+  background: #16212d;
+  border: 1px solid #263544;
+  border-radius: 7px;
+  padding: 10px 11px;
+  margin: 10px 0;
+}
+.notice svg {
+  color: var(--blue);
+  width: 15px;
+  height: 15px;
+  margin-top: 1px;
+}
+.notice.warn {
+  background: #2a241e;
+  color: #f5c288;
+  border-color: #403327;
+}
+.notice.warn svg {
+  color: var(--amber);
+}
+.section .switch {
+  width: 100%;
+  margin-bottom: 13px;
+}
+.section .switch button {
+  flex: 1;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--sub);
+  font-size: 12px;
+  margin: 0 0 13px;
+}
+.field input,
+.field select {
+  width: 100%;
+  height: 36px;
+  border-radius: 7px;
+  background: #0d131b;
+  border: 1px solid #303d50;
+  padding: 0 9px;
+  font: 12px var(--mono);
+  color: var(--fg);
+}
+.route {
+  display: flex;
+  flex-direction: column;
+  margin: 4px 0;
+  min-width: 0;
+}
+.route > button {
+  width: 100%;
+  padding: 7px;
+  font-size: 12px;
+  gap: 9px;
+  background: #17212d;
+  border: 1px solid #293748;
+}
+.route .step {
+  margin-left: 18px;
+  padding: 9px 9px 9px 15px;
+  border-left: 1px dashed #517467;
+  font: 11px/1.55 var(--mono);
+  overflow-wrap: anywhere;
+  color: #9cb5cb;
+  position: relative;
+}
+.step::after {
+  position: absolute;
+  bottom: -1px;
+  left: -4px;
+  content: '';
+  border-top: 6px solid var(--mint);
+  border-left: 3px solid transparent;
+  border-right: 3px solid transparent;
+}
+.step b {
+  color: var(--mint);
+}
+.step small {
+  color: var(--muted);
+  display: block;
+  font: 11px var(--ui);
+  padding-top: 3px;
+}
+#status {
+  height: 31px;
+  flex: none;
+  background: var(--bar);
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  padding: 0 17px;
+  gap: 18px;
+  color: var(--muted);
+  font-size: 11px;
+}
+#status span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+#status svg {
+  width: 13px;
+  height: 13px;
+}
+#status b {
+  font-weight: 500;
+  color: #c7d5e5;
+  font-variant-numeric: tabular-nums;
+}
+#status .status-light {
+  height: 6px;
+  width: 6px;
+  border-radius: 50%;
+  background: #66e6ba;
+  margin-right: 2px;
+  box-shadow: 0 0 6px #64e6ba4d;
+}
+dialog {
+  padding: 0;
+  width: min(500px, calc(100vw - 26px));
+  max-height: min(78dvh, 760px);
+  border-radius: 13px;
+  background: var(--panel);
+  color: var(--fg);
+  border: 1px solid #324151;
+  box-shadow: 0 20px 80px #000a;
+}
+dialog::backdrop {
+  background: #01050ab5;
+  backdrop-filter: blur(3px);
+}
+#dialog-header {
+  padding: 13px 17px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  background: var(--panel);
+  z-index: 1;
+}
+#dialog-header h2 {
+  font-size: 15px;
+}
+#dialog-content .section {
+  padding: 18px 22px;
+}
+#dialog-content p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+#dialog-content .list {
+  margin: 0;
+}
+.key-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--sub);
+  padding: 6px 0;
+  gap: 10px;
+}
+.key-row span {
+  overflow-wrap: anywhere;
+}
+.key-row code {
+  font-size: 12px;
+  color: var(--fg);
+}
+.chips {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+#scrim {
+  position: absolute;
+  inset: 0;
+  background: #0308109e;
+  z-index: 6;
+}
+@media (min-width: 1500px) {
+  .folder,
+  .file {
+    font-size: 13px;
+    height: 31px;
+  }
+  .section {
+    padding: 20px;
+  }
+  .row,
+  .stack b {
+    font-size: 13px;
+  }
+  .row {
+    padding: 9px;
+  }
+  .fine {
+    font-size: 13px;
+  }
+  #modes button {
+    font-size: 13px;
+  }
+}
+@media (max-width: 1260px) {
+  :root {
+    --side: 216px;
+    --details: 282px;
+  }
+  #modes {
+    gap: 3px;
+  }
+  #modes button {
+    padding: 0 8px;
+  }
+  .workspace-bar {
+    padding: 0 12px;
+  }
+  .section {
+    padding: 15px;
+  }
+  .tabs {
+    gap: 6px;
+  }
+}
+@media (max-width: 1090px) {
+  #modes button {
+    padding: 0 6px;
+    gap: 5px;
+  }
+  #modes .count {
+    display: none;
+  }
+  #dimensions button svg {
+    display: none;
+  }
+  #status .gesture:last-child {
+    display: none;
+  }
+}
+@media (max-width: 960px) {
+  :root {
+    --side: 250px;
+    --details: 285px;
+  }
+  main {
+    grid-template-columns: minmax(0, 1fr) var(--details);
+  }
+  #open-tree,
+  .tree-close {
+    display: flex;
+  }
+  #explorer {
+    position: absolute;
+    z-index: 7;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: min(88%, 300px);
+    display: none;
+    box-shadow: 12px 0 60px #0005;
+  }
+  body.show-tree #explorer {
+    display: flex;
+  }
+  #top {
+    padding: 0 11px;
+    height: 53px;
+  }
+  .brand {
+    padding-right: 12px;
+    margin-right: 0;
+  }
+  #status .gesture {
+    display: none;
+  }
+  #repo {
+    max-width: 25vw;
+  }
+}
+@media (max-width: 720px) {
+  main {
+    display: flex;
+  }
+  #workspace {
+    flex: 1;
+  }
+  #inspector {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: min(90%, 356px);
+    z-index: 7;
+    box-shadow: -12px 0 60px #0005;
+  }
+  body.show-details #inspector {
+    display: flex;
+  }
+  #open-inspector,
+  .inspector-close {
+    display: flex;
+  }
+  #open-inspector {
+    position: absolute;
+    left: 13px;
+    bottom: 13px;
+    max-width: calc(100% - 83px);
+    height: 39px;
+    box-shadow: 0 4px 12px #0003;
+    gap: 8px;
+  }
+  #open-inspector svg:last-child {
+    color: var(--mint);
+  }
+  .desktop-only {
+    display: none !important;
+  }
+  .brand strong,
+  .divider {
+    display: none;
+  }
+  .brand {
+    border: none;
+    padding-right: 2px;
+  }
+  .brand > svg {
+    width: 25px;
+    height: 25px;
+  }
+  #repo {
+    padding: 0 4px;
+    gap: 3px;
+    max-width: 25vw;
+    font-size: 13px;
+  }
+  #repo > svg:first-child {
+    display: none;
+  }
+  #revision button {
+    font-size: 10px;
+    padding: 5px;
+  }
+  #revision button svg {
+    display: none;
+  }
+  #revision {
+    gap: 1px;
+    font-size: 10px;
+  }
+  #locale {
+    padding: 0 5px;
+  }
+  #top {
+    gap: 3px;
+    padding: 0 8px;
+  }
+  #status {
+    height: 28px;
+    justify-content: space-evenly;
+    gap: 5px;
+    font-size: 10px;
+    padding: 0 8px;
+  }
+  #status .spacer,
+  #status .offline {
+    display: none;
+  }
+  #legend {
+    bottom: 62px;
+    left: 13px;
+    gap: 5px 9px;
+    font-size: 10px;
+  }
+  #legend .metric {
+    display: none;
+  }
+  #zoom {
+    bottom: 13px;
+    right: 12px;
+  }
+  #map-note {
+    bottom: 88px;
+    left: 12px;
+  }
+  #scene-top {
+    top: 12px;
+    left: 12px;
+    right: 12px;
+  }
+  #active-filter {
+    left: 12px;
+    top: 53px;
+  }
+  .popover {
+    top: 55px;
+    right: 12px;
+  }
+  #modes {
+    gap: 6px;
+  }
+  #modes button {
+    gap: 5px;
+    padding: 0 5px;
+  }
+  .workspace-bar {
+    padding: 0 10px;
+    height: 46px;
+  }
+}
+@media (max-width: 500px) {
+  #modes button {
+    font-size: 11.5px;
+    gap: 4px;
+  }
+  #modes {
+    gap: 1px;
+  }
+  #modes .icon {
+    width: 14px;
+  }
+  #dimensions button {
+    padding: 0 7px;
+  }
+  #top #revision .icon,
+  #repo > svg:last-child {
+    display: none;
+  }
+  #repo {
+    max-width: 21vw;
+  }
+  #legend {
+    max-width: 75vw;
+  }
+}
+@media (max-width: 420px) {
+  #modes .icon {
+    display: none;
+  }
+  #modes button {
+    font-size: 12px;
+  }
+  #modes {
+    gap: 3px;
+  }
+  #repo {
+    max-width: 18vw;
+  }
+  #revision button {
+    padding: 5px 4px;
+  }
+}
+@media (max-width: 360px) {
+  .brand {
+    display: none;
+  }
+  #repo {
+    max-width: 19vw;
+  }
+  #modes {
+    gap: 1px;
+  }
+  #modes button {
+    font-size: 11px;
+    padding: 0 4px;
+  }
+  .workspace-bar {
+    gap: 2px;
+    padding: 0 6px;
+  }
+  #dimensions button {
+    padding: 0 5px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+
+.legend-item i.deleted {
+  border-color: var(--rose);
+}
+@media (max-width: 1180px) {
+  #modes .count {
+    display: none;
+  }
+  #modes button {
+    padding: 0 5px;
+    gap: 5px;
+  }
+}
+@media (max-width: 1040px) and (min-width: 961px),
+  (max-width: 855px) and (min-width: 721px),
+  (max-width: 520px) {
+  #modes .icon {
+    display: none;
+  }
+  #modes button {
+    gap: 3px;
+    padding: 0 5px;
+  }
+}
+@media (max-width: 360px) {
+  #modes {
+    gap: 0;
+  }
+  #modes button {
+    padding: 0 3px;
+    font-size: 10.5px;
+  }
+}
+
+.row-group {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: 3px;
+}
+.row-group .row {
+  flex: 1;
+  padding-right: 3px;
+}
+.line-button {
+  font: 10px var(--mono);
+  color: #abbdd4;
+  padding: 5px;
+  margin-right: 2px;
+  border: 1px solid #2c3b50;
+  border-radius: 5px;
+  justify-content: center;
+  min-width: 27px;
+}
+.line-button:hover {
+  border-color: var(--teal);
+}
+.symbol-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  color: var(--mint);
+  font-size: 14px;
+}
+.wrap {
+  overflow-wrap: anywhere;
+}
+.notice code {
+  overflow-wrap: anywhere;
+}
+</style>
+</head>
+<body>
+  <header id="top">
+    <button type="button" id="open-tree" class="icon-button mobile-only"></button>
+    <div class="brand">
+      <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">
+        <path fill="#71f2cf" d="M16 1.7 30.2 9.5 16 17.4 1.8 9.5z"/>
+        <path fill="#39c8ab" d="m2 13 14 7.8L30 13v4.1l-14 7.8-14-7.8z"/>
+        <path fill="#258e84" d="m2 20.4 14 7.8 14-7.8V24l-14 7.7L2 24z"/>
+        <path fill="#0c161c" d="M16 6.3 22 9.5 16 12.8 10 9.5z"/>
+      </svg>
+      <strong>Codebase <span>Atlas</span></strong>
+    </div>
+    <button type="button" id="repo" class="bare"></button>
+    <div class="spacer"></div>
+    <div id="revision"></div>
+    <span class="divider"></span>
+    <button id="locale" type="button" class="bare"></button>
+    <button id="help" type="button" class="icon-button"></button>
+    <button id="download" type="button" class="icon-button desktop-only"></button>
+  </header>
+  <main>
+    <div id="scrim" hidden></div>
+    <aside id="explorer">
+      <div id="tree-head"></div>
+      <div class="search">
+        <span id="search-icon"></span>
+        <input id="filter" type="search" autocomplete="off" spellcheck="false" maxlength="180">
+        <kbd>/</kbd>
+      </div>
+      <div id="filters"></div>
+      <nav id="tree"></nav>
+      <button type="button" id="coverage"></button>
+    </aside>
+    <section id="workspace">
+      <div class="workspace-bar">
+        <nav id="modes"></nav>
+        <div id="dimensions" class="switch"></div>
+      </div>
+      <section id="stage">
+        <canvas id="scene" tabindex="0"></canvas>
+        <div id="scene-top">
+          <div id="levels" class="switch"></div>
+          <button type="button" id="layers"></button>
+        </div>
+        <div id="layer-menu" class="popover" hidden></div>
+        <div id="active-filter" hidden></div>
+        <div id="map-note" hidden></div>
+        <div id="tooltip" hidden></div>
+        <div id="empty" hidden></div>
+        <div id="zoom"></div>
+        <div id="legend"></div>
+        <button type="button" id="open-inspector" class="mobile-only"></button>
+      </section>
+    </section>
+    <aside id="inspector">
+      <div id="inspect-head"></div>
+      <div id="details"></div>
+    </aside>
+  </main>
+  <footer id="status"></footer>
+  <dialog id="dialog">
+    <div id="dialog-header"></div>
+    <div id="dialog-content"></div>
+  </dialog>
+  <div id="announce" role="status" class="sr-only"></div>
+  <noscript>Enable JavaScript to use this offline atlas. 无需联网，请启用 JavaScript。</noscript>
+  <script id="metadata" type="application/json">{"schema":"codebase-atlas/1","generator":"1.0.0","name":"Tidepool","limits":{"max_files":3000,"max_bytes":524288,"total_bytes":33554432},"base":{"commit":"cd05dbadd6704d4778bd37e5eff1d540b83c29bf","files":[{"path":"app/alerts.ts","module":"app","language":"TypeScript","lines":8,"bytes":287,"status":"ok","symbols":[{"name":"highWater","kind":"function","line":5,"end":8,"parent":null,"exports":["highWater"]}],"imports":[{"specifier":"../engine/forecast","kind":"import","line":1,"bindings":[{"name":"forecast","local":"forecast","typeOnly":false}],"typeOnly":false,"target":"engine/forecast.ts","resolution":"local"},{"specifier":"./format","kind":"import","line":2,"bindings":[{"name":"formatHeight","local":"formatHeight","typeOnly":false}],"typeOnly":false,"target":"app/format.ts","resolution":"local"},{"specifier":"../shared/types","kind":"import","line":3,"bindings":[{"name":"Reading","local":"Reading","typeOnly":true}],"typeOnly":true,"target":"shared/types.ts","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":6,"name":"forecast","target":"engine/forecast.ts","to":0,"via":0},{"confidence":"inferred","from":0,"line":7,"name":"formatHeight","target":"app/format.ts","to":0,"via":1}],"unlinkedCalls":0},{"path":"app/chart.tsx","module":"app","language":"TypeScript","lines":8,"bytes":263,"status":"ok","symbols":[{"name":"Chart","kind":"function","line":4,"end":8,"parent":null,"exports":["Chart"]}],"imports":[{"specifier":"../shared/units","kind":"import","line":1,"bindings":[{"name":"meters","local":"meters","typeOnly":false}],"typeOnly":false,"target":"shared/units.ts","resolution":"local"},{"specifier":"../shared/types","kind":"import","line":2,"bindings":[{"name":"Projection","local":"Projection","typeOnly":true}],"typeOnly":true,"target":"shared/types.ts","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":6,"name":"meters","target":"shared/units.ts","to":0,"via":0}],"unlinkedCalls":1},{"path":"app/dashboard.tsx","module":"app","language":"TypeScript","lines":11,"bytes":349,"status":"ok","symbols":[{"name":"Dashboard","kind":"function","line":5,"end":11,"parent":null,"exports":["Dashboard"]}],"imports":[{"specifier":"../engine/forecast.js","kind":"import","line":1,"bindings":[{"name":"forecast","local":"forecast","typeOnly":false}],"typeOnly":false,"target":"engine/forecast.ts","resolution":"local"},{"specifier":"./chart.js","kind":"import","line":2,"bindings":[{"name":"Chart","local":"Chart","typeOnly":false}],"typeOnly":false,"target":"app/chart.tsx","resolution":"local"},{"specifier":"../shared/types.js","kind":"import","line":3,"bindings":[{"name":"Reading","local":"Reading","typeOnly":true}],"typeOnly":true,"target":"shared/types.ts","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":6,"name":"forecast","target":"engine/forecast.ts","to":0,"via":0}],"unlinkedCalls":1},{"path":"app/format.ts","module":"app","language":"TypeScript","lines":3,"bytes":92,"status":"ok","symbols":[{"name":"formatHeight","kind":"function","line":1,"end":3,"parent":null,"exports":["formatHeight"]}],"imports":[],"calls":[],"unlinkedCalls":1},{"path":"engine/currents.ts","module":"engine","language":"TypeScript","lines":9,"bytes":222,"status":"ok","symbols":[{"name":"clamp","kind":"function","line":3,"end":5,"parent":null,"exports":["clamp"]},{"name":"drift","kind":"function","line":7,"end":9,"parent":null,"exports":["drift"]}],"imports":[{"specifier":"./swell","kind":"import","line":1,"bindings":[{"name":"waveGain","local":"waveGain","typeOnly":false}],"typeOnly":false,"target":"engine/swell.ts","resolution":"local"}],"calls":[{"confidence":"inferred","from":1,"line":8,"name":"clamp","target":"engine/currents.ts","to":0,"via":null},{"confidence":"inferred","from":1,"line":8,"name":"waveGain","target":"engine/swell.ts","to":0,"via":0}],"unlinkedCalls":2},{"path":"engine/forecast.ts","module":"engine","language":"TypeScript","lines":13,"bytes":472,"status":"ok","symbols":[{"name":"forecast","kind":"function","line":7,"end":13,"parent":null,"exports":["forecast"]}],"imports":[{"specifier":"../shared/units","kind":"import","line":1,"bindings":[{"name":"meters","local":"meters","typeOnly":false}],"typeOnly":false,"target":"shared/units.ts","resolution":"local"},{"specifier":"../storage/cache.js","kind":"import","line":2,"bindings":[{"name":"remember","local":"remember","typeOnly":false}],"typeOnly":false,"target":"storage/cache.js","resolution":"local"},{"specifier":"../shared/types","kind":"import","line":3,"bindings":[{"name":"Projection","local":"Projection","typeOnly":true},{"name":"Reading","local":"Reading","typeOnly":true}],"typeOnly":true,"target":"shared/types.ts","resolution":"local"},{"specifier":"./legacy","kind":"import","line":4,"bindings":[{"name":"correction","local":"correction","typeOnly":false}],"typeOnly":false,"target":"engine/legacy.ts","resolution":"local"},{"specifier":"./currents","kind":"import","line":5,"bindings":[{"name":"drift","local":"drift","typeOnly":false}],"typeOnly":false,"target":"engine/currents.ts","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":9,"name":"meters","target":"shared/units.ts","to":0,"via":0},{"confidence":"inferred","from":0,"line":9,"name":"correction","target":"engine/legacy.ts","to":0,"via":3},{"confidence":"inferred","from":0,"line":9,"name":"drift","target":"engine/currents.ts","to":1,"via":4},{"confidence":"inferred","from":0,"line":11,"name":"remember","target":"storage/cache.js","to":1,"via":1}],"unlinkedCalls":0},{"path":"engine/legacy.ts","module":"engine","language":"TypeScript","lines":1,"bytes":56,"status":"ok","symbols":[{"name":"correction","kind":"function","line":1,"end":1,"parent":null,"exports":["correction"]}],"imports":[],"calls":[],"unlinkedCalls":0},{"path":"engine/swell.ts","module":"engine","language":"TypeScript","lines":5,"bytes":132,"status":"ok","symbols":[{"name":"waveGain","kind":"function","line":3,"end":5,"parent":null,"exports":["waveGain"]}],"imports":[{"specifier":"./currents","kind":"import","line":1,"bindings":[{"name":"clamp","local":"clamp","typeOnly":false}],"typeOnly":false,"target":"engine/currents.ts","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":4,"name":"clamp","target":"engine/currents.ts","to":0,"via":0}],"unlinkedCalls":1},{"path":"ingest/__init__.py","module":"ingest","language":"Python","lines":3,"bytes":55,"status":"ok","symbols":[],"imports":[{"specifier":".reader","kind":"from","line":1,"bindings":[{"name":"read_buoy","local":"read_buoy","typeOnly":false}],"typeOnly":false,"target":"ingest/reader.py","resolution":"local"}],"calls":[],"unlinkedCalls":0},{"path":"ingest/decode.py","module":"ingest","language":"Python","lines":6,"bytes":198,"status":"ok","symbols":[{"name":"decode_row","kind":"function","line":4,"end":6,"parent":null,"exports":["decode_row"]}],"imports":[{"specifier":"model.sample","kind":"from","line":1,"bindings":[{"name":"Sample","local":"Sample","typeOnly":false}],"typeOnly":false,"target":"model/sample.py","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":6,"name":"Sample","target":"model/sample.py","to":0,"via":0}],"unlinkedCalls":4},{"path":"ingest/reader.py","module":"ingest","language":"Python","lines":12,"bytes":292,"status":"ok","symbols":[{"name":"read_buoy","kind":"function","line":6,"end":12,"parent":null,"exports":["read_buoy"]}],"imports":[{"specifier":".decode","kind":"from","line":1,"bindings":[{"name":"decode_row","local":"decode_row","typeOnly":false}],"typeOnly":false,"target":"ingest/decode.py","resolution":"local"},{"specifier":"model.checks","kind":"from","line":2,"bindings":[{"name":"valid","local":"valid","typeOnly":false}],"typeOnly":false,"target":"model/checks.py","resolution":"local"},{"specifier":"model.sample","kind":"from","line":3,"bindings":[{"name":"Sample","local":"Sample","typeOnly":false}],"typeOnly":false,"target":"model/sample.py","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":9,"name":"decode_row","target":"ingest/decode.py","to":0,"via":0},{"confidence":"inferred","from":0,"line":10,"name":"valid","target":"model/checks.py","to":0,"via":1}],"unlinkedCalls":1},{"path":"ingest/report.py","module":"ingest","language":"Python","lines":7,"bytes":212,"status":"ok","symbols":[{"name":"summarize","kind":"function","line":5,"end":7,"parent":null,"exports":["summarize"]}],"imports":[{"specifier":".reader","kind":"from","line":1,"bindings":[{"name":"read_buoy","local":"read_buoy","typeOnly":false}],"typeOnly":false,"target":"ingest/reader.py","resolution":"local"},{"specifier":"model.stats","kind":"from","line":2,"bindings":[{"name":"average_height","local":"average_height","typeOnly":false}],"typeOnly":false,"target":"model/stats.py","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":6,"name":"read_buoy","target":"ingest/reader.py","to":0,"via":0},{"confidence":"inferred","from":0,"line":7,"name":"average_height","target":"model/stats.py","to":0,"via":1}],"unlinkedCalls":1},{"path":"model/checks.py","module":"model","language":"Python","lines":7,"bytes":156,"status":"ok","symbols":[{"name":"valid","kind":"function","line":6,"end":7,"parent":null,"exports":["valid"]}],"imports":[{"specifier":"math","kind":"from","line":1,"bindings":[{"name":"isfinite","local":"isfinite","typeOnly":false}],"typeOnly":false,"target":null,"resolution":"external"},{"specifier":".sample","kind":"from","line":3,"bindings":[{"name":"Sample","local":"Sample","typeOnly":false}],"typeOnly":false,"target":"model/sample.py","resolution":"local"}],"calls":[],"unlinkedCalls":2},{"path":"model/sample.py","module":"model","language":"Python","lines":9,"bytes":142,"status":"ok","symbols":[{"name":"Sample","kind":"class","line":5,"end":9,"parent":null,"exports":["Sample"]}],"imports":[{"specifier":"dataclasses","kind":"from","line":1,"bindings":[{"name":"dataclass","local":"dataclass","typeOnly":false}],"typeOnly":false,"target":null,"resolution":"external"}],"calls":[],"unlinkedCalls":1},{"path":"model/stats.py","module":"model","language":"Python","lines":9,"bytes":243,"status":"ok","symbols":[{"name":"average_height","kind":"function","line":8,"end":9,"parent":null,"exports":["average_height"]}],"imports":[{"specifier":"statistics","kind":"from","line":1,"bindings":[{"name":"fmean","local":"fmean","typeOnly":false}],"typeOnly":false,"target":null,"resolution":"external"},{"specifier":"typing","kind":"from","line":2,"bindings":[{"name":"TYPE_CHECKING","local":"TYPE_CHECKING","typeOnly":false}],"typeOnly":false,"target":null,"resolution":"external"},{"specifier":".sample","kind":"from","line":5,"bindings":[{"name":"Sample","local":"Sample","typeOnly":true}],"typeOnly":true,"target":"model/sample.py","resolution":"local"}],"calls":[],"unlinkedCalls":1},{"path":"shared/clock.js","module":"shared","language":"JavaScript","lines":3,"bytes":78,"status":"ok","symbols":[{"name":"minute","kind":"function","line":1,"end":3,"parent":null,"exports":["minute"]}],"imports":[],"calls":[],"unlinkedCalls":2},{"path":"shared/constants.ts","module":"shared","language":"TypeScript","lines":1,"bytes":33,"status":"ok","symbols":[{"name":"CM_PER_METER","kind":"variable","line":1,"end":1,"parent":null,"exports":["CM_PER_METER"]}],"imports":[],"calls":[],"unlinkedCalls":0},{"path":"shared/types.ts","module":"shared","language":"TypeScript","lines":10,"bytes":146,"status":"ok","symbols":[{"name":"Reading","kind":"interface","line":1,"end":5,"parent":null,"exports":["Reading"]},{"name":"Projection","kind":"type","line":7,"end":10,"parent":null,"exports":["Projection"]}],"imports":[],"calls":[],"unlinkedCalls":0},{"path":"shared/units.ts","module":"shared","language":"TypeScript","lines":5,"bytes":138,"status":"ok","symbols":[{"name":"meters","kind":"function","line":3,"end":5,"parent":null,"exports":["meters"]}],"imports":[{"specifier":"./constants","kind":"import","line":1,"bindings":[{"name":"CM_PER_METER","local":"CM_PER_METER","typeOnly":false}],"typeOnly":false,"target":"shared/constants.ts","resolution":"local"}],"calls":[],"unlinkedCalls":0},{"path":"storage/cache.js","module":"storage","language":"JavaScript","lines":11,"bytes":210,"status":"ok","symbols":[{"name":"points","kind":"variable","line":3,"end":3,"parent":null,"exports":[]},{"name":"remember","kind":"function","line":5,"end":7,"parent":null,"exports":["remember"]},{"name":"recall","kind":"function","line":9,"end":11,"parent":null,"exports":["recall"]}],"imports":[{"specifier":"./keys.js","kind":"import","line":1,"bindings":[{"name":"keyFor","local":"keyFor","typeOnly":false}],"typeOnly":false,"target":"storage/keys.js","resolution":"local"}],"calls":[{"confidence":"inferred","from":1,"line":6,"name":"keyFor","target":"storage/keys.js","to":0,"via":0},{"confidence":"inferred","from":2,"line":10,"name":"keyFor","target":"storage/keys.js","to":0,"via":0}],"unlinkedCalls":3},{"path":"storage/keys.js","module":"storage","language":"JavaScript","lines":3,"bytes":108,"status":"ok","symbols":[{"name":"keyFor","kind":"function","line":3,"end":3,"parent":null,"exports":["keyFor"]}],"imports":[{"specifier":"../shared/clock.js","kind":"import","line":1,"bindings":[{"name":"*","local":"clock","typeOnly":false}],"typeOnly":false,"target":"shared/clock.js","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":3,"name":"clock.minute","target":"shared/clock.js","to":0,"via":0}],"unlinkedCalls":0},{"path":"storage/sync.mjs","module":"storage","language":"JavaScript","lines":7,"bytes":240,"status":"ok","symbols":[{"name":"snapshot","kind":"function","line":4,"end":7,"parent":null,"exports":["snapshot"]}],"imports":[{"specifier":"./cache.js","kind":"import","line":1,"bindings":[{"name":"recall","local":"recall","typeOnly":false}],"typeOnly":false,"target":"storage/cache.js","resolution":"local"},{"specifier":"node:fs/promises","kind":"import","line":2,"bindings":[{"name":"writeFile","local":"writeFile","typeOnly":false}],"typeOnly":false,"target":null,"resolution":"external"}],"calls":[{"confidence":"inferred","from":0,"line":5,"name":"recall","target":"storage/cache.js","to":2,"via":0}],"unlinkedCalls":2}],"omitted":{}},"changes":[{"path":"app/chart.tsx","status":"modified"},{"path":"engine/adjust.ts","status":"added"},{"path":"engine/forecast.ts","status":"modified"},{"path":"engine/legacy.ts","status":"deleted"},{"path":"model/checks.py","status":"modified"},{"path":"shared/units.ts","status":"modified"}],"otherChanges":0,"filtered":false,"head":{"commit":"6af6d431ce08296204e3917109c13d1c66d0e18d","files":[{"path":"app/alerts.ts","module":"app","language":"TypeScript","lines":8,"bytes":287,"status":"ok","symbols":[{"name":"highWater","kind":"function","line":5,"end":8,"parent":null,"exports":["highWater"]}],"imports":[{"specifier":"../engine/forecast","kind":"import","line":1,"bindings":[{"name":"forecast","local":"forecast","typeOnly":false}],"typeOnly":false,"target":"engine/forecast.ts","resolution":"local"},{"specifier":"./format","kind":"import","line":2,"bindings":[{"name":"formatHeight","local":"formatHeight","typeOnly":false}],"typeOnly":false,"target":"app/format.ts","resolution":"local"},{"specifier":"../shared/types","kind":"import","line":3,"bindings":[{"name":"Reading","local":"Reading","typeOnly":true}],"typeOnly":true,"target":"shared/types.ts","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":6,"name":"forecast","target":"engine/forecast.ts","to":0,"via":0},{"confidence":"inferred","from":0,"line":7,"name":"formatHeight","target":"app/format.ts","to":0,"via":1}],"unlinkedCalls":0},{"path":"app/chart.tsx","module":"app","language":"TypeScript","lines":8,"bytes":262,"status":"ok","symbols":[{"name":"Chart","kind":"function","line":4,"end":8,"parent":null,"exports":["Chart"]}],"imports":[{"specifier":"./format","kind":"import","line":1,"bindings":[{"name":"formatHeight","local":"formatHeight","typeOnly":false}],"typeOnly":false,"target":"app/format.ts","resolution":"local"},{"specifier":"../shared/types","kind":"import","line":2,"bindings":[{"name":"Projection","local":"Projection","typeOnly":true}],"typeOnly":true,"target":"shared/types.ts","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":6,"name":"formatHeight","target":"app/format.ts","to":0,"via":0}],"unlinkedCalls":1},{"path":"app/dashboard.tsx","module":"app","language":"TypeScript","lines":11,"bytes":349,"status":"ok","symbols":[{"name":"Dashboard","kind":"function","line":5,"end":11,"parent":null,"exports":["Dashboard"]}],"imports":[{"specifier":"../engine/forecast.js","kind":"import","line":1,"bindings":[{"name":"forecast","local":"forecast","typeOnly":false}],"typeOnly":false,"target":"engine/forecast.ts","resolution":"local"},{"specifier":"./chart.js","kind":"import","line":2,"bindings":[{"name":"Chart","local":"Chart","typeOnly":false}],"typeOnly":false,"target":"app/chart.tsx","resolution":"local"},{"specifier":"../shared/types.js","kind":"import","line":3,"bindings":[{"name":"Reading","local":"Reading","typeOnly":true}],"typeOnly":true,"target":"shared/types.ts","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":6,"name":"forecast","target":"engine/forecast.ts","to":0,"via":0}],"unlinkedCalls":1},{"path":"app/format.ts","module":"app","language":"TypeScript","lines":3,"bytes":92,"status":"ok","symbols":[{"name":"formatHeight","kind":"function","line":1,"end":3,"parent":null,"exports":["formatHeight"]}],"imports":[],"calls":[],"unlinkedCalls":1},{"path":"engine/adjust.ts","module":"engine","language":"TypeScript","lines":5,"bytes":154,"status":"ok","symbols":[{"name":"correction","kind":"function","line":3,"end":5,"parent":null,"exports":["correction"]}],"imports":[{"specifier":"../shared/units","kind":"import","line":1,"bindings":[{"name":"meters","local":"meters","typeOnly":false}],"typeOnly":false,"target":"shared/units.ts","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":4,"name":"meters","target":"shared/units.ts","to":0,"via":0}],"unlinkedCalls":2},{"path":"engine/currents.ts","module":"engine","language":"TypeScript","lines":9,"bytes":222,"status":"ok","symbols":[{"name":"clamp","kind":"function","line":3,"end":5,"parent":null,"exports":["clamp"]},{"name":"drift","kind":"function","line":7,"end":9,"parent":null,"exports":["drift"]}],"imports":[{"specifier":"./swell","kind":"import","line":1,"bindings":[{"name":"waveGain","local":"waveGain","typeOnly":false}],"typeOnly":false,"target":"engine/swell.ts","resolution":"local"}],"calls":[{"confidence":"inferred","from":1,"line":8,"name":"clamp","target":"engine/currents.ts","to":0,"via":null},{"confidence":"inferred","from":1,"line":8,"name":"waveGain","target":"engine/swell.ts","to":0,"via":0}],"unlinkedCalls":2},{"path":"engine/forecast.ts","module":"engine","language":"TypeScript","lines":13,"bytes":472,"status":"ok","symbols":[{"name":"forecast","kind":"function","line":7,"end":13,"parent":null,"exports":["forecast"]}],"imports":[{"specifier":"../shared/units","kind":"import","line":1,"bindings":[{"name":"meters","local":"meters","typeOnly":false}],"typeOnly":false,"target":"shared/units.ts","resolution":"local"},{"specifier":"../storage/cache.js","kind":"import","line":2,"bindings":[{"name":"remember","local":"remember","typeOnly":false}],"typeOnly":false,"target":"storage/cache.js","resolution":"local"},{"specifier":"../shared/types","kind":"import","line":3,"bindings":[{"name":"Projection","local":"Projection","typeOnly":true},{"name":"Reading","local":"Reading","typeOnly":true}],"typeOnly":true,"target":"shared/types.ts","resolution":"local"},{"specifier":"./adjust","kind":"import","line":4,"bindings":[{"name":"correction","local":"correction","typeOnly":false}],"typeOnly":false,"target":"engine/adjust.ts","resolution":"local"},{"specifier":"./currents","kind":"import","line":5,"bindings":[{"name":"drift","local":"drift","typeOnly":false}],"typeOnly":false,"target":"engine/currents.ts","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":9,"name":"meters","target":"shared/units.ts","to":0,"via":0},{"confidence":"inferred","from":0,"line":9,"name":"correction","target":"engine/adjust.ts","to":0,"via":3},{"confidence":"inferred","from":0,"line":9,"name":"drift","target":"engine/currents.ts","to":1,"via":4},{"confidence":"inferred","from":0,"line":11,"name":"remember","target":"storage/cache.js","to":1,"via":1}],"unlinkedCalls":0},{"path":"engine/swell.ts","module":"engine","language":"TypeScript","lines":5,"bytes":132,"status":"ok","symbols":[{"name":"waveGain","kind":"function","line":3,"end":5,"parent":null,"exports":["waveGain"]}],"imports":[{"specifier":"./currents","kind":"import","line":1,"bindings":[{"name":"clamp","local":"clamp","typeOnly":false}],"typeOnly":false,"target":"engine/currents.ts","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":4,"name":"clamp","target":"engine/currents.ts","to":0,"via":0}],"unlinkedCalls":1},{"path":"ingest/__init__.py","module":"ingest","language":"Python","lines":3,"bytes":55,"status":"ok","symbols":[],"imports":[{"specifier":".reader","kind":"from","line":1,"bindings":[{"name":"read_buoy","local":"read_buoy","typeOnly":false}],"typeOnly":false,"target":"ingest/reader.py","resolution":"local"}],"calls":[],"unlinkedCalls":0},{"path":"ingest/decode.py","module":"ingest","language":"Python","lines":6,"bytes":198,"status":"ok","symbols":[{"name":"decode_row","kind":"function","line":4,"end":6,"parent":null,"exports":["decode_row"]}],"imports":[{"specifier":"model.sample","kind":"from","line":1,"bindings":[{"name":"Sample","local":"Sample","typeOnly":false}],"typeOnly":false,"target":"model/sample.py","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":6,"name":"Sample","target":"model/sample.py","to":0,"via":0}],"unlinkedCalls":4},{"path":"ingest/reader.py","module":"ingest","language":"Python","lines":12,"bytes":292,"status":"ok","symbols":[{"name":"read_buoy","kind":"function","line":6,"end":12,"parent":null,"exports":["read_buoy"]}],"imports":[{"specifier":".decode","kind":"from","line":1,"bindings":[{"name":"decode_row","local":"decode_row","typeOnly":false}],"typeOnly":false,"target":"ingest/decode.py","resolution":"local"},{"specifier":"model.checks","kind":"from","line":2,"bindings":[{"name":"valid","local":"valid","typeOnly":false}],"typeOnly":false,"target":"model/checks.py","resolution":"local"},{"specifier":"model.sample","kind":"from","line":3,"bindings":[{"name":"Sample","local":"Sample","typeOnly":false}],"typeOnly":false,"target":"model/sample.py","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":9,"name":"decode_row","target":"ingest/decode.py","to":0,"via":0},{"confidence":"inferred","from":0,"line":10,"name":"valid","target":"model/checks.py","to":0,"via":1}],"unlinkedCalls":1},{"path":"ingest/report.py","module":"ingest","language":"Python","lines":7,"bytes":212,"status":"ok","symbols":[{"name":"summarize","kind":"function","line":5,"end":7,"parent":null,"exports":["summarize"]}],"imports":[{"specifier":".reader","kind":"from","line":1,"bindings":[{"name":"read_buoy","local":"read_buoy","typeOnly":false}],"typeOnly":false,"target":"ingest/reader.py","resolution":"local"},{"specifier":"model.stats","kind":"from","line":2,"bindings":[{"name":"average_height","local":"average_height","typeOnly":false}],"typeOnly":false,"target":"model/stats.py","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":6,"name":"read_buoy","target":"ingest/reader.py","to":0,"via":0},{"confidence":"inferred","from":0,"line":7,"name":"average_height","target":"model/stats.py","to":0,"via":1}],"unlinkedCalls":1},{"path":"model/checks.py","module":"model","language":"Python","lines":7,"bytes":157,"status":"ok","symbols":[{"name":"valid","kind":"function","line":6,"end":7,"parent":null,"exports":["valid"]}],"imports":[{"specifier":"math","kind":"from","line":1,"bindings":[{"name":"isfinite","local":"isfinite","typeOnly":false}],"typeOnly":false,"target":null,"resolution":"external"},{"specifier":".sample","kind":"from","line":3,"bindings":[{"name":"Sample","local":"Sample","typeOnly":false}],"typeOnly":false,"target":"model/sample.py","resolution":"local"}],"calls":[],"unlinkedCalls":2},{"path":"model/sample.py","module":"model","language":"Python","lines":9,"bytes":142,"status":"ok","symbols":[{"name":"Sample","kind":"class","line":5,"end":9,"parent":null,"exports":["Sample"]}],"imports":[{"specifier":"dataclasses","kind":"from","line":1,"bindings":[{"name":"dataclass","local":"dataclass","typeOnly":false}],"typeOnly":false,"target":null,"resolution":"external"}],"calls":[],"unlinkedCalls":1},{"path":"model/stats.py","module":"model","language":"Python","lines":9,"bytes":243,"status":"ok","symbols":[{"name":"average_height","kind":"function","line":8,"end":9,"parent":null,"exports":["average_height"]}],"imports":[{"specifier":"statistics","kind":"from","line":1,"bindings":[{"name":"fmean","local":"fmean","typeOnly":false}],"typeOnly":false,"target":null,"resolution":"external"},{"specifier":"typing","kind":"from","line":2,"bindings":[{"name":"TYPE_CHECKING","local":"TYPE_CHECKING","typeOnly":false}],"typeOnly":false,"target":null,"resolution":"external"},{"specifier":".sample","kind":"from","line":5,"bindings":[{"name":"Sample","local":"Sample","typeOnly":true}],"typeOnly":true,"target":"model/sample.py","resolution":"local"}],"calls":[],"unlinkedCalls":1},{"path":"shared/clock.js","module":"shared","language":"JavaScript","lines":3,"bytes":78,"status":"ok","symbols":[{"name":"minute","kind":"function","line":1,"end":3,"parent":null,"exports":["minute"]}],"imports":[],"calls":[],"unlinkedCalls":2},{"path":"shared/constants.ts","module":"shared","language":"TypeScript","lines":1,"bytes":33,"status":"ok","symbols":[{"name":"CM_PER_METER","kind":"variable","line":1,"end":1,"parent":null,"exports":["CM_PER_METER"]}],"imports":[],"calls":[],"unlinkedCalls":0},{"path":"shared/types.ts","module":"shared","language":"TypeScript","lines":10,"bytes":146,"status":"ok","symbols":[{"name":"Reading","kind":"interface","line":1,"end":5,"parent":null,"exports":["Reading"]},{"name":"Projection","kind":"type","line":7,"end":10,"parent":null,"exports":["Projection"]}],"imports":[],"calls":[],"unlinkedCalls":0},{"path":"shared/units.ts","module":"shared","language":"TypeScript","lines":5,"bytes":162,"status":"ok","symbols":[{"name":"meters","kind":"function","line":3,"end":5,"parent":null,"exports":["meters"]}],"imports":[{"specifier":"./constants","kind":"import","line":1,"bindings":[{"name":"CM_PER_METER","local":"CM_PER_METER","typeOnly":false}],"typeOnly":false,"target":"shared/constants.ts","resolution":"local"}],"calls":[],"unlinkedCalls":1},{"path":"storage/cache.js","module":"storage","language":"JavaScript","lines":11,"bytes":210,"status":"ok","symbols":[{"name":"points","kind":"variable","line":3,"end":3,"parent":null,"exports":[]},{"name":"remember","kind":"function","line":5,"end":7,"parent":null,"exports":["remember"]},{"name":"recall","kind":"function","line":9,"end":11,"parent":null,"exports":["recall"]}],"imports":[{"specifier":"./keys.js","kind":"import","line":1,"bindings":[{"name":"keyFor","local":"keyFor","typeOnly":false}],"typeOnly":false,"target":"storage/keys.js","resolution":"local"}],"calls":[{"confidence":"inferred","from":1,"line":6,"name":"keyFor","target":"storage/keys.js","to":0,"via":0},{"confidence":"inferred","from":2,"line":10,"name":"keyFor","target":"storage/keys.js","to":0,"via":0}],"unlinkedCalls":3},{"path":"storage/keys.js","module":"storage","language":"JavaScript","lines":3,"bytes":108,"status":"ok","symbols":[{"name":"keyFor","kind":"function","line":3,"end":3,"parent":null,"exports":["keyFor"]}],"imports":[{"specifier":"../shared/clock.js","kind":"import","line":1,"bindings":[{"name":"*","local":"clock","typeOnly":false}],"typeOnly":false,"target":"shared/clock.js","resolution":"local"}],"calls":[{"confidence":"inferred","from":0,"line":3,"name":"clock.minute","target":"shared/clock.js","to":0,"via":0}],"unlinkedCalls":0},{"path":"storage/sync.mjs","module":"storage","language":"JavaScript","lines":7,"bytes":240,"status":"ok","symbols":[{"name":"snapshot","kind":"function","line":4,"end":7,"parent":null,"exports":["snapshot"]}],"imports":[{"specifier":"./cache.js","kind":"import","line":1,"bindings":[{"name":"recall","local":"recall","typeOnly":false}],"typeOnly":false,"target":"storage/cache.js","resolution":"local"},{"specifier":"node:fs/promises","kind":"import","line":2,"bindings":[{"name":"writeFile","local":"writeFile","typeOnly":false}],"typeOnly":false,"target":null,"resolution":"external"}],"calls":[{"confidence":"inferred","from":0,"line":5,"name":"recall","target":"storage/cache.js","to":2,"via":0}],"unlinkedCalls":2}],"omitted":{}}}</script>
+  <script>(() => {
+'use strict';
+/* All traversals use resolved local imports. Inferred calls never enter these lists. */
+const AtlasGraph = (() => {
+  const order = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
+  const key = (from, to) => from + '\0' + to;
+  const by = (paths, factory) => new Map(paths.map((p) => [p, factory()]));
+
+  function index(snapshot, includeTypes = true) {
+    if (!snapshot) return null;
+    const files = new Map(snapshot.files.map((f) => [f.path, f]));
+    const paths = [...files.keys()].sort(order);
+    const forward = by(paths, () => []),
+      reverse = by(paths, () => []);
+    const incomingCalls = by(paths, () => []);
+    const modules = new Map(),
+      edges = new Map();
+    const external = [],
+      missing = [],
+      unavailable = [];
+    for (const path of paths) {
+      const file = files.get(path);
+      if (!modules.has(file.module)) modules.set(file.module, []);
+      modules.get(file.module).push(path);
+      if (file.status !== 'ok') unavailable.push(path);
+      for (const call of file.calls) {
+        incomingCalls.get(call.target)?.push({ from: path, call });
+      }
+      for (const dep of file.imports) {
+        if (dep.typeOnly && !includeTypes) continue;
+        const target = dep.target;
+        if (dep.resolution !== 'local' || !files.has(target)) {
+          (dep.resolution === 'external' ? external : missing).push({ from: path, dep });
+          continue;
+        }
+        const id = key(path, target);
+        if (!edges.has(id)) {
+          edges.set(id, { from: path, to: target, evidence: [], typeOnly: true });
+          forward.get(path).push(target);
+          reverse.get(target).push(path);
+        }
+        const edge = edges.get(id);
+        edge.evidence.push(dep);
+        edge.typeOnly &&= dep.typeOnly;
+      }
+    }
+    for (const paths of forward.values()) paths.sort(order);
+    for (const paths of reverse.values()) paths.sort(order);
+    const graph = {
+      snapshot,
+      paths,
+      files,
+      modules,
+      forward,
+      reverse,
+      edges,
+      incomingCalls,
+      external,
+      missing,
+      unavailable,
+      includeTypes,
+    };
+    graph.components = components(graph);
+    graph.cycles = graph.components
+      .filter((c) => c.length > 1 || edges.has(key(c[0], c[0])))
+      .sort((a, b) => b.length - a.length || order(a[0], b[0]));
+    return graph;
+  }
+
+  // Iterative Kosaraju. Long generated chains should not depend on JS call stack size.
+  function components(graph) {
+    const visited = new Set(),
+      finished = [],
+      result = [];
+    for (const path of graph.paths) {
+      if (visited.has(path)) continue;
+      const stack = [[path, 0]];
+      visited.add(path);
+      while (stack.length) {
+        const top = stack[stack.length - 1],
+          out = graph.forward.get(top[0]);
+        if (top[1] < out.length) {
+          const next = out[top[1]++];
+          if (!visited.has(next)) {
+            visited.add(next);
+            stack.push([next, 0]);
+          }
+        } else {
+          finished.push(stack.pop()[0]);
+        }
+      }
+    }
+    visited.clear();
+    while (finished.length) {
+      const first = finished.pop();
+      if (visited.has(first)) continue;
+      const component = [],
+        stack = [first];
+      visited.add(first);
+      while (stack.length) {
+        const item = stack.pop();
+        component.push(item);
+        for (const next of graph.reverse.get(item)) {
+          if (visited.has(next)) continue;
+          visited.add(next);
+          stack.push(next);
+        }
+      }
+      result.push(component.sort(order));
+    }
+    return result;
+  }
+
+  function path(graph, start, end, allowed = null) {
+    if (!graph?.files.has(start) || !graph.files.has(end)) return null;
+    if (allowed && (!allowed.has(start) || !allowed.has(end))) return null;
+    const queue = [start],
+      parent = new Map([[start, null]]);
+    for (let i = 0; i < queue.length; i++) {
+      const here = queue[i];
+      if (here === end) {
+        const chain = [];
+        for (let x = here; x != null; x = parent.get(x)) chain.push(x);
+        return chain.reverse();
+      }
+      for (const next of graph.forward.get(here)) {
+        if (parent.has(next) || (allowed && !allowed.has(next))) continue;
+        parent.set(next, here);
+        queue.push(next);
+      }
+    }
+    return null;
+  }
+
+  function cycle(graph, component, start = component[0]) {
+    const allowed = new Set(component);
+    const neighbor = graph.forward.get(start).find((x) => allowed.has(x) && x !== start) ?? start;
+    if (!graph.edges.has(key(start, neighbor))) return null;
+    const back = path(graph, neighbor, start, allowed);
+    return back ? [start, ...back] : null;
+  }
+
+  function impact(graph, seeds) {
+    const parent = new Map(),
+      distance = new Map(),
+      queue = [];
+    if (graph)
+      for (const p of [...new Set(seeds)].sort(order)) {
+        if (!graph.files.has(p)) continue;
+        queue.push(p);
+        parent.set(p, null);
+        distance.set(p, 0);
+      }
+    for (let i = 0; i < queue.length; i++) {
+      const here = queue[i];
+      for (const next of graph.reverse.get(here)) {
+        if (parent.has(next)) continue;
+        parent.set(next, here);
+        distance.set(next, distance.get(here) + 1);
+        queue.push(next);
+      }
+    }
+    function witness(consumer) {
+      if (!parent.has(consumer)) return null;
+      const chain = [];
+      for (let x = consumer; x != null; x = parent.get(x)) chain.push(x);
+      return chain;
+    }
+    return { parent, distance, queue, witness };
+  }
+
+  // Never walk a union graph. Edges from different revisions can create fictional routes.
+  function compare(base, head, seeds) {
+    const before = impact(base, seeds),
+      after = impact(head, seeds);
+    const delta = new Map();
+    for (const name of new Set([...before.queue, ...after.queue])) {
+      delta.set(name, !before.parent.has(name) ? 'new' : !after.parent.has(name) ? 'lost' : 'both');
+    }
+    return { before, after, delta };
+  }
+
+  function difference(base, head) {
+    const added = [],
+      deleted = [],
+      modified = [];
+    if (base && head) {
+      for (const [id, edge] of head.edges) {
+        const old = base.edges.get(id);
+        if (!old) added.push(edge);
+        else if (old.typeOnly !== edge.typeOnly) modified.push({ before: old, after: edge });
+      }
+      for (const [id, edge] of base.edges) if (!head.edges.has(id)) deleted.push(edge);
+    }
+    return { added, deleted, modified };
+  }
+
+  function moduleGraph(graph, visible) {
+    const groups = new Map(),
+      connections = new Map();
+    for (const p of visible) {
+      const dir = graph.files.get(p).module;
+      if (!groups.has(dir)) groups.set(dir, []);
+      groups.get(dir).push(p);
+    }
+    for (const edge of graph.edges.values()) {
+      if (!visible.has(edge.from) || !visible.has(edge.to)) continue;
+      const from = graph.files.get(edge.from).module,
+        to = graph.files.get(edge.to).module;
+      if (from === to) continue;
+      const id = key(from, to);
+      if (!connections.has(id)) connections.set(id, { from, to, edges: [], typeOnly: true });
+      const conn = connections.get(id);
+      conn.edges.push(edge);
+      conn.typeOnly &&= edge.typeOnly;
+    }
+    return { groups, connections };
+  }
+
+  // Collapse SCCs, then assign longest-path ranks on the resulting DAG.
+  function ranks(graph) {
+    const ids = new Map(),
+      rank = graph.components.map(() => 0);
+    const outgoing = graph.components.map(() => new Set()),
+      indegree = rank.slice();
+    graph.components.forEach((members, id) => members.forEach((p) => ids.set(p, id)));
+    for (const { from, to } of graph.edges.values()) {
+      const a = ids.get(from),
+        b = ids.get(to);
+      if (a !== b && !outgoing[a].has(b)) {
+        outgoing[a].add(b);
+        indegree[b]++;
+      }
+    }
+    const queue = indegree.flatMap((n, i) => (n === 0 ? [i] : []));
+    for (let i = 0; i < queue.length; i++) {
+      const a = queue[i];
+      for (const b of outgoing[a]) {
+        rank[b] = Math.max(rank[b], rank[a] + 1);
+        if (--indegree[b] === 0) queue.push(b);
+      }
+    }
+    return new Map(graph.paths.map((p) => [p, rank[ids.get(p)]]));
+  }
+
+  // A bounded, undirected neighborhood is for display only. Directed queries use
+  // the complete graph even when the camera shows a smaller working set.
+  function neighborhood(graph, start, depth = 1, limit = 320, allowed = null) {
+    if (!graph.files.has(start)) return new Set();
+    const seen = new Set([start]),
+      queue = [[start, 0]];
+    for (let i = 0; i < queue.length && seen.size < limit; i++) {
+      const [node, level] = queue[i];
+      if (level >= depth) continue;
+      for (const neighbors of [graph.forward.get(node), graph.reverse.get(node)]) {
+        for (const next of neighbors) {
+          if (seen.size >= limit) break;
+          if (seen.has(next) || (allowed && !allowed.has(next))) continue;
+          seen.add(next);
+          queue.push([next, level + 1]);
+        }
+      }
+    }
+    return seen;
+  }
+
+  function match(file, raw, changes, cycles) {
+    const query = raw.toLowerCase().trim();
+    if (!query) return true;
+    return query.split(/\s+/).every((term) => {
+      const negative = term.startsWith('-') && term.length > 1;
+      const word = negative ? term.slice(1) : term;
+      let pass;
+      if (word === 'is:changed') pass = changes.has(file.path);
+      else if (word === 'is:cycle') pass = cycles.has(file.path);
+      else if (word === 'is:unavailable') pass = file.status !== 'ok';
+      else if (word.startsWith('lang:')) {
+        const lang = word.slice(5);
+        pass =
+          file.language.toLowerCase() ===
+          ({ js: 'javascript', ts: 'typescript', py: 'python' }[lang] ?? lang);
+      } else if (word.startsWith('dir:')) pass = file.module.toLowerCase().includes(word.slice(4));
+      else if (word.startsWith('sym:'))
+        pass = file.symbols.some((s) => s.name.toLowerCase().includes(word.slice(4)));
+      else
+        pass =
+          file.path.toLowerCase().includes(word) ||
+          file.symbols.some((s) => s.name.toLowerCase().includes(word));
+      return pass !== negative;
+    });
+  }
+
+  return {
+    order,
+    key,
+    index,
+    path,
+    cycle,
+    impact,
+    compare,
+    difference,
+    moduleGraph,
+    ranks,
+    neighborhood,
+    match,
+  };
+})();
+if (typeof module !== 'undefined' && module.exports) module.exports = AtlasGraph;
+
+// Pairs keep both locales together when controls change.
+const strings = {
+  bindings: ['Imported → local', '导入名 → 本地名'],
+  callsIn: ['Possible callers', '可能的调用方'],
+  callsOut: ['Possible callees', '可能调用的符号'],
+  nearby: ['Focus neighborhood', '聚焦邻域'],
+  focusedMap: ['Selection and neighbors', '所选文件及邻居'],
+  focusedResult: ['Analysis selection', '分析涉及的文件'],
+  narrowed: [
+    'Only part of the graph is drawn. Analysis uses the full index.',
+    '仅绘制部分图谱，分析仍使用完整索引。',
+  ],
+  diff: ['Diff', '对比'],
+  addedLinks: ['New dependencies', '新增依赖'],
+  deletedLinks: ['Removed dependencies', '移除的依赖'],
+  modifiedLinks: ['Type-only status changed', '仅类型标记变更'],
+  step: ['step', '步'],
+  steps: ['steps', '步'],
+  diffNote: [
+    'Select a link to see the import in its own revision. File changes use Git paths. Dependencies compare resolved pairs.',
+    '点击依赖可在对应版本中查看导入。文件变更按 Git 路径统计，依赖按已解析的文件对比较。',
+  ],
+  diffUnavailable: [
+    'Some source files could not be parsed. Missing evidence may look like a removed dependency.',
+    '部分源文件无法解析，缺失的记录可能表现为依赖移除。',
+  ],
+  unchanged: ['No mapped dependency pairs changed.', '已映射的依赖对没有变化。'],
+  allDependents: ['Dependents across revisions', '两个版本的上游文件'],
+
+  selectedImport: ['Selected import', '已选导入'],
+  viewDependency: ['Open dependency', '查看依赖项'],
+  viewConsumer: ['Open consumer', '查看导入方'],
+  explorer: ['Explorer', '文件树'],
+  inspect: ['Inspector', '详情'],
+  files: ['Files', '文件'],
+  modules: ['Modules', '模块'],
+  links: ['Links', '依赖'],
+  lines: ['Lines', '行数'],
+  imports: ['Imports', '导入'],
+  importedBy: ['Imported by', '被导入'],
+  symbols: ['Symbols', '符号'],
+  calls: ['Calls', '调用'],
+  map: ['Map', '地图'],
+  impact: ['Impact', '影响'],
+  paths: ['Path', '路径'],
+  cycles: ['Cycles', '循环'],
+  cycle: ['Cycle', '循环'],
+  coverage: ['Coverage', '扫描覆盖'],
+  search: ['Find file or symbol', '搜索文件或符号'],
+  filter: ['Filter', '筛选'],
+  changed: ['Changed', '已变更'],
+  changedFiles: ['Changed files', '变更文件'],
+  changes: ['Changes', '变更'],
+  allChanges: ['All changes', '全部变更'],
+  clear: ['Clear', '清除'],
+  close: ['Close', '关闭'],
+  switchLang: ['中文', 'EN'],
+  help: ['Guide & shortcuts', '使用指南和快捷键'],
+  save: ['Save graph JSON', '保存图谱 JSON'],
+  fit: ['Fit map', '适应窗口'],
+  zoomIn: ['Zoom in', '放大'],
+  zoomOut: ['Zoom out', '缩小'],
+  focus: ['Center selection', '定位所选项'],
+  layers: ['Layers', '图层'],
+  showImports: ['Import links', '导入连线'],
+  showTypes: ['Include type-only imports', '计入仅类型导入'],
+  showCalls: ['Inferred calls', '推测调用'],
+  showLabels: ['More file labels', '更多文件名'],
+  inferred: ['Inferred', '推测'],
+  resolved: ['Local imports', '本地导入'],
+  type: ['Type only', '仅类型'],
+  selected: ['Selected', '已选中'],
+  added: ['Added', '新增'],
+  modified: ['Modified', '已修改'],
+  deleted: ['Deleted', '已删除'],
+  working: ['Working tree', '工作区'],
+  before: ['Before', '变更前'],
+  after: ['After', '变更后'],
+  snapshot: ['Snapshot', '快照'],
+  parsed: ['Parsed', '已解析'],
+  unavailable: ['Unavailable', '不可用'],
+  unknown: ['Unknown', '未知'],
+  external: ['External / bare', '外部或裸模块名'],
+  unresolved: ['Unresolved', '未解析'],
+  noImports: ['No imports in this layer.', '此图层无导入。'],
+  noIncoming: ['No mapped importers.', '没有已映射的上游文件。'],
+  noSymbols: ['No indexed definitions.', '没有已索引的定义。'],
+  noCalls: ['No linked call candidates.', '没有关联的候选调用。'],
+  trace: ['Trace impact', '追踪影响'],
+  find: ['Find path', '查找路径'],
+  route: ['Import path', '导入路径'],
+  via: ['Via', '通过'],
+  from: ['From', '起点'],
+  to: ['To', '终点'],
+  swap: ['Swap endpoints', '交换起点与终点'],
+  selectFrom: ['Choose start file', '选择起点文件'],
+  selectTo: ['Choose destination', '选择终点文件'],
+  noPath: ['No directed import path in this snapshot.', '当前快照中没有有向导入路径。'],
+  sameFile: ['Same file. No import steps needed.', '起点和终点相同。'],
+  pathHint: [
+    'Pick a start and destination, or choose two files on the map.',
+    '选择起点和终点，或在地图上依次点击两个文件。',
+  ],
+  pathScope: ['Search uses all mapped files in this snapshot.', '在该快照的全部已映射文件中查找。'],
+  pathInvalid: ['Choose two files from this snapshot.', '请从当前快照中选择两个文件。'],
+  consumers: ['Dependents', '依赖它的文件'],
+  direct: ['Direct', '直接'],
+  indirect: ['Transitive', '间接'],
+  selectedFile: ['One file', '单文件'],
+  impactHint: ['Choose an import consumer to see why it is affected.', '选择一个上游文件，查看影响路径。'],
+  noneAffected: [
+    'No other files import this selection in the mapped graph.',
+    '已映射的图中没有其他文件依赖所选项。',
+  ],
+  noChanges: ['No mapped changes between these commits.', '两次提交之间没有已映射文件的变更。'],
+  impactScope: [
+    'Static reachability through local imports. Runtime impact is unknown.',
+    '仅按本地导入追踪可达性，实际运行时影响未知。',
+  ],
+  new: ['After only', '仅变更后'],
+  lost: ['Before only', '仅变更前'],
+  both: ['Both', '两者均有'],
+  changedRoots: ['Change sources', '变更源'],
+  absent: ['Absent in this snapshot', '当前快照中不存在'],
+  witness: ['Why affected', '影响依据'],
+  noCycles: ['No circular local imports found in this layer.', '当前图层中没有检测到本地循环导入。'],
+  cycleScope: [
+    'Each group is strongly connected. Select a member to trace a closed route.',
+    '每组为一个强连通分量。选择成员即可查看闭合路径。',
+  ],
+  members: ['Members', '成员'],
+  openModule: ['Explore module', '展开模块'],
+  outbound: ['Outgoing', '出向'],
+  inbound: ['Incoming', '入向'],
+  callsFrom: ['Calls from this file', '本文件调用'],
+  callsTo: ['Calls to this file', '调用本文件'],
+  callWarning: [
+    'Name-based candidates only. Excluded from paths, cycles and impact.',
+    '基于名称推测，不计入路径、循环和影响。',
+  ],
+  unlinked: ['Unlinked call sites', '未关联的调用点'],
+  fileScope: ['File scope', '文件作用域'],
+  openFile: ['Open file details', '查看文件详情'],
+  definitions: ['Definitions', '定义'],
+  changedOutside: ['Other changed paths', '其他变更路径'],
+  skipped: ['Omissions', '跳过项目'],
+  note: ['Reading the atlas', '图谱说明'],
+  keyboard: ['Keyboard', '键盘'],
+  orbit: ['Drag to orbit', '拖动旋转'],
+  pan: ['Drag to pan', '拖动平移'],
+  shiftPan: ['Shift + drag to pan', 'Shift + 拖动平移'],
+  scroll: ['Scroll to zoom', '滚轮缩放'],
+  height: ['Height · lines (log)', '高度 · 行数对数'],
+  zoom: ['Zoom', '缩放'],
+  more: ['Show more', '显示更多'],
+  none: ['None', '无'],
+  empty: ['No matching files', '未找到匹配文件'],
+  emptyData: ['No supported files in this snapshot', '当前快照中没有支持的文件'],
+  large: ['Map shows a subset. Search to narrow it.', '地图仅显示部分文件，请搜索以缩小范围。'],
+  hidden: ['Selection filtered out', '已筛掉当前选择'],
+  collapse: ['Collapse folders', '折叠目录'],
+  expand: ['Expand folders', '展开目录'],
+  nameFilter: [
+    'Search paths or symbol names. Combine words, use - to exclude.',
+    '搜索路径或符号。多个词同时匹配，使用 - 排除。',
+  ],
+  layerHint: [
+    'Type-only changes affect every graph analysis. Calls are a visual overlay.',
+    '类型导入开关影响全部图分析，推测调用仅作为视觉叠加。',
+  ],
+  scopeNote: [
+    'Results are limited to the selected source files. Bare imports may resolve through unmodeled aliases.',
+    '仅分析已选源码。裸模块名可能指向未识别的别名。',
+  ],
+  metadata: [
+    'The JSON includes relative paths, symbol names, import metadata and line numbers. Review before sharing.',
+    'JSON 包含相对路径、符号名、导入信息和行号。分享前请检查。',
+  ],
+  reading: [
+    'Each island is a directory. Towers are source files. Click one to inspect it. Import arrows point from consumer to dependency. Switch to 2D for a layered graph.',
+    '岛屿代表目录，塔代表源文件。点击查看详情。箭头从导入方指向依赖项，可切换到二维分层图。',
+  ],
+  readingDelta: [
+    'Impact follows import arrows backwards. In a comparison, before and after are traced separately. Select a dependent to reveal a shortest import chain and its line numbers.',
+    '影响分析沿导入箭头反向追踪。变更前后分别计算。选择上游文件可查看最短导入链及其行号。',
+  ],
+  readingCalls: [
+    'Dashed amber links are possible calls inferred from names and bindings. Some calls, dynamic imports and project-specific aliases cannot be resolved.',
+    '琥珀色虚线表示根据名称和绑定推测的调用。部分调用、动态导入和项目别名无法解析。',
+  ],
+  offline: ['Offline document', '离线文档'],
+  local: ['Local', '本地'],
+  missing: ['Not mapped', '未映射'],
+  ambiguous: ['Ambiguous', '匹配不唯一'],
+  outside: ['Outside root', '项目之外'],
+  redacted: ['Redacted', '已隐藏'],
+  'parse-error': ['Syntax unavailable', '语法不可用'],
+  'too-large': ['File size limit', '文件过大'],
+  budget: ['Byte budget reached', '总字节限额'],
+  binary: ['Binary data', '二进制文件'],
+  encoding: ['Non-UTF-8', '非 UTF-8 编码'],
+  unreadable: ['Unreadable', '不可读'],
+  'syntax-limit': ['Syntax size limit', '语法树超限'],
+  symlinks: ['Links', '符号链接'],
+  ignored: ['Ignored', '已忽略'],
+  filtered: ['Filtered', '已筛除'],
+  invalidPath: ['Invalid paths', '无效路径'],
+  unsupported: ['Other file types', '其他类型'],
+  special: ['Special entries', '特殊项目'],
+  inaccessible: ['Inaccessible', '无法访问'],
+  all: ['All', '全部'],
+  closePanel: ['Close panel', '关闭面板'],
+  back: ['Back', '返回'],
+  diffHint: [
+    'Use the diff command to compare commits. Single-file tracing is available here.',
+    '使用 diff 命令可对比两次提交。当前可追踪任意单文件。',
+  ],
+  noFacts: [
+    'Syntax facts are unavailable. Other files may still refer to this path.',
+    '语法信息不可用，其他文件仍可能引用此路径。',
+  ],
+  pickSource: ['Pick a change source', '选择变更源'],
+  baseMissing: ['No path in this revision', '此版本无路径'],
+  dragKeys: ['Arrow keys pan · Shift + ←/→ rotates', '方向键平移 · Shift + ←/→ 旋转'],
+  quote: ['Import evidence', '导入依据'],
+
+  file: ['File', '文件'],
+  module: ['Module', '模块'],
+  moveFocus: ['Use the file list to select a file.', '使用文件列表选择文件。'],
+
+  active: ['Active', '当前'],
+  example: ['For example', '示例'],
+  selectedImpact: ['Impact source', '影响源'],
+  showBefore: ['Show before', '查看变更前'],
+  showAfter: ['Show after', '查看变更后'],
+};
+let locale = 0;
+const tr = (key) => strings[key]?.[locale] ?? key;
+
+/* Orthographic 3D scene. World units are independent of pixels and device scale. */
+const MAP_COLORS = ['#5bd4f5', '#a78bff', '#f1ad64', '#ec849d', '#65e1b2', '#779bff', '#eda6fa', '#cdde74'];
+const fitRange = (n, low, high) => Math.max(low, Math.min(high, n));
+const shortName = (p) => p?.split('/').pop() || p;
+const tint = (hex, amount) => {
+  const rgb = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+  return (
+    'rgb(' +
+    rgb.map((v) => Math.round(amount < 0 ? v * (1 + amount) : v + (255 - v) * amount)).join(',') +
+    ')'
+  );
+};
+const alpha = (hex, n) =>
+  hex +
+  Math.round(n * 255)
+    .toString(16)
+    .padStart(2, '0');
+const equal = (a, b) => a.x === b.x && a.y === b.y;
+
+class AtlasScene {
+  constructor(canvas, callbacks) {
+    this.canvas = canvas;
+    this.ctx = canvas.getContext('2d');
+    this.callbacks = callbacks;
+    this.w = this.h = 0;
+    this.z = 1;
+    this.yaw = 0.565;
+    this.pitch = 0.735;
+    this.portrait = false;
+    this.pan = { x: 0, y: 0 };
+    this.hits = [];
+    this.points = new Map();
+    this.model = null;
+    this.bind();
+    this.resizeObserver = new ResizeObserver(() => this.resize());
+    this.resizeObserver.observe(canvas);
+    this.resize();
+  }
+
+  resize() {
+    const width = this.canvas.clientWidth,
+      height = this.canvas.clientHeight;
+    if (!width || !height) return;
+    const portrait = width / height < 0.78;
+    if (portrait !== this.portrait) {
+      this.portrait = portrait;
+      this.setDefaultAngles();
+    }
+    this.w = width;
+    this.h = height;
+    this.dpr = Math.min(2, window.devicePixelRatio || 1);
+    this.canvas.width = Math.round(this.w * this.dpr);
+    this.canvas.height = Math.round(this.h * this.dpr);
+    this.ctx.setTransform(this.dpr, 0, 0, this.dpr, 0, 0);
+    if (this.model) this.layout();
+    this.schedule();
+  }
+
+  update(model, reset = false) {
+    const orig = this.model;
+    this.model = model;
+    const relayout = !orig || this.w === 0 || orig.key !== model.key;
+    if (relayout) this.layout();
+    if (reset || relayout) {
+      this.fit();
+      if (model.dim === 2 && this.unit < 0.33) this.focus(model.selected, 0.8);
+    }
+    this.schedule();
+  }
+
+  layout() {
+    const { graph, visible, dim, modules, colors } = this.model;
+    const { groups, connections } = AtlasGraph.moduleGraph(graph, visible);
+    this.nodes = new Map();
+    this.bases = [];
+    this.edges = [...(modules ? connections : graph.edges).values()].filter(
+      (e) => modules || (visible.has(e.from) && visible.has(e.to)),
+    );
+    const rows = [];
+    for (const [dir, paths] of groups) {
+      const pathsWithSizes = paths.map((p) => graph.files.get(p));
+      const lines = pathsWithSizes.reduce((sum, f) => sum + (f.lines || 0), 0);
+      const members = modules ? [dir] : paths;
+      const cols = Math.ceil(Math.sqrt(members.length));
+      const count = Math.ceil(members.length / cols);
+      const base = {
+        id: dir,
+        color: colors.get(dir),
+        members,
+        files: paths,
+        lines,
+        w: modules ? 128 : Math.max(144, cols * 77 + 28),
+        d: modules ? 112 : Math.max(115, count * 75 + 26),
+        cols,
+        count,
+      };
+      this.bases.push(base);
+      for (const key of members) {
+        const file = graph.files.get(key);
+        const size = modules ? lines : file.lines;
+        const label = modules ? dir : shortName(key);
+        const node = {
+          id: key,
+          dir,
+          size,
+          label,
+          color: base.color,
+          count: paths.length,
+          height: modules
+            ? 25 + Math.log2(1 + lines) * 7
+            : size === null
+              ? 12
+              : 13 + Math.log2(size + 1) * 8,
+          width: modules ? 73 : 45,
+        };
+        rows.push(node);
+        this.nodes.set(key, node);
+      }
+    }
+    if (dim === 2) this.layout2D(rows, connections);
+    else this.layout3D(connections);
+    this.measure();
+  }
+
+  layout3D(connections) {
+    if (!this.bases.length) return;
+    const count = this.bases.length;
+    const aspect = this.w / Math.max(1, this.h);
+    const cols = Math.max(1, Math.min(count, Math.round(Math.sqrt(count * fitRange(aspect, 0.62, 1.65)))));
+    const rows = Math.ceil(count / cols);
+    const width = Math.max(...this.bases.map((b) => b.w)) + 65;
+    const depth = Math.max(...this.bases.map((b) => b.d)) + 78;
+    const slots = Array.from({ length: count }, (_, i) => {
+      const r = Math.floor(i / cols),
+        c = i % cols,
+        columns = Math.min(cols, count - r * cols);
+      return { x: (c - (columns - 1) / 2) * width, z: (r - (rows - 1) / 2) * depth };
+    });
+    const cost = (a, b) => Math.hypot(a.x - b.x, a.z - b.z);
+    slots.sort((a, b) => Math.hypot(a.x, a.z) - Math.hypot(b.x, b.z));
+    // Give most connected folders central slots and group their neighbors.
+    const order = new Map(this.bases.map((b) => [b.id, []]));
+    for (const edge of connections.values()) {
+      order.get(edge.from).push({ dir: edge.to, weight: edge.edges.length });
+      order.get(edge.to).push({ dir: edge.from, weight: edge.edges.length });
+    }
+    const weight = new Map([...order].map(([dir, list]) => [dir, list.reduce((n, x) => n + x.weight, 0)]));
+    this.bases.sort((a, b) => weight.get(b.id) - weight.get(a.id) || AtlasGraph.order(a.id, b.id));
+    const placed = new Map();
+    for (const base of this.bases) {
+      const neighbors = order.get(base.id).filter((n) => placed.has(n.dir));
+      const score = (point) =>
+        neighbors.reduce(
+          (s, n) => s + cost(point, placed.get(n.dir)) * n.weight,
+          Math.hypot(point.x, point.z) * 0.45,
+        );
+      let best = 0;
+      for (let i = 1; i < slots.length; i++) if (score(slots[i]) < score(slots[best])) best = i;
+      const slot = slots.splice(best, 1)[0];
+      Object.assign(base, slot);
+      placed.set(base.id, slot);
+      base.members.forEach((id, i) => {
+        const node = this.nodes.get(id),
+          row = Math.floor(i / base.cols);
+        const cols = Math.min(base.cols, base.members.length - row * base.cols);
+        node.x = base.x + ((i % base.cols) - (cols - 1) / 2) * 77;
+        node.z = base.z + (row - (base.count - 1) / 2) * 75;
+      });
+    }
+  }
+
+  layout2D(nodes, connections) {
+    let ranks;
+    if (this.model.modules) {
+      const files = this.bases.map((b) => ({
+        path: b.id,
+        module: b.id,
+        status: 'ok',
+        calls: [],
+        imports: [],
+      }));
+      const index = new Map(files.map((f) => [f.path, f]));
+      for (const { from, to } of connections.values())
+        index.get(from).imports.push({ target: to, resolution: 'local' });
+      ranks = AtlasGraph.ranks(AtlasGraph.index({ files }));
+    } else ranks = AtlasGraph.ranks(this.model.graph);
+    const columns = new Map();
+    for (const node of nodes) {
+      const rank = ranks.get(node.id);
+      if (!columns.has(rank)) columns.set(rank, []);
+      columns.get(rank).push(node);
+    }
+    const sorted = [...columns].sort(([a], [b]) => a - b);
+    sorted.forEach(([, col], i) => {
+      col.sort((a, b) => AtlasGraph.order(a.id, b.id));
+      col.forEach((node, j) => {
+        node.x = 210 * (i - (columns.size - 1) / 2);
+        node.z = 72 * (j - (col.length - 1) / 2);
+      });
+    });
+  }
+
+  raw(x, z, h = 0) {
+    if (this.model.dim === 2) return { x, y: z, depth: z };
+    const s = Math.sin(this.yaw),
+      c = Math.cos(this.yaw);
+    const depth = x * s + z * c;
+    return { x: x * c - z * s, y: depth * Math.sin(this.pitch) - h * Math.cos(this.pitch), depth };
+  }
+
+  project(x, z, h = 0) {
+    const p = this.raw(x, z, h),
+      scale = this.scale;
+    return {
+      x: this.w / 2 + this.pan.x + (p.x - this.midX) * scale,
+      y: this.h / 2 + this.pan.y + (p.y - this.midY) * scale,
+      depth: p.depth,
+    };
+  }
+
+  measure() {
+    if (!this.nodes.size) {
+      this.midX = this.midY = 0;
+      this.unit = 1;
+      return;
+    }
+    let left = Infinity,
+      top = Infinity,
+      right = -Infinity,
+      bottom = -Infinity;
+    const include = (x, z, h) => {
+      const p = this.raw(x, z, h);
+      left = Math.min(left, p.x);
+      right = Math.max(right, p.x);
+      top = Math.min(top, p.y);
+      bottom = Math.max(bottom, p.y);
+    };
+    if (this.model.dim === 3) {
+      for (const b of this.bases)
+        for (const x of [-1, 1])
+          for (const z of [-1, 1]) {
+            include(b.x + (x * b.w) / 2, b.z + (z * b.d) / 2, -10);
+          }
+      for (const n of this.nodes.values()) include(n.x, n.z, n.height + 48);
+    } else {
+      for (const n of this.nodes.values()) {
+        include(n.x - 82, n.z - 22, 0);
+        include(n.x + 82, n.z + 22, 0);
+      }
+    }
+    this.midX = (left + right) * 0.5;
+    this.midY = (top + bottom) * 0.5;
+    const freeW = this.w - Math.min(90, this.w * 0.14);
+    const freeH = this.h - (this.w < 620 ? 168 : 132);
+    this.unit = Math.max(
+      0.006,
+      Math.min(1.55, freeW / (right - left), Math.max(80, freeH) / (bottom - top)),
+    );
+  }
+
+  get scale() {
+    return this.unit * this.z;
+  }
+  setDefaultAngles() {
+    this.yaw = this.portrait ? 0.205 : 0.565;
+    this.pitch = this.portrait ? 0.91 : 0.735;
+  }
+
+  fit(home = false) {
+    if (home) this.setDefaultAngles();
+    this.measure();
+    this.pan = { x: 0, y: this.w < 620 ? -7 : 3 };
+    this.z = 1;
+    this.schedule();
+  }
+
+  zoom(factor, x = this.w / 2, y = this.h / 2) {
+    const z = fitRange(this.z * factor, 0.25, Math.max(12, 3 / this.unit));
+    const ratio = z / this.z;
+    this.pan.x = (this.pan.x + x * -1 + this.w / 2) * ratio + x - this.w / 2;
+    this.pan.y = (this.pan.y - y + this.h / 2) * ratio + y - this.h / 2;
+    this.z = z;
+    this.hideHover();
+    this.schedule();
+  }
+
+  focus(id, minimum = 1) {
+    const node = this.nodes.get(id);
+    if (!node) return;
+    this.z = Math.max(this.z, minimum / this.unit);
+    const p = this.raw(node.x, node.z, node.height / 2);
+    this.pan = { x: (this.midX - p.x) * this.scale, y: (this.midY - p.y) * this.scale };
+    this.schedule();
+  }
+
+  schedule() {
+    if (!this.frame)
+      this.frame = requestAnimationFrame(() => {
+        this.frame = 0;
+        this.draw();
+      });
+  }
+
+  polygon(points, fill, stroke = null, width = 1) {
+    const ctx = this.ctx;
+    ctx.beginPath();
+    ctx.moveTo(points[0].x, points[0].y);
+    for (const p of points.slice(1)) ctx.lineTo(p.x, p.y);
+    ctx.closePath();
+    if (fill) {
+      ctx.fillStyle = fill;
+      ctx.fill();
+    }
+    if (stroke) {
+      ctx.strokeStyle = stroke;
+      ctx.lineWidth = width;
+      ctx.stroke();
+    }
+  }
+
+  line(a, b, color, width = 1) {
+    const c = this.ctx;
+    c.strokeStyle = color;
+    c.lineWidth = width;
+    c.beginPath();
+    c.moveTo(a.x, a.y);
+    c.lineTo(b.x, b.y);
+    c.stroke();
+  }
+
+  circle(x, y, r, fill, stroke = null, width = 1) {
+    const c = this.ctx;
+    c.beginPath();
+    c.arc(x, y, r, 0, Math.PI * 2);
+    if (fill) {
+      c.fillStyle = fill;
+      c.fill();
+    }
+    if (stroke) {
+      c.lineWidth = width;
+      c.strokeStyle = stroke;
+      c.stroke();
+    }
+  }
+
+  rect(x, y, w, h, r, fill, stroke = null, width = 1) {
+    const c = this.ctx;
+    c.beginPath();
+    if (c.roundRect) c.roundRect(x, y, w, h, r);
+    else c.rect(x, y, w, h);
+    if (fill) {
+      c.fillStyle = fill;
+      c.fill();
+    }
+    if (stroke) {
+      c.strokeStyle = stroke;
+      c.lineWidth = width;
+      c.stroke();
+    }
+  }
+
+  grid() {
+    const c = this.ctx;
+    if (this.model.dim === 2) {
+      const step = 22 * fitRange(this.scale, 0.72, 1.7);
+      c.fillStyle = '#42536e66';
+      for (let x = this.pan.x % step; x < this.w; x += step)
+        for (let y = this.pan.y % step; y < this.h; y += step) c.fillRect(x, y, 1.3, 1.3);
+      return;
+    }
+    const center = this.project(0, 0, -20);
+    let gap = 42;
+    while (gap * this.scale < 25) gap *= 2;
+    while (gap * this.scale > 68) gap /= 2;
+    const cx = (this.w / 2 - center.x) / this.scale,
+      cy = (this.h / 2 - center.y) / (this.scale * Math.sin(this.pitch));
+    const x0 = Math.round((cx * Math.cos(this.yaw) + cy * Math.sin(this.yaw)) / gap);
+    const z0 = Math.round((-cx * Math.sin(this.yaw) + cy * Math.cos(this.yaw)) / gap);
+    const span = Math.ceil((this.w + this.h) / (2 * gap * this.scale * Math.sin(this.pitch))) + 2;
+    c.save();
+    for (let i = -span; i <= span; i++) {
+      const x = (x0 + i) * gap,
+        z = (z0 + i) * gap;
+      this.line(
+        this.project(x, (z0 - span) * gap, -20),
+        this.project(x, (z0 + span) * gap, -20),
+        (i + x0) % 5 ? '#36496548' : '#40577360',
+        0.65,
+      );
+      this.line(
+        this.project((x0 - span) * gap, z, -20),
+        this.project((x0 + span) * gap, z, -20),
+        (i + z0) % 5 ? '#36496548' : '#40577360',
+        0.65,
+      );
+    }
+    for (let i = -span; i <= span; i++) {
+      if ((i + x0) % 3) continue;
+      for (let j = -span; j <= span; j++) {
+        if ((j + z0) % 3) continue;
+        const p = this.project((x0 + i) * gap, (z0 + j) * gap, -20);
+        if (p.x >= 0 && p.x <= this.w && p.y >= 0 && p.y <= this.h) {
+          this.line({ x: p.x - 2, y: p.y }, { x: p.x + 2, y: p.y }, '#62779785', 0.85);
+          this.line({ x: p.x, y: p.y - 2 }, { x: p.x, y: p.y + 2 }, '#62779785', 0.85);
+        }
+      }
+    }
+    const shade = c.createRadialGradient(
+      this.w * 0.5,
+      this.h * 0.5,
+      0,
+      this.w * 0.5,
+      this.h * 0.5,
+      Math.hypot(this.w, this.h) * 0.58,
+    );
+    shade.addColorStop(0, '#060a1000');
+    shade.addColorStop(0.55, '#060a1012');
+    shade.addColorStop(1, '#070c14c9');
+    c.fillStyle = shade;
+    c.fillRect(0, 0, this.w, this.h);
+    c.restore();
+  }
+
+  corners(obj, h, w, d, cut = 0) {
+    const a = w / 2,
+      b = d / 2;
+    const offsets = cut
+      ? [
+          [-a + cut, -b],
+          [a - cut, -b],
+          [a, -b + cut],
+          [a, b - cut],
+          [a - cut, b],
+          [-a + cut, b],
+          [-a, b - cut],
+          [-a, -b + cut],
+        ]
+      : [
+          [-a, -b],
+          [a, -b],
+          [a, b],
+          [-a, b],
+        ];
+    return offsets.map(([x, z]) => this.project(obj.x + x, obj.z + z, h));
+  }
+
+  platform(b) {
+    const c = this.ctx,
+      color = b.color;
+    const top = this.corners(b, 0, b.w, b.d, 12),
+      bottom = this.corners(b, -10, b.w, b.d, 12);
+    c.save();
+    c.shadowBlur = 20 * this.scale;
+    c.shadowColor = '#02050bed';
+    c.shadowOffsetY = 13 * this.scale;
+    this.polygon(bottom, '#0b111d', alpha(color, 0.38), 1);
+    c.shadowBlur = 0;
+    c.shadowOffsetY = 0;
+    for (let i = 0; i < top.length; i++) {
+      const j = (i + 1) % top.length;
+      if (top[i].x < top[j].x) continue;
+      this.polygon([top[i], top[j], bottom[j], bottom[i]], tint(color, -0.79), alpha(color, 0.27), 0.8);
+    }
+    this.polygon(top, '#101c2a');
+    this.polygon(top, alpha(color, 0.12), alpha(color, 0.63), 1.2);
+    this.polygon(this.corners(b, 0.5, b.w - 10, b.d - 10, 10), null, alpha(color, 0.22), 0.8);
+    if (this.scale > 0.28) {
+      for (let x = -b.w / 2 + 19; x < b.w / 2 - 10; x += 18)
+        for (let z = -b.d / 2 + 19; z < b.d / 2 - 10; z += 18) {
+          const p = this.project(b.x + x, b.z + z, 0.5);
+          this.circle(p.x, p.y, 0.75 * this.scale, alpha(color, 0.34));
+        }
+      for (const i of [0, 2, 4, 6]) {
+        const p = top[i],
+          q = top[(i + 1) % 8];
+        this.line(
+          p,
+          { x: p.x + (q.x - p.x) * 0.12, y: p.y + (q.y - p.y) * 0.12 },
+          alpha(color, 0.94),
+          1.65,
+        );
+      }
+    }
+    if (!this.model.modules) this.hits.push({ type: 'group', id: b.id, poly: top });
+    c.restore();
+  }
+
+  tower(n) {
+    const c = this.ctx,
+      selected = this.selected(n.id),
+      hover = this.hover === n.id;
+    const high = this.highlight(n.id),
+      weak = this.faded(n.id);
+    const color = n.size === null ? '#788394' : n.color;
+    const w = n.width,
+      h = n.height,
+      s = this.scale;
+    const cap = this.corners(n, h, w, w),
+      foot = this.corners(n, 2, w, w);
+    c.save();
+    if (weak) c.globalAlpha = 0.36;
+    if (high || selected || hover) {
+      c.shadowColor = selected ? '#78ffdc' : color;
+      c.shadowBlur = selected ? 16 : 8;
+      this.polygon(
+        this.corners(n, 1, w + 13, w + 13),
+        alpha(selected ? '#75f2d1' : color, 0.18),
+        selected ? '#84ffdb' : alpha(color, 0.93),
+        selected ? 2 : 1.2,
+      );
+      c.shadowBlur = 0;
+    }
+    this.polygon(foot, '#111f2f', '#0d1422', 2);
+    for (let i = 0; i < 4; i++) {
+      const j = (i + 1) % 4;
+      if (cap[i].x < cap[j].x) continue;
+      const a = cap[i],
+        b = cap[j],
+        d = foot[i],
+        e = foot[j];
+      const surface = [a, b, e, d],
+        shadow = !!(i % 2);
+      const gradient = c.createLinearGradient(a.x, a.y, d.x, d.y);
+      gradient.addColorStop(0, tint(color, shadow ? -0.49 : -0.24));
+      gradient.addColorStop(1, tint(color, shadow ? -0.78 : -0.63));
+      this.polygon(surface, gradient, alpha(color, 0.58), 0.85);
+      this.hits.push({ type: 'node', id: n.id, poly: surface });
+      if (s > 0.28) {
+        for (let y = 9; y < h - 4; y += 10) {
+          const t = y / (h - 2);
+          const left = { x: a.x, y: a.y + (d.y - a.y) * t },
+            right = { x: b.x, y: b.y + (e.y - b.y) * t };
+          this.line(left, right, '#07101f80', Math.max(0.7, s * 1.7));
+          if (s > 0.5)
+            this.line(
+              { x: left.x, y: left.y - 1 },
+              { x: right.x, y: right.y - 1 },
+              alpha(color, 0.52),
+              0.6,
+            );
+        }
+        this.line(a, d, alpha(tint(color, 0.22), 0.62), 0.95);
+      }
+    }
+    const p = n.point;
+    const light = c.createLinearGradient(
+      p.x - (w * s) / 2,
+      p.y - (w * s) / 2,
+      p.x + (w * s) / 2,
+      p.y + (w * s) / 2,
+    );
+    light.addColorStop(0, tint(color, selected || hover ? 0.58 : 0.27));
+    light.addColorStop(1, tint(color, selected ? 0.04 : -0.18));
+    this.polygon(cap, light, selected ? '#edfff9' : tint(color, 0.42), selected ? 1.8 : 1.05);
+    if (s > 0.31 && n.size !== null) {
+      const bars = this.model.modules ? Math.min(5, n.count) : 3;
+      for (let i = 0; i < bars; i++) {
+        const z = n.z - w * 0.19 + i * w * 0.13,
+          x = n.x - w * 0.24;
+        const len = w * [0.42, 0.28, 0.51, 0.38, 0.33][i];
+        this.line(
+          this.project(x, z, h + 0.2),
+          this.project(x + len, z, h + 0.2),
+          alpha(tint(color, -0.67), 0.61),
+          Math.max(1.1, s * 2.8),
+        );
+      }
+    }
+    if (selected) this.polygon(this.corners(n, h + 1, w + 7, w + 7), null, '#9affdd', 1.35);
+    this.hits.push({ type: 'node', id: n.id, poly: cap });
+    if (!this.model.modules && this.model.changes.has(n.id) && s > 0.23) {
+      const dot = cap.reduce((prev, cur) => (cur.x > prev.x ? cur : prev));
+      const state = this.model.changes.get(n.id);
+      this.circle(
+        dot.x,
+        dot.y,
+        fitRange(s * 4, 3, 5.5),
+        state === 'modified' ? '#ffbd76' : state === 'deleted' ? '#ff8e99' : '#67f6be',
+        '#0c131c',
+        1.6,
+      );
+    }
+    c.restore();
+  }
+
+  selected(id) {
+    return this.model.selected === id;
+  }
+  highlight(id) {
+    return this.model.marked.has(id) || this.hover === id || this.selected(id);
+  }
+  faded(id) {
+    return this.model.dimOthers && !this.highlight(id);
+  }
+
+  labelWidth(text, size = 12) {
+    this.ctx.font = '550 ' + size + 'px Arial, sans-serif';
+    return this.ctx.measureText(text).width;
+  }
+
+  trim(text, limit, size) {
+    if (this.labelWidth(text, size) <= limit) return text;
+    let end = text.length;
+    while (end > 2 && this.labelWidth('…' + text.slice(-end), size) > limit) end--;
+    return '…' + text.slice(-end);
+  }
+
+  placeLabel(id, type, text, x, y, color, priority = false, count = null) {
+    const c = this.ctx;
+    const group = type === 'group',
+      active = type === 'node' && this.selected(id);
+    if (this.portrait && group) count = null;
+    const size = group ? (this.portrait ? 11 : 12) : active ? 12 : 11;
+    const title = this.trim(text, Math.min(144, this.w * 0.39), size);
+    const number = count === null ? '' : '  ' + count;
+    const width = this.labelWidth(title, size) + this.labelWidth(number, 10) + (group ? 32 : 18);
+    const height = group ? 24 : 23;
+    const left = fitRange(x - width / 2, 4, this.w - width - 4),
+      center = left + width / 2;
+    if (x < -20 || x > this.w + 20 || y < -25 || y > this.h + 25) return;
+    const candidates = [0, -height - 3, height + 3, -height * 2 - 6];
+    let chosen = null;
+    for (const dy of candidates) {
+      const top = y - height / 2 + dy;
+      const rect = { x: left, y: top, w: width, h: height };
+      if (top < 1 || top + height > this.h - 2) continue;
+      if (
+        !this.taken.some(
+          (r) =>
+            r.x < rect.x + width + 3 &&
+            r.x + r.w > rect.x - 3 &&
+            r.y < rect.y + height + 2 &&
+            r.y + r.h > rect.y - 2,
+        )
+      ) {
+        chosen = rect;
+        break;
+      }
+    }
+    if (!chosen && !priority) return;
+    const rect = chosen || {
+      x: left,
+      y: fitRange(y - height / 2, 1, this.h - height - 2),
+      w: width,
+      h: height,
+    };
+    const top = rect.y;
+    this.taken.push(rect);
+    c.save();
+    c.shadowColor = '#02071099';
+    c.shadowBlur = 8;
+    c.shadowOffsetY = 3;
+    this.rect(
+      left,
+      top,
+      width,
+      height,
+      6,
+      active ? '#162f31' : '#0f1926f5',
+      active ? '#83efd0' : alpha(color, group ? 0.58 : 0.48),
+      1,
+    );
+    c.shadowBlur = 0;
+    c.shadowOffsetY = 0;
+    c.textBaseline = 'middle';
+    if (group) {
+      this.rect(left + 9, top + 9, 7, 7, 2, color);
+      c.fillStyle = '#e3ebf6';
+    } else c.fillStyle = active ? '#97ffdf' : '#e9eff8';
+    c.font = (group || active ? '600 ' : '500 ') + size + 'px Arial, sans-serif';
+    c.fillText(title, left + (group ? 21 : 9), top + height / 2 + 0.7);
+    if (number) {
+      c.fillStyle = color;
+      c.font = '10px monospace';
+      c.textAlign = 'right';
+      c.fillText(number.trim(), center + width / 2 - 8, top + height / 2 + 0.5);
+    }
+    this.hits.push({ type, id, rect });
+    c.restore();
+  }
+
+  labels(nodes) {
+    const m = this.model,
+      s = this.scale;
+    this.taken = [
+      { x: 0, y: 0, w: 180, h: 58 },
+      { x: this.w - 112, y: 0, w: 112, h: 58 },
+      { x: this.w - 62, y: this.h - 172, w: 62, h: 172 },
+    ];
+    const visible = nodes.filter((n) => this.onScreen(n.point, 60));
+    const dense = visible.length > Math.max(10, (this.w * this.h) / 15300);
+    const tag = (n) => {
+      const p = n.point,
+        offset = Math.max(18, n.width * 0.41 * s + 13);
+      if (p.y > offset + 10) {
+        this.line({ x: p.x, y: p.y - offset + 10 }, { x: p.x, y: p.y }, '#b3d4e6b0', 1);
+        this.circle(p.x, p.y, 2.6, '#bbffe8', '#0c181f', 1);
+      }
+      this.placeLabel(
+        n.id,
+        'node',
+        n.label,
+        p.x,
+        p.y - offset,
+        n.color,
+        this.selected(n.id) || this.hover === n.id,
+        m.modules ? n.count : null,
+      );
+    };
+    for (const n of visible) if (this.selected(n.id) || n.id === this.hover) tag(n);
+    if (!m.modules) {
+      for (const b of this.bases) {
+        const p = this.project(b.x, b.z, -10);
+        const front = this.corners(b, -10, b.w, b.d).reduce((u, v) => (v.y > u.y ? v : u));
+        const x = p.x * 0.36 + front.x * 0.64;
+        if ((s > 0.18 || b.members.includes(m.selected)) && this.onScreen(front, 35))
+          this.placeLabel(b.id, 'group', b.id, x, front.y + 10, b.color, false, b.files.length);
+      }
+    }
+    for (const n of visible) {
+      if (this.selected(n.id) || this.hover === n.id) continue;
+      if (
+        (m.modules && (!dense || m.marked.has(n.id))) ||
+        m.labels ||
+        s > 1.37 ||
+        (m.dimOthers && this.highlight(n.id) && (!dense || m.routeNodes.has(n.id))) ||
+        visible.length < 7
+      )
+        tag(n);
+    }
+  }
+
+  node2D(n) {
+    const c = this.ctx,
+      s = this.scale,
+      p = n.point;
+    const w = 153 * s,
+      h = 43 * s,
+      x = p.x - w / 2,
+      y = p.y - h / 2;
+    const active = this.selected(n.id),
+      high = this.highlight(n.id);
+    const color = n.color;
+    c.save();
+    c.globalAlpha = this.faded(n.id) ? 0.38 : 1;
+    if (active) {
+      c.shadowColor = '#6affce55';
+      c.shadowBlur = 17;
+    }
+    this.rect(
+      x,
+      y,
+      w,
+      h,
+      7 * s,
+      active ? '#173b37' : '#15202f',
+      active ? '#83ffe0' : alpha(color, high ? 0.9 : 0.5),
+      active ? 1.8 : 1,
+    );
+    c.shadowBlur = 0;
+    this.rect(x + 6 * s, y + 7 * s, 3 * s, h - 14 * s, s, color);
+    if (s > 0.39) {
+      c.fillStyle = active ? '#b5ffe8' : '#e5edf9';
+      c.textBaseline = 'middle';
+      const titleSize = Math.max(9, 13 * s);
+      const title = this.trim(n.label, 124 * s, titleSize);
+      c.font = '600 ' + titleSize + 'px Arial,sans-serif';
+      c.fillText(title, x + 16 * s, y + 15 * s);
+      c.fillStyle = '#a1b2ca';
+      const detail = this.model.modules ? n.count + ' ' + tr('files') : n.dir;
+      const subSize = Math.max(8, 11 * s);
+      const sub = this.trim(detail, 123 * s, subSize);
+      c.font = subSize + 'px Arial,sans-serif';
+      c.fillText(sub, x + 16 * s, y + 30 * s);
+      if (!this.model.modules && this.model.changes.has(n.id)) {
+        const change = this.model.changes.get(n.id);
+        this.circle(
+          x + w - 9 * s,
+          y + 10 * s,
+          3 * s,
+          change === 'modified' ? '#ffbd76' : change === 'deleted' ? '#ff8e99' : '#7aeecd',
+        );
+      }
+    }
+    this.hits.push({ type: 'node', id: n.id, rect: { x, y, w, h } });
+    c.restore();
+  }
+
+  edge(edge, call = false) {
+    const m = this.model,
+      c = this.ctx,
+      s = this.scale;
+    const source = this.nodes.get(edge.from),
+      target = this.nodes.get(edge.to);
+    if (!source || !target) return;
+    const a = { ...source.point },
+      b = { ...target.point };
+    const id = AtlasGraph.key(edge.from, edge.to);
+    const proof = m.proof.has(id),
+      attached = this.selected(edge.from) || this.selected(edge.to);
+    const hover = edge.from === this.hover || edge.to === this.hover;
+    const focused = proof || hover || attached;
+    const muted = m.dimOthers && !proof;
+    const color = call
+      ? '#ffbc70'
+      : proof
+        ? m.removed
+          ? '#ff93aa'
+          : '#95ffda'
+        : focused
+          ? '#73efd1'
+          : '#8eadd1';
+    const strong = call || focused;
+    const opacity = muted ? 0.075 : proof ? 0.99 : focused ? 0.94 : call ? 0.75 : 0.37;
+    const size = fitRange(s, 0.6, 1.6);
+    const weight = (strong ? 1.9 : 1.1) * size;
+    let u, v;
+    if (edge.from === edge.to) {
+      if (m.dim === 2) {
+        a.x += 55 * s;
+        b.x += 70 * s;
+      }
+      u = { x: a.x - 40 * s, y: a.y - 80 * s };
+      v = { x: b.x + 59 * s, y: b.y - 80 * s };
+    } else if (m.dim === 2) {
+      const dir = Math.sign(b.x - a.x);
+      if (!dir) {
+        a.x += 76 * s;
+        b.x += 76 * s;
+        u = { x: a.x + 36 * s, y: a.y };
+        v = { x: b.x + 36 * s, y: b.y };
+      } else {
+        a.x += dir * 76 * s;
+        b.x -= dir * 76 * s;
+        const offset = call ? 12 * s : 0;
+        u = { x: (a.x + b.x) / 2, y: a.y - offset };
+        v = { x: u.x, y: b.y - offset };
+      }
+    } else {
+      const dx = b.x - a.x,
+        dy = b.y - a.y,
+        dist = Math.max(1, Math.hypot(dx, dy));
+      const lift = fitRange(dist * 0.34, 20 * s, 108 * s) + (call ? 28 * s : 0);
+      const bend = (edge.from < edge.to ? 1 : -1) * 12 * s;
+      u = { x: a.x + dx * 0.26 + bend, y: a.y - lift };
+      v = { x: a.x + dx * 0.74 + bend, y: b.y - lift };
+    }
+    if (
+      Math.max(a.x, b.x, u.x, v.x) < 0 ||
+      Math.min(a.x, b.x, u.x, v.x) > this.w ||
+      Math.max(a.y, b.y, u.y, v.y) < 0 ||
+      Math.min(a.y, b.y, u.y, v.y) > this.h
+    )
+      return;
+    c.save();
+    c.globalAlpha = opacity;
+    c.lineCap = 'round';
+    c.beginPath();
+    c.moveTo(a.x, a.y);
+    c.bezierCurveTo(u.x, u.y, v.x, v.y, b.x, b.y);
+    if (strong) {
+      c.strokeStyle = '#09121ccc';
+      c.lineWidth = weight + 2.3;
+      c.stroke();
+    }
+    c.strokeStyle = color;
+    c.lineWidth = weight;
+    if (call) c.setLineDash([6 * size, 5 * size]);
+    else if (edge.typeOnly) c.setLineDash([1.3 * size, 4 * size]);
+    if (strong && m.dim === 3) {
+      c.shadowColor = alpha(color, 0.7);
+      c.shadowBlur = 5;
+    }
+    c.stroke();
+    c.setLineDash([]);
+    c.shadowBlur = 0;
+    const at = (t) => {
+      const k = 1 - t;
+      return {
+        x: k * k * k * a.x + 3 * k * k * t * u.x + 3 * k * t * t * v.x + t * t * t * b.x,
+        y: k * k * k * a.y + 3 * k * k * t * u.y + 3 * k * t * t * v.y + t * t * t * b.y,
+      };
+    };
+    const t = m.dim === 2 ? 0.89 : 0.64,
+      tip = at(t),
+      tail = at(t - 0.035);
+    const angle = Math.atan2(tip.y - tail.y, tip.x - tail.x),
+      arrow = (strong ? 8 : 6) * size;
+    const side = (sign) => ({
+      x: tip.x - arrow * Math.cos(angle + 0.42 * sign),
+      y: tip.y - arrow * Math.sin(angle + 0.42 * sign),
+    });
+    this.polygon([tip, side(1), side(-1)], color);
+    if (strong && m.dim === 3) {
+      this.circle(a.x, a.y, 2.8 * size, '#123647', color, 1.4);
+      this.circle(b.x, b.y, 3 * size, color, '#11202c', 1.2);
+    }
+    c.restore();
+  }
+
+  onScreen(p, pad) {
+    return p.x > -pad && p.x < this.w + pad && p.y > -pad && p.y < this.h + pad;
+  }
+
+  draw() {
+    if (!this.model || !this.w || !this.h) return;
+    const c = this.ctx,
+      m = this.model;
+    c.clearRect(0, 0, this.w, this.h);
+    this.hits = [];
+    this.grid();
+    this.callbacks.zoom(Math.round(this.z * 100));
+    if (!this.nodes.size) return;
+    const list = [...this.nodes.values()];
+    for (const node of list) node.point = this.project(node.x, node.z, node.height);
+    list.sort((a, b) => a.point.depth - b.point.depth);
+    if (m.dim === 3) {
+      for (const b of this.bases) {
+        if (this.onScreen(this.project(b.x, b.z), Math.hypot(b.w, b.d) * this.scale)) this.platform(b);
+      }
+      for (const n of list) if (this.onScreen(n.point, (n.height + n.width) * this.scale)) this.tower(n);
+    }
+    if (m.imports) {
+      const priority = [];
+      let shown = 0;
+      for (const edge of this.edges) {
+        if (
+          m.proof.has(AtlasGraph.key(edge.from, edge.to)) ||
+          this.selected(edge.from) ||
+          this.selected(edge.to) ||
+          this.hover === edge.from ||
+          this.hover === edge.to
+        )
+          priority.push(edge);
+        else if (shown++ < 1000) this.edge(edge);
+      }
+      for (const edge of priority) this.edge(edge);
+    }
+    if (m.calls) for (const edge of m.callEdges) this.edge(edge, true);
+    if (m.dim === 2) {
+      for (const n of list) if (this.onScreen(n.point, 95 * this.scale)) this.node2D(n);
+    } else this.labels(list);
+  }
+
+  hit(x, y) {
+    for (let i = this.hits.length - 1; i >= 0; i--) {
+      const hit = this.hits[i],
+        r = hit.rect;
+      if (r) {
+        if (x >= r.x && x <= r.x + r.w && y >= r.y && y <= r.y + r.h) return hit;
+        continue;
+      }
+      let inside = false;
+      const ps = hit.poly;
+      for (let j = 0, k = ps.length - 1; j < ps.length; k = j++) {
+        const a = ps[j],
+          b = ps[k];
+        if (a.y > y !== b.y > y && x < ((b.x - a.x) * (y - a.y)) / (b.y - a.y) + a.x) inside = !inside;
+      }
+      if (inside) return hit;
+    }
+    return null;
+  }
+
+  hideHover() {
+    if (this.hover) {
+      this.hover = null;
+      this.schedule();
+    }
+    this.canvas.style.cursor = 'grab';
+    this.callbacks.hover(null);
+  }
+
+  bind() {
+    const el = this.canvas;
+    const position = (e) => {
+      const r = el.getBoundingClientRect();
+      return { x: e.clientX - r.left, y: e.clientY - r.top };
+    };
+    const fingers = () => {
+      const [a, b] = this.points.values();
+      return {
+        x: (a.x + b.x) / 2,
+        y: (a.y + b.y) / 2,
+        dist: Math.max(1, Math.hypot(b.x - a.x, b.y - a.y)),
+      };
+    };
+    el.addEventListener('pointerdown', (e) => {
+      if (e.button !== 0 && e.button !== 1) return;
+      this.hideHover();
+      el.setPointerCapture(e.pointerId);
+      const point = position(e);
+      this.points.set(e.pointerId, point);
+      if (this.points.size === 1) {
+        this.start = point;
+        this.dragged = false;
+        this.panMode = e.shiftKey || e.button === 1 || this.model.dim === 2;
+      } else this.dragged = true;
+      el.style.cursor = 'grabbing';
+    });
+    el.addEventListener('pointermove', (e) => {
+      const point = position(e);
+      if (!this.points.has(e.pointerId)) {
+        if (this.points.size || e.pointerType === 'touch') return;
+        const hit = this.hit(point.x, point.y);
+        if (this.hover !== hit?.id) {
+          this.hover = hit?.id;
+          this.schedule();
+        }
+        el.style.cursor = hit ? 'pointer' : 'grab';
+        this.callbacks.hover(hit, point);
+        return;
+      }
+      const prev = this.points.get(e.pointerId);
+      if (equal(prev, point)) return;
+      if (this.points.size > 1) {
+        const before = fingers();
+        this.points.set(e.pointerId, point);
+        const now = fingers();
+        this.zoom(now.dist / before.dist, before.x, before.y);
+        this.pan.x += now.x - before.x;
+        this.pan.y += now.y - before.y;
+      } else {
+        if (!this.dragged && Math.hypot(point.x - this.start.x, point.y - this.start.y) < 4) return;
+        this.dragged = true;
+        this.points.set(e.pointerId, point);
+        const dx = point.x - prev.x,
+          dy = point.y - prev.y;
+        if (this.panMode) {
+          this.pan.x += dx;
+          this.pan.y += dy;
+        } else {
+          this.yaw += dx * 0.006;
+          this.pitch = fitRange(this.pitch + dy * 0.004, 0.28, 1.45);
+          this.measure();
+        }
+      }
+      this.schedule();
+    });
+    el.addEventListener('pointerup', (e) => {
+      if (!this.points.delete(e.pointerId)) return;
+      el.style.cursor = 'grab';
+      const p = position(e),
+        hit = this.hit(p.x, p.y);
+      if (!this.dragged && !this.points.size && hit) this.callbacks.select(hit);
+    });
+    el.addEventListener('pointercancel', (e) => {
+      this.points.delete(e.pointerId);
+      this.dragged = true;
+      this.hideHover();
+    });
+    el.addEventListener('pointerleave', () => this.hideHover());
+    el.addEventListener(
+      'wheel',
+      (e) => {
+        e.preventDefault();
+        const p = position(e);
+        this.zoom(Math.exp(-fitRange(e.deltaY * (e.deltaMode ? 16 : 1) * 0.00135, -0.42, 0.42)), p.x, p.y);
+      },
+      { passive: false },
+    );
+    el.addEventListener('keydown', (e) => {
+      if (!['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].includes(e.key)) return;
+      e.preventDefault();
+      const dx = e.key === 'ArrowLeft' ? -1 : e.key === 'ArrowRight' ? 1 : 0;
+      const dy = e.key === 'ArrowUp' ? -1 : e.key === 'ArrowDown' ? 1 : 0;
+      if (e.shiftKey && this.model.dim === 3) {
+        this.yaw += dx * 0.12;
+        this.pitch = fitRange(this.pitch + dy * 0.08, 0.28, 1.45);
+        this.measure();
+      } else {
+        this.pan.x += dx * 35;
+        this.pan.y += dy * 35;
+      }
+      this.schedule();
+    });
+  }
+}
+
+/* DOM is built with text nodes. No metadata is interpreted as markup. */
+const $ = (id) => document.getElementById(id);
+const data = JSON.parse($('metadata').textContent);
+const G = AtlasGraph;
+const paths = {
+  diff: 'M5 3h10l4 4v14H5z M9 9h6 M12 6v6 M9 16h6',
+  tree: 'M4 4h6l2 3h8v12H4z M7 11h10 M7 15h7',
+  repo: 'M6 3h13v18H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z M4 17h15 M8 3v14',
+  branch: 'M6 3v12a3 3 0 1 0 0 6 3 3 0 0 0 0-6 M18 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6 M18 9v1c0 5-12 2-12 7',
+  down: 'm6 9 6 6 6-6',
+  right: 'm9 6 6 6-6 6',
+  left: 'm15 6-6 6 6 6',
+  arrow: 'M4 12h16m-6-6 6 6-6 6',
+  in: 'M19 5 5 19m0-9v9h9',
+  out: 'M5 19 19 5M10 5h9v9',
+  help: 'M12 2a10 10 0 1 0 0 20 10 10 0 1 0 0-20 M9 9a3 3 0 1 1 5 2c-1 1-2 1-2 3 M12 17h.1',
+  info: 'M12 2a10 10 0 1 0 0 20 10 10 0 1 0 0-20 M12 11v6 M12 7h.1',
+  download: 'M12 3v12m-5-5 5 5 5-5 M4 15v5h16v-5',
+  folder: 'M3 6a2 2 0 0 1 2-2h5l2.5 3H19a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z',
+  collapse: 'M9 3h11v11 M4 8h12v12H4z M8 14h4',
+  expand: 'M9 3h11v11 M4 8h12v12H4z M8 14h4 M10 12v4',
+  search: 'M10 3a7 7 0 1 0 0 14 7 7 0 1 0 0-14 M15 15l6 6',
+  filter: 'M3 6h10m4 0h4 M3 12h4m4 0h10 M3 18h10m4 0h4 M13 4v4 M7 10v4 M17 16v4',
+  check: 'M12 2a10 10 0 1 0 0 20 10 10 0 1 0 0-20 m-5 10 3 3 7-7',
+  warn: 'M12 3 2 20h20L12 3z M12 9v4 M12 16h.1',
+  map: 'm3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z M9 3v15 M15 6v15',
+  impact:
+    'M12 9a3 3 0 1 0 0 6 3 3 0 1 0 0-6 M7 7a7 7 0 0 0 0 10 M17 7a7 7 0 0 1 0 10 M4 4a11 11 0 0 0 0 16 M20 4a11 11 0 0 1 0 16',
+  paths:
+    'M6 4a2 2 0 1 0 0 4 2 2 0 1 0 0-4 M18 16a2 2 0 1 0 0 4 2 2 0 1 0 0-4 M8 6h9a3 3 0 0 1 0 6H7a3 3 0 0 0 0 6h9',
+  cycles: 'M20 10a8 8 0 0 0-14-4L3 9 M3 4v5h5 M4 14a8 8 0 0 0 14 4l3-3 M21 20v-5h-5',
+  cube: 'm12 2 9 5v10l-9 5-9-5V7z M3 7l9 5 9-5 M12 12v10',
+  flat: 'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
+  layers: 'm12 3 10 5-10 5L2 8z M2 12l10 5 10-5 M2 16l10 5 10-5',
+  file: 'M5 3h9l5 5v13H5z M14 3v6h5 M9 13h6 M9 17h4',
+  fit: 'M3 9V3h6 M15 3h6v6 M3 15v6h6 M15 21h6v-6',
+  plus: 'M5 12h14 M12 5v14',
+  minus: 'M5 12h14',
+  close: 'M6 6l12 12M6 18 18 6',
+  focus: 'M12 4a8 8 0 1 0 0 16 8 8 0 1 0 0-16 M12 1v6 M1 12h6 M17 12h6 M12 17v6',
+  panel: 'M3 4h18v16H3z M14 4v16 M17 8h1 M17 12h1',
+  links: 'M10 7l3-3a5 5 0 0 1 7 7l-3 3 M7 10l-3 3a5 5 0 0 0 7 7l3-3 M8 16l8-8',
+  swap: 'M3 7h17l-4-4 M21 17H4l4 4',
+  clock: 'M12 2a10 10 0 1 0 0 20 10 10 0 1 0 0-20 M12 6v6l4 2',
+  metric: 'M5 19v-7 M12 19V4 M19 19V8',
+  back: 'M4 12h16 M10 6l-6 6 6 6',
+  code: 'm8 7-5 5 5 5 M16 7l5 5-5 5 M14 4l-4 16',
+  dot: 'M12 6a6 6 0 1 0 0 12 6 6 0 0 0 0-12',
+};
+
+function node(tag, cls, ...children) {
+  const el = document.createElement(tag);
+  if (cls) el.className = cls;
+  for (const item of children.flat()) {
+    if (item == null || item === false) continue;
+    el.append(item instanceof Node ? item : document.createTextNode(String(item)));
+  }
+  return el;
+}
+const div = (cls, ...ch) => node('div', cls, ...ch);
+const span = (cls, ...ch) => node('span', cls, ...ch);
+const spacer = () => span('spacer');
+const fine = (key, cls = '') => node('p', 'fine ' + cls, tr(key));
+const tag = (key, cls = '') => span('tag ' + cls, tr(key));
+const section = (...items) => node('section', 'section', ...items);
+const notice = (key, warn = false) =>
+  div('notice' + (warn ? ' warn' : ''), icon(warn ? 'warn' : 'info'), span('', tr(key)));
+function icon(name) {
+  const ns = 'http://www.w3.org/2000/svg',
+    svg = document.createElementNS(ns, 'svg');
+  const path = document.createElementNS(ns, 'path');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('class', 'icon');
+  svg.setAttribute('aria-hidden', 'true');
+  path.setAttribute('d', paths[name] || paths.info);
+  svg.append(path);
+  return svg;
+}
+function label(el, text) {
+  el.title = text;
+  el.setAttribute('aria-label', text);
+  return el;
+}
+function button(cls, action, ...items) {
+  const b = node('button', cls, ...items);
+  b.type = 'button';
+  b.addEventListener('click', action);
+  return b;
+}
+const action = (key, glyph, fn, cls = 'icon-button') => label(button(cls, fn, icon(glyph)), tr(key));
+function active(b, state) {
+  b.classList.toggle('active', state);
+  b.setAttribute('aria-pressed', String(state));
+  return b;
+}
+function setButton(id, key, glyph, onClick, show = false) {
+  const b = label($(id), tr(key));
+  b.replaceChildren(icon(glyph));
+  if (show) b.append(tr(key));
+  b.onclick = onClick;
+  return b;
+}
+function heading(title, count = null, glyph = null) {
+  return node(
+    'h3',
+    'subheading',
+    glyph ? icon(glyph) : null,
+    tr(title),
+    count !== null ? span('muted', count) : null,
+  );
+}
+const stats = (...pairs) =>
+  div(
+    'stats',
+    pairs.map(([key, val]) => div('stat', node('b', '', val), span('', tr(key)))),
+  );
+function list(items, row, empty = null, limit = 60) {
+  const box = div('list');
+  let end = 0;
+  if (!items.length && empty) return fine(empty);
+  function more() {
+    const chunk = items.slice(end, end + limit);
+    end += chunk.length;
+    box.append(...chunk.map((item, i) => row(item, end - chunk.length + i)));
+    if (items.length > end)
+      box.append(
+        button(
+          'secondary',
+          (e) => {
+            e.currentTarget.remove();
+            more();
+          },
+          tr('more'),
+          ' · ',
+          items.length - end,
+        ),
+      );
+  }
+  more();
+  return box;
+}
+function tile(file, cls = '') {
+  const text = { TypeScript: 'TS', JavaScript: 'JS', Python: 'PY' }[file.language] || '?';
+  return span('lang ' + file.language + ' ' + cls, text);
+}
+const full = (s, cls = '') => {
+  const el = span('ellipsis ' + cls, s);
+  el.title = s;
+  return el;
+};
+const stack = (a, b = '') =>
+  span('stack', node('b', 'ellipsis', a), b ? node('small', 'ellipsis', b) : null);
+const changes = new Map((data.changes || []).map((c) => [c.path, c.status]));
+const allPaths = new Map([...(data.base?.files || []), ...data.head.files].map((f) => [f.path, f]));
+const palette = new Map(
+  [...new Set([...allPaths.values()].map((f) => f.module))]
+    .sort(G.order)
+    .map((d, i) => [d, MAP_COLORS[i % MAP_COLORS.length]]),
+);
+const compact = () => window.matchMedia('(max-width:720px)').matches;
+const treeOverlay = () => window.matchMedia('(max-width:960px)').matches;
+
+let base = G.index(data.base),
+  head = G.index(data.head),
+  graph = head;
+let selected = null,
+  level = graph.paths.length > 320 ? 'modules' : 'files',
+  dim = 3,
+  mode = 'map',
+  tab = 'imports';
+let query = '',
+  scopedDir = null,
+  matches = [],
+  seeds = [],
+  witness = null,
+  pathStart = '',
+  pathEnd = '',
+  pathError = false;
+let groupIndex = 0,
+  route = null,
+  comparison = null,
+  cycleFiles = new Set();
+let selectionHistory = [],
+  expanded = new Set(),
+  scene,
+  searchTimeout,
+  isMenu = false;
+const layers = { imports: true, types: true, calls: false, labels: false, nearby: false };
+let delta = G.difference(base, head),
+  deltaPair = null,
+  allSources = false;
+let symbolFocus = null;
+const symbolMatch = (p, c) =>
+  !symbolFocus ||
+  (p === selected && c.from === symbolFocus.index) ||
+  (c.target === selected && c.to === symbolFocus.index);
+const stepCount = (n) => n + ' ' + tr(n === 1 ? 'step' : 'steps');
+const selectedDir = () => graph.files.get(selected)?.module;
+const visibleKey = () => (level === 'modules' ? selectedDir() : selected);
+const currentRev = () => (graph === head ? 'after' : 'before');
+const currentImpact = () => (graph === head ? comparison?.after : comparison?.before);
+
+function principal() {
+  let best = null,
+    bestScore = -1;
+  for (const p of graph.paths) {
+    const score = graph.forward.get(p).length * 1.2 + graph.reverse.get(p).length;
+    if (score > bestScore) {
+      bestScore = score;
+      best = p;
+    }
+  }
+  return best;
+}
+function useGraph(g, reset = false) {
+  graph = g;
+  cycleFiles = new Set(graph.cycles.flat());
+  if (reset || !graph.files.has(selected)) selected = principal();
+  if (graph.modules.size <= 30 && graph.paths.length <= 320) expanded = new Set(graph.modules.keys());
+  if (selected) expanded.add(selectedDir());
+  if (!graph.files.has(pathStart)) pathStart = '';
+  if (!graph.files.has(pathEnd)) pathEnd = '';
+  groupIndex = 0;
+  pathError = false;
+}
+function revision(g) {
+  if (!g || g === graph) return;
+  useGraph(g);
+  selectionHistory = [];
+  deltaPair = null;
+  if (mode === 'impact' && !witness && !allSources && graph.files.has(seeds[0])) selected = seeds[0];
+  refresh(true);
+}
+function setLayer(key, value) {
+  layers[key] = value;
+  if (key === 'types') {
+    const before = graph === base;
+    base = G.index(data.base, value);
+    head = G.index(data.head, value);
+    useGraph(before ? base : head);
+    delta = G.difference(base, head);
+    deltaPair = null;
+  }
+  refresh(false);
+}
+function clearQuery() {
+  clearTimeout(searchTimeout);
+  query = '';
+  scopedDir = null;
+  $('filter').value = '';
+}
+function drawer(which = null) {
+  document.body.classList.toggle('show-details', which === 'details' && compact());
+  document.body.classList.toggle('show-tree', which === 'tree' && treeOverlay());
+  $('scrim').hidden =
+    !document.body.classList.contains('show-details') && !document.body.classList.contains('show-tree');
+}
+function reveal() {
+  requestAnimationFrame(() => $('tree').querySelector('.active')?.scrollIntoView({ block: 'nearest' }));
+}
+function selectFile(p, opts = {}) {
+  if (!graph.files.has(p)) {
+    if (base?.files.has(p)) useGraph(base);
+    else if (head.files.has(p)) useGraph(head);
+    else return;
+  }
+  if (opts.remember !== false && selected && selected !== p && graph.files.has(selected)) {
+    selectionHistory.push(selected);
+    if (selectionHistory.length > 40) selectionHistory.shift();
+  }
+  selected = p;
+  expanded.add(selectedDir());
+  symbolFocus = opts.symbol == null ? null : { path: p, index: opts.symbol, revision: currentRev() };
+  if (opts.preserve !== true) {
+    mode = 'map';
+    level = 'files';
+    tab = opts.tab || 'imports';
+    witness = null;
+  }
+  if (query && !matches.includes(p)) clearQuery();
+  refresh(false);
+  if (opts.focus) scene.focus(visibleKey(), 0.92);
+  reveal();
+  drawer(opts.panel === false ? null : 'details');
+  $('announce').textContent = p;
+}
+function showModule(dir, open = false) {
+  selected = graph.modules.get(dir)?.[0];
+  mode = 'map';
+  level = open ? 'files' : 'modules';
+  if (open) {
+    expanded.add(dir);
+    clearQuery();
+    scopedDir = dir;
+    query = 'dir:' + dir;
+    $('filter').value = query;
+  }
+  refresh(true);
+  drawer(open ? null : 'details');
+}
+function chooseLevel(next) {
+  level = next;
+  if (next === 'modules') mode = 'map';
+  refresh(true);
+}
+function chooseMode(next) {
+  mode = next;
+  tab = 'imports';
+  witness = null;
+  if (next !== 'map') {
+    level = 'files';
+    clearQuery();
+    layers.imports = true;
+  }
+  if (next === 'impact') {
+    allSources = !!base;
+    seeds = allSources ? [...changes.keys()] : selected ? [selected] : [];
+  }
+  if (next === 'diff') {
+    deltaPair = null;
+    if (!changes.has(selected)) selected = [...changes.keys()].find((p) => graph.files.has(p)) || selected;
+  }
+  if (next === 'paths') {
+    pathStart = selected || '';
+    pathEnd = '';
+    pathError = false;
+  }
+  if (next === 'cycles') {
+    groupIndex = Math.max(
+      0,
+      graph.cycles.findIndex((c) => c.includes(selected)),
+    );
+    selected = graph.cycles[groupIndex]?.[0] || selected;
+  }
+  refresh(true);
+  drawer(next === 'map' ? null : 'details');
+}
+function trace(p) {
+  if (!p) return;
+  clearQuery();
+  allSources = false;
+  seeds = [p];
+  witness = null;
+  mode = 'impact';
+  level = 'files';
+  layers.imports = true;
+  if (!graph.files.has(p)) useGraph(base?.files.has(p) ? base : head);
+  selected = p;
+  expanded.add(selectedDir());
+  refresh(true);
+  reveal();
+  drawer('details');
+}
+function showConsumer(p) {
+  if (!currentImpact().parent.has(p)) useGraph(graph === head ? base : head);
+  witness = p;
+  selected = p;
+  expanded.add(selectedDir());
+  refresh(false);
+  reveal();
+  drawer('details');
+}
+function pick(hit) {
+  if (hit.type === 'group' || level === 'modules') {
+    showModule(hit.id);
+    return;
+  }
+  const p = hit.id;
+  if (mode === 'paths') {
+    if (!pathStart || pathEnd) {
+      pathStart = p;
+      pathEnd = '';
+    } else pathEnd = p;
+    selected = p;
+    pathError = false;
+    refresh(false);
+    if (pathEnd) drawer('details');
+    return;
+  }
+  if (mode === 'diff' && changes.has(p)) {
+    selectFile(p);
+    return;
+  }
+  if (mode === 'impact') {
+    if (currentImpact().distance.get(p) > 0) showConsumer(p);
+    else trace(p);
+    return;
+  }
+  if (mode === 'cycles' && cycleFiles.has(p)) {
+    groupIndex = graph.cycles.findIndex((c) => c.includes(p));
+    selected = p;
+    refresh(false);
+    drawer('details');
+    return;
+  }
+  selectFile(p);
+}
+function applyQuery(value) {
+  query = value.trim();
+  scopedDir = null;
+  $('filter').value = value;
+  if (query) {
+    mode = 'map';
+    level = 'files';
+    layers.nearby = false;
+    const candidate = graph.paths.find((p) => G.match(graph.files.get(p), query, changes, cycleFiles));
+    if (candidate && (!selected || !G.match(graph.files.get(selected), query, changes, cycleFiles))) {
+      selected = candidate;
+      expanded.add(selectedDir());
+      tab = 'imports';
+    }
+  }
+  refresh(true);
+}
+function quickFilter(text) {
+  clearTimeout(searchTimeout);
+  applyQuery(query === text ? '' : text);
+  $('filter').focus();
+}
+function compute() {
+  route = null;
+  comparison = null;
+  if (
+    mode !== 'map' ||
+    level !== 'files' ||
+    tab !== 'symbols' ||
+    symbolFocus?.path !== selected ||
+    symbolFocus?.revision !== currentRev()
+  )
+    symbolFocus = null;
+  if (mode === 'diff' && deltaPair && graph.edges.has(G.key(deltaPair.from, deltaPair.to)))
+    route = [deltaPair.from, deltaPair.to];
+  if (mode === 'impact') {
+    comparison = G.compare(base, head, seeds);
+    if (witness) route = currentImpact().witness(witness);
+  }
+  if (mode === 'paths' && pathStart && pathEnd) route = G.path(graph, pathStart, pathEnd);
+  if (mode === 'cycles') {
+    const group = graph.cycles[groupIndex];
+    if (group) route = G.cycle(graph, group, group.includes(selected) ? selected : group[0]);
+  }
+  matches = graph.paths.filter((p) =>
+    scopedDir === null
+      ? G.match(graph.files.get(p), query, changes, cycleFiles)
+      : graph.files.get(p).module === scopedDir,
+  );
+  if (query && matches.length && !matches.includes(selected)) {
+    selected = matches[0];
+    symbolFocus = null;
+    expanded.add(selectedDir());
+  }
+}
+function sceneModel() {
+  const modules = level === 'modules',
+    proof = new Set(),
+    marked = new Set(route || []);
+  if (route) for (let i = 1; i < route.length; i++) proof.add(G.key(route[i - 1], route[i]));
+  if (mode === 'diff' && !route) {
+    for (const path of changes.keys()) if (graph.files.has(path)) marked.add(path);
+    for (const e of graph === head ? delta.added : delta.deleted) {
+      marked.add(e.from);
+      marked.add(e.to);
+      proof.add(G.key(e.from, e.to));
+    }
+    for (const item of delta.modified) {
+      const e = item[currentRev()];
+      marked.add(e.from);
+      marked.add(e.to);
+      proof.add(G.key(e.from, e.to));
+    }
+  } else if (mode === 'impact') {
+    for (const [p, via] of currentImpact().parent) {
+      marked.add(p);
+      if (via && !route) proof.add(G.key(p, via));
+    }
+  } else if (mode === 'cycles') {
+    for (const p of graph.cycles[groupIndex] || []) marked.add(p);
+  } else if (mode === 'map' && selected && !modules) {
+    for (const p of [...graph.forward.get(selected), ...graph.reverse.get(selected)]) marked.add(p);
+  }
+  if (symbolFocus) {
+    marked.clear();
+    marked.add(selected);
+    for (const call of graph.files.get(selected).calls)
+      if (symbolMatch(selected, call)) marked.add(call.target);
+    for (const link of graph.incomingCalls.get(selected))
+      if (symbolMatch(link.from, link.call)) marked.add(link.from);
+  }
+  const allowed = new Set(matches),
+    visible = new Set(),
+    dirs = new Set();
+  const local = !modules && (layers.nearby || matches.length > 320);
+  const relevant = [...marked];
+  let priorities = [selected, ...relevant, ...matches].filter(Boolean);
+  if (local) {
+    if (mode === 'map' || (mode === 'paths' && !route)) {
+      const nearby = G.neighborhood(graph, selected, layers.nearby ? 1 : 2, 320, allowed);
+      priorities = [selected, ...nearby, ...relevant];
+    } else {
+      priorities = [selected, ...relevant];
+    }
+  }
+  if (modules && selected) {
+    const dir = selectedDir();
+    const adjacent = new Set();
+    for (const p of graph.modules.get(dir)) {
+      for (const q of [...graph.forward.get(p), ...graph.reverse.get(p)]) {
+        if (graph.files.get(q).module !== dir) {
+          adjacent.add(q);
+          marked.add(graph.files.get(q).module);
+        }
+      }
+    }
+    priorities = [selected, ...adjacent, ...priorities];
+  }
+  if (modules) {
+    for (const p of priorities) {
+      if (!allowed.has(p)) continue;
+      const dir = graph.files.get(p).module;
+      if (dirs.size < 180 || dirs.has(dir)) {
+        dirs.add(dir);
+        visible.add(p);
+      }
+    }
+  } else {
+    for (const p of priorities) {
+      if (allowed.has(p)) visible.add(p);
+      if (visible.size === 320) break;
+    }
+  }
+  const sorted = new Set([...visible].sort(G.order));
+  const callEdges = new Map();
+  if (layers.calls || symbolFocus)
+    for (const p of sorted) {
+      for (const call of graph.files.get(p).calls) {
+        if (!sorted.has(call.target) || !symbolMatch(p, call)) continue;
+        const from = modules ? graph.files.get(p).module : p;
+        const to = modules ? graph.files.get(call.target).module : call.target;
+        if (modules && from === to) continue;
+        const id = G.key(from, to);
+        if (callEdges.size < 800 || from === visibleKey() || to === visibleKey())
+          callEdges.set(id, { from, to });
+      }
+    }
+  const key = [currentRev(), dim, level, layers.types, [...sorted].join('\0')].join('\x01');
+  return {
+    graph,
+    modules,
+    dim,
+    visible: sorted,
+    key,
+    colors: palette,
+    selected: visibleKey(),
+    marked,
+    proof,
+    changes,
+    local,
+    routeNodes: new Set(route || []),
+    removed: mode === 'diff' && graph === base,
+    dimOthers: (mode !== 'map' || !!symbolFocus) && marked.size > 0,
+    imports: layers.imports && !symbolFocus,
+    calls: layers.calls || !!symbolFocus,
+    labels: layers.labels,
+    callEdges: [...callEdges.values()],
+  };
+}
+
+function header() {
+  document.documentElement.lang = locale ? 'zh-CN' : 'en';
+  setButton('open-tree', 'explorer', 'tree', () => drawer('tree'));
+  setButton('help', 'help', 'help', helpDialog);
+  setButton('download', 'save', 'download', download);
+  $('locale').textContent = tr('switchLang');
+  $('locale').onclick = () => {
+    locale = 1 - locale;
+    refresh(false);
+  };
+  const repo = label($('repo'), data.name + ' · ' + tr('coverage'));
+  repo.replaceChildren(icon('repo'), full(data.name), icon('down'));
+  repo.onclick = coverageDialog;
+  const revisionButton = (g, key) =>
+    active(
+      label(
+        button('', () => revision(g), icon('branch'), g.snapshot.commit.slice(0, 7)),
+        tr(key) + ' · ' + g.snapshot.commit,
+      ),
+      graph === g,
+    );
+  if (base)
+    $('revision').replaceChildren(
+      revisionButton(base, 'before'),
+      icon('arrow'),
+      revisionButton(head, 'after'),
+    );
+  else $('revision').replaceChildren(icon('branch'), span('ellipsis', tr('working')));
+  const entries = base
+    ? ['map', 'impact', 'paths', 'cycles', 'diff']
+    : ['map', 'impact', 'paths', 'cycles'];
+  const modeButtons = entries.map((k) => {
+    const count = k === 'diff' ? changes.size : k === 'cycles' ? graph.cycles.length : 0;
+    const b = button('', () => chooseMode(k), icon(k), tr(k), count ? span('count', count) : null);
+    return active(label(b, tr(k)), mode === k);
+  });
+  $('modes').replaceChildren(...modeButtons);
+  $('dimensions').replaceChildren(
+    ...[3, 2].map((d) =>
+      active(
+        button(
+          '',
+          () => {
+            dim = d;
+            refresh(true);
+          },
+          icon(d === 3 ? 'cube' : 'flat'),
+          d + 'D',
+        ),
+        dim === d,
+      ),
+    ),
+  );
+  $('levels').replaceChildren(
+    ...['files', 'modules'].map((k) =>
+      active(
+        button('', () => chooseLevel(k), icon(k === 'files' ? 'file' : 'folder'), tr(k)),
+        k === level,
+      ),
+    ),
+  );
+  label($('scene'), tr('map') + ' · ' + tr('moveFocus'));
+  const status = (glyph, n, key) => span('', icon(glyph), node('b', '', n), tr(key));
+  $('status').replaceChildren(
+    span('offline', span('status-light'), tr('offline')),
+    status('file', query ? matches.length + '/' + graph.paths.length : graph.paths.length, 'files'),
+    status('folder', graph.modules.size, 'modules'),
+    status('links', graph.edges.size, 'links'),
+    spacer(),
+    span('gesture', tr(dim === 3 ? 'orbit' : 'pan')),
+    span('gesture', tr('scroll')),
+    span('gesture', dim === 3 ? tr('shiftPan') : ''),
+  );
+}
+
+function tree() {
+  const all = [...graph.modules.keys()].every((p) => expanded.has(p));
+  $('tree-head').replaceChildren(
+    icon('tree'),
+    node('h2', '', tr('explorer')),
+    spacer(),
+    action(all ? 'collapse' : 'expand', all ? 'collapse' : 'expand', () => {
+      expanded = all ? new Set() : new Set(graph.modules.keys());
+      tree();
+    }),
+    action('closePanel', 'close', () => drawer(), 'icon-button mobile-only tree-close'),
+  );
+  $('search-icon').replaceChildren(icon('search'));
+  $('filter').placeholder = tr('search');
+  $('filter').setAttribute('aria-label', tr('search'));
+  const filter = (text, word) =>
+    active(
+      button('chip', () => quickFilter(word), text),
+      query === word,
+    );
+  $('filters').replaceChildren(
+    button('chip', filterDialog, icon('filter'), tr('filter')),
+    base ? filter(tr('changed'), 'is:changed') : filter('TS', 'lang:ts'),
+    graph.cycles.length ? filter(tr('cycles'), 'is:cycle') : filter('PY', 'lang:py'),
+  );
+  const box = $('tree'),
+    y = box.scrollTop;
+  const groups = new Map();
+  for (const p of matches) {
+    const d = graph.files.get(p).module;
+    if (!groups.has(d)) groups.set(d, []);
+    groups.get(d).push(p);
+  }
+  const groupRows = [...groups];
+  // Keep the active row reachable when a paginated tree has thousands of entries.
+  const front = (rows, index) => {
+    if (index >= 100) rows.unshift(rows.splice(index, 1)[0]);
+  };
+  front(
+    groupRows,
+    groupRows.findIndex(([dir]) => dir === selectedDir()),
+  );
+  const folders = list(
+    groupRows,
+    ([dir, files]) => {
+      const open = expanded.has(dir) || !!query;
+      const folder = button(
+        'folder',
+        () => {
+          if (level === 'modules') {
+            showModule(dir);
+            return;
+          }
+          if (query) {
+            showModule(dir);
+            clearQuery();
+            refresh(true);
+            return;
+          }
+          if (expanded.has(dir)) expanded.delete(dir);
+          else expanded.add(dir);
+          tree();
+        },
+        icon(open ? 'down' : 'right'),
+        icon('folder'),
+        full(dir),
+        spacer(),
+        span('muted', files.length),
+      );
+      folder.style.setProperty('--folder', palette.get(dir));
+      folder.setAttribute('aria-expanded', String(open));
+      if (level === 'modules') active(folder, selectedDir() === dir);
+      const group = div('tree-group', folder);
+      if (open) {
+        front(files, files.indexOf(selected));
+        const filesBox = list(
+          files,
+          (p) => {
+            const f = graph.files.get(p),
+              change = changes.get(p);
+            const b = button(
+              'file',
+              () => {
+                if (mode === 'map') selectFile(p, { focus: graph.paths.length > 80 });
+                else {
+                  drawer();
+                  pick({ type: 'node', id: p });
+                }
+              },
+              tile(f),
+              full(shortName(p)),
+              spacer(),
+              f.status !== 'ok' ? span('warning', '!') : null,
+              change ? span('change ' + change, change[0].toUpperCase()) : null,
+            );
+            label(b, p + (change ? ' · ' + tr(change) : ''));
+            return active(b, level === 'files' && selected === p);
+          },
+          null,
+          100,
+        );
+        filesBox.className = 'tree-files';
+        group.append(filesBox);
+      }
+      return group;
+    },
+    'empty',
+    100,
+  );
+  folders.className = 'tree-groups';
+  box.replaceChildren(folders);
+  box.scrollTop = y;
+  const ok = graph.paths.length - graph.unavailable.length;
+  $('coverage').replaceChildren(
+    span(
+      graph.unavailable.length || graph.missing.length ? 'warning' : 'accent',
+      icon(graph.unavailable.length || graph.missing.length ? 'warn' : 'check'),
+    ),
+    tr('coverage'),
+    spacer(),
+    node('b', '', ok + '/' + graph.paths.length),
+    icon('right'),
+  );
+  $('coverage').onclick = coverageDialog;
+}
+
+function mapControls(model) {
+  const layerButton = setButton(
+    'layers',
+    'layers',
+    'layers',
+    () => {
+      isMenu = !isMenu;
+      mapControls(model);
+    },
+    true,
+  );
+  layerButton.setAttribute('aria-expanded', String(isMenu));
+  layerButton.classList.toggle('active', isMenu || layers.calls || !layers.types);
+  $('layer-menu').hidden = !isMenu;
+  const toggles = ['imports', 'types', 'calls', 'labels', 'nearby'].map((key, i) => {
+    const input = node('input', '');
+    input.type = 'checkbox';
+    input.checked = layers[key];
+    if (key === 'nearby') input.disabled = level === 'modules';
+    if (symbolFocus && (key === 'imports' || key === 'calls')) {
+      input.disabled = true;
+      input.checked = key === 'calls';
+    }
+    input.addEventListener('change', () => setLayer(key, input.checked));
+    return node(
+      'label',
+      'toggle',
+      tr(['showImports', 'showTypes', 'showCalls', 'showLabels', 'nearby'][i]),
+      spacer(),
+      input,
+    );
+  });
+  $('layer-menu').replaceChildren(...toggles, fine('layerHint'));
+  const value = span('', Math.round(scene.z * 100) + '%');
+  value.id = 'zoom-value';
+  $('zoom').replaceChildren(
+    action('zoomIn', 'plus', () => scene.zoom(1.22)),
+    value,
+    action('zoomOut', 'minus', () => scene.zoom(1 / 1.22)),
+    action('fit', 'fit', () => scene.fit(true)),
+  );
+  const legend = (key, cls) => span('legend-item', node('i', cls), tr(key));
+  const items = [];
+  if (model.imports)
+    items.push(
+      mode === 'diff'
+        ? legend(graph === head ? 'addedLinks' : 'deletedLinks', graph === head ? 'import' : 'deleted')
+        : legend('imports', 'import'),
+    );
+  if (model.imports && layers.types && [...graph.edges.values()].some((e) => e.typeOnly))
+    items.push(legend('type', 'type'));
+  if (model.calls) items.push(legend('inferred', 'inferred'));
+  if (dim === 3) items.push(span('legend-item metric', icon('metric'), tr('height')));
+  $('legend').replaceChildren(...items);
+  $('active-filter').hidden = !query;
+  $('active-filter').replaceChildren(
+    full(query + ' · ' + matches.length),
+    action('clear', 'close', () => applyQuery('')),
+  );
+  $('empty').hidden = matches.length > 0;
+  $('empty').textContent = tr(graph.paths.length ? 'empty' : 'emptyData');
+  const limited =
+    model.visible.size < matches.length || scene.edges.length > 1000 || model.callEdges.length >= 800;
+  $('map-note').hidden = !limited;
+  $('map-note').textContent =
+    model.local && model.visible.size < matches.length
+      ? model.visible.size +
+        ' / ' +
+        matches.length +
+        ' · ' +
+        tr(mode === 'map' ? 'focusedMap' : 'focusedResult')
+      : tr('large');
+  $('map-note').title = tr('narrowed');
+  const open = $('open-inspector');
+  open.replaceChildren(
+    icon(mode === 'map' ? 'panel' : mode),
+    full(mode === 'map' ? shortName(visibleKey()) || tr('inspect') : tr(mode)),
+    icon('right'),
+  );
+  open.onclick = () => drawer('details');
+}
+function tooltip(hit, p) {
+  const tip = $('tooltip');
+  if (!hit) {
+    tip.hidden = true;
+    return;
+  }
+  const group = hit.type === 'group' || level === 'modules';
+  const title = hit.id,
+    file = graph.files.get(title);
+  const detail = group
+    ? graph.modules.get(title).length + ' ' + tr('files')
+    : file.status === 'ok'
+      ? [
+          file.lines + ' ' + tr('lines'),
+          file.symbols.length + ' ' + tr('symbols'),
+          graph.reverse.get(title).length + ' ' + tr('importedBy'),
+        ].join(' · ')
+      : tr(file.status);
+  tip.replaceChildren(node('b', '', title), node('small', '', detail));
+  tip.hidden = false;
+  tip.style.left = fitRange(p.x + 13, 7, scene.w - tip.offsetWidth - 8) + 'px';
+  tip.style.top = (p.y + tip.offsetHeight + 14 < scene.h ? p.y + 14 : p.y - tip.offsetHeight - 12) + 'px';
+}
+
+function fileRow(p, click, description = '', suffix = null) {
+  const file = allPaths.get(p);
+  const row = button(
+    'row',
+    click,
+    tile(file, 'tile small'),
+    stack(shortName(p), description || file.module),
+    suffix,
+    icon('right'),
+  );
+  row.title = p + (description ? ' · ' + description : '');
+  return row;
+}
+const lineNo = (n) => span('line', 'L' + n);
+function dependencyDescription(dep) {
+  const names = dep.bindings.map((b) => (b.name === b.local ? b.name : b.name + ' → ' + b.local));
+  return dep.kind + ' ' + (names.length ? names.join(', ') : dep.specifier || '?');
+}
+function dependencyList(p, inbound = false) {
+  const dest = (inbound ? graph.reverse : graph.forward).get(p);
+  const records = dest.flatMap((target) =>
+    graph.edges.get(inbound ? G.key(target, p) : G.key(p, target)).evidence.map((dep) => ({ target, dep })),
+  );
+  return section(
+    heading(inbound ? 'importedBy' : 'resolved', records.length, inbound ? 'in' : 'out'),
+    list(
+      records,
+      ({ target, dep }) => {
+        const info = dependencyDescription(dep);
+        const b = fileRow(target, () => selectFile(target), info, dep.typeOnly ? tag('type') : null);
+        b.title =
+          (inbound ? target : p) +
+          ':' +
+          dep.line +
+          ' · ' +
+          info +
+          ' · ' +
+          (dep.specifier || '?') +
+          ' → ' +
+          (inbound ? p : target);
+        const from = inbound ? target : p,
+          to = inbound ? p : target;
+        const evidence = label(
+          button('line-button', () => inspectImport(from, to, dep), 'L' + dep.line),
+          tr('quote') + ' · ' + from + ':' + dep.line,
+        );
+        return div('row-group', b, evidence);
+      },
+      inbound ? 'noIncoming' : 'noImports',
+    ),
+  );
+}
+function inspectImport(from, to, dep) {
+  const info = section(
+    heading('quote', 'L' + dep.line, 'links'),
+    div('subpath', from),
+    div('notice', icon('arrow'), node('code', '', dep.kind + ' ' + dep.specifier)),
+    div('subpath', to),
+    keyRow('type', dep.typeOnly ? '✓' : '—'),
+  );
+  const names = section(
+    heading('bindings', dep.bindings.length, 'code'),
+    list(
+      dep.bindings,
+      (x) =>
+        div(
+          'row',
+          icon('code'),
+          span('mono wrap', x.name),
+          icon('arrow'),
+          span('mono wrap', x.local),
+          spacer(),
+          x.typeOnly ? tag('type') : null,
+        ),
+      'none',
+    ),
+  );
+  const open = (p) => {
+    $('dialog').close();
+    selectFile(p);
+  };
+  dialog(
+    'quote',
+    info,
+    names,
+    section(
+      div(
+        'actions',
+        button('secondary', () => open(from), tr('viewConsumer')),
+        button('primary', () => open(to), tr('viewDependency')),
+      ),
+    ),
+  );
+}
+function dependencyExtras(file) {
+  const unresolved = file.imports.filter((i) => !i.target && (!i.typeOnly || layers.types));
+  return ['external', 'unresolved'].flatMap((k) => {
+    const records = unresolved.filter((i) => (i.resolution === 'external') === (k === 'external'));
+    if (!records.length) return [];
+    return [
+      section(
+        heading(k, records.length, k === 'external' ? 'out' : 'warn'),
+        list(records, (d) =>
+          div(
+            'row',
+            icon('links'),
+            stack(d.specifier || tr(d.resolution), dependencyDescription(d)),
+            lineNo(d.line),
+          ),
+        ),
+      ),
+    ];
+  });
+}
+function symbolSection(file) {
+  return section(
+    heading('definitions', file.symbols.length, 'code'),
+    list(
+      file.symbols,
+      (s, index) => {
+        const parent = s.parent !== null ? file.symbols[s.parent].name + '.' : '';
+        const exported = s.exports.length ? ' · export ' + s.exports.join(', ') : '';
+        const row = button(
+          'row symbol',
+          () => openSymbol(file.path, index),
+          icon('code'),
+          stack(parent + s.name, s.kind + exported),
+          span('line', 'L' + s.line + (s.end > s.line ? '–' + s.end : '')),
+          icon('right'),
+        );
+        row.title = parent + s.name + ' · ' + s.kind + exported;
+        return row;
+      },
+      'noSymbols',
+    ),
+  );
+}
+function openSymbol(path, index) {
+  clearQuery();
+  selectFile(path, index == null ? { tab: 'calls' } : { tab: 'symbols', symbol: index });
+}
+function focusedSymbol(file) {
+  const idx = symbolFocus.index,
+    symbol = file.symbols[idx];
+  const headingCard = section(
+    button(
+      'chip',
+      () => {
+        symbolFocus = null;
+        refresh(false);
+      },
+      icon('back'),
+      tr('definitions'),
+    ),
+    div('symbol-title', icon('code'), node('b', 'mono wrap', symbol.name)),
+    div('subpath', symbol.kind + ' · L' + symbol.line + '–' + symbol.end),
+    notice('callWarning', true),
+  );
+  const parts = [headingCard];
+  const outgoing = file.calls.filter((c) => c.from === idx).map((call) => ({ call, from: file.path }));
+  const incoming = graph.incomingCalls.get(file.path).filter((r) => r.call.to === idx);
+  for (const [key, items, inbound] of [
+    ['callsOut', outgoing, false],
+    ['callsIn', incoming, true],
+  ]) {
+    parts.push(
+      section(
+        heading(key, items.length, inbound ? 'in' : 'out'),
+        list(
+          items,
+          ({ from, call }) => {
+            const owner = graph.files.get(from),
+              dest = graph.files.get(call.target);
+            const path = inbound ? from : call.target;
+            const other = inbound ? owner.symbols[call.from] : dest.symbols[call.to];
+            const targetIndex = inbound ? call.from : call.to;
+            const s = other?.name || tr('fileScope');
+            const via = call.via == null ? '' : ' · ' + tr('via') + ' L' + owner.imports[call.via].line;
+            const b = button(
+              'row',
+              () => openSymbol(path, targetIndex),
+              tile(allPaths.get(path), 'tile small'),
+              stack(
+                s + ' · ' + shortName(path) + (other ? ':' + other.line : ''),
+                shortName(from) + ':' + call.line + via,
+              ),
+              icon('right'),
+            );
+            b.title =
+              from +
+              ':' +
+              call.line +
+              ' · ' +
+              call.name +
+              '() → ' +
+              call.target +
+              ':' +
+              dest.symbols[call.to].line;
+            return b;
+          },
+          'noCalls',
+        ),
+      ),
+    );
+  }
+  return parts;
+}
+function callDetails(file) {
+  const result = [
+    section(
+      notice('callWarning', true),
+      button(
+        'secondary',
+        () => setLayer('calls', !layers.calls),
+        icon('layers'),
+        tr('showCalls'),
+        layers.calls ? ' ✓' : '',
+      ),
+    ),
+  ];
+  const incoming = graph.incomingCalls.get(file.path);
+  for (const inbound of [false, true]) {
+    const candidates = inbound ? incoming : file.calls.map((call) => ({ call, from: file.path }));
+    result.push(
+      section(
+        heading(inbound ? 'callsTo' : 'callsFrom', candidates.length, inbound ? 'in' : 'out'),
+        list(
+          candidates,
+          ({ from, call }) => {
+            const caller = graph.files.get(from),
+              callee = graph.files.get(call.target);
+            const owner = caller.symbols[call.from]?.name || tr('fileScope');
+            const target = callee.symbols[call.to];
+            const key = inbound ? from : call.target;
+            const row = fileRow(
+              key,
+              () => openSymbol(key, inbound ? call.from : call.to),
+              owner + ' → ' + target.name + '()',
+              lineNo(call.line),
+            );
+            row.title =
+              from + ':' + call.line + ' · ' + call.name + '() → ' + call.target + ':' + target.line;
+            return row;
+          },
+          'noCalls',
+        ),
+      ),
+    );
+  }
+  if (file.status === 'ok') result.push(section(heading('unlinked', file.unlinkedCalls)));
+  return result;
+}
+function fileDetails(file) {
+  const p = file.path,
+    change = changes.get(p);
+  const info = section(
+    div(
+      'file-heading',
+      tile(file, 'tile'),
+      node('h2', '', shortName(p)),
+      spacer(),
+      change ? tag(change, change) : null,
+    ),
+    div('subpath', p),
+    stats(
+      ['lines', file.lines ?? '—'],
+      ['symbols', file.status === 'ok' ? file.symbols.length : '—'],
+      ['importedBy', graph.reverse.get(p).length],
+    ),
+    div(
+      'actions',
+      button('primary', () => trace(p), icon('impact'), tr('trace')),
+      label(
+        button('secondary', () => chooseMode('paths'), icon('paths'), tr('paths')),
+        tr('find'),
+      ),
+    ),
+  );
+  if (file.status !== 'ok') info.append(notice(file.status, true), fine('noFacts'));
+  const counts = {
+    imports: file.imports.filter((i) => !i.typeOnly || layers.types).length,
+    symbols: file.symbols.length,
+    calls: file.calls.length,
+  };
+  const tabs = div(
+    'tabs',
+    Object.keys(counts).map((key) => {
+      const n = file.status === 'ok' ? counts[key] : '—';
+      return active(
+        button(
+          '',
+          () => {
+            tab = key;
+            symbolFocus = null;
+            refresh(false);
+          },
+          tr(key),
+          span('muted', n),
+        ),
+        tab === key,
+      );
+    }),
+  );
+  const panels =
+    tab === 'imports'
+      ? [
+          ...(file.status === 'ok' ? [dependencyList(p)] : []),
+          dependencyList(p, true),
+          ...dependencyExtras(file),
+        ]
+      : tab === 'symbols'
+        ? symbolFocus
+          ? focusedSymbol(file)
+          : [file.status === 'ok' ? symbolSection(file) : section(fine('noFacts'))]
+        : callDetails(file);
+  return [info, tabs, ...panels];
+}
+function folderMark(dir) {
+  const marker = span('folder-mark');
+  marker.style.backgroundColor = palette.get(dir);
+  return marker;
+}
+function moduleDetails(dir) {
+  const members = graph.modules.get(dir);
+  const { connections } = G.moduleGraph(graph, new Set(graph.paths));
+  const out = [...connections.values()].filter((e) => e.from === dir);
+  const incoming = [...connections.values()].filter((e) => e.to === dir);
+  const rows = (edges, inbound) =>
+    section(
+      heading(inbound ? 'inbound' : 'outbound', edges.length),
+      list(
+        edges,
+        (e) => {
+          const target = inbound ? e.from : e.to;
+          const first = e.edges[0];
+          return button(
+            'row',
+            () => showModule(target),
+            folderMark(target),
+            stack(target, shortName(first.from) + ' → ' + shortName(first.to)),
+            tag(String(e.edges.length)),
+            icon('right'),
+          );
+        },
+        'none',
+      ),
+    );
+  return [
+    section(
+      div('file-heading', folderMark(dir), node('h2', '', dir)),
+      stats(['files', members.length], ['outbound', out.length], ['inbound', incoming.length]),
+      button('primary', () => showModule(dir, true), icon('folder'), tr('openModule')),
+    ),
+    section(
+      heading('members', members.length),
+      list(members, (p) => fileRow(p, () => selectFile(p))),
+    ),
+    rows(out, false),
+    rows(incoming, true),
+  ];
+}
+
+function routeView(chain, title = 'route') {
+  const panel = section(heading(title, stepCount(chain.length - 1), 'paths'));
+  if (chain.length === 1) {
+    panel.append(fine('sameFile'));
+    return panel;
+  }
+  const steps = div('route');
+  let index = 0;
+  function chunk() {
+    const end = Math.min(index + 55, chain.length);
+    for (; index < end; index++) {
+      const p = chain[index];
+      const row = fileRow(p, () => selectFile(p), p);
+      row.setAttribute('aria-label', tr('openFile') + ' · ' + p);
+      steps.append(row);
+      if (index + 1 >= chain.length) continue;
+      const edge = graph.edges.get(G.key(p, chain[index + 1]));
+      const d = edge.evidence.find((dep) => !dep.typeOnly) || edge.evidence[0];
+      const text = div(
+        'step',
+        node('b', '', 'L' + d.line + ' '),
+        d.kind,
+        ' ',
+        d.specifier || '?',
+        d.typeOnly ? tag('type') : null,
+      );
+      if (d.bindings.length) text.append(node('small', '', d.bindings.map((b) => b.local).join(', ')));
+      if (edge.evidence.length > 1)
+        text.append(node('small', '', '+' + (edge.evidence.length - 1) + ' ' + tr('imports')));
+      steps.append(text);
+    }
+    if (index < chain.length)
+      steps.append(
+        button(
+          'secondary',
+          (e) => {
+            e.currentTarget.remove();
+            chunk();
+          },
+          tr('more'),
+        ),
+      );
+  }
+  chunk();
+  panel.append(steps);
+  return panel;
+}
+function pathDetails() {
+  const options = node('datalist', '');
+  options.id = 'path-list';
+  for (const path of graph.paths) {
+    const option = node('option', '');
+    option.value = path;
+    options.append(option);
+  }
+  const field = (key, value, placeholder) => {
+    const input = node('input', '');
+    input.setAttribute('list', 'path-list');
+    input.name = key;
+    input.placeholder = tr(placeholder);
+    input.value = value;
+    input.autocomplete = 'off';
+    input.spellcheck = false;
+    input.addEventListener('input', () => {
+      if (key === 'from') pathStart = input.value;
+      else pathEnd = input.value;
+    });
+    return node('label', 'field', tr(key), input);
+  };
+  const form = node(
+    'form',
+    'section',
+    heading('route', null, 'paths'),
+    field('from', pathStart, 'selectFrom'),
+    field('to', pathEnd, 'selectTo'),
+    options,
+  );
+  const submit = node('button', 'primary', icon('search'), tr('find'));
+  submit.type = 'submit';
+  const swap = action(
+    'swap',
+    'swap',
+    () => {
+      [pathStart, pathEnd] = [pathEnd, pathStart];
+      search();
+    },
+    'secondary',
+  );
+  const search = () => {
+    pathError = !graph.files.has(pathStart) || !graph.files.has(pathEnd);
+    if (!pathError) {
+      selected = pathStart;
+      clearQuery();
+      expanded.add(selectedDir());
+    }
+    refresh(false);
+  };
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    search();
+  });
+  form.append(div('actions', submit, swap));
+  const result = pathError
+    ? section(notice('pathInvalid', true))
+    : !pathStart || !pathEnd
+      ? section(fine('pathHint'))
+      : route
+        ? routeView(route)
+        : section(notice('noPath', true));
+  return [form, result, section(fine('pathScope'), fine('impactScope'))];
+}
+function changeControls() {
+  const one = !allSources && seeds.length === 1,
+    root = seeds[0];
+  const selector = node('select', '');
+  selector.setAttribute('aria-label', tr('pickSource'));
+  for (const p of [...allPaths.keys()].sort(G.order)) {
+    const option = node('option', '', p);
+    option.value = p;
+    option.selected = p === root;
+    selector.append(option);
+  }
+  selector.addEventListener('change', () => trace(selector.value));
+  const top = section();
+  if (base) {
+    const switcher = div(
+      'switch',
+      active(
+        button(
+          '',
+          () => {
+            allSources = true;
+            seeds = [...changes.keys()];
+            witness = null;
+            refresh(false);
+          },
+          tr('allChanges'),
+        ),
+        !one,
+      ),
+      active(
+        button('', () => trace(selected || graph.paths[0] || root), tr('selectedFile')),
+        one,
+      ),
+    );
+    top.append(switcher);
+  }
+  if (one) top.append(node('label', 'field', tr('selectedImpact'), selector));
+  else top.append(heading('changedRoots', seeds.length, 'branch'));
+  const current = currentImpact();
+  const counts = current.queue.reduce(
+    (a, p) => {
+      const d = current.distance.get(p);
+      if (d === 1) a[0]++;
+      else if (d > 1) a[1]++;
+      return a;
+    },
+    [0, 0],
+  );
+  top.append(stats(['consumers', counts[0] + counts[1]], ['direct', counts[0]], ['indirect', counts[1]]));
+  if (base) {
+    const counts = (run) => run.queue.filter((p) => run.distance.get(p) > 0).length;
+    top.append(
+      div(
+        'switch',
+        ...[base, head].map((g, i) =>
+          active(
+            button(
+              '',
+              () => revision(g),
+              tr(i ? 'after' : 'before') + ' · ' + counts(i ? comparison.after : comparison.before),
+            ),
+            graph === g,
+          ),
+        ),
+      ),
+    );
+  }
+  if (one && !graph.files.has(root)) top.append(notice('absent', true));
+  if (!seeds.length && base) top.append(notice('noChanges'));
+  return top;
+}
+function impactDetails() {
+  const current = currentImpact();
+  const panels = [changeControls()];
+  const roots = new Set(seeds);
+  if (witness) {
+    if (route) panels.push(routeView(route, 'witness'));
+    else
+      panels.push(
+        section(
+          notice('baseMissing', true),
+          button(
+            'secondary',
+            () => revision(graph === head ? base : head),
+            tr(graph === head ? 'showBefore' : 'showAfter'),
+          ),
+        ),
+      );
+  }
+  const affected = [...comparison.delta.keys()].filter((p) => !roots.has(p));
+  affected.sort(
+    (a, b) =>
+      (current.distance.get(a) ?? Infinity) - (current.distance.get(b) ?? Infinity) || G.order(a, b),
+  );
+  const box = section(heading(base ? 'allDependents' : 'consumers', affected.length, 'impact'));
+  if (affected.length) box.append(fine('impactHint'));
+  box.append(
+    list(
+      affected,
+      (p) => {
+        const status = comparison.delta.get(p);
+        const d = current.distance.get(p);
+        const row = fileRow(
+          p,
+          () => showConsumer(p),
+          p + (d ? ' · ' + stepCount(d) : ''),
+          base ? tag(status, status) : null,
+        );
+        return active(row, p === witness);
+      },
+      'noneAffected',
+    ),
+  );
+  panels.push(box);
+  if (allSources && seeds.length)
+    panels.push(
+      section(
+        heading('changedFiles', seeds.length, 'branch'),
+        list(seeds, (p) => fileRow(p, () => trace(p), p, tag(changes.get(p), changes.get(p)))),
+      ),
+    );
+  panels.push(section(fine('impactScope'), base ? null : fine('diffHint')));
+  return panels;
+}
+function showPair(edge, g) {
+  if (graph !== g) useGraph(g);
+  selected = edge.from;
+  deltaPair = edge;
+  expanded.add(selectedDir());
+  refresh(false);
+  reveal();
+  drawer('details');
+}
+function diffDetails() {
+  const counts = { added: 0, modified: 0, deleted: 0 };
+  for (const status of changes.values()) counts[status]++;
+  const summary = section(
+    heading('changedFiles', changes.size, 'diff'),
+    stats(['added', counts.added], ['modified', counts.modified], ['deleted', counts.deleted]),
+    fine('diffNote'),
+  );
+  if (base.unavailable.length || head.unavailable.length) summary.append(notice('diffUnavailable', true));
+  if (data.otherChanges) summary.append(keyRow('changedOutside', data.otherChanges));
+  const panels = [summary];
+  if (route) panels.push(routeView(route, 'selectedImport'));
+  const rows = (title, edges, g) => {
+    const s = section(
+      heading(title, edges.length, g === head ? 'plus' : 'minus'),
+      list(edges, (edge) => {
+        const line = edge.evidence[0].line;
+        const row = button(
+          'row',
+          () => showPair(edge, g),
+          tile(g.files.get(edge.from), 'tile small'),
+          stack(
+            shortName(edge.from) + ' → ' + shortName(edge.to),
+            tr(g === head ? 'after' : 'before') + ' · L' + line + ' · ' + edge.evidence[0].specifier,
+          ),
+          edge.typeOnly ? tag('type') : null,
+          icon('right'),
+        );
+        row.title = edge.from + ' → ' + edge.to;
+        return active(row, deltaPair === edge);
+      }),
+    );
+    if (edges.length) panels.push(s);
+  };
+  rows('addedLinks', delta.added, head);
+  rows('deletedLinks', delta.deleted, base);
+  rows(
+    'modifiedLinks',
+    delta.modified.map((item) => item[currentRev()]),
+    graph,
+  );
+  if (!delta.added.length && !delta.deleted.length && !delta.modified.length)
+    panels.push(section(fine('unchanged')));
+  if (changes.size) {
+    panels.push(
+      section(
+        heading('changedFiles', changes.size, 'branch'),
+        list([...changes], ([p, status]) => {
+          const count = (g) => g.files.get(p)?.lines ?? '—';
+          return fileRow(
+            p,
+            () => selectFile(p),
+            allPaths.get(p).module + ' · ' + count(base) + ' → ' + count(head) + ' ' + tr('lines'),
+            tag(status, status),
+          );
+        }),
+        button('primary', () => chooseMode('impact'), icon('impact'), tr('trace')),
+      ),
+    );
+  } else panels.push(section(fine('noChanges')));
+  return panels;
+}
+function cycleDetails() {
+  if (!graph.cycles.length) return [section(notice('noCycles'), fine('cycleScope'))];
+  const activeGroup = graph.cycles[groupIndex];
+  const summary = section(
+    heading('cycles', graph.cycles.length, 'cycles'),
+    fine('cycleScope'),
+    list(graph.cycles, (group, i) =>
+      active(
+        button(
+          'row',
+          () => {
+            groupIndex = i;
+            selected = group[0];
+            refresh(false);
+          },
+          icon('cycles'),
+          stack(
+            tr('cycle') + ' ' + (i + 1) + ' · ' + group.length + ' ' + tr('files'),
+            group.slice(0, 3).map(shortName).join(' · '),
+          ),
+          icon('right'),
+        ),
+        i === groupIndex,
+      ),
+    ),
+  );
+  const members = section(
+    heading('members', activeGroup.length),
+    list(activeGroup, (p) =>
+      active(
+        fileRow(
+          p,
+          () => {
+            selected = p;
+            refresh(false);
+          },
+          p,
+        ),
+        p === selected,
+      ),
+    ),
+  );
+  return [summary, ...(route ? [routeView(route)] : []), members];
+}
+
+function inspect() {
+  const header = $('inspect-head');
+  const back = action('back', 'back', () => {
+    if (symbolFocus) {
+      symbolFocus = null;
+      refresh(false);
+    } else if (mode !== 'map' || level === 'modules') {
+      mode = 'map';
+      level = 'files';
+      refresh(false);
+    } else if (selectionHistory.length) selectFile(selectionHistory.pop(), { remember: false });
+  });
+  const content = [
+    symbolFocus || mode !== 'map' || selectionHistory.length || level === 'modules' ? back : icon('panel'),
+    node('h2', '', tr(mode === 'map' ? 'inspect' : mode)),
+    spacer(),
+    action('focus', 'focus', () => {
+      drawer();
+      scene.focus(visibleKey(), 1.15);
+    }),
+    action('closePanel', 'close', () => drawer(), 'icon-button mobile-only inspector-close'),
+  ];
+  header.replaceChildren(...content);
+  let items;
+  if (mode === 'paths') items = pathDetails();
+  else if (mode === 'impact') items = impactDetails();
+  else if (mode === 'diff') items = diffDetails();
+  else if (mode === 'cycles') items = cycleDetails();
+  else if (!selected || !matches.length)
+    items = [section(fine(graph.paths.length ? 'empty' : 'emptyData'))];
+  else if (level === 'modules') items = moduleDetails(selectedDir());
+  else items = fileDetails(graph.files.get(selected));
+  $('details').replaceChildren(...items);
+  $('details').scrollTop = 0;
+}
+
+function dialog(title, ...items) {
+  const box = $('dialog');
+  const h = node('h2', '', tr(title));
+  h.id = 'dialog-title';
+  $('dialog-header').replaceChildren(
+    icon(title === 'coverage' ? 'repo' : 'help'),
+    h,
+    spacer(),
+    action('close', 'close', () => box.close()),
+  );
+  box.setAttribute('aria-labelledby', 'dialog-title');
+  $('dialog-content').replaceChildren(...items);
+  box.showModal();
+  box.scrollTop = 0;
+}
+function keyRow(key, value) {
+  return div('key-row', span('', tr(key)), node('code', '', value));
+}
+function filterDialog() {
+  const queries = ['lang:ts', 'lang:js', 'lang:py', 'is:cycle', 'is:unavailable'];
+  if (base) queries.push('is:changed');
+  const file = graph.files.get(selected);
+  if (file?.module && !file.module.includes(' ')) queries.push('dir:' + file.module);
+  if (file?.symbols.length) queries.push('sym:' + file.symbols[0].name);
+  dialog(
+    'filter',
+    section(
+      fine('nameFilter'),
+      div(
+        'chips',
+        queries.map((q) =>
+          button(
+            'chip mono',
+            () => {
+              $('dialog').close();
+              quickFilter(q);
+            },
+            q,
+          ),
+        ),
+      ),
+    ),
+    section(heading('example'), node('code', 'accent', 'lang:ts -dir:tests')),
+  );
+}
+function helpDialog() {
+  dialog(
+    'help',
+    section(heading('note'), fine('reading'), fine('readingDelta'), fine('readingCalls')),
+    section(
+      heading('filter'),
+      fine('nameFilter'),
+      div(
+        'chips',
+        ['lang:py', 'sym:name', 'dir:src', '-tests', 'is:changed', 'is:cycle'].map((q) =>
+          node('code', 'chip', q),
+        ),
+      ),
+    ),
+    section(
+      heading('keyboard'),
+      keyRow('search', '/'),
+      keyRow('zoom', '+ / −'),
+      keyRow('fit', 'F'),
+      keyRow('close', 'Esc'),
+      keyRow('help', '?'),
+      fine('dragKeys'),
+    ),
+    section(fine('metadata'), button('primary', download, icon('download'), tr('save'))),
+  );
+}
+function coverageDialog() {
+  const g = graph;
+  const current = section(
+    div('file-heading', icon('repo'), node('h2', '', data.name)),
+    div('subpath', g.snapshot.commit || tr('working')),
+    stats(
+      ['parsed', g.paths.length - g.unavailable.length],
+      ['unavailable', g.unavailable.length],
+      ['unresolved', g.missing.length],
+    ),
+    keyRow('external', g.external.length),
+    keyRow(
+      'inferred',
+      g.snapshot.files.reduce((n, f) => n + f.calls.length, 0),
+    ),
+    keyRow(
+      'unlinked',
+      g.snapshot.files.reduce((n, f) => n + (f.unlinkedCalls || 0), 0),
+    ),
+  );
+  if (base) current.append(keyRow('changedOutside', data.otherChanges));
+  const open = (p) => {
+    $('dialog').close();
+    selectFile(p);
+  };
+  const sections = [current];
+  if (g.unavailable.length)
+    sections.push(
+      section(
+        heading('unavailable', g.unavailable.length),
+        list(g.unavailable, (p) => fileRow(p, () => open(p), tr(g.files.get(p).status))),
+      ),
+    );
+  if (g.missing.length)
+    sections.push(
+      section(
+        heading('unresolved', g.missing.length),
+        list(g.missing, ({ from, dep }) =>
+          fileRow(
+            from,
+            () => open(from),
+            (dep.specifier || '?') + ' · ' + tr(dep.resolution),
+            lineNo(dep.line),
+          ),
+        ),
+      ),
+    );
+  if (g.external.length)
+    sections.push(
+      section(
+        heading('external', g.external.length),
+        list(g.external, ({ from, dep }) =>
+          fileRow(from, () => open(from), dep.specifier, lineNo(dep.line)),
+        ),
+      ),
+    );
+  sections.push(
+    section(
+      heading('skipped'),
+      ...Object.entries(g.snapshot.omitted).map(([k, n]) => keyRow(k, n)),
+      fine('scopeNote'),
+    ),
+    section(fine('metadata'), button('primary', download, icon('download'), tr('save'))),
+  );
+  dialog('coverage', ...sections);
+}
+function download() {
+  const url = URL.createObjectURL(new Blob([JSON.stringify(data) + '\n'], { type: 'application/json' }));
+  const a = node('a', '');
+  a.href = url;
+  a.download = 'codebase-atlas.json';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+function refresh(reset = false) {
+  compute();
+  header();
+  tree();
+  const model = sceneModel();
+  scene.update(model, reset);
+  mapControls(model);
+  inspect();
+}
+
+$('filter').addEventListener('input', (e) => {
+  clearTimeout(searchTimeout);
+  const value = e.target.value;
+  searchTimeout = setTimeout(() => applyQuery(value), 80);
+});
+$('filter').addEventListener('keydown', (e) => {
+  if (e.key !== 'Enter') return;
+  clearTimeout(searchTimeout);
+  applyQuery(e.target.value);
+  if (matches.length) selectFile(matches[0], { focus: true });
+});
+$('scrim').onclick = () => drawer();
+$('dialog').addEventListener('click', (e) => {
+  if (e.target === $('dialog')) {
+    const r = e.target.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)
+      e.target.close();
+  }
+});
+document.addEventListener('pointerdown', (e) => {
+  if (isMenu && !$('layer-menu').contains(e.target) && !$('layers').contains(e.target)) {
+    isMenu = false;
+    $('layer-menu').hidden = true;
+    $('layers').setAttribute('aria-expanded', 'false');
+    $('layers').classList.toggle('active', layers.calls || !layers.types);
+  }
+});
+document.addEventListener('keydown', (e) => {
+  if ($('dialog').open || e.altKey || e.ctrlKey || e.metaKey) return;
+  const input = ['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName);
+  if (e.key === 'Escape') {
+    if (isMenu) {
+      isMenu = false;
+      mapControls(scene.model);
+    } else if (e.target === $('filter') && query) {
+      e.preventDefault();
+      applyQuery('');
+    } else if (!$('scrim').hidden) drawer();
+    else if (mode !== 'map') chooseMode('map');
+    else if (query) applyQuery('');
+    return;
+  }
+  if (input) return;
+  switch (e.key.toLowerCase()) {
+    case '/':
+      drawer('tree');
+      $('filter').focus();
+      break;
+    case '?':
+      helpDialog();
+      break;
+    case 'f':
+      scene.fit(true);
+      break;
+    case '+':
+    case '=':
+      scene.zoom(1.22);
+      break;
+    case '-':
+      scene.zoom(1 / 1.22);
+      break;
+    default:
+      return;
+  }
+  e.preventDefault();
+});
+for (const width of [720, 960])
+  window.matchMedia('(max-width:' + width + 'px)').addEventListener('change', () => drawer());
+scene = new AtlasScene($('scene'), {
+  select: pick,
+  hover: tooltip,
+  zoom: (n) => {
+    if ($('zoom-value')) $('zoom-value').textContent = n + '%';
+  },
+});
+useGraph(head, true);
+refresh(true);
+
+})();</script>
+</body>
+</html>

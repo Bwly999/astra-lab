@@ -1,0 +1,11 @@
+{
+  "seed": 120091,
+  "inputs": 876,
+  "undecided": 573,
+  "choices": 2950,
+  "branches": 7651,
+  "assignments": 2375178,
+  "inert": 133,
+  "alternatives": 1339,
+  "errors": 0
+}

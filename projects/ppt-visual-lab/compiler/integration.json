@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "workingDirectory": "projects/ppt-visual-lab/compiler",
+  "example": "node cli.js --input example.js --theme signal --out dist",
+  "withBlender": "node cli.js --input example.js --asset hero=../blender/renders/compute.png --theme signal --out dist-blender",
+  "input": "JS (module.exports) or JSON; default example.js",
+  "themes": ["signal", "paper"],
+  "assets": {"hero": {"type": "PNG", "fit": "contain", "optional": true, "recommended": "transparent, landscape, 1200 px+", "fallback": "native editable vector surface"}},
+  "outputs": ["manifest.json", "deck.pptx", "deck.pdf", "contact.png", "preview/01.png", "scene.json", "intent.json", "audit.json"],
+  "standardBuild": "npm run build",
+  "test": "npm test",
+  "manifest": "dist/manifest.json",
+  "alternateManifest": "dist-paper/manifest.json"
+}

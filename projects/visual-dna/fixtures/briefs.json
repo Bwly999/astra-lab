@@ -1,0 +1,82 @@
+{
+  "exhibition": {
+    "kicker": "FIELDWORK STUDIO",
+    "edition": "EXHIBITION  /  01",
+    "title": "Phase\nShift",
+    "summary": "An exhibition of sound, light and motion in contemporary art.",
+    "facts": [
+      {
+        "label": "DATES",
+        "value": "12–18 June 2027"
+      },
+      {
+        "label": "LOCATION",
+        "value": "Studio 04, Bristol"
+      },
+      {
+        "label": "ADMISSION",
+        "value": "Free entry"
+      }
+    ]
+  },
+  "research": {
+    "kicker": "OCEAN OBSERVATORY",
+    "edition": "FIELD NOTE  /  27",
+    "title": "Canopy drift",
+    "summary": "Mapping the movement of floating kelp through coastal currents.",
+    "facts": [
+      {
+        "label": "STATIONS",
+        "value": "24 transects"
+      },
+      {
+        "label": "STUDY PERIOD",
+        "value": "Apr–Sep 2026"
+      },
+      {
+        "label": "SAMPLES",
+        "value": "1,082 records"
+      }
+    ]
+  },
+  "workshop": {
+    "kicker": "PRINT ROOM",
+    "edition": "WORKSHOP  /  03",
+    "title": "Ink on paper",
+    "summary": "Make a two-color edition with hand-cut stencils and found materials.",
+    "facts": [
+      {
+        "label": "WHEN",
+        "value": "Friday, 14:00"
+      },
+      {
+        "label": "WHERE",
+        "value": "East Hall"
+      },
+      {
+        "label": "PLACES",
+        "value": "12 seats"
+      }
+    ]
+  },
+  "bilingual": {
+    "kicker": "小型出版计划",
+    "edition": "OPEN CALL  /  08",
+    "title": "城市回声\nCity Echoes",
+    "summary": "记录街角的微小声音。A listening journal for everyday places.",
+    "facts": [
+      {
+        "label": "日期 · DATE",
+        "value": "2027 年 4 月 8 日"
+      },
+      {
+        "label": "地点 · PLACE",
+        "value": "南岸工作室"
+      },
+      {
+        "label": "报名 · JOIN",
+        "value": "免费预约"
+      }
+    ]
+  }
+}

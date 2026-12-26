@@ -1,0 +1,42 @@
+{
+  "pages": 5,
+  "nativeShapes": 671,
+  "nonemptyText": 360,
+  "pictures": 0,
+  "details": [
+    {
+      "page": 1,
+      "native": 226,
+      "nonemptyText": 69,
+      "renderedChars": 279
+    },
+    {
+      "page": 2,
+      "native": 126,
+      "nonemptyText": 77,
+      "renderedChars": 302
+    },
+    {
+      "page": 3,
+      "native": 100,
+      "nonemptyText": 67,
+      "renderedChars": 256
+    },
+    {
+      "page": 4,
+      "native": 125,
+      "nonemptyText": 77,
+      "renderedChars": 307
+    },
+    {
+      "page": 5,
+      "native": 94,
+      "nonemptyText": 70,
+      "renderedChars": 256
+    }
+  ],
+  "packageXMLParts": 19,
+  "parsedSVG": 53,
+  "rendered": "LibreOffice headless + PDF text and bounds",
+  "rendererVersion": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5"
+}

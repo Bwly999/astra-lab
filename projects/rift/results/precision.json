@@ -1,0 +1,1008 @@
+{
+  "seed": 4162276,
+  "panels": 144,
+  "rows": 3456,
+  "decodes": 82944,
+  "scores": {
+    "all": {
+      "112": {
+        "linear": {
+          "n": 3456,
+          "errors": 83,
+          "clashes": 156,
+          "panels": 144,
+          "rankErrors": 35,
+          "crowded": 563,
+          "events": 8755,
+          "meanDisplacementPct": 0
+        },
+        "log": {
+          "n": 3456,
+          "errors": 44,
+          "clashes": 104,
+          "panels": 144,
+          "rankErrors": 39,
+          "crowded": 385,
+          "events": 8755,
+          "meanDisplacementPct": 23.203
+        },
+        "rank": {
+          "n": 3456,
+          "errors": 12,
+          "clashes": 39,
+          "panels": 144,
+          "rankErrors": 18,
+          "crowded": 200,
+          "events": 8755,
+          "meanDisplacementPct": 31.716
+        },
+        "window": {
+          "n": 3456,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 144,
+          "rankErrors": 39,
+          "crowded": 0,
+          "events": 8755,
+          "meanDisplacementPct": 5.083
+        },
+        "pin": {
+          "n": 3456,
+          "errors": 48,
+          "clashes": 96,
+          "panels": 144,
+          "rankErrors": 0,
+          "crowded": 376,
+          "events": 8755,
+          "meanDisplacementPct": 2.987
+        },
+        "elastic": {
+          "n": 3456,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 144,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 8755,
+          "meanDisplacementPct": 7.763
+        }
+      },
+      "156": {
+        "linear": {
+          "n": 3456,
+          "errors": 59,
+          "clashes": 117,
+          "panels": 144,
+          "rankErrors": 35,
+          "crowded": 419,
+          "events": 8755,
+          "meanDisplacementPct": 0
+        },
+        "log": {
+          "n": 3456,
+          "errors": 42,
+          "clashes": 84,
+          "panels": 144,
+          "rankErrors": 32,
+          "crowded": 288,
+          "events": 8755,
+          "meanDisplacementPct": 23.203
+        },
+        "rank": {
+          "n": 3456,
+          "errors": 5,
+          "clashes": 23,
+          "panels": 144,
+          "rankErrors": 19,
+          "crowded": 148,
+          "events": 8755,
+          "meanDisplacementPct": 31.716
+        },
+        "window": {
+          "n": 3456,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 144,
+          "rankErrors": 34,
+          "crowded": 0,
+          "events": 8755,
+          "meanDisplacementPct": 3.649
+        },
+        "pin": {
+          "n": 3456,
+          "errors": 35,
+          "clashes": 65,
+          "panels": 144,
+          "rankErrors": 0,
+          "crowded": 268,
+          "events": 8755,
+          "meanDisplacementPct": 1.521
+        },
+        "elastic": {
+          "n": 3456,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 144,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 8755,
+          "meanDisplacementPct": 4.814
+        }
+      },
+      "320": {
+        "linear": {
+          "n": 3456,
+          "errors": 27,
+          "clashes": 52,
+          "panels": 144,
+          "rankErrors": 18,
+          "crowded": 208,
+          "events": 8755,
+          "meanDisplacementPct": 0
+        },
+        "log": {
+          "n": 3456,
+          "errors": 17,
+          "clashes": 47,
+          "panels": 144,
+          "rankErrors": 22,
+          "crowded": 150,
+          "events": 8755,
+          "meanDisplacementPct": 23.203
+        },
+        "rank": {
+          "n": 3456,
+          "errors": 1,
+          "clashes": 6,
+          "panels": 144,
+          "rankErrors": 8,
+          "crowded": 47,
+          "events": 8755,
+          "meanDisplacementPct": 31.716
+        },
+        "window": {
+          "n": 3456,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 144,
+          "rankErrors": 17,
+          "crowded": 0,
+          "events": 8755,
+          "meanDisplacementPct": 1.779
+        },
+        "pin": {
+          "n": 3456,
+          "errors": 17,
+          "clashes": 32,
+          "panels": 144,
+          "rankErrors": 0,
+          "crowded": 127,
+          "events": 8755,
+          "meanDisplacementPct": 0.424
+        },
+        "elastic": {
+          "n": 3456,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 144,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 8755,
+          "meanDisplacementPct": 2.004
+        }
+      },
+      "560": {
+        "linear": {
+          "n": 3456,
+          "errors": 16,
+          "clashes": 30,
+          "panels": 144,
+          "rankErrors": 10,
+          "crowded": 131,
+          "events": 8755,
+          "meanDisplacementPct": 0
+        },
+        "log": {
+          "n": 3456,
+          "errors": 14,
+          "clashes": 26,
+          "panels": 144,
+          "rankErrors": 17,
+          "crowded": 85,
+          "events": 8755,
+          "meanDisplacementPct": 23.203
+        },
+        "rank": {
+          "n": 3456,
+          "errors": 1,
+          "clashes": 1,
+          "panels": 144,
+          "rankErrors": 3,
+          "crowded": 26,
+          "events": 8755,
+          "meanDisplacementPct": 31.716
+        },
+        "window": {
+          "n": 3456,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 144,
+          "rankErrors": 8,
+          "crowded": 0,
+          "events": 8755,
+          "meanDisplacementPct": 1.017
+        },
+        "pin": {
+          "n": 3456,
+          "errors": 9,
+          "clashes": 21,
+          "panels": 144,
+          "rankErrors": 0,
+          "crowded": 76,
+          "events": 8755,
+          "meanDisplacementPct": 0.183
+        },
+        "elastic": {
+          "n": 3456,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 144,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 8755,
+          "meanDisplacementPct": 1.099
+        }
+      }
+    },
+    "smooth": {
+      "112": {
+        "linear": {
+          "n": 1152,
+          "errors": 7,
+          "clashes": 19,
+          "panels": 48,
+          "rankErrors": 1,
+          "crowded": 93,
+          "events": 2828,
+          "meanDisplacementPct": 0
+        },
+        "log": {
+          "n": 1152,
+          "errors": 8,
+          "clashes": 21,
+          "panels": 48,
+          "rankErrors": 1,
+          "crowded": 81,
+          "events": 2828,
+          "meanDisplacementPct": 25.962
+        },
+        "rank": {
+          "n": 1152,
+          "errors": 6,
+          "clashes": 13,
+          "panels": 48,
+          "rankErrors": 1,
+          "crowded": 52,
+          "events": 2828,
+          "meanDisplacementPct": 25.115
+        },
+        "window": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 2828,
+          "meanDisplacementPct": 5.33
+        },
+        "pin": {
+          "n": 1152,
+          "errors": 4,
+          "clashes": 12,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 72,
+          "events": 2828,
+          "meanDisplacementPct": 1.115
+        },
+        "elastic": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 2828,
+          "meanDisplacementPct": 6.446
+        }
+      },
+      "156": {
+        "linear": {
+          "n": 1152,
+          "errors": 7,
+          "clashes": 18,
+          "panels": 48,
+          "rankErrors": 2,
+          "crowded": 61,
+          "events": 2828,
+          "meanDisplacementPct": 0
+        },
+        "log": {
+          "n": 1152,
+          "errors": 9,
+          "clashes": 16,
+          "panels": 48,
+          "rankErrors": 1,
+          "crowded": 59,
+          "events": 2828,
+          "meanDisplacementPct": 25.962
+        },
+        "rank": {
+          "n": 1152,
+          "errors": 3,
+          "clashes": 5,
+          "panels": 48,
+          "rankErrors": 2,
+          "crowded": 36,
+          "events": 2828,
+          "meanDisplacementPct": 25.115
+        },
+        "window": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 1,
+          "crowded": 0,
+          "events": 2828,
+          "meanDisplacementPct": 3.827
+        },
+        "pin": {
+          "n": 1152,
+          "errors": 4,
+          "clashes": 12,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 47,
+          "events": 2828,
+          "meanDisplacementPct": 0.293
+        },
+        "elastic": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 2828,
+          "meanDisplacementPct": 3.988
+        }
+      },
+      "320": {
+        "linear": {
+          "n": 1152,
+          "errors": 4,
+          "clashes": 8,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 32,
+          "events": 2828,
+          "meanDisplacementPct": 0
+        },
+        "log": {
+          "n": 1152,
+          "errors": 3,
+          "clashes": 11,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 31,
+          "events": 2828,
+          "meanDisplacementPct": 25.962
+        },
+        "rank": {
+          "n": 1152,
+          "errors": 1,
+          "clashes": 4,
+          "panels": 48,
+          "rankErrors": 1,
+          "crowded": 12,
+          "events": 2828,
+          "meanDisplacementPct": 25.115
+        },
+        "window": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 2828,
+          "meanDisplacementPct": 1.866
+        },
+        "pin": {
+          "n": 1152,
+          "errors": 2,
+          "clashes": 4,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 24,
+          "events": 2828,
+          "meanDisplacementPct": 0.034
+        },
+        "elastic": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 2828,
+          "meanDisplacementPct": 1.871
+        }
+      },
+      "560": {
+        "linear": {
+          "n": 1152,
+          "errors": 3,
+          "clashes": 5,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 19,
+          "events": 2828,
+          "meanDisplacementPct": 0
+        },
+        "log": {
+          "n": 1152,
+          "errors": 4,
+          "clashes": 6,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 17,
+          "events": 2828,
+          "meanDisplacementPct": 25.962
+        },
+        "rank": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 7,
+          "events": 2828,
+          "meanDisplacementPct": 25.115
+        },
+        "window": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 2828,
+          "meanDisplacementPct": 1.066
+        },
+        "pin": {
+          "n": 1152,
+          "errors": 2,
+          "clashes": 4,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 14,
+          "events": 2828,
+          "meanDisplacementPct": 0.01
+        },
+        "elastic": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 2828,
+          "meanDisplacementPct": 1.068
+        }
+      }
+    },
+    "spike": {
+      "112": {
+        "linear": {
+          "n": 1152,
+          "errors": 53,
+          "clashes": 101,
+          "panels": 48,
+          "rankErrors": 2,
+          "crowded": 338,
+          "events": 2768,
+          "meanDisplacementPct": 0
+        },
+        "log": {
+          "n": 1152,
+          "errors": 11,
+          "clashes": 30,
+          "panels": 48,
+          "rankErrors": 1,
+          "crowded": 126,
+          "events": 2768,
+          "meanDisplacementPct": 35.748
+        },
+        "rank": {
+          "n": 1152,
+          "errors": 3,
+          "clashes": 9,
+          "panels": 48,
+          "rankErrors": 5,
+          "crowded": 47,
+          "events": 2768,
+          "meanDisplacementPct": 53.507
+        },
+        "window": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 1,
+          "crowded": 0,
+          "events": 2768,
+          "meanDisplacementPct": 7.89
+        },
+        "pin": {
+          "n": 1152,
+          "errors": 44,
+          "clashes": 84,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 303,
+          "events": 2768,
+          "meanDisplacementPct": 4.078
+        },
+        "elastic": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 2768,
+          "meanDisplacementPct": 12.688
+        }
+      },
+      "156": {
+        "linear": {
+          "n": 1152,
+          "errors": 34,
+          "clashes": 68,
+          "panels": 48,
+          "rankErrors": 2,
+          "crowded": 259,
+          "events": 2768,
+          "meanDisplacementPct": 0
+        },
+        "log": {
+          "n": 1152,
+          "errors": 11,
+          "clashes": 25,
+          "panels": 48,
+          "rankErrors": 1,
+          "crowded": 94,
+          "events": 2768,
+          "meanDisplacementPct": 35.748
+        },
+        "rank": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 4,
+          "panels": 48,
+          "rankErrors": 6,
+          "crowded": 26,
+          "events": 2768,
+          "meanDisplacementPct": 53.507
+        },
+        "window": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 3,
+          "crowded": 0,
+          "events": 2768,
+          "meanDisplacementPct": 5.664
+        },
+        "pin": {
+          "n": 1152,
+          "errors": 31,
+          "clashes": 53,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 220,
+          "events": 2768,
+          "meanDisplacementPct": 1.63
+        },
+        "elastic": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 2768,
+          "meanDisplacementPct": 7.538
+        }
+      },
+      "320": {
+        "linear": {
+          "n": 1152,
+          "errors": 15,
+          "clashes": 31,
+          "panels": 48,
+          "rankErrors": 1,
+          "crowded": 125,
+          "events": 2768,
+          "meanDisplacementPct": 0
+        },
+        "log": {
+          "n": 1152,
+          "errors": 2,
+          "clashes": 10,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 44,
+          "events": 2768,
+          "meanDisplacementPct": 35.748
+        },
+        "rank": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 1,
+          "crowded": 12,
+          "events": 2768,
+          "meanDisplacementPct": 53.507
+        },
+        "window": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 1,
+          "crowded": 0,
+          "events": 2768,
+          "meanDisplacementPct": 2.761
+        },
+        "pin": {
+          "n": 1152,
+          "errors": 15,
+          "clashes": 28,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 103,
+          "events": 2768,
+          "meanDisplacementPct": 0.087
+        },
+        "elastic": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 2768,
+          "meanDisplacementPct": 2.841
+        }
+      },
+      "560": {
+        "linear": {
+          "n": 1152,
+          "errors": 7,
+          "clashes": 18,
+          "panels": 48,
+          "rankErrors": 1,
+          "crowded": 75,
+          "events": 2768,
+          "meanDisplacementPct": 0
+        },
+        "log": {
+          "n": 1152,
+          "errors": 4,
+          "clashes": 10,
+          "panels": 48,
+          "rankErrors": 1,
+          "crowded": 23,
+          "events": 2768,
+          "meanDisplacementPct": 35.748
+        },
+        "rank": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 1,
+          "crowded": 4,
+          "events": 2768,
+          "meanDisplacementPct": 53.507
+        },
+        "window": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 2768,
+          "meanDisplacementPct": 1.578
+        },
+        "pin": {
+          "n": 1152,
+          "errors": 7,
+          "clashes": 17,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 62,
+          "events": 2768,
+          "meanDisplacementPct": 0.018
+        },
+        "elastic": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 2768,
+          "meanDisplacementPct": 1.588
+        }
+      }
+    },
+    "cluster": {
+      "112": {
+        "linear": {
+          "n": 1152,
+          "errors": 23,
+          "clashes": 36,
+          "panels": 48,
+          "rankErrors": 32,
+          "crowded": 132,
+          "events": 3159,
+          "meanDisplacementPct": 0
+        },
+        "log": {
+          "n": 1152,
+          "errors": 25,
+          "clashes": 53,
+          "panels": 48,
+          "rankErrors": 37,
+          "crowded": 178,
+          "events": 3159,
+          "meanDisplacementPct": 9.741
+        },
+        "rank": {
+          "n": 1152,
+          "errors": 3,
+          "clashes": 17,
+          "panels": 48,
+          "rankErrors": 12,
+          "crowded": 101,
+          "events": 3159,
+          "meanDisplacementPct": 18.529
+        },
+        "window": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 38,
+          "crowded": 0,
+          "events": 3159,
+          "meanDisplacementPct": 2.402
+        },
+        "pin": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 1,
+          "events": 3159,
+          "meanDisplacementPct": 3.706
+        },
+        "elastic": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 3159,
+          "meanDisplacementPct": 4.626
+        }
+      },
+      "156": {
+        "linear": {
+          "n": 1152,
+          "errors": 18,
+          "clashes": 31,
+          "panels": 48,
+          "rankErrors": 31,
+          "crowded": 99,
+          "events": 3159,
+          "meanDisplacementPct": 0
+        },
+        "log": {
+          "n": 1152,
+          "errors": 22,
+          "clashes": 43,
+          "panels": 48,
+          "rankErrors": 30,
+          "crowded": 135,
+          "events": 3159,
+          "meanDisplacementPct": 9.741
+        },
+        "rank": {
+          "n": 1152,
+          "errors": 2,
+          "clashes": 14,
+          "panels": 48,
+          "rankErrors": 11,
+          "crowded": 86,
+          "events": 3159,
+          "meanDisplacementPct": 18.529
+        },
+        "window": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 30,
+          "crowded": 0,
+          "events": 3159,
+          "meanDisplacementPct": 1.724
+        },
+        "pin": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 1,
+          "events": 3159,
+          "meanDisplacementPct": 2.525
+        },
+        "elastic": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 3159,
+          "meanDisplacementPct": 3.167
+        }
+      },
+      "320": {
+        "linear": {
+          "n": 1152,
+          "errors": 8,
+          "clashes": 13,
+          "panels": 48,
+          "rankErrors": 17,
+          "crowded": 51,
+          "events": 3159,
+          "meanDisplacementPct": 0
+        },
+        "log": {
+          "n": 1152,
+          "errors": 12,
+          "clashes": 26,
+          "panels": 48,
+          "rankErrors": 22,
+          "crowded": 75,
+          "events": 3159,
+          "meanDisplacementPct": 9.741
+        },
+        "rank": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 2,
+          "panels": 48,
+          "rankErrors": 6,
+          "crowded": 23,
+          "events": 3159,
+          "meanDisplacementPct": 18.529
+        },
+        "window": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 16,
+          "crowded": 0,
+          "events": 3159,
+          "meanDisplacementPct": 0.841
+        },
+        "pin": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 3159,
+          "meanDisplacementPct": 1.068
+        },
+        "elastic": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 3159,
+          "meanDisplacementPct": 1.391
+        }
+      },
+      "560": {
+        "linear": {
+          "n": 1152,
+          "errors": 6,
+          "clashes": 7,
+          "panels": 48,
+          "rankErrors": 9,
+          "crowded": 37,
+          "events": 3159,
+          "meanDisplacementPct": 0
+        },
+        "log": {
+          "n": 1152,
+          "errors": 6,
+          "clashes": 10,
+          "panels": 48,
+          "rankErrors": 16,
+          "crowded": 45,
+          "events": 3159,
+          "meanDisplacementPct": 9.741
+        },
+        "rank": {
+          "n": 1152,
+          "errors": 1,
+          "clashes": 1,
+          "panels": 48,
+          "rankErrors": 2,
+          "crowded": 15,
+          "events": 3159,
+          "meanDisplacementPct": 18.529
+        },
+        "window": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 8,
+          "crowded": 0,
+          "events": 3159,
+          "meanDisplacementPct": 0.48
+        },
+        "pin": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 3159,
+          "meanDisplacementPct": 0.481
+        },
+        "elastic": {
+          "n": 1152,
+          "errors": 0,
+          "clashes": 0,
+          "panels": 48,
+          "rankErrors": 0,
+          "crowded": 0,
+          "events": 3159,
+          "meanDisplacementPct": 0.697
+        }
+      }
+    }
+  }
+}

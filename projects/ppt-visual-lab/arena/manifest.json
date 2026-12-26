@@ -1,0 +1,1191 @@
+{
+  "schema": "astra.arena/1",
+  "title": "审美实验室 · 请求耗时",
+  "entry": "index.html",
+  "singleFile": true,
+  "network": false,
+  "pages": 20,
+  "aspect": "16:9",
+  "width": 1280,
+  "height": 720,
+  "entry_sha256": "a7d16e4c96d681e286dfcd6023b348cde30d0cde14cf9ee9e6e1ffb79037aec5",
+  "report": "verification.md",
+  "contactSheet": "proof/all-20.png",
+  "preference": {
+    "method": "personal Elo",
+    "initial": 1500,
+    "K": 32,
+    "divisor": 400,
+    "where": "localStorage or in memory",
+    "modelEvaluation": false
+  },
+  "checks": {
+    "facts": "independent text reference",
+    "overflow": "SVG text bounds and pair overlaps",
+    "minimumFontPx": 24,
+    "contrastRatio": 4.5
+  },
+  "case": {
+    "id": "latency-synthetic-v1",
+    "synthetic": true,
+    "unit": "ms",
+    "direction": "lower-is-better",
+    "series": [
+      {
+        "name": "常规请求",
+        "before": "5.30",
+        "after": "1.18",
+        "delta": "−77.7%"
+      },
+      {
+        "name": "超大请求",
+        "before": "1.00",
+        "after": "1.40",
+        "delta": "+40%"
+      }
+    ],
+    "decision": "暂不合并",
+    "next": "超大请求待复测"
+  },
+  "layouts": [
+    {
+      "id": "diverge",
+      "name": "变化分岔",
+      "title": "请求耗时，一降一升",
+      "scale": "带符号变化率，同一零线，每 1% 为 8.4 单位",
+      "topology": "headline / signed bars / decision"
+    },
+    {
+      "id": "poster",
+      "name": "对页海报",
+      "title": "请求耗时",
+      "scale": "并置数字，装饰箭头仅表示方向",
+      "topology": "two fields / direction glyphs / decision"
+    },
+    {
+      "id": "slope",
+      "name": "指数折线",
+      "title": "超大请求变慢",
+      "scale": "两组各自以改动前为 100，纵轴 0–160，向上为慢",
+      "topology": "decision column / indexed lines / labels"
+    },
+    {
+      "id": "bars",
+      "name": "毫秒标尺",
+      "title": "改动前后，耗时对照",
+      "scale": "共同零起点，横轴 0–6 ms，前为改动前，后为改动后",
+      "topology": "headline / paired durations / verdict"
+    },
+    {
+      "id": "dial",
+      "name": "双弧表盘",
+      "title": "耗时变化幅度",
+      "scale": "共同起点，满圆 100%，圆弧表示变化率绝对值，正负号表示方向",
+      "topology": "headline / two arcs / decision"
+    }
+  ],
+  "styles": [
+    {
+      "id": "folio",
+      "name": "铅字年鉴",
+      "bg": "#f7f1df",
+      "ink": "#27271f",
+      "sub": "#605d49",
+      "a": "#145340",
+      "b": "#9e3320",
+      "on": "#fff8e6",
+      "face": "Yearbook",
+      "num": "Yearbook",
+      "furniture": "细双线 · 菱形铅印 · 宋体",
+      "corner": "花饰",
+      "stamp": "The Latency Review"
+    },
+    {
+      "id": "grid",
+      "name": "国际主义",
+      "bg": "#f8f9fc",
+      "ink": "#12141f",
+      "sub": "#474d61",
+      "a": "#1938ce",
+      "b": "#bb2b13",
+      "on": "#ffffff",
+      "face": "Foundry",
+      "num": "Grotesk",
+      "furniture": "粗标尺 · 实心几何 · 无衬线",
+      "corner": "方阵",
+      "stamp": "PERFORMANCE"
+    },
+    {
+      "id": "scope",
+      "name": "夜航仪表",
+      "bg": "#091b23",
+      "ink": "#e7f6fa",
+      "sub": "#a1bac4",
+      "a": "#8af5bb",
+      "b": "#ff9569",
+      "on": "#071b21",
+      "face": "Foundry",
+      "num": "Terminal",
+      "furniture": "断续线 · 游标 · 等宽数字",
+      "corner": "准星",
+      "stamp": "SYS / LATENCY"
+    },
+    {
+      "id": "speed",
+      "name": "竞速特刊",
+      "bg": "#fbef54",
+      "ink": "#191915",
+      "sub": "#4b4519",
+      "a": "#123f39",
+      "b": "#942323",
+      "on": "#fffbe0",
+      "face": "Foundry",
+      "num": "Sprint",
+      "furniture": "斜切图形 · 速度线 · 窄斜体",
+      "corner": "赛旗",
+      "stamp": "FAST / TRACK"
+    }
+  ],
+  "designs": [
+    {
+      "name": "变化分岔 · 铅字年鉴",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "diverge",
+      "styleId": "folio",
+      "id": "diverge-folio",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "请求耗时，一降一升",
+      "marks": [
+        "headline",
+        "signed bars",
+        "decision"
+      ],
+      "encoding": "带符号变化率，同一零线，每 1% 为 8.4 单位",
+      "font": [
+        "Yearbook",
+        "Yearbook"
+      ],
+      "palette": [
+        "#f7f1df",
+        "#27271f",
+        "#145340",
+        "#9e3320"
+      ],
+      "detail": "细双线 · 菱形铅印 · 宋体"
+    },
+    {
+      "name": "变化分岔 · 国际主义",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "diverge",
+      "styleId": "grid",
+      "id": "diverge-grid",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "请求耗时，一降一升",
+      "marks": [
+        "headline",
+        "signed bars",
+        "decision"
+      ],
+      "encoding": "带符号变化率，同一零线，每 1% 为 8.4 单位",
+      "font": [
+        "Foundry",
+        "Grotesk"
+      ],
+      "palette": [
+        "#f8f9fc",
+        "#12141f",
+        "#1938ce",
+        "#bb2b13"
+      ],
+      "detail": "粗标尺 · 实心几何 · 无衬线"
+    },
+    {
+      "name": "变化分岔 · 夜航仪表",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "diverge",
+      "styleId": "scope",
+      "id": "diverge-scope",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "请求耗时，一降一升",
+      "marks": [
+        "headline",
+        "signed bars",
+        "decision"
+      ],
+      "encoding": "带符号变化率，同一零线，每 1% 为 8.4 单位",
+      "font": [
+        "Foundry",
+        "Terminal"
+      ],
+      "palette": [
+        "#091b23",
+        "#e7f6fa",
+        "#8af5bb",
+        "#ff9569"
+      ],
+      "detail": "断续线 · 游标 · 等宽数字"
+    },
+    {
+      "name": "变化分岔 · 竞速特刊",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "diverge",
+      "styleId": "speed",
+      "id": "diverge-speed",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "请求耗时，一降一升",
+      "marks": [
+        "headline",
+        "signed bars",
+        "decision"
+      ],
+      "encoding": "带符号变化率，同一零线，每 1% 为 8.4 单位",
+      "font": [
+        "Foundry",
+        "Sprint"
+      ],
+      "palette": [
+        "#fbef54",
+        "#191915",
+        "#123f39",
+        "#942323"
+      ],
+      "detail": "斜切图形 · 速度线 · 窄斜体"
+    },
+    {
+      "name": "对页海报 · 铅字年鉴",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "poster",
+      "styleId": "folio",
+      "id": "poster-folio",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "请求耗时",
+      "marks": [
+        "two fields",
+        "direction glyphs",
+        "decision"
+      ],
+      "encoding": "并置数字，装饰箭头仅表示方向",
+      "font": [
+        "Yearbook",
+        "Yearbook"
+      ],
+      "palette": [
+        "#f7f1df",
+        "#27271f",
+        "#145340",
+        "#9e3320"
+      ],
+      "detail": "细双线 · 菱形铅印 · 宋体"
+    },
+    {
+      "name": "对页海报 · 国际主义",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "poster",
+      "styleId": "grid",
+      "id": "poster-grid",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "请求耗时",
+      "marks": [
+        "two fields",
+        "direction glyphs",
+        "decision"
+      ],
+      "encoding": "并置数字，装饰箭头仅表示方向",
+      "font": [
+        "Foundry",
+        "Grotesk"
+      ],
+      "palette": [
+        "#f8f9fc",
+        "#12141f",
+        "#1938ce",
+        "#bb2b13"
+      ],
+      "detail": "粗标尺 · 实心几何 · 无衬线"
+    },
+    {
+      "name": "对页海报 · 夜航仪表",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "poster",
+      "styleId": "scope",
+      "id": "poster-scope",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "请求耗时",
+      "marks": [
+        "two fields",
+        "direction glyphs",
+        "decision"
+      ],
+      "encoding": "并置数字，装饰箭头仅表示方向",
+      "font": [
+        "Foundry",
+        "Terminal"
+      ],
+      "palette": [
+        "#091b23",
+        "#e7f6fa",
+        "#8af5bb",
+        "#ff9569"
+      ],
+      "detail": "断续线 · 游标 · 等宽数字"
+    },
+    {
+      "name": "对页海报 · 竞速特刊",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "poster",
+      "styleId": "speed",
+      "id": "poster-speed",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "请求耗时",
+      "marks": [
+        "two fields",
+        "direction glyphs",
+        "decision"
+      ],
+      "encoding": "并置数字，装饰箭头仅表示方向",
+      "font": [
+        "Foundry",
+        "Sprint"
+      ],
+      "palette": [
+        "#fbef54",
+        "#191915",
+        "#123f39",
+        "#942323"
+      ],
+      "detail": "斜切图形 · 速度线 · 窄斜体"
+    },
+    {
+      "name": "指数折线 · 铅字年鉴",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "slope",
+      "styleId": "folio",
+      "id": "slope-folio",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "超大请求变慢",
+      "marks": [
+        "decision column",
+        "indexed lines",
+        "labels"
+      ],
+      "encoding": "两组各自以改动前为 100，纵轴 0–160，向上为慢",
+      "font": [
+        "Yearbook",
+        "Yearbook"
+      ],
+      "palette": [
+        "#f7f1df",
+        "#27271f",
+        "#145340",
+        "#9e3320"
+      ],
+      "detail": "细双线 · 菱形铅印 · 宋体"
+    },
+    {
+      "name": "指数折线 · 国际主义",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "slope",
+      "styleId": "grid",
+      "id": "slope-grid",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "超大请求变慢",
+      "marks": [
+        "decision column",
+        "indexed lines",
+        "labels"
+      ],
+      "encoding": "两组各自以改动前为 100，纵轴 0–160，向上为慢",
+      "font": [
+        "Foundry",
+        "Grotesk"
+      ],
+      "palette": [
+        "#f8f9fc",
+        "#12141f",
+        "#1938ce",
+        "#bb2b13"
+      ],
+      "detail": "粗标尺 · 实心几何 · 无衬线"
+    },
+    {
+      "name": "指数折线 · 夜航仪表",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "slope",
+      "styleId": "scope",
+      "id": "slope-scope",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "超大请求变慢",
+      "marks": [
+        "decision column",
+        "indexed lines",
+        "labels"
+      ],
+      "encoding": "两组各自以改动前为 100，纵轴 0–160，向上为慢",
+      "font": [
+        "Foundry",
+        "Terminal"
+      ],
+      "palette": [
+        "#091b23",
+        "#e7f6fa",
+        "#8af5bb",
+        "#ff9569"
+      ],
+      "detail": "断续线 · 游标 · 等宽数字"
+    },
+    {
+      "name": "指数折线 · 竞速特刊",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "slope",
+      "styleId": "speed",
+      "id": "slope-speed",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "超大请求变慢",
+      "marks": [
+        "decision column",
+        "indexed lines",
+        "labels"
+      ],
+      "encoding": "两组各自以改动前为 100，纵轴 0–160，向上为慢",
+      "font": [
+        "Foundry",
+        "Sprint"
+      ],
+      "palette": [
+        "#fbef54",
+        "#191915",
+        "#123f39",
+        "#942323"
+      ],
+      "detail": "斜切图形 · 速度线 · 窄斜体"
+    },
+    {
+      "name": "毫秒标尺 · 铅字年鉴",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "bars",
+      "styleId": "folio",
+      "id": "bars-folio",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "改动前后，耗时对照",
+      "marks": [
+        "headline",
+        "paired durations",
+        "verdict"
+      ],
+      "encoding": "共同零起点，横轴 0–6 ms，前为改动前，后为改动后",
+      "font": [
+        "Yearbook",
+        "Yearbook"
+      ],
+      "palette": [
+        "#f7f1df",
+        "#27271f",
+        "#145340",
+        "#9e3320"
+      ],
+      "detail": "细双线 · 菱形铅印 · 宋体"
+    },
+    {
+      "name": "毫秒标尺 · 国际主义",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "bars",
+      "styleId": "grid",
+      "id": "bars-grid",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "改动前后，耗时对照",
+      "marks": [
+        "headline",
+        "paired durations",
+        "verdict"
+      ],
+      "encoding": "共同零起点，横轴 0–6 ms，前为改动前，后为改动后",
+      "font": [
+        "Foundry",
+        "Grotesk"
+      ],
+      "palette": [
+        "#f8f9fc",
+        "#12141f",
+        "#1938ce",
+        "#bb2b13"
+      ],
+      "detail": "粗标尺 · 实心几何 · 无衬线"
+    },
+    {
+      "name": "毫秒标尺 · 夜航仪表",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "bars",
+      "styleId": "scope",
+      "id": "bars-scope",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "改动前后，耗时对照",
+      "marks": [
+        "headline",
+        "paired durations",
+        "verdict"
+      ],
+      "encoding": "共同零起点，横轴 0–6 ms，前为改动前，后为改动后",
+      "font": [
+        "Foundry",
+        "Terminal"
+      ],
+      "palette": [
+        "#091b23",
+        "#e7f6fa",
+        "#8af5bb",
+        "#ff9569"
+      ],
+      "detail": "断续线 · 游标 · 等宽数字"
+    },
+    {
+      "name": "毫秒标尺 · 竞速特刊",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "bars",
+      "styleId": "speed",
+      "id": "bars-speed",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "改动前后，耗时对照",
+      "marks": [
+        "headline",
+        "paired durations",
+        "verdict"
+      ],
+      "encoding": "共同零起点，横轴 0–6 ms，前为改动前，后为改动后",
+      "font": [
+        "Foundry",
+        "Sprint"
+      ],
+      "palette": [
+        "#fbef54",
+        "#191915",
+        "#123f39",
+        "#942323"
+      ],
+      "detail": "斜切图形 · 速度线 · 窄斜体"
+    },
+    {
+      "name": "双弧表盘 · 铅字年鉴",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "dial",
+      "styleId": "folio",
+      "id": "dial-folio",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "耗时变化幅度",
+      "marks": [
+        "headline",
+        "two arcs",
+        "decision"
+      ],
+      "encoding": "共同起点，满圆 100%，圆弧表示变化率绝对值，正负号表示方向",
+      "font": [
+        "Yearbook",
+        "Yearbook"
+      ],
+      "palette": [
+        "#f7f1df",
+        "#27271f",
+        "#145340",
+        "#9e3320"
+      ],
+      "detail": "细双线 · 菱形铅印 · 宋体"
+    },
+    {
+      "name": "双弧表盘 · 国际主义",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "dial",
+      "styleId": "grid",
+      "id": "dial-grid",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "耗时变化幅度",
+      "marks": [
+        "headline",
+        "two arcs",
+        "decision"
+      ],
+      "encoding": "共同起点，满圆 100%，圆弧表示变化率绝对值，正负号表示方向",
+      "font": [
+        "Foundry",
+        "Grotesk"
+      ],
+      "palette": [
+        "#f8f9fc",
+        "#12141f",
+        "#1938ce",
+        "#bb2b13"
+      ],
+      "detail": "粗标尺 · 实心几何 · 无衬线"
+    },
+    {
+      "name": "双弧表盘 · 夜航仪表",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "dial",
+      "styleId": "scope",
+      "id": "dial-scope",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "耗时变化幅度",
+      "marks": [
+        "headline",
+        "two arcs",
+        "decision"
+      ],
+      "encoding": "共同起点，满圆 100%，圆弧表示变化率绝对值，正负号表示方向",
+      "font": [
+        "Foundry",
+        "Terminal"
+      ],
+      "palette": [
+        "#091b23",
+        "#e7f6fa",
+        "#8af5bb",
+        "#ff9569"
+      ],
+      "detail": "断续线 · 游标 · 等宽数字"
+    },
+    {
+      "name": "双弧表盘 · 竞速特刊",
+      "type": "PerformanceSlide",
+      "caseId": "latency-synthetic-v1",
+      "viewBox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "language": "zh-CN",
+      "layout": "dial",
+      "styleId": "speed",
+      "id": "dial-speed",
+      "synthetic": true,
+      "unit": "ms",
+      "direction": "lower-is-better",
+      "series": [
+        {
+          "name": "常规请求",
+          "before": "5.30",
+          "after": "1.18",
+          "delta": "−77.7%"
+        },
+        {
+          "name": "超大请求",
+          "before": "1.00",
+          "after": "1.40",
+          "delta": "+40%"
+        }
+      ],
+      "decision": "暂不合并",
+      "next": "超大请求待复测",
+      "heading": "耗时变化幅度",
+      "marks": [
+        "headline",
+        "two arcs",
+        "decision"
+      ],
+      "encoding": "共同起点，满圆 100%，圆弧表示变化率绝对值，正负号表示方向",
+      "font": [
+        "Foundry",
+        "Sprint"
+      ],
+      "palette": [
+        "#fbef54",
+        "#191915",
+        "#123f39",
+        "#942323"
+      ],
+      "detail": "斜切图形 · 速度线 · 窄斜体"
+    }
+  ]
+}
