@@ -1,0 +1,55 @@
+'use strict';
+const {browser,open,entry,root}=require('./browser.cjs');
+const path=require('node:path'),assert=require('node:assert/strict');
+const key='tide.parallax.1';
+(async()=>{
+  const b=await browser();
+  try{
+    const {page:p,ctx,errors,outside}=await open(b,390,844,true,true);
+    const taps=async(...ids)=>{for(const id of ids)await p.locator('#'+id).tap();};
+    await taps('start','turnRight');
+    await p.waitForFunction(()=>document.querySelector('[data-node=O]'));
+    const a=await p.locator('[data-node=A]').boundingBox();await p.touchscreen.tap(a.x+a.width/2,a.y+a.height/2);
+    await p.waitForFunction(()=>document.querySelector('[data-node=S]'));
+    const expected=await p.evaluate(k=>JSON.parse(localStorage.getItem(k)).stops[0],key);
+    assert.equal(expected.at,'A');assert.equal(expected.k,0);
+    await taps('map');await p.locator('#passport summary').tap();
+    const code=await p.locator('#ticket').inputValue();
+    assert.match(code,/^T-...-...$/);
+    await p.locator('#ticket').fill('T-222-222');await taps('restore');
+    assert(await p.locator('#codeError').isVisible());
+    assert.deepEqual(await p.evaluate(k=>JSON.parse(localStorage.getItem(k)).stops[0],key),expected);
+    await taps('close','reset');
+    await p.evaluate(k=>localStorage.removeItem(k),key);await p.reload();
+    await taps('map');await p.locator('#passport summary').tap();
+    await p.locator('#ticket').fill(code);await taps('restore');
+    assert.deepEqual(await p.evaluate(k=>JSON.parse(localStorage.getItem(k)).stops[0],key),expected);
+    await p.keyboard.press('ArrowLeft');
+    await p.waitForFunction(()=>document.querySelector('#bearing').textContent==='西南');
+    await p.keyboard.press('u');await p.waitForFunction(()=>document.querySelector('#bearing').textContent==='东南');
+    await p.keyboard.press('r');await p.waitForFunction(()=>document.querySelector('#bearing').textContent==='西南');
+    await p.keyboard.press('Escape');assert(await p.locator('#atlasBody').isVisible());
+    await p.keyboard.press('Escape');assert(await p.locator('#veil').isHidden());
+    assert.deepEqual(outside,[]);assert.deepEqual(errors,[]);await ctx.close();
+
+    const clean=await b.newContext({offline:true,viewport:{width:360,height:740},isMobile:true,hasTouch:true,reducedMotion:'reduce'});
+    const q=await clean.newPage(),faults=[];
+    q.on('pageerror',e=>faults.push(e.message));
+    await q.addInitScript(()=>Object.defineProperty(window,'localStorage',{get:()=>{throw new Error('Storage unavailable')}}));
+    await q.goto(entry);
+    await q.locator('#map').tap();await q.locator('#passport summary').tap();
+    await q.locator('#ticket').fill(code);await q.locator('#restore').tap();
+    await q.waitForFunction(()=>document.querySelector('[data-node=O]'));
+    const o=await q.locator('[data-node=O]').boundingBox();await q.touchscreen.tap(o.x+o.width/2,o.y+o.height/2);
+    await q.waitForFunction(()=>document.body.dataset.mode==='pass');
+    await q.locator('#continue').tap();await q.locator('#map').tap();
+    await q.locator('#mail summary').tap();
+    assert.equal(await q.locator('#fragments p').count(),1);
+    await q.locator('#passport summary').tap();
+    assert.notEqual(await q.locator('#ticket').inputValue(),code);
+    await q.screenshot({path:path.join(root,'work/backup.png')});
+    assert.deepEqual(faults,[]);
+    await clean.close();
+    console.log('Passed transfer, invalid code, storage denial, letters, arrows, undo, reset and keyboard navigation');
+  }finally{await b.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});

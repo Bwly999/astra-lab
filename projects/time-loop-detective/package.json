@@ -1,0 +1,24 @@
+{
+  "name": "before-the-bell",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A five-minute, reversible 3D mystery at the Fog Harbour dead-letter office.",
+  "scripts": {
+    "model": "blender -b -t 2 --python-exit-code 1 -P art/make.py",
+    "plates": "node tools/build.mjs --press && python3 tools/render.py --press",
+    "animate": "node tools/motion.mjs && blender -b -t 2 --python-exit-code 1 -P art/animate.py",
+    "trailer": "node tools/build.mjs --film && python3 tools/render.py --movie --art",
+    "release": "npm run build && python3 tools/package.py",
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "python3 tests/play.py"
+  },
+  "dependencies": {
+    "fflate": "0.8.2",
+    "three": "0.174.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.5"
+  }
+}

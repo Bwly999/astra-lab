@@ -1,0 +1,19 @@
+{
+  "name": "parallax-tide-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "失重回廊 · An offline orthographic puzzle in eight tide stations.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node tests/artifact.cjs && node tests/logic.cjs && node tests/projection.cjs && node tests/visibility.cjs && node tests/aim.cjs && node tests/hints.cjs && node tests/backup.cjs",
+    "test:browser": "node tests/playthrough.cjs --touch && node tests/playthrough.cjs --motion && node tests/restore.cjs && node tests/keyboard.cjs && node tests/gestures.cjs && node tests/layout.cjs && node tests/panels.cjs && node tests/recovery.cjs",
+    "record": "node tools/record.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

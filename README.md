@@ -1,8 +1,8 @@
 # astra-lab
 
-十三个可在本地运行的项目，包含五款离线游戏，以及调度优化、代码分析、区间推理、演示设计、图形编程、创意作品评测和开发方法实验。每个项目都提供源码、示例、测试与复现说明。
+十五个可在本地运行的项目，包含七款离线游戏，以及调度优化、代码分析、区间推理、演示设计、图形编程、创意作品评测和开发方法实验。每个项目都提供源码、示例、测试与复现说明。
 
-Thirteen local projects include five offline games and experiments in scheduling, code analysis, interval reasoning, presentation design, graphics programming, creative evaluation and development methods. Each project includes source, examples, tests and reproduction notes.
+Fifteen local projects include seven offline games and experiments in scheduling, code analysis, interval reasoning, presentation design, graphics programming, creative evaluation and development methods. Each project includes source, examples, tests and reproduction notes.
 
 **[下载源码 ZIP](https://github.com/Bwly999/astra-lab/archive/refs/heads/main.zip) · [English guide](#english-guide)**
 
@@ -23,6 +23,8 @@ Thirteen local projects include five offline games and experiments in scheduling
 | [咒语工坊](projects/spellforge/) | 试试“重力反转”，再给蓝星加上透明属性，观察碰撞规则怎样变化。 | [物理沙盒](projects/spellforge/Spellforge.html) |
 | [万物拆迁 · 玩具海湾](projects/tiny-tumble/) | 轻点钟楼下的跳跳星，或甩出钟面。用四分之一速回看连锁反应，再到搭建盘设计新场景。 | [玩具沙盒](projects/tiny-tumble/dist/万物拆迁.html) |
 | [宇宙造物主 · Little Cosmos](projects/little-cosmos/) | 在双星之间发射一颗彗星，微调角度，看它会逃逸、碰撞还是被暂时俘获。可编辑 8 个星系，另有 8 关挑战。 | [引力沙盒](projects/little-cosmos/dist/Cosmic-Creator.html) |
+| [回到五分钟前 · Before the Bell](projects/time-loop-detective/) | 把邮厅的时钟拨回八点五十五分，换个角度追踪机械燕。拍下证据，找出五分钟里消失的东西。 | [倒放推理](projects/time-loop-detective/index.html) · [32 秒预告](projects/time-loop-detective/preview/Before-the-Bell-trailer.mp4) |
+| [失重回廊 · PARALLAX](projects/parallax/) | 旋转海上的浮岛，让两段金边在视野中接合。登上日晷后，试着把针影移到圆心。 | [八站光学解谜](projects/parallax/index.html) |
 | [Fold 视觉压缩实验室](projects/visual-compression-lab/) | 把 D01 中的等候时间从 18 改为 22，观察柱形和结论一起更新，再导出可编辑的 PowerPoint。 | [离线工作台](projects/visual-compression-lab/lab.html) |
 | [CRUX Pilot 01](projects/crux-pilot-01/) | 先看 Q04 的两份可编辑简报，判断哪份更容易核对分母和缺失值。再查[逐题评分](projects/crux-pilot-01/analysis/grades.csv)。 | [10 页研究报告](projects/crux-pilot-01/docs/CRUX-Pilot-01.pdf) |
 
@@ -38,7 +40,10 @@ Thirteen local projects include five offline games and experiments in scheduling
 - **失落未来**　[无提示通关与布局检查](projects/lost-tomorrow/docs/TESTS.md)覆盖六道关联谜题、九种布局和禁用 WebGL 的运行方式。
 - **咒语工坊**　[33 项单元测试与 105 项浏览器检查](projects/spellforge/docs/TESTING.md)通过。12 道主线和 3 道隐藏挑战均取得金印。
 - **万物拆迁**　[12 组模拟测试与 13 组 Chromium 检查](projects/tiny-tumble/docs/TESTING.md)通过，包含 90 轮物理压力测试。七关在模拟触屏中均取得三星，共 21 星。Firefox 和 WebKit 也通过了离线试玩检查。
-- **宇宙造物主**　[34 项测试](projects/little-cosmos/docs/测试记录.md)通过，100 次单发预演与实际挑战结果一致。单恒星圆轨道样例在 1,000 个理论周期内的最大相对半径偏差约为 0.00082%。[二维软化牛顿引力模型](projects/little-cosmos/docs/物理模型.md)简化了碰撞，黑洞为虚构机制。此误差只描述该样例。合集复测中，Chromium 和 Firefox 直接打开本地文件完成八关。WebKit 26.5 直接打开文件时出现引擎错误，改用离线载入完整 HTML 内容后通过桌面八关。五款游戏的触屏测试均使用浏览器模拟，未在手机真机验证。
+- **宇宙造物主**　[34 项测试](projects/little-cosmos/docs/测试记录.md)通过，100 次单发预演与实际挑战结果一致。单恒星圆轨道样例在 1,000 个理论周期内的最大相对半径偏差约为 0.00082%。[二维软化牛顿引力模型](projects/little-cosmos/docs/物理模型.md)简化了碰撞，黑洞为虚构机制。此误差只描述该样例。合集复测中，Chromium 和 Firefox 直接打开本地文件完成八关。WebKit 26.5 直接打开文件时出现引擎错误，改用离线载入完整 HTML 内容后通过桌面八关。
+- **回到五分钟前**　[21 项自动测试与离线通关流程](projects/time-loop-detective/docs/VERIFICATION.md)覆盖 36 个可正放和倒放的镜头、三条推理和两个结局。最短取证路线需要 7 张照片，完整路线可收集 13 张。运行需 WebGL 2。
+- **失重回廊**　[八站共 1,409 个可达状态](projects/parallax/docs/verification.md)均能抵达出口。194,400 次角度采样中，305 次符合接缝容差。关卡支持触摸、鼠标与键盘，关闭 WebGL 时可用软件渲染。
+- **设备范围**　七款游戏的触屏测试均使用浏览器模拟，未在手机真机验证。
 - **视觉压缩**　[12 个留出任务](projects/visual-compression-lab/results/summary.json)生成相同的有序图元与 SVG。按 `o200k_base` 估算，逐图元 JSON、自动提取重复模式、JSX 风格标签和 Fold 的输出分别为 28,779、10,576、2,330 和 1,769 个 token。每次计入任务与指南后，标签和 Fold 的总数分别为 8,484 和 8,331，差距缩至 **1.8%**。[研究报告](projects/visual-compression-lab/docs/Fold-Research.pdf)只统计程序与输入文本长度。未做独立模型试写、模型内部推理测量、真人评测或 PowerPoint 实机验证。
 - **开发方法**　[CRUX 的独立模型盲评](projects/crux-pilot-01/docs/EVIDENCE.md)覆盖 16 题 × 4 个版本，共 64 次评分，真人评分为 0。BASE、A、B、C 的平均档位依次为 2.8125、4.7500、4.1875、4.3125。三组对 BASE 均为 16 胜 0 平 0 负。每组只开发一次，每题只有一位模型评审。直接给目标的 A 组也自发探索了三种机制，无法据此认定强制多路线更优。另 8 题只做机械验收。[独立复跑](projects/crux-pilot-01/provenance/replay.jsonl)的 96 份正式成品及 122 张页面图一致。
 
@@ -58,9 +63,13 @@ Thirteen local projects include five offline games and experiments in scheduling
 | [Lost Tomorrow](projects/lost-tomorrow/) | Rotate six 3D relics and connect 18 clues across six puzzles. [Checks](projects/lost-tomorrow/docs/TESTS.md) include a hint-free run, nine layouts and a software renderer. | The story and puzzles are in Chinese. |
 | [Spellforge](projects/spellforge/) | Change gravity and collisions with Chinese or English spells. [33 unit tests and 105 browser checks](projects/spellforge/docs/TESTING.md) passed. All 15 challenges earned gold seals. | The 15 challenges include three hidden puzzles. |
 | [Tiny Tumble](projects/tiny-tumble/) | Tap or throw toys, build a scene and replay the last nine seconds. [12 simulation groups and 13 Chromium checks](projects/tiny-tumble/docs/TESTING.md) covered 90 stress runs and a 21-star playthrough. | Chinese interface and fictional toy physics. Touch input was tested in a browser emulator. |
-| [Little Cosmos](projects/little-cosmos/) | [Launch a comet](projects/little-cosmos/dist/Cosmic-Creator.html) in a binary star system. Explore eight editable systems and eight challenges. All 34 tests passed. Predictions matched 100 single-launch outcomes. A circular single-star test showed a maximum relative radius deviation of about 0.00082% over 1,000 theoretical periods. | The [model](projects/little-cosmos/docs/物理模型.md) uses softened 2D Newtonian gravity and fictional black holes. All eight challenges passed from local files in Chromium and Firefox. WebKit 26.5 passed with the HTML loaded into an offline page. Direct file navigation failed in that engine. All five games used touch emulation. Physical phones remain untested. |
+| [Little Cosmos](projects/little-cosmos/) | [Launch a comet](projects/little-cosmos/dist/Cosmic-Creator.html) in a binary star system. Explore eight editable systems and eight challenges. All 34 tests passed. Predictions matched 100 single-launch outcomes. A circular single-star test showed a maximum relative radius deviation of about 0.00082% over 1,000 theoretical periods. | The [model](projects/little-cosmos/docs/物理模型.md) uses softened 2D Newtonian gravity and fictional black holes. All eight challenges passed from local files in Chromium and Firefox. WebKit 26.5 passed with the HTML loaded into an offline page. Direct file navigation failed in that engine. |
+| [Before the Bell](projects/time-loop-detective/) | Scrub through a five-minute mystery in a locked post office. [Play offline](projects/time-loop-detective/index.html) or [watch the 32-second trailer](projects/time-loop-detective/preview/Before-the-Bell-trailer.mp4). [21 tests and browser runs](projects/time-loop-detective/docs/VERIFICATION.md) cover 36 reversible shots, three deductions and two endings. | Chinese story. Requires WebGL 2. The shortest route needs seven photos out of 13. |
+| [PARALLAX](projects/parallax/docs/guide-en.md) | [Rotate a floating city](projects/parallax/index.html) to join disconnected staircases. All [1,409 reachable states](projects/parallax/docs/verification.md) in eight stations have a route to the exit. Of 194,400 angle samples, 305 met the seam tolerance. | Chinese and English. Supports keyboard, mouse, touch and software rendering without WebGL. |
 | [Fold](projects/visual-compression-lab/docs/english.md) | Across 12 held-out tasks with identical SVG, estimated output lengths were 28,779 tokens for JSON, 10,576 for inferred repeats, 2,330 for JSX-style tags and 1,769 for Fold. [Adding each task and guide](projects/visual-compression-lab/REPORT.md) reduced Fold’s advantage over tags to 1.8%. | These estimates measure text length. Independent model trials, internal reasoning, human evaluation and desktop PowerPoint remain untested. |
 | [CRUX Pilot 01](projects/crux-pilot-01/) | Four independent model judges gave [64 blind ratings](projects/crux-pilot-01/analysis/grades.csv) across 16 tasks. Mean grades for BASE, A, B and C were 2.8125, 4.7500, 4.1875 and 4.3125. Each variant beat BASE on all 16 tasks. Replays matched 96 decks and 122 PNGs including the ungraded stress set. | One development run per arm, one judge per task and no human ratings. Goal-only A also explored three mechanisms. The pilot cannot establish an advantage for mandating multiple approaches. |
+
+Touch checks for all seven games used browser emulation. Physical phones remain untested.
 
 ## 本地验证 · Reproduce locally
 
@@ -80,8 +89,15 @@ Run from the repository root with Node.js 20+ (22+ for Spellforge, Little Cosmos
 (cd projects/spellforge && npm test)
 (cd projects/tiny-tumble && python3 tools/build.py && STRESS=1 node tests/simulation.mjs)
 (cd projects/little-cosmos && python3 scripts/package.py && python3 tests/release.py && node --test tests/*.test.mjs)
+(cd projects/parallax && node tools/build.mjs && npm test)
 (cd projects/visual-compression-lab && node tools/build.mjs && npm test)
 (cd projects/crux-pilot-01 && python3 -B restore.py && python3 -B reproduce.py verify && python3 -B supplement.py)
+```
+
+《回到五分钟前》的独立 HTML 可直接运行。重建需要 Node.js 22+ 和锁定的依赖。Before the Bell runs from one local HTML file. To rebuild with Node.js 22+ and the locked dependencies, run the following from the repository root.
+
+```sh
+(cd projects/time-loop-detective && npm ci && npm run build && npm test)
 ```
 
 [Atlas scanner setup](projects/codebase-atlas/README.md#generate-an-atlas) · [RIFT 复现](projects/rift/research/reproduce.md) · [PPT 完整构建](projects/ppt-visual-lab/README.md) · [Visual DNA browser tests](projects/visual-dna/README.md#verify-and-reproduce) · [Creative Benchmark calibration](projects/creative-benchmark/CONTRIBUTING.md#local-checks) · [Fold reproduction](projects/visual-compression-lab/docs/reproduction.md) · [CRUX 离线图册与复算](projects/crux-pilot-01/README.md#从解压目录复现)
@@ -90,6 +106,6 @@ CRUX 首次检查会从本地证据包还原原始文件，保留已有文件。
 
 ## 许可与来源 · Licenses and sources
 
-原创代码和合成示例使用 [MIT 许可](LICENSE)，各目录保留原有版权声明。第三方代码、字体与公开数据沿用各自条款。游戏的字体、音效和依赖来源见[失落未来](projects/lost-tomorrow/README.md)、[咒语工坊](projects/spellforge/THIRD_PARTY.md)、[万物拆迁](projects/tiny-tumble/THIRD_PARTY.md)与[宇宙造物主](projects/little-cosmos/THIRD_PARTY.md)。
+原创代码和合成示例使用 [MIT 许可](LICENSE)，各目录保留原有版权声明。第三方代码、字体与公开数据沿用各自条款。游戏的字体、音效和依赖来源见[失落未来](projects/lost-tomorrow/README.md)、[咒语工坊](projects/spellforge/THIRD_PARTY.md)、[万物拆迁](projects/tiny-tumble/THIRD_PARTY.md)、[宇宙造物主](projects/little-cosmos/THIRD_PARTY.md)、[回到五分钟前](projects/time-loop-detective/vendor/README.md)与[失重回廊](projects/parallax/README.md#制作与复现)。
 
-Original code and synthetic examples use the [MIT License](LICENSE). Preserve each project's notices. The [arena font subsets](projects/ppt-visual-lab/arena/src/OFL.txt) and [Inter](projects/visual-dna/assets/OFL.txt) use the SIL Open Font License. RIFT includes a small [NASA GISTEMP v4 data extract](projects/rift/research/transfer.md) with separate attribution. See the [Lost Tomorrow font license](projects/lost-tomorrow/assets/fonts/OFL.txt), [Spellforge notices](projects/spellforge/THIRD_PARTY.md), [Tiny Tumble notices](projects/tiny-tumble/THIRD_PARTY.md) and [Little Cosmos artwork credits](projects/little-cosmos/THIRD_PARTY.md) for the game assets and libraries. See [Fold’s source notes](projects/visual-compression-lab/NOTICE.md) for the synthetic corpus, PDF font subsets and comparison tools.
+Original code and synthetic examples use the [MIT License](LICENSE). Preserve each project's notices. The [arena font subsets](projects/ppt-visual-lab/arena/src/OFL.txt) and [Inter](projects/visual-dna/assets/OFL.txt) use the SIL Open Font License. RIFT includes a small [NASA GISTEMP v4 data extract](projects/rift/research/transfer.md) with separate attribution. See the [Lost Tomorrow font license](projects/lost-tomorrow/assets/fonts/OFL.txt), [Spellforge notices](projects/spellforge/THIRD_PARTY.md), [Tiny Tumble notices](projects/tiny-tumble/THIRD_PARTY.md), [Little Cosmos artwork credits](projects/little-cosmos/THIRD_PARTY.md), [Before the Bell libraries and font](projects/time-loop-detective/vendor/README.md) and [PARALLAX soundtrack credits](projects/parallax/docs/guide-en.md) for the game assets and libraries. See [Fold’s source notes](projects/visual-compression-lab/NOTICE.md) for the synthetic corpus, PDF font subsets and comparison tools.

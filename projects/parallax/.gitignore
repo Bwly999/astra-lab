@@ -1,0 +1,12 @@
+work/
+*.blend1
+*.tmp
+node_modules/
+.DS_Store
+*.log
+*.zip
+*.mp4
+*.blend
+__pycache__/
+
+!art/observatory.blend

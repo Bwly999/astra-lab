@@ -1,0 +1,3 @@
+# Only needed by QA, film capture and optional font subsetting.
+playwright>=1.48,<2
+fonttools>=4.45,<5

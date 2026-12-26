@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.blend binary
+*.mp3 binary
+*.png binary
+*.jpg binary
+index.html linguist-generated=true
+art/models.json linguist-generated=true

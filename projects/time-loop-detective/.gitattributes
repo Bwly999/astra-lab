@@ -1,0 +1,15 @@
+* text=auto
+*.js text eol=lf
+*.mjs text eol=lf
+*.py text eol=lf
+*.css text eol=lf
+*.md text eol=lf
+*.html text eol=lf
+index.html linguist-generated=true -diff
+*.woff binary
+*.png binary
+*.jpg binary
+*.glb binary
+*.gz binary
+*.blend binary
+*.mp4 binary

@@ -1,0 +1,10 @@
+node_modules/
+build/
+dist/
+assets/hall.glb
+*.blend1
+*.blend2
+__pycache__/
+.DS_Store
+*.log
+.env*
