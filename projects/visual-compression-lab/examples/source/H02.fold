@@ -1,0 +1,3 @@
+@a Canvas 5 | Timber 170 | Paper -16 | Cotton -7 | Steel 0 | Dye -4 | Rope 12
+page grove "DEPOT     /     STOCK AUDIT" "One return outweighs every shortfall" "Synthetic units above or below inventory. The zero row is an exact match." style=side
+  plot bar+dot @a hot={a.imax.2}

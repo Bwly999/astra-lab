@@ -1,0 +1,99 @@
+<svg width="563pt" height="174pt"
+ viewBox="0.00 0.00 563.00 174.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 170)">
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-170 559,-170 559,4 -4,4"/>
+<text text-anchor="middle" x="277.5" y="-150.8" font-family="Times,serif" font-size="14.00">ROUTING &#160;&#160;&#160;&#160;/ &#160;&#160;&#160;&#160;DEPENDENCY REVIEW</text>
+<text text-anchor="middle" x="277.5" y="-135.8" font-family="Times,serif" font-size="14.00">One handoff bypasses the parallel checks</text>
+<text text-anchor="middle" x="277.5" y="-120.8" font-family="Times,serif" font-size="14.00">Fictional workflow &#160;· &#160;The overhead route connects two nonadjacent stages.</text>
+
+<g id="node1" class="node">
+<title>Weigh</title>
+<polygon fill="none" stroke="black" points="264.5,-90 203.5,-90 203.5,-54 264.5,-54 264.5,-90"/>
+<text text-anchor="middle" x="234" y="-68.3" font-family="Times,serif" font-size="14.00">Weigh</text>
+</g>
+
+<g id="node2" class="node">
+<title>Seal</title>
+<polygon fill="gold" stroke="black" points="354.5,-90 300.5,-90 300.5,-54 354.5,-54 354.5,-90"/>
+<text text-anchor="middle" x="327.5" y="-68.3" font-family="Times,serif" font-size="14.00">Seal</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>Weigh&#45;&gt;Seal</title>
+<path fill="none" stroke="black" d="M264.71,-72C272.87,-72 281.81,-72 290.29,-72"/>
+<polygon fill="black" stroke="black" points="290.33,-75.5 300.33,-72 290.33,-68.5 290.33,-75.5"/>
+</g>
+
+<g id="node5" class="node">
+<title>Log</title>
+<polygon fill="none" stroke="black" points="444.5,-90 390.5,-90 390.5,-54 444.5,-54 444.5,-90"/>
+<text text-anchor="middle" x="417.5" y="-68.3" font-family="Times,serif" font-size="14.00">Log</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>Seal&#45;&gt;Log</title>
+<path fill="none" stroke="black" d="M354.9,-72C362.89,-72 371.81,-72 380.32,-72"/>
+<polygon fill="black" stroke="black" points="380.42,-75.5 390.42,-72 380.42,-68.5 380.42,-75.5"/>
+</g>
+
+<g id="node3" class="node">
+<title>Start</title>
+<polygon fill="none" stroke="black" points="72.5,-113 18.5,-113 18.5,-77 72.5,-77 72.5,-113"/>
+<text text-anchor="middle" x="45.5" y="-91.3" font-family="Times,serif" font-size="14.00">Start</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>Start&#45;&gt;Seal</title>
+<path fill="none" stroke="black" d="M72.69,-99.19C113.98,-104.97 196.5,-113.16 264.5,-99 273.44,-97.14 282.66,-93.92 291.18,-90.34"/>
+<polygon fill="black" stroke="black" points="292.74,-93.47 300.44,-86.19 289.88,-87.08 292.74,-93.47"/>
+</g>
+
+<g id="node7" class="node">
+<title>Route</title>
+<polygon fill="none" stroke="black" points="167.5,-90 108.5,-90 108.5,-54 167.5,-54 167.5,-90"/>
+<text text-anchor="middle" x="138" y="-68.3" font-family="Times,serif" font-size="14.00">Route</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>Start&#45;&gt;Route</title>
+<path fill="none" stroke="black" d="M72.68,-88.35C80.71,-86.31 89.72,-84.02 98.39,-81.81"/>
+<polygon fill="black" stroke="black" points="99.52,-85.14 108.35,-79.28 97.79,-78.35 99.52,-85.14"/>
+</g>
+
+<g id="node4" class="node">
+<title>Check</title>
+<polygon fill="none" stroke="black" points="264,-36 204,-36 204,0 264,0 264,-36"/>
+<text text-anchor="middle" x="234" y="-14.3" font-family="Times,serif" font-size="14.00">Check</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>Check&#45;&gt;Seal</title>
+<path fill="none" stroke="black" d="M264.2,-35.23C272.91,-40.37 282.54,-46.06 291.58,-51.39"/>
+<polygon fill="black" stroke="black" points="289.97,-54.5 300.36,-56.57 293.52,-48.47 289.97,-54.5"/>
+</g>
+
+<g id="node6" class="node">
+<title>Close</title>
+<polygon fill="none" stroke="black" points="536.5,-90 480.5,-90 480.5,-54 536.5,-54 536.5,-90"/>
+<text text-anchor="middle" x="508.5" y="-68.3" font-family="Times,serif" font-size="14.00">Close</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>Log&#45;&gt;Close</title>
+<path fill="none" stroke="black" d="M444.72,-72C452.67,-72 461.56,-72 470.09,-72"/>
+<polygon fill="black" stroke="black" points="470.23,-75.5 480.23,-72 470.23,-68.5 470.23,-75.5"/>
+</g>
+
+<g id="edge5" class="edge">
+<title>Route&#45;&gt;Weigh</title>
+<path fill="none" stroke="black" d="M167.71,-72C175.77,-72 184.69,-72 193.27,-72"/>
+<polygon fill="black" stroke="black" points="193.49,-75.5 203.49,-72 193.49,-68.5 193.49,-75.5"/>
+</g>
+
+<g id="edge7" class="edge">
+<title>Route&#45;&gt;Check</title>
+<path fill="none" stroke="black" d="M167.71,-55.5C176.3,-50.57 185.85,-45.09 194.93,-39.87"/>
+<polygon fill="black" stroke="black" points="196.89,-42.78 203.81,-34.77 193.4,-36.71 196.89,-42.78"/>
+</g>
+</g>
+</svg>

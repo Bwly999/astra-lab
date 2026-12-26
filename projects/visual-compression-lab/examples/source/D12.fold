@@ -1,0 +1,3 @@
+@a Area Received Completed Open Owner | Intake 82 75 7 "Day crew" | Press 118 101 17 "Blue crew" | Bindery 96 63 33 "Night crew" | Packing 71 68 3 "Day crew" | Dispatch 88 70 18 "Green crew"
+page press "12   /   LEDGER     •     APRIL CLOSE" "The bindery has the largest open balance" "Synthetic work orders  ·  Open balance equals orders received less orders completed."
+  table @a hot=3

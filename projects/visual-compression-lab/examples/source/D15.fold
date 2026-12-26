@@ -1,0 +1,10 @@
+@a Setup 15 | Practice 42 | Review 14
+@b Setup 10 | Practice 55 | Review 12
+@c Setup 21 | Practice 34 | Review 20
+def session series label
+  plot bar $series min=0 max=60 hot=2 caption=$label
+page rust "15   /   WORKSHOP     •     THREE SESSIONS" "Practice time varies by workshop" "Synthetic participant logs  ·  Minutes spent on setup, practice and review  ·  Shared 0–60 minute scale" style=band
+  auto gap=48
+    use session @a "01   /   Print"
+    use session @b "02   /   Metal"
+    use session @c "03   /   Wood"

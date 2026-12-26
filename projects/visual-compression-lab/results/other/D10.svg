@@ -1,0 +1,73 @@
+<svg width="1341pt" height="114pt"
+ viewBox="0.00 0.00 1341.00 114.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 110)">
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-110 1337,-110 1337,4 -4,4"/>
+<text text-anchor="middle" x="666.5" y="-90.8" font-family="Times,serif" font-size="14.00">10 &#160;&#160;/ &#160;&#160;SOUND ARCHIVE &#160;&#160;&#160;&#160;• &#160;&#160;&#160;&#160;ACCESSION 27</text>
+<text text-anchor="middle" x="666.5" y="-75.8" font-family="Times,serif" font-size="14.00">How a recording enters the archive</text>
+<text text-anchor="middle" x="666.5" y="-60.8" font-family="Times,serif" font-size="14.00">Synthetic accession history &#160;· &#160;Events shown in sequence, spacing is ordinal.</text>
+
+<g id="node1" class="node">
+<title>0</title>
+<polygon fill="none" stroke="black" points="231,-53 0,-53 0,0 231,0 231,-53"/>
+<text text-anchor="middle" x="115.5" y="-37.8" font-family="Times,serif" font-size="14.00">03 Feb</text>
+<text text-anchor="middle" x="115.5" y="-22.8" font-family="Times,serif" font-size="14.00">Intake</text>
+<text text-anchor="middle" x="115.5" y="-7.8" font-family="Times,serif" font-size="14.00">Log the reel and its condition.</text>
+</g>
+
+<g id="node2" class="node">
+<title>1</title>
+<polygon fill="none" stroke="black" points="497,-53 267,-53 267,0 497,0 497,-53"/>
+<text text-anchor="middle" x="382" y="-37.8" font-family="Times,serif" font-size="14.00">11 Feb</text>
+<text text-anchor="middle" x="382" y="-22.8" font-family="Times,serif" font-size="14.00">Transfer</text>
+<text text-anchor="middle" x="382" y="-7.8" font-family="Times,serif" font-size="14.00">Capture the tape in real time.</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>0&#45;&gt;1</title>
+<path fill="none" stroke="black" d="M231.36,-26.5C239.69,-26.5 248.1,-26.5 256.48,-26.5"/>
+<polygon fill="black" stroke="black" points="256.67,-30 266.67,-26.5 256.67,-23 256.67,-30"/>
+</g>
+
+<g id="node3" class="node">
+<title>2</title>
+<polygon fill="gold" stroke="black" points="813,-53 533,-53 533,0 813,0 813,-53"/>
+<text text-anchor="middle" x="673" y="-37.8" font-family="Times,serif" font-size="14.00">19 Feb</text>
+<text text-anchor="middle" x="673" y="-22.8" font-family="Times,serif" font-size="14.00">Review</text>
+<text text-anchor="middle" x="673" y="-7.8" font-family="Times,serif" font-size="14.00">Compare the digital copy to the reel.</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>1&#45;&gt;2</title>
+<path fill="none" stroke="black" d="M497.22,-26.5C505.61,-26.5 514.15,-26.5 522.7,-26.5"/>
+<polygon fill="black" stroke="black" points="522.75,-30 532.75,-26.5 522.75,-23 522.75,-30"/>
+</g>
+
+<g id="node4" class="node">
+<title>3</title>
+<polygon fill="none" stroke="black" points="1109,-53 849,-53 849,0 1109,0 1109,-53"/>
+<text text-anchor="middle" x="979" y="-37.8" font-family="Times,serif" font-size="14.00">02 Mar</text>
+<text text-anchor="middle" x="979" y="-22.8" font-family="Times,serif" font-size="14.00">Index</text>
+<text text-anchor="middle" x="979" y="-7.8" font-family="Times,serif" font-size="14.00">Add names, dates and a summary.</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>2&#45;&gt;3</title>
+<path fill="none" stroke="black" d="M813.1,-26.5C821.55,-26.5 830.05,-26.5 838.5,-26.5"/>
+<polygon fill="black" stroke="black" points="838.77,-30 848.77,-26.5 838.77,-23 838.77,-30"/>
+</g>
+
+<g id="node5" class="node">
+<title>4</title>
+<polygon fill="none" stroke="black" points="1333,-53 1145,-53 1145,0 1333,0 1333,-53"/>
+<text text-anchor="middle" x="1239" y="-37.8" font-family="Times,serif" font-size="14.00">18 Mar</text>
+<text text-anchor="middle" x="1239" y="-22.8" font-family="Times,serif" font-size="14.00">Release</text>
+<text text-anchor="middle" x="1239" y="-7.8" font-family="Times,serif" font-size="14.00">Open the listening copy.</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>3&#45;&gt;4</title>
+<path fill="none" stroke="black" d="M1109.38,-26.5C1117.87,-26.5 1126.36,-26.5 1134.7,-26.5"/>
+<polygon fill="black" stroke="black" points="1134.79,-30 1144.79,-26.5 1134.79,-23 1134.79,-30"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,64 @@
+@page {size:A4;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font-family:"Liberation Sans","Noto Sans CJK SC",sans-serif;color:#142d29}
+.page{position:relative;width:210mm;height:296.8mm;padding:13mm 16mm 11mm;display:flex;flex-direction:column;break-after:page;background:#fffcf5}
+.page:last-child{break-after:auto}
+header,footer{display:flex;align-items:center;gap:14px;color:#42615b;font:12px "Liberation Sans","Noto Sans CJK SC",sans-serif;letter-spacing:.08em;flex:none}
+header{padding-bottom:14px;border-bottom:1.5px solid #142d29;margin-bottom:24px}
+header b{font:800 24px/1 "Liberation Sans",sans-serif;letter-spacing:-.055em;color:#086c60}
+header em,.number{margin-left:auto;font-style:normal;font-weight:bold;white-space:pre}
+footer{padding-top:13px;border-top:1px solid #88a097;margin-top:14px}
+main{flex:1;min-height:0}
+.flow{font-size:16px;line-height:1.69;display:flex;flex-direction:column;gap:.88em}
+h2,h3,p,pre,ul,table,figure{margin:0}
+h2{font-size:2.05em;letter-spacing:-.025em;line-height:1.26;color:#153832;font-weight:800;margin:.2em 0 .34em}
+h3{font-size:1.23em;line-height:1.4;margin-top:.27em;color:#006b5d;font-weight:bold}
+p,li{overflow-wrap:anywhere;line-break:strict}
+li+li{margin-top:.48em}
+ul{padding-left:1.25em}
+li::marker{color:#b64723}
+a{font-weight:600;color:#006e61;text-decoration:underline;text-underline-offset:.13em}
+.local{color:#286256}
+b{color:#063d34}
+pre,code{font-family:"Liberation Mono","Noto Sans CJK SC",monospace;font-variant-ligatures:none}
+code{background:#e9efe6;color:#0f574d;font-size:.90em;border-radius:2px;padding:1px 3px}
+pre{padding:1.05em 1.4em;font-size:.823em;line-height:1.63;background:#143c35;color:#eefff9;white-space:pre-wrap;overflow-wrap:anywhere;border-left:.32em solid #99d8b4}
+table{border-collapse:collapse;font-size:.88em;line-height:1.5;font-variant-numeric:tabular-nums;width:100%}
+td,th{padding:.56em .42em;text-align:right;border-bottom:1px solid #cfdbd2;vertical-align:middle}
+th{color:#effff4;background:#184f45;font-weight:650}
+td:first-child,th:first-child{text-align:left;padding-left:.62em}
+td:last-child,th:last-child{padding-right:.65em}
+.t30 :is(th,td):last-child,.t50 :is(td,th):last-child{text-align:left}
+.t30 :is(th,td):first-child{width:21%}
+.t50 :is(th,td):first-child{width:19%}
+.t50 :is(th,td):last-child{width:35%}
+.t36,.t37,.t41,.t75,.t50{font-size:.824em}
+.t36 tr:nth-child(6), .t37 tr:nth-child(6), .t41 tr:nth-child(10), .t75 tr:nth-child(5){background:#e4efe8;font-weight:bold}
+.t41 tr td:nth-child(4){color:#006554;font-weight:bold}
+.art{table-layout:fixed}
+.art :is(td,th){padding:.42em;text-align:left;vertical-align:top}
+.art th{background:transparent;color:#164e42;font-weight:bold}
+.art img,figure img{display:block;width:100%;height:auto;border:1px solid #bdcdc3}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start;margin:.53em 0}
+.pair img{object-fit:contain;aspect-ratio:16 / 9;background:white}
+figcaption{margin-top:.65em;color:#506b60;font-size:.775em;font-weight:550;line-height:1.45}
+.bars,.hist{padding:1em 1.26em 1.25em;margin:.26em 0 .34em;background:#edf2e9}
+.chart-title{font-size:.82em;font-weight:bold;margin-bottom:.58em;color:#20564b}
+.bar{display:grid;grid-template-columns:6em 1fr 4.5em;align-items:center;gap:.4em;font-size:.89em;margin-top:.37em}
+.bar>div{height:.9em;background:#dbe6de}
+.bar i{display:block;height:100%}
+.bar strong{text-align:right;font-variant-numeric:tabular-nums}
+.columns{display:flex;align-items:end;gap:.8em;justify-content:space-between}
+.columns>div{display:flex;align-items:center;flex-direction:column;font-size:.8em}
+.columns i{display:block;width:1.6em;background:#087465}
+.columns>div:nth-child(9) i{background:#bc4d2c}
+aside{border-top:2px solid #b74e2c;display:flex;flex-direction:column;padding:.6em 0;color:#455e57;gap:.28em}
+aside b{color:#ac4021;font-size:1.08em}
+.end{background:#0f332b;color:#d0ed84;padding:1.1em 1.5em;margin-top:1em;letter-spacing:.12em;font-size:.82em;font-weight:bold}
+.cover{background:#102e27;color:#fffbe3}
+.cover header,.cover header b,.cover footer{color:#d0ed84;border-color:#608c79}
+.coverBody{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-around}
+.cover h1{font:800 69px/1.26 "Noto Sans CJK SC",sans-serif;letter-spacing:-.035em;margin:25px 0 0}
+.cover p{font-size:24px;color:#d9efdf}
+.coverNote{color:#ebf6e7;font-size:17px;padding-block:20px}
+.cover svg{width:100%;height:auto}

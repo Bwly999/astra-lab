@@ -1,0 +1,93 @@
+[
+  {
+    "caseName": "long word",
+    "intent": "diagnostic",
+    "source": "@a A 1 | B 2\npage press TEST \"Stress test\" Simulation\n  stat 2 WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+    "outcome": "diagnostic",
+    "problems": [
+      "overflow: label needs 3946 × 23 inside 1296 × 170",
+      "Estimated ink outside page at 7"
+    ],
+    "problemCount": 2
+  },
+  {
+    "caseName": "compressed rows",
+    "intent": "diagnostic",
+    "source": "@a K0 1 | K1 2 | K2 3 | K3 4 | K4 5 | K5 6 | K6 7 | K7 8 | K8 9 | K9 10 | K10 11 | K11 12 | K12 13 | K13 14 | K14 15 | K15 16 | K16 17 | K17 18 | K18 19 | K19 20 | K20 21 | K21 22 | K22 23 | K23 24 | K24 25 | K25 26 | K26 27 | K27 28 | K28 29 | K29 30\npage press TEST \"Stress test\" Simulation\n  plot bar @a",
+    "outcome": "diagnostic",
+    "problems": [
+      "overflow: category needs 23 × 21 inside 90 × 14",
+      "overflow: number needs 11 × 21 inside 45 × 14",
+      "overflow: category needs 23 × 21 inside 90 × 14"
+    ],
+    "problemCount": 60
+  },
+  {
+    "caseName": "illegal scale",
+    "intent": "rejection",
+    "source": "@a A -3 | B 7\npage press TEST \"Stress test\" Simulation\n  plot bar @a min=1",
+    "outcome": "rejection",
+    "reason": "Line 3 · Domain must contain every observation and zero"
+  },
+  {
+    "caseName": "lost series",
+    "intent": "rejection",
+    "source": "@a A ? | B ? | C ?\npage press TEST \"Stress test\" Simulation\n  plot line+dot @a",
+    "outcome": "rejection",
+    "reason": "Line 3 · No numeric samples"
+  },
+  {
+    "caseName": "overlapping pair",
+    "intent": "manual: duplicate endpoints coincide",
+    "source": "@a A 35 35 | B 2 98\npage press TEST \"Stress test\" Simulation\n  plot pair @a min=0 max=100",
+    "outcome": "accepted",
+    "problems": [],
+    "problemCount": 0
+  },
+  {
+    "caseName": "directed cycle",
+    "intent": "rejection",
+    "source": "@a A B | B A\npage press TEST \"Stress test\" Simulation\n  flow @a",
+    "outcome": "rejection",
+    "reason": "Directed cycle in flow"
+  },
+  {
+    "caseName": "deep graph",
+    "intent": "rejection",
+    "source": "@a V0 V1 | V1 V2 | V2 V3 | V3 V4 | V4 V5 | V5 V6 | V6 V7 | V7 V8 | V8 V9 | V9 V10 | V10 V11 | V11 V12 | V12 V13 | V13 V14 | V14 V15 | V15 V16 | V16 V17 | V17 V18 | V18 V19 | V19 V20\npage press TEST \"Stress test\" Simulation\n  flow @a",
+    "outcome": "rejection",
+    "reason": "Line 3 · Graph too dense for assigned region"
+  },
+  {
+    "caseName": "flat series",
+    "intent": "accepted",
+    "source": "@a A 9 | B 9 | C 9\npage press TEST \"Stress test\" Simulation\n  plot line+dot @a",
+    "outcome": "accepted",
+    "problems": [],
+    "problemCount": 0
+  },
+  {
+    "caseName": "inconsistent claim",
+    "intent": "manual: headline contradicts values",
+    "source": "@a A 9 | B 10\npage linen TEST \"A ranks first\" Simulation\n  plot bar @a",
+    "outcome": "accepted",
+    "problems": [],
+    "problemCount": 0
+  },
+  {
+    "caseName": "hidden text",
+    "intent": "manual: later rectangle occludes text",
+    "source": "canvas press\n  draw 1440 810\n    text 230 195 830 95 40 left ink Hidden\n    rect 100 100 1220 580 paper",
+    "outcome": "accepted",
+    "problems": [],
+    "problemCount": 0
+  },
+  {
+    "caseName": "decorative crossing",
+    "intent": "manual: crossing geometry",
+    "source": "canvas press\n  draw 1440 810\n    wire ink 4 70 80 1200 690\n    wire warn 5 70 690 1200 80",
+    "outcome": "accepted",
+    "problems": [],
+    "problemCount": 0
+  }
+]

@@ -1,0 +1,366 @@
+{
+  "guide": "Write an AntV Infographic program for one chart, ordered sequence or directed graph. Include all labels, observations, title and source. Accept default styling.",
+  "results": [
+    {
+      "id": "D02",
+      "code": "infographic chart-bar-plain-text\ndata\n  title The evening shift runs above plan\n  desc 02   /   POWER BALANCE   /   Actual minus planned demand   /   MWh   /   Synthetic shift totals in MWh. Negative values indicate spare capacity.\n  values\n    - label 02:00\n      value -19\n    - label 06:00\n      value -9\n    - label 10:00\n      value 0\n    - label 14:00\n      value 6\n    - label 18:00\n      value 31\n    - label 22:00\n      value 12",
+      "output": {
+        "chars": 437,
+        "bytes": 437,
+        "tokens": 137
+      },
+      "fold": {
+        "chars": 302,
+        "bytes": 302,
+        "tokens": 106
+      },
+      "input": {
+        "chars": 692,
+        "bytes": 692,
+        "tokens": 192
+      },
+      "coldInput": {
+        "chars": 853,
+        "bytes": 853,
+        "tokens": 223
+      },
+      "decodeSvgMs": 16.2388,
+      "observer": {
+        "expected": 16,
+        "missing": [],
+        "sourcePairs": 6,
+        "matchedPairs": 6
+      },
+      "pass": true
+    },
+    {
+      "id": "D07",
+      "code": "infographic sequence-steps-simple\ndata\n  title A second pair of eyes before assembly\n  desc 07   /   WORKSHOP     •     HANDOFFS   /   Fictional assembly process  ·  The review is the only stage that needs a second operator.\n  sequences\n    - label 01  Prepare\n      desc Lay out the pieces in build order.\n    - label 02  Dry fit\n      desc Check that the joints sit flush.\n    - label 03  Peer review\n      desc Ask a partner to inspect both faces.\n    - label 04  Assemble\n      desc Fasten the parts and sign the log.",
+      "output": {
+        "chars": 521,
+        "bytes": 524,
+        "tokens": 133
+      },
+      "fold": {
+        "chars": 407,
+        "bytes": 410,
+        "tokens": 108
+      },
+      "input": {
+        "chars": 755,
+        "bytes": 758,
+        "tokens": 187
+      },
+      "coldInput": {
+        "chars": 916,
+        "bytes": 919,
+        "tokens": 218
+      },
+      "decodeSvgMs": 12.2778,
+      "observer": {
+        "expected": 15,
+        "missing": [],
+        "sourcePairs": 4,
+        "matchedPairs": 4
+      },
+      "pass": true
+    },
+    {
+      "id": "D08",
+      "code": "infographic relation-dagre-flow-lr-simple-circle-node\ndata\n  title One survey, four field teams\n  desc 08   /   CANOPY   /   Fictional survey plan. Arrows connect regions to sites.\n  relations\n    Survey -> Coast\n    Survey -> Inland\n    Coast -> Dunes\n    Coast -> Lagoon\n    Inland -> Ridge\n    Inland -> Valley",
+      "output": {
+        "chars": 313,
+        "bytes": 313,
+        "tokens": 80
+      },
+      "fold": {
+        "chars": 240,
+        "bytes": 240,
+        "tokens": 65
+      },
+      "input": {
+        "chars": 630,
+        "bytes": 630,
+        "tokens": 169
+      },
+      "coldInput": {
+        "chars": 791,
+        "bytes": 791,
+        "tokens": 200
+      },
+      "decodeSvgMs": 16.5162,
+      "observer": {
+        "expected": 10,
+        "missing": [],
+        "sourcePairs": 6,
+        "matchedPairs": 6
+      },
+      "pass": true
+    },
+    {
+      "id": "D09",
+      "code": "infographic relation-dagre-flow-lr-simple-circle-node\ndata\n  title Dispatch needs both checks to clear\n  desc 09   /   OPERATIONS     •     DEPENDENCIES   /   Fictional order path  ·  Arrows indicate prerequisites. Both checks feed Release.\n  relations\n    Order -> Pack\n    Order -> Invoice\n    Pack -> Release\n    Invoice -> Release\n    Release -> Courier\n    Release -> Pickup",
+      "output": {
+        "chars": 379,
+        "bytes": 382,
+        "tokens": 91
+      },
+      "fold": {
+        "chars": 296,
+        "bytes": 299,
+        "tokens": 71
+      },
+      "input": {
+        "chars": 691,
+        "bytes": 694,
+        "tokens": 171
+      },
+      "coldInput": {
+        "chars": 852,
+        "bytes": 855,
+        "tokens": 202
+      },
+      "decodeSvgMs": 17.8097,
+      "observer": {
+        "expected": 9,
+        "missing": [],
+        "sourcePairs": 6,
+        "matchedPairs": 6
+      },
+      "pass": true
+    },
+    {
+      "id": "D10",
+      "code": "infographic sequence-timeline-simple\ndata\n  title How a recording enters the archive\n  desc 10   /   SOUND ARCHIVE     •     ACCESSION 27   /   Synthetic accession history  ·  Events shown in sequence, spacing is ordinal.\n  sequences\n    - label 03 Feb  Intake\n      desc Log the reel and its condition.\n    - label 11 Feb  Transfer\n      desc Capture the tape in real time.\n    - label 19 Feb  Review\n      desc Compare the digital copy to the reel.\n    - label 02 Mar  Index\n      desc Add names, dates and a summary.\n    - label 18 Mar  Release\n      desc Open the listening copy.",
+      "output": {
+        "chars": 583,
+        "bytes": 586,
+        "tokens": 146
+      },
+      "fold": {
+        "chars": 463,
+        "bytes": 466,
+        "tokens": 124
+      },
+      "input": {
+        "chars": 824,
+        "bytes": 827,
+        "tokens": 203
+      },
+      "coldInput": {
+        "chars": 985,
+        "bytes": 988,
+        "tokens": 234
+      },
+      "decodeSvgMs": 11.4828,
+      "observer": {
+        "expected": 18,
+        "missing": [],
+        "sourcePairs": 5,
+        "matchedPairs": 5
+      },
+      "lossyProbe": {
+        "code": "infographic sequence-timeline-plain-text\ndata\n  title How a recording enters the archive\n  desc 10   /   SOUND ARCHIVE     •     ACCESSION 27   /   Synthetic accession history  ·  Events shown in sequence, spacing is ordinal.\n  sequences\n    - label 03 Feb  Intake\n      desc Log the reel and its condition.\n    - label 11 Feb  Transfer\n      desc Capture the tape in real time.\n    - label 19 Feb  Review\n      desc Compare the digital copy to the reel.\n    - label 02 Mar  Index\n      desc Add names, dates and a summary.\n    - label 18 Mar  Release\n      desc Open the listening copy.",
+        "output": {
+          "chars": 587,
+          "bytes": 590,
+          "tokens": 148
+        },
+        "observer": {
+          "expected": 18,
+          "missing": [
+            "Compare the digital copy to the reel.",
+            "Log the reel and its condition.",
+            "Add names, dates and a summary.",
+            "Capture the tape in real time.",
+            "Open the listening copy."
+          ],
+          "sourcePairs": 5,
+          "matchedPairs": 5
+        }
+      },
+      "pass": true
+    },
+    {
+      "id": "H01",
+      "code": "infographic chart-bar-plain-text\ndata\n  title Where longer evening queues persist after the regional service change\n  desc REGIONAL SERVICE     /     EXTENDED LABELS   /   Synthetic evening passenger queues  ·  Maximum observed headcount by location\n  values\n    - label Old harbor maintenance yard\n      value 89\n    - label Southwest transfer concourse\n      value 81\n    - label University research precinct\n      value 69\n    - label Northern wholesale market\n      value 63\n    - label Stadium and convention center\n      value 49\n    - label Hillside rehabilitation campus\n      value 42\n    - label Uptown museum and arts district\n      value 33\n    - label East river passenger terminal\n      value 24",
+      "output": {
+        "chars": 709,
+        "bytes": 710,
+        "tokens": 158
+      },
+      "fold": {
+        "chars": 518,
+        "bytes": 519,
+        "tokens": 127
+      },
+      "input": {
+        "chars": 881,
+        "bytes": 882,
+        "tokens": 197
+      },
+      "coldInput": {
+        "chars": 1042,
+        "bytes": 1043,
+        "tokens": 228
+      },
+      "decodeSvgMs": 8.7891,
+      "observer": {
+        "expected": 19,
+        "missing": [],
+        "sourcePairs": 8,
+        "matchedPairs": 8
+      },
+      "pass": true
+    },
+    {
+      "id": "H02",
+      "code": "infographic chart-bar-plain-text\ndata\n  title One return outweighs every shortfall\n  desc DEPOT     /     STOCK AUDIT   /   Synthetic units above or below inventory. The zero row is an exact match.\n  values\n    - label Canvas\n      value 5\n    - label Timber\n      value 170\n    - label Paper\n      value -16\n    - label Cotton\n      value -7\n    - label Steel\n      value 0\n    - label Dye\n      value -4\n    - label Rope\n      value 12",
+      "output": {
+        "chars": 437,
+        "bytes": 437,
+        "tokens": 120
+      },
+      "fold": {
+        "chars": 277,
+        "bytes": 277,
+        "tokens": 86
+      },
+      "input": {
+        "chars": 653,
+        "bytes": 653,
+        "tokens": 175
+      },
+      "coldInput": {
+        "chars": 814,
+        "bytes": 814,
+        "tokens": 206
+      },
+      "decodeSvgMs": 8.0244,
+      "observer": {
+        "expected": 17,
+        "missing": [],
+        "sourcePairs": 7,
+        "matchedPairs": 7
+      },
+      "pass": true
+    },
+    {
+      "id": "H05",
+      "code": "infographic relation-dagre-flow-lr-simple-circle-node\ndata\n  title A single branch reaches six levels\n  desc FIELD INDEX     /     HIERARCHY   /   Synthetic index structure  ·  Each arrow leads from a parent to a child.\n  relations\n    Library -> Room\n    Room -> Shelf\n    Shelf -> Box\n    Box -> Folder\n    Folder -> Sheet\n    Box -> Remote",
+      "output": {
+        "chars": 342,
+        "bytes": 343,
+        "tokens": 85
+      },
+      "fold": {
+        "chars": 267,
+        "bytes": 268,
+        "tokens": 69
+      },
+      "input": {
+        "chars": 635,
+        "bytes": 636,
+        "tokens": 158
+      },
+      "coldInput": {
+        "chars": 796,
+        "bytes": 797,
+        "tokens": 189
+      },
+      "decodeSvgMs": 16.6447,
+      "observer": {
+        "expected": 10,
+        "missing": [],
+        "sourcePairs": 6,
+        "matchedPairs": 6
+      },
+      "pass": true
+    },
+    {
+      "id": "H06",
+      "code": "infographic relation-dagre-flow-lr-simple-circle-node\ndata\n  title One handoff bypasses the parallel checks\n  desc ROUTING     /     DEPENDENCY REVIEW   /   Fictional workflow  ·  The overhead route connects two nonadjacent stages.\n  relations\n    Weigh -> Seal\n    Start -> Seal\n    Check -> Seal\n    Log -> Close\n    Route -> Weigh\n    Seal -> Log\n    Route -> Check\n    Start -> Route",
+      "output": {
+        "chars": 387,
+        "bytes": 388,
+        "tokens": 99
+      },
+      "fold": {
+        "chars": 291,
+        "bytes": 292,
+        "tokens": 77
+      },
+      "input": {
+        "chars": 697,
+        "bytes": 698,
+        "tokens": 178
+      },
+      "coldInput": {
+        "chars": 858,
+        "bytes": 859,
+        "tokens": 209
+      },
+      "decodeSvgMs": 34.8609,
+      "observer": {
+        "expected": 10,
+        "missing": [],
+        "sourcePairs": 8,
+        "matchedPairs": 8
+      },
+      "pass": true
+    },
+    {
+      "id": "H11",
+      "code": "infographic sequence-timeline-simple\ndata\n  title Studio events are spaced unevenly through the year\n  desc CALENDAR     /     RESIDENCY   /   Synthetic residency calendar  ·  Positions encode sequence, independent of elapsed time.\n  sequences\n    - label 17 Feb  Team briefing\n      desc Explain the access arrangements.\n    - label 19 Mar  Site report\n      desc Add sketches and field observations.\n    - label 12 May  Public preview\n      desc Record comments from visitors.\n    - label 16 Aug  Open studio\n      desc Invite the other teams to visit.\n    - label 12 Sep  Archive check\n      desc Confirm names and permissions.\n    - label 18 Dec  Vendor review\n      desc Confirm the delivery window.",
+      "output": {
+        "chars": 704,
+        "bytes": 705,
+        "tokens": 157
+      },
+      "fold": {
+        "chars": 579,
+        "bytes": 580,
+        "tokens": 144
+      },
+      "input": {
+        "chars": 947,
+        "bytes": 948,
+        "tokens": 214
+      },
+      "coldInput": {
+        "chars": 1108,
+        "bytes": 1109,
+        "tokens": 245
+      },
+      "decodeSvgMs": 24.1564,
+      "observer": {
+        "expected": 21,
+        "missing": [],
+        "sourcePairs": 6,
+        "matchedPairs": 6
+      },
+      "lossyProbe": {
+        "code": "infographic sequence-timeline-plain-text\ndata\n  title Studio events are spaced unevenly through the year\n  desc CALENDAR     /     RESIDENCY   /   Synthetic residency calendar  ·  Positions encode sequence, independent of elapsed time.\n  sequences\n    - label 17 Feb  Team briefing\n      desc Explain the access arrangements.\n    - label 19 Mar  Site report\n      desc Add sketches and field observations.\n    - label 12 May  Public preview\n      desc Record comments from visitors.\n    - label 16 Aug  Open studio\n      desc Invite the other teams to visit.\n    - label 12 Sep  Archive check\n      desc Confirm names and permissions.\n    - label 18 Dec  Vendor review\n      desc Confirm the delivery window.",
+        "output": {
+          "chars": 708,
+          "bytes": 709,
+          "tokens": 159
+        },
+        "observer": {
+          "expected": 21,
+          "missing": [
+            "Add sketches and field observations.",
+            "Explain the access arrangements.",
+            "Invite the other teams to visit.",
+            "Record comments from visitors.",
+            "Confirm names and permissions.",
+            "Confirm the delivery window."
+          ],
+          "sourcePairs": 6,
+          "matchedPairs": 6
+        }
+      },
+      "pass": true
+    }
+  ]
+}

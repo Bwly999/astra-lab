@@ -1,0 +1,87 @@
+<svg width="551pt" height="151pt"
+ viewBox="0.00 0.00 551.00 151.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 147)">
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-147 547,-147 547,4 -4,4"/>
+<text text-anchor="middle" x="271.5" y="-127.8" font-family="Times,serif" font-size="14.00">FIELD INDEX &#160;&#160;&#160;&#160;/ &#160;&#160;&#160;&#160;HIERARCHY</text>
+<text text-anchor="middle" x="271.5" y="-112.8" font-family="Times,serif" font-size="14.00">A single branch reaches six levels</text>
+<text text-anchor="middle" x="271.5" y="-97.8" font-family="Times,serif" font-size="14.00">Synthetic index structure &#160;· &#160;Each arrow leads from a parent to a child.</text>
+
+<g id="node1" class="node">
+<title>Library</title>
+<polygon fill="none" stroke="black" points="69,-63 0,-63 0,-27 69,-27 69,-63"/>
+<text text-anchor="middle" x="34.5" y="-41.3" font-family="Times,serif" font-size="14.00">Library</text>
+</g>
+
+<g id="node2" class="node">
+<title>Room</title>
+<polygon fill="none" stroke="black" points="162,-63 105,-63 105,-27 162,-27 162,-63"/>
+<text text-anchor="middle" x="133.5" y="-41.3" font-family="Times,serif" font-size="14.00">Room</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>Library&#45;&gt;Room</title>
+<path fill="none" stroke="black" d="M69.15,-45C77.31,-45 86.09,-45 94.43,-45"/>
+<polygon fill="black" stroke="black" points="94.69,-48.5 104.69,-45 94.69,-41.5 94.69,-48.5"/>
+</g>
+
+<g id="node3" class="node">
+<title>Shelf</title>
+<polygon fill="none" stroke="black" points="252,-63 198,-63 198,-27 252,-27 252,-63"/>
+<text text-anchor="middle" x="225" y="-41.3" font-family="Times,serif" font-size="14.00">Shelf</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>Room&#45;&gt;Shelf</title>
+<path fill="none" stroke="black" d="M162.33,-45C170.35,-45 179.23,-45 187.69,-45"/>
+<polygon fill="black" stroke="black" points="187.72,-48.5 197.72,-45 187.72,-41.5 187.72,-48.5"/>
+</g>
+
+<g id="node4" class="node">
+<title>Box</title>
+<polygon fill="gold" stroke="black" points="342,-63 288,-63 288,-27 342,-27 342,-63"/>
+<text text-anchor="middle" x="315" y="-41.3" font-family="Times,serif" font-size="14.00">Box</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>Shelf&#45;&gt;Box</title>
+<path fill="none" stroke="black" d="M252.4,-45C260.39,-45 269.31,-45 277.82,-45"/>
+<polygon fill="black" stroke="black" points="277.92,-48.5 287.92,-45 277.92,-41.5 277.92,-48.5"/>
+</g>
+
+<g id="node5" class="node">
+<title>Folder</title>
+<polygon fill="none" stroke="black" points="444.5,-90 382.5,-90 382.5,-54 444.5,-54 444.5,-90"/>
+<text text-anchor="middle" x="413.5" y="-68.3" font-family="Times,serif" font-size="14.00">Folder</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>Box&#45;&gt;Folder</title>
+<path fill="none" stroke="black" d="M342.11,-52.31C351.5,-54.93 362.32,-57.96 372.62,-60.84"/>
+<polygon fill="black" stroke="black" points="371.69,-64.22 382.26,-63.54 373.58,-57.47 371.69,-64.22"/>
+</g>
+
+<g id="node7" class="node">
+<title>Remote</title>
+<polygon fill="none" stroke="black" points="449,-36 378,-36 378,0 449,0 449,-36"/>
+<text text-anchor="middle" x="413.5" y="-14.3" font-family="Times,serif" font-size="14.00">Remote</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>Box&#45;&gt;Remote</title>
+<path fill="none" stroke="black" d="M342.11,-37.69C350.06,-35.47 359.04,-32.96 367.85,-30.49"/>
+<polygon fill="black" stroke="black" points="368.98,-33.81 377.66,-27.75 367.09,-27.07 368.98,-33.81"/>
+</g>
+
+<g id="node6" class="node">
+<title>Sheet</title>
+<polygon fill="none" stroke="black" points="543,-90 485,-90 485,-54 543,-54 543,-90"/>
+<text text-anchor="middle" x="514" y="-68.3" font-family="Times,serif" font-size="14.00">Sheet</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>Folder&#45;&gt;Sheet</title>
+<path fill="none" stroke="black" d="M444.59,-72C454.08,-72 464.69,-72 474.68,-72"/>
+<polygon fill="black" stroke="black" points="474.78,-75.5 484.78,-72 474.78,-68.5 474.78,-75.5"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,32 @@
+<main class="wrap" id="book" hidden>
+  <div class="project">
+    <div class="sample-title"><strong>.book</strong><span data-t="bookTitle"></span></div>
+    <div class="downloads">
+      <button id="extract" data-t="extract"></button>
+      <button id="bookSource" data-t="bookFile"></button>
+      <button id="bookExport" class="primary">PowerPoint</button>
+    </div>
+  </div>
+  <section class="work">
+    <section class="editor">
+      <div class="editor-tools"><span data-t="manuscript"></span><button class="plain" id="bookShared" data-t="bookShared"></button></div>
+      <div class="manuscript-wrap">
+        <div id="ruler" aria-hidden="true"></div>
+        <textarea id="manuscript" maxlength="300000" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Fold book"></textarea>
+      </div>
+      <div class="editor-footer">
+        <span id="bookLength"></span><div><button class="plain" id="bookPage" data-t="bookPage"></button><button class="plain" id="bookReset" data-t="reset"></button></div>
+      </div>
+    </section>
+    <section class="stage">
+      <div class="stage-tools">
+        <div class="move"><button id="bookPrev" class="plain" aria-label="Previous page">‹</button><strong id="pageNo"></strong><button id="bookNext" class="plain" aria-label="Next page">›</button></div>
+        <span class="spacer"></span><span id="bookMarkCount"></span><button id="bookZoom" class="plain" data-t="zoom"></button>
+      </div>
+      <div class="artboard"><div id="sheet"></div></div>
+      <div class="status"><div id="bookStatus" role="status"></div></div>
+    </section>
+  </section>
+  <p id="bookInfo" data-t="bookInfo"></p>
+  <div class="strip" id="sheets"></div>
+</main>

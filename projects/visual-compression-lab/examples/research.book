@@ -1,0 +1,88 @@
+def foldmark
+  repeat 6 86 0
+    poly accent 808 260 851 160 851 534 808 634
+    poly #60A880 851 160 894 260 894 634 851 534
+def compare series legend metric label copy
+  row 8:5 gap=74
+    plot bar $series hot=5 caption=$legend
+    stat $metric $label $copy
+def finding head detail
+  note $head $detail
+---
+canvas grove
+  draw 1440 810
+    text 82 62 760 46 24 left accent "FOLD     /     VISUAL COMPRESSION LAB" bold=yes
+    text 80 203 706 115 82 left ink 画出同一页， bold=yes
+    text 80 315 726 115 82 left ink 能少写多少代码？ bold=yes
+    text 83 494 684 65 32 left sub "从语义程序到可编辑的 PowerPoint"
+    use foldmark
+    wire sub 1.4 84 704 1356 704
+    text 84 722 790 44 21 left sub "语言设计     /     布局求解     /     对照实验"
+    text 1010 722 346 44 21 right sub "研究简报     01  —  10"
+---
+@q 老码头 18 | 山口 14 | 市集 8 | 果园 4
+page linen "02     /     试一试" 改一个数字，让图和结论一起更新 "示意数据    ·    在 .book 源码中把老码头的 18 改为 22，右侧差值将从 14 变成 18。"
+  row 8:5 gap=68
+    plot bar @q unit=分钟 caption=早高峰各站等候时间 hot={q.imax.2}
+    col 7:4 gap=30
+      stat {q.span.2}分钟 最长与最短的差值 "目前等候最久的站点是{q.argmax.2}。"
+      use finding "plot bar @q" "图形、强调色和数值结论共用数据表 q。手写的判断仍需复核。"
+---
+@p 先定题目 "16 个开发任务，另列 12 个留出任务的题型。" | 再做编译器 "让图表、关系图和局部手绘共用一套图元。" | 冻结后抽样 "固定代码和检查器，再抽取数值与结构组合。" | 逐项核对 "解码后比文字、坐标、样式和顺序，再比 SVG。"
+page linen "03     /     设计" 谁能用更短的程序复现同一页 "内部预注册    ·    设计者事先知道题型。首轮通过 11/12，修正右栏检查器后原图不变，12/12 通过。"
+  steps @p hot=3 caption="先做四道小题筛选方案，再用全尺寸幻灯片比较"
+---
+@out 坐标对象 28779 | 紧凑元组 16484 | 重复模式 10576 | 语义标签 2330 | Fold 1769
+page linen "04     /     同画面比较" 用关系和布局替代坐标，程序缩短多少？ "12 个留出样本合计    ·    基于 o200k_base 估算程序长度，未观测模型的内部推理。"
+  use compare @out "仅输出    /    估算 token 数" 5.98× "重复模式与 Fold 的长度比" "重复模式已经提取了等差数列和共享样式。Fold 还把标尺、节点排列和文字适配交给编译器。"
+---
+@cold 坐标对象 32305 | 紧凑元组 20226 | 重复模式 14810 | 语义标签 8484 | Fold 8331
+page grove "05     /     输入成本" 每次附上语法，两种语义写法几乎打平 "同一批 12 个样本    ·    计入共同任务和各自的简明指南。未包含示例学习、工具反馈或重试。"
+  use compare @cold "任务 + 指南 + 输出    /    估算 token 数" 1.8% 相对语义标签的降幅 "重复模式与 Fold 的长度比降到 1.78 倍。两种语义写法只差 153 个 token，一次重试就可能抵消。"
+---
+@t 对照工具 配对页数 工具输出 Fold输出 | Mustache 7 823 887 | Vega-Lite 10 4587 1274 | Graphviz 7 926 658 | AntV 10 1206 977
+page linen "06     /     适用范围" 模板命中时，每一页都更短 "预装模板只比较留出集。其余三行取开发与留出集中的适用任务，画面不同，不能跨行相加。AntV 为事后补测。"
+  row 8:5 gap=60
+    table @t hot=1 caption="各自可配对的任务    /    仅输出，估算 token 数"
+    col gap=32
+      use finding "模板覆盖了 7 / 12 页" "13 个预装模板来自开发集。另 5 页需要其他结构或局部绘图。"
+      use finding "流程图还有更轻的选项" "若允许改变外观，Graphviz 计入输入后的合计为 2,374，低于 Fold 的 4,318。"
+---
+@r 画面 重复模式 合成Fold | 展览海报 349 375 | 山脊线路 413 588 | 编织图案 450 358
+page linen "07     /     反向检验" 从坐标图出发，只有编织图案占优 "3 张独立坐标画板    ·    平移搜索是在观察过图案后加入的。此处为方法探索，左图为示意。"
+  row 6:7 gap=64
+    draw 570 480
+      repeat 4 0 114
+        repeat 7 81 0
+          poly accent 5 8 39 33 39 110 5 85
+          poly deep 39 33 73 8 73 85 39 110
+      poly warn 248 236 282 261 282 338 248 313
+    col 5:2 gap=16
+      table @r hot=3 caption="保持相同图元    /    仅输出，估算 token 数"
+      use finding 平移复用有边界 "三页合计仍然更长，合成程序 1,321，重复模式 1,212。"
+---
+@patch 坐标对象 2242 | 紧凑元组 1437 | 重复模式 1141 | 语义标签 110 | Fold 109
+page linen "08     /     改稿" 修改同一个标尺，能同时重排两张图 "9 组事后改稿    ·    假设编辑器持有原稿。统一计算字符补丁并验证回放，未计模型找到修改位置的成本。"
+  use compare @patch "9 次改动的补丁合计    /    估算 token 数" 14 "Fold 补丁的 token 数" "D13 调高两张图的共同上限。重复模式的补丁需要 319 个 token。"
+---
+page linen "09     /     导出核验" 文本和形状都能在幻灯片里单独修改 "28 页语义样例    ·    已做原生对象核对、浏览器和 LibreOffice 对照。尚未在桌面版 PowerPoint 上验证。"
+  row 5:5:6 gap=40
+    stat 601 个原生文本框 "检查每个文本框的原文、位置和大小。"
+    stat 729 个原生矢量形状 "逐个检查几何外框，图表未转为截图。"
+    panel deep pad=35
+      col gap=22
+        use finding 可以直接改 "组合中的文字、线条、图形和填色。"
+        use finding 需要重新编译 "修改数据后自动重排。文件中没有内嵌的 Excel 工作簿。"
+---
+canvas grove
+  draw 1440 810
+    text 82 62 790 46 24 left accent "10     /     给开发者的建议" bold=yes
+    text 80 169 724 103 68 left ink "给 JSX 加上语义。" bold=yes
+    text 80 284 710 84 50 left ink 把重复决策交给编译器。 bold=yes
+    text 84 436 689 52 27 left sub 高频版式先查模板，复杂证据再组合语义组件。
+    text 84 504 685 52 27 left sub 给特殊图形留一块能手写坐标的区域。
+    text 84 572 694 52 27 left sub 最后拿全新任务，实测首稿通过率与改稿成本。
+    use foldmark
+    wire sub 1.4 84 704 1356 704
+    text 84 722 805 44 21 left sub "完整方法与逐项记录     /     REPORT.md     ·     results/"
+    text 990 722 366 44 21 right accent "FOLD     /     END" bold=yes

@@ -1,0 +1,19 @@
+.manuscript-wrap{position:relative;flex:1;min-height:230px;overflow:hidden}
+#manuscript,#ruler{position:absolute;inset:0;display:block;border:0;margin:0;width:100%;height:100%;padding:16px 18px;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.8 var(--mono);tab-size:2;letter-spacing:0;font-variant-ligatures:none;word-break:normal}
+#ruler{visibility:hidden;pointer-events:none}
+#manuscript{resize:none;color:#e4eee8;background:transparent;overflow-y:auto;outline:0}
+#manuscript:focus{box-shadow:inset 3px 0 #79dcb7}
+#manuscript::selection{color:white;background:#427663}
+#sheet,#sheet svg{width:100%;height:100%;display:block}
+#sheet svg [data-i]{cursor:crosshair}
+#sheet svg [data-i]:hover{filter:drop-shadow(0 0 4px #ed8045)}
+#sheet.invalid{opacity:.42}
+#bookStatus,#bookInfo,#bookMarkCount{font-size:13px;color:var(--muted)}
+#bookStatus.error{color:#922e10}
+#bookInfo{margin:16px 0 19px;line-height:1.7}
+#sheets{grid-template-columns:repeat(5,minmax(0,1fr))}
+#book .editor-tools{font-size:13px}
+#pageNo{font:600 13px var(--mono);padding:0 4px}
+@media(max-width:900px){#sheets{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:540px){#sheets{grid-template-columns:repeat(2,minmax(0,1fr))}.top button{padding-inline:4px}.top{gap:2px}.top nav{gap:0}#book .project{flex-direction:row-reverse}#book .downloads{margin:0 auto 0 0}}
+@media(max-width:440px){.brand svg{display:none}.brand b{font-size:20px}.top button{font-size:11px;padding-inline:3px}.top-actions{gap:2px}}

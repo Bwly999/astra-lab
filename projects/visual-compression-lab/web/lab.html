@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';img-src data: blob:;base-uri 'none';form-action 'none'">
+<meta name="color-scheme" content="light">
+<title>Fold · Visual Compression Lab</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap top">
+    <a class="brand" href="#studio" aria-label="Fold studio">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#096753" d="M2 4h36L26 15H2z"/><path fill="#79dbc1" d="M2 16h25L15 27H2z"/><path fill="#15362f" d="M2 28h13L2 39z"/></svg>
+      <b>Fold</b><span data-t="app"></span>
+    </a>
+    <nav><button id="studioTab" class="nav active" data-t="studio"></button><button id="bookTab" class="nav" data-t="book"></button><button id="studyTab" class="nav" data-t="study"></button></nav>
+    <div class="top-actions"><button class="plain" id="help" data-t="guide"></button><button class="language" id="lang">EN</button></div>
+  </div>
+</header>
+<main class="wrap" id="studio">
+  <div class="project">
+    <button class="library" id="browse"><svg width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="1" y="1" width="6" height="6"/><rect x="11" y="1" width="6" height="6"/><rect x="1" y="11" width="6" height="6"/><rect x="11" y="11" width="6" height="6"/></svg><span data-t="gallery"></span></button>
+    <div class="move"><button class="plain" id="prev" aria-label="Previous">‹</button><button class="plain" id="next" aria-label="Next">›</button></div>
+    <div class="sample-title"><strong id="id"></strong><span id="name"></span></div>
+    <div class="downloads">
+      <button id="exportMore" data-t="share"></button>
+      <button id="download" class="primary"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 2v11m-5-5 5 5 5-5M3 13v5h14v-5"/></svg> PowerPoint</button>
+    </div>
+  </div>
+  <section class="work">
+    <section class="editor">
+      <div class="editor-tools"><div class="switch dark" id="modes">
+        <button data-mode="fold">Fold</button><button data-mode="tags">&lt;Tags&gt;</button><button data-mode="data" data-t="data"></button>
+      </div><button id="copy" class="plain" data-t="copy"></button></div>
+      <div id="codearea"><pre aria-hidden="true" id="colorcode"></pre><textarea id="code" maxlength="100000" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Fold source"></textarea></div>
+      <div id="cells" hidden></div>
+      <div class="editor-footer"><span id="length"></span><div><button class="plain" id="tidy" data-t="format"></button><button id="reset" class="plain" data-t="reset"></button></div></div>
+    </section>
+    <section class="stage">
+      <div class="stage-tools"><label class="theme-control"><span id="swatch"></span><select aria-label="Theme" id="theme"></select></label>
+        <span class="spacer"></span>
+        <button class="plain" id="boxes" aria-pressed="false" data-t="boxes"></button><button id="zoom" class="plain" data-t="zoom"></button>
+      </div>
+      <div class="artboard" id="artboard"><div id="art"></div><div id="overlay"></div></div>
+      <div class="status"><div id="health" role="status"></div><button class="plain" id="trace" data-t="trace"></button></div>
+    </section>
+  </section>
+  <div id="revision" hidden><span class="rev-tag" data-t="try"></span><span id="revText"></span><span class="spacer"></span><button id="apply" class="plain"></button></div>
+  <section class="live">
+    <div>
+      <div class="eyebrow" data-t="live"></div>
+      <div class="metric" id="ratio">—</div>
+      <label class="control"><select id="against" aria-label="Compare encoding"></select></label>
+    </div>
+    <div class="bars">
+      <div class="barlabel"><span id="baseName"></span><b id="baseBytes"></b></div>
+      <div class="track"><div class="bar muted" id="baseBar"></div></div>
+      <div class="barlabel"><span id="dialect"></span><b id="foldBytes"></b></div>
+      <div class="track"><div class="bar" id="foldBar"></div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="numbers">
+      <div><strong id="texts"></strong><span data-t="texts"></span></div>
+      <div><strong id="shapes"></strong><span data-t="shapes"></span></div>
+      <div><strong id="latency"></strong><span data-t="latency"></span></div>
+    </div>
+    <button id="compare" data-t="compare"></button>
+  </section>
+  <div class="samples-head"><h2 data-t="more"></h2><button class="plain" id="all" data-t="all"></button></div>
+  <div class="strip" id="featured"></div>
+</main>
+<!--BOOK-->
+<main class="wrap" id="study" hidden>
+  <section class="intro"><div>
+    <div class="eyebrow">FOLD &nbsp; / &nbsp; BENCHMARK &nbsp; 01</div>
+    <h1 data-t="researchTitle"></h1>
+    <p data-t="researchIntro"></p>
+  </div><button id="results" data-t="save"></button></section>
+  <section class="filters">
+    <label><span data-t="split"></span><select id="split"></select></label>
+    <label><span data-t="base"></span><select id="baseline"></select></label>
+    <label><span data-t="cost"></span><select id="cost"></select></label>
+    <label><span data-t="unit"></span><select id="measure"></select></label>
+  </section>
+  <section class="summary"><div><span id="equiv"></span><div id="factor"></div><div id="support"></div></div>
+    <div id="totalBars"></div>
+  </section>
+  <div id="warning"></div>
+  <div class="table-wrap"><table id="scores"></table></div>
+  <section class="notes" id="notes"></section>
+</main>
+<footer class="wrap"><span>FOLD &nbsp; / &nbsp; VISUAL COMPRESSION LAB</span><span data-t="offline"></span></footer>
+<dialog id="modal"><header><h2 id="modalTitle"></h2><button id="close" class="plain" aria-label="Close">×</button></header><div id="content"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script id="fixtures" type="application/json">/*FIXTURES*/</script>
+<script>/*BUNDLE*/</script>
+</body>
+</html>

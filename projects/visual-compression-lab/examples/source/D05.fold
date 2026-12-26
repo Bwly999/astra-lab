@@ -1,0 +1,3 @@
+@a "North Dock" 58 77 | Marina 83 72 | Overlook 67 82 | Canal 79 72 | "Depot 5" 69 93
+page rust "05   /   EXCHANGE     •     SERVICE LEVEL" "Two depots lost ground" "Synthetic on-time share  ·  Open circle and first column show April  ·  Filled circle and second column show May"
+  plot pair @a min=50 max=100 unit=% caption="On-time deliveries     /     April to May"

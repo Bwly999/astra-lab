@@ -1,0 +1,3 @@
+@a Weigh Seal | Start Seal | Check Seal | Log Close | Route Weigh | Seal Log | Route Check | Start Route
+page dusk "ROUTING     /     DEPENDENCY REVIEW" "One handoff bypasses the parallel checks" "Fictional workflow  ·  The overhead route connects two nonadjacent stages."
+  flow @a hot=Seal route=roof

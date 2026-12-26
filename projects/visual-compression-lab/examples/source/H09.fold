@@ -1,0 +1,14 @@
+page iris "BLUEPRINT     /     SECTION B" "A baffle redirects the flow" "Conceptual section  ·  Synthetic geometry. Leader lines identify the three parts." style=quiet
+  draw 1250 470
+    poly soft 50 185 259 185 374 68 600 68 940 185 1180 185 1180 348 878 348 510 284 408 389 50 348
+    poly accent 419 68 503 68 507 233 452 250
+    wire ink 5 50 185 259 185 374 68 600 68 940 185 1180 185
+    wire ink 5 50 348 408 389 510 284 878 348 1180 348
+    wire warn 5 71 245 345 245 436 304 709 230 1116 259
+    poly warn 1116 247 1143 261 1116 273
+    wire sub 2 143 182 143 99
+    wire sub 2 465 96 798 31 900 31
+    wire sub 2 1095 184 1095 131
+    text 43 33 200 55 31 center ink Feed bold=yes
+    text 915 1 251 56 31 left ink Divider bold=yes
+    text 993 65 205 55 31 center ink Drain bold=yes

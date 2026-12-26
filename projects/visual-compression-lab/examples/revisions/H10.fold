@@ -1,0 +1,6 @@
+@a 河湾 85 | 北站 79 | 西街 69 | 山口 62 | 南桥 53 | 江滨 40
+page iris "区域复核     /     工作进度" 各站点的完成率仍有差距 "合成记录  ·  当日完成率按站点从高到低排列"
+  row 8:5 gap=54
+    plot bar @a hot={a.imax.2} unit=% caption=当日完成率
+    panel deep pad=40
+      stat {a.span.2} 个百分点的差距 优先核查完成率最低的{a.argmin.2}站点。

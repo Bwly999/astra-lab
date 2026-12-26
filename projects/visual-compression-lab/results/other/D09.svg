@@ -1,0 +1,81 @@
+<svg width="597pt" height="151pt"
+ viewBox="0.00 0.00 597.00 151.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 147)">
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-147 593,-147 593,4 -4,4"/>
+<text text-anchor="middle" x="294.5" y="-127.8" font-family="Times,serif" font-size="14.00">09 &#160;&#160;/ &#160;&#160;OPERATIONS &#160;&#160;&#160;&#160;• &#160;&#160;&#160;&#160;DEPENDENCIES</text>
+<text text-anchor="middle" x="294.5" y="-112.8" font-family="Times,serif" font-size="14.00">Dispatch needs both checks to clear</text>
+<text text-anchor="middle" x="294.5" y="-97.8" font-family="Times,serif" font-size="14.00">Fictional order path &#160;· &#160;Arrows indicate prerequisites. Both checks feed Release.</text>
+
+<g id="node1" class="node">
+<title>Order</title>
+<polygon fill="none" stroke="black" points="164.5,-63 105.5,-63 105.5,-27 164.5,-27 164.5,-63"/>
+<text text-anchor="middle" x="135" y="-41.3" font-family="Times,serif" font-size="14.00">Order</text>
+</g>
+
+<g id="node2" class="node">
+<title>Pack</title>
+<polygon fill="none" stroke="black" points="261.5,-90 207.5,-90 207.5,-54 261.5,-54 261.5,-90"/>
+<text text-anchor="middle" x="234.5" y="-68.3" font-family="Times,serif" font-size="14.00">Pack</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>Order&#45;&gt;Pack</title>
+<path fill="none" stroke="black" d="M164.73,-52.95C175.05,-55.81 186.82,-59.07 197.67,-62.08"/>
+<polygon fill="black" stroke="black" points="196.74,-65.45 207.31,-64.75 198.6,-58.7 196.74,-65.45"/>
+</g>
+
+<g id="node3" class="node">
+<title>Invoice</title>
+<polygon fill="none" stroke="black" points="268.5,-36 200.5,-36 200.5,0 268.5,0 268.5,-36"/>
+<text text-anchor="middle" x="234.5" y="-14.3" font-family="Times,serif" font-size="14.00">Invoice</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>Order&#45;&gt;Invoice</title>
+<path fill="none" stroke="black" d="M164.73,-37.05C172.81,-34.81 181.78,-32.32 190.5,-29.91"/>
+<polygon fill="black" stroke="black" points="191.47,-33.27 200.18,-27.23 189.6,-26.52 191.47,-33.27"/>
+</g>
+
+<g id="node4" class="node">
+<title>Release</title>
+<polygon fill="gold" stroke="black" points="376.5,-63 304.5,-63 304.5,-27 376.5,-27 376.5,-63"/>
+<text text-anchor="middle" x="340.5" y="-41.3" font-family="Times,serif" font-size="14.00">Release</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>Pack&#45;&gt;Release</title>
+<path fill="none" stroke="black" d="M261.74,-65.19C271.6,-62.63 283.11,-59.64 294.21,-56.76"/>
+<polygon fill="black" stroke="black" points="295.43,-60.06 304.23,-54.16 293.67,-53.28 295.43,-60.06"/>
+</g>
+
+<g id="edge4" class="edge">
+<title>Invoice&#45;&gt;Release</title>
+<path fill="none" stroke="black" d="M268.69,-26.62C276.98,-28.77 286.02,-31.11 294.77,-33.39"/>
+<polygon fill="black" stroke="black" points="293.91,-36.78 304.47,-35.91 295.67,-30.01 293.91,-36.78"/>
+</g>
+
+<g id="node5" class="node">
+<title>Courier</title>
+<polygon fill="none" stroke="black" points="483.5,-90 412.5,-90 412.5,-54 483.5,-54 483.5,-90"/>
+<text text-anchor="middle" x="448" y="-68.3" font-family="Times,serif" font-size="14.00">Courier</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>Release&#45;&gt;Courier</title>
+<path fill="none" stroke="black" d="M376.63,-53.99C384.9,-56.11 393.83,-58.39 402.45,-60.6"/>
+<polygon fill="black" stroke="black" points="401.83,-64.05 412.38,-63.14 403.56,-57.27 401.83,-64.05"/>
+</g>
+
+<g id="node6" class="node">
+<title>Pickup</title>
+<polygon fill="none" stroke="black" points="480.5,-36 415.5,-36 415.5,0 480.5,0 480.5,-36"/>
+<text text-anchor="middle" x="448" y="-14.3" font-family="Times,serif" font-size="14.00">Pickup</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>Release&#45;&gt;Pickup</title>
+<path fill="none" stroke="black" d="M376.63,-36.01C385.88,-33.64 395.95,-31.06 405.51,-28.62"/>
+<polygon fill="black" stroke="black" points="406.4,-32 415.22,-26.13 404.67,-25.22 406.4,-32"/>
+</g>
+</g>
+</svg>

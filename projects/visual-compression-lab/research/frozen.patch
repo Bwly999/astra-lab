@@ -1,0 +1,51 @@
+diff --git b/research/contracts.mjs a/research/contracts.mjs
+index 36679b4..89348ba 100644
+--- b/research/contracts.mjs
++++ a/research/contracts.mjs
+@@ -150,8 +150,2 @@ function inspectFlow(spec,edges,by,test) {
+-      arrows.some(({xy:q})=>{
+-        if (!contains(b,q[0],q[1]) || q[0]<=xy[0]) return false
+-        const left=near(q[0],b.x) && near(q[1],xy.at(-1)) &&
+-          q[0]>q[2] && xy.at(-2)<b.x && xy.at(-2)>=q[2]-.1
+-        const top=near(q[1],b.y) && near(q[0],xy.at(-2)) &&
+-          q[1]>q[3] && xy.at(-1)<b.y && xy.at(-1)>=q[3]-.1
+-        return left || top
+-      })),
++      arrows.some(({xy:q})=>near(q[0],b.x) && contains(b,q[0],q[1]) && near(q[1],xy.at(-1)) &&
++        q[0]>q[2] && xy.at(-2)<b.x && xy.at(-2)>=q[2]-.1 && q[0]>xy[0])),
+@@ -211 +205 @@ export function assess(scene,contract) {
+-    test(views.every((v,i)=>near(v.y,views[0].y) && (!i || v.x>=views[i-1].x+views[i-1].w-.01)),'one row')
++    test(views.every(v=>near(v.y,views[0].y)),'one row')
+@@ -214 +208 @@ export function assess(scene,contract) {
+-  if (/statistic.*on the right/i.test(contract.composition)) test(by('stat')[0]?.x>720,'right statistic')
++  if (contract.composition.includes('on the right')) test(by('stat')[0]?.x>720,'right statistic')
+diff --git b/src/diagrams.mjs a/src/diagrams.mjs
+index 2930c0a..c3e30f8 100644
+--- b/src/diagrams.mjs
++++ a/src/diagrams.mjs
+@@ -54,2 +53,0 @@ export function flow(scene,t,n,b,edges) {
+-  const roof=n.attrs.route==='roof'
+-  check(roof || n.attrs.route===undefined,'Expected route=roof',n.line)
+@@ -83,9 +80,0 @@ export function flow(scene,t,n,b,edges) {
+-      if (roof) {
+-        const inbound=shortcuts.filter(link=>link.to===to)
+-        const at=to.x+w*(inbound.indexOf(edge)+1)/(inbound.length+1)
+-        const top=to.cy-height/2
+-        path.push(p1,level,at,level,at,top-9)
+-        p.path(path,paint,3,'edge',{row})
+-        p.poly([at,top,at-7,top-13,at+7,top-13],paint,'arrow',{row})
+-        continue
+-      }
+diff --git b/src/index.mjs a/src/index.mjs
+index 40d40b0..dbcb3f0 100644
+--- b/src/index.mjs
++++ a/src/index.mjs
+@@ -3 +2,0 @@ export { compile } from './compiler.mjs'
+-export { compileBook } from './book.mjs'
+diff --git b/src/syntax.mjs a/src/syntax.mjs
+index b45918b..d1340d6 100644
+--- b/src/syntax.mjs
++++ a/src/syntax.mjs
+@@ -15 +15 @@ const options = {
+-  steps: 'hot caption', time: 'hot caption', flow: 'hot caption route', stat:'ink',
++  steps: 'hot caption', time: 'hot caption', flow: 'hot caption', stat:'ink',

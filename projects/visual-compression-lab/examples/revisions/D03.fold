@@ -1,0 +1,3 @@
+@a Jan 7.2 | Feb 6.9 | Mar 5.1 | Apr 3.8 | May 4.2 | Jun 5.8 | Jul 7.1 | Aug 8.4
+page rust "03   /   FIELD LOG     •     INTAKE BASIN" "By August the reservoir had recovered" "Synthetic monthly readings  ·  Water level above the intake  ·  Metres" style=quiet
+  plot line+dot @a unit=" m" min=3 max=9 hot={a.imin.2}

@@ -1,0 +1,2231 @@
+{
+  "D": {
+    "n": 16,
+    "input": {
+      "chars": 11919,
+      "bytes": 12168,
+      "tokens": 3247
+    },
+    "pairs": {
+      "objects": {
+        "n": 16,
+        "ids": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16"
+        ],
+        "output": {
+          "base": {
+            "chars": 74614,
+            "bytes": 74863,
+            "tokens": 30345
+          },
+          "proposed": {
+            "chars": 7149,
+            "bytes": 7398,
+            "tokens": 2499
+          },
+          "tokenRatio": 12.1429,
+          "medianPairedRatio": 15.8631,
+          "shorter": 16
+        },
+        "warm": {
+          "base": {
+            "chars": 86533,
+            "bytes": 87031,
+            "tokens": 33592
+          },
+          "proposed": {
+            "chars": 19068,
+            "bytes": 19566,
+            "tokens": 5746
+          },
+          "tokenRatio": 5.8462,
+          "medianPairedRatio": 6.2956,
+          "shorter": 16
+        },
+        "cold": {
+          "base": {
+            "chars": 91285,
+            "bytes": 91783,
+            "tokens": 34984
+          },
+          "proposed": {
+            "chars": 38700,
+            "bytes": 39198,
+            "tokens": 11186
+          },
+          "tokenRatio": 3.1275,
+          "medianPairedRatio": 3.0512,
+          "shorter": 16
+        },
+        "medianDecodeSvgMs": 0.0643,
+        "medianMethodMs": 0.2723
+      },
+      "tuples": {
+        "n": 16,
+        "ids": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16"
+        ],
+        "output": {
+          "base": {
+            "chars": 30747,
+            "bytes": 30996,
+            "tokens": 17403
+          },
+          "proposed": {
+            "chars": 7149,
+            "bytes": 7398,
+            "tokens": 2499
+          },
+          "tokenRatio": 6.964,
+          "medianPairedRatio": 8.4823,
+          "shorter": 16
+        },
+        "warm": {
+          "base": {
+            "chars": 42666,
+            "bytes": 43164,
+            "tokens": 20650
+          },
+          "proposed": {
+            "chars": 19068,
+            "bytes": 19566,
+            "tokens": 5746
+          },
+          "tokenRatio": 3.5938,
+          "medianPairedRatio": 3.7245,
+          "shorter": 16
+        },
+        "cold": {
+          "base": {
+            "chars": 48426,
+            "bytes": 48924,
+            "tokens": 22330
+          },
+          "proposed": {
+            "chars": 38700,
+            "bytes": 39198,
+            "tokens": 11186
+          },
+          "tokenRatio": 1.9962,
+          "medianPairedRatio": 2.0493,
+          "shorter": 16
+        },
+        "medianDecodeSvgMs": 0.0518,
+        "medianMethodMs": 0.2723
+      },
+      "repeat": {
+        "n": 16,
+        "ids": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16"
+        ],
+        "output": {
+          "base": {
+            "chars": 23042,
+            "bytes": 23291,
+            "tokens": 12080
+          },
+          "proposed": {
+            "chars": 7149,
+            "bytes": 7398,
+            "tokens": 2499
+          },
+          "tokenRatio": 4.8339,
+          "medianPairedRatio": 6.0898,
+          "shorter": 16
+        },
+        "warm": {
+          "base": {
+            "chars": 34961,
+            "bytes": 35459,
+            "tokens": 15327
+          },
+          "proposed": {
+            "chars": 19068,
+            "bytes": 19566,
+            "tokens": 5746
+          },
+          "tokenRatio": 2.6674,
+          "medianPairedRatio": 2.8644,
+          "shorter": 16
+        },
+        "cold": {
+          "base": {
+            "chars": 43153,
+            "bytes": 43651,
+            "tokens": 17663
+          },
+          "proposed": {
+            "chars": 38700,
+            "bytes": 39198,
+            "tokens": 11186
+          },
+          "tokenRatio": 1.579,
+          "medianPairedRatio": 1.6344,
+          "shorter": 16
+        },
+        "medianDecodeSvgMs": 0.0564,
+        "medianMethodMs": 0.2723
+      },
+      "tags": {
+        "n": 16,
+        "ids": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16"
+        ],
+        "output": {
+          "base": {
+            "chars": 10178,
+            "bytes": 10427,
+            "tokens": 3383
+          },
+          "proposed": {
+            "chars": 7149,
+            "bytes": 7398,
+            "tokens": 2499
+          },
+          "tokenRatio": 1.3537,
+          "medianPairedRatio": 1.3017,
+          "shorter": 16
+        },
+        "warm": {
+          "base": {
+            "chars": 22097,
+            "bytes": 22595,
+            "tokens": 6630
+          },
+          "proposed": {
+            "chars": 19068,
+            "bytes": 19566,
+            "tokens": 5746
+          },
+          "tokenRatio": 1.1538,
+          "medianPairedRatio": 1.103,
+          "shorter": 16
+        },
+        "cold": {
+          "base": {
+            "chars": 40673,
+            "bytes": 41171,
+            "tokens": 11526
+          },
+          "proposed": {
+            "chars": 38700,
+            "bytes": 39198,
+            "tokens": 11186
+          },
+          "tokenRatio": 1.0304,
+          "medianPairedRatio": 1.0036,
+          "shorter": 9
+        },
+        "medianDecodeSvgMs": 0.2865,
+        "medianMethodMs": 0.2723
+      },
+      "template": {
+        "n": 14,
+        "ids": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D12",
+          "D13",
+          "D15",
+          "D16"
+        ],
+        "output": {
+          "base": {
+            "chars": 4768,
+            "bytes": 5011,
+            "tokens": 1538
+          },
+          "proposed": {
+            "chars": 5238,
+            "bytes": 5481,
+            "tokens": 1731
+          },
+          "tokenRatio": 0.8885,
+          "medianPairedRatio": 0.9012,
+          "shorter": 0
+        },
+        "warm": {
+          "base": {
+            "chars": 15469,
+            "bytes": 15955,
+            "tokens": 4493
+          },
+          "proposed": {
+            "chars": 15939,
+            "bytes": 16425,
+            "tokens": 4686
+          },
+          "tokenRatio": 0.9588,
+          "medianPairedRatio": 0.9669,
+          "shorter": 0
+        },
+        "cold": {
+          "base": {
+            "chars": 43875,
+            "bytes": 44361,
+            "tokens": 16757
+          },
+          "proposed": {
+            "chars": 33117,
+            "bytes": 33603,
+            "tokens": 9446
+          },
+          "tokenRatio": 1.774,
+          "medianPairedRatio": 1.7878,
+          "shorter": 14
+        },
+        "medianDecodeSvgMs": 0.2522,
+        "medianMethodMs": 0.3132
+      },
+      "bound": {
+        "n": 16,
+        "ids": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16"
+        ],
+        "output": {
+          "base": {
+            "chars": 5508,
+            "bytes": 5741,
+            "tokens": 1860
+          },
+          "proposed": {
+            "chars": 7149,
+            "bytes": 7398,
+            "tokens": 2499
+          },
+          "tokenRatio": 0.7443,
+          "medianPairedRatio": 0.6744,
+          "shorter": 0
+        },
+        "warm": {
+          "base": {
+            "chars": 17427,
+            "bytes": 17909,
+            "tokens": 5107
+          },
+          "proposed": {
+            "chars": 19068,
+            "bytes": 19566,
+            "tokens": 5746
+          },
+          "tokenRatio": 0.8888,
+          "medianPairedRatio": 0.8773,
+          "shorter": 0
+        },
+        "cold": {
+          "base": {
+            "chars": 38227,
+            "bytes": 38709,
+            "tokens": 10803
+          },
+          "proposed": {
+            "chars": 38700,
+            "bytes": 39198,
+            "tokens": 11186
+          },
+          "tokenRatio": 0.9658,
+          "medianPairedRatio": 0.9627,
+          "shorter": 2
+        },
+        "medianDecodeSvgMs": 0.248,
+        "medianMethodMs": 0.2723
+      },
+      "withBindings": {
+        "n": 14,
+        "ids": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D12",
+          "D13",
+          "D15",
+          "D16"
+        ],
+        "output": {
+          "base": {
+            "chars": 3046,
+            "bytes": 3273,
+            "tokens": 896
+          },
+          "proposed": {
+            "chars": 3597,
+            "bytes": 3824,
+            "tokens": 1092
+          },
+          "tokenRatio": 0.8205,
+          "medianPairedRatio": 0.8544,
+          "shorter": 0
+        },
+        "warm": {
+          "base": {
+            "chars": 13747,
+            "bytes": 14217,
+            "tokens": 3851
+          },
+          "proposed": {
+            "chars": 14298,
+            "bytes": 14768,
+            "tokens": 4047
+          },
+          "tokenRatio": 0.9516,
+          "medianPairedRatio": 0.9622,
+          "shorter": 0
+        },
+        "cold": {
+          "base": {
+            "chars": 42643,
+            "bytes": 43113,
+            "tokens": 16227
+          },
+          "proposed": {
+            "chars": 32498,
+            "bytes": 32968,
+            "tokens": 9031
+          },
+          "tokenRatio": 1.7968,
+          "medianPairedRatio": 1.8179,
+          "shorter": 14
+        },
+        "medianDecodeSvgMs": 0.2419,
+        "medianMethodMs": 0.2783
+      },
+      "vega": {
+        "n": 5,
+        "ids": [
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06"
+        ],
+        "output": {
+          "base": {
+            "chars": 6854,
+            "bytes": 6870,
+            "tokens": 2209
+          },
+          "proposed": {
+            "chars": 1770,
+            "bytes": 1786,
+            "tokens": 610
+          },
+          "tokenRatio": 3.6213,
+          "medianPairedRatio": 3.708,
+          "shorter": 5
+        },
+        "warm": {
+          "base": {
+            "chars": 10659,
+            "bytes": 10691,
+            "tokens": 3264
+          },
+          "proposed": {
+            "chars": 5575,
+            "bytes": 5607,
+            "tokens": 1665
+          },
+          "tokenRatio": 1.9604,
+          "medianPairedRatio": 1.9714,
+          "shorter": 5
+        },
+        "cold": {
+          "base": {
+            "chars": 11434,
+            "bytes": 11466,
+            "tokens": 3409
+          },
+          "proposed": {
+            "chars": 11710,
+            "bytes": 11742,
+            "tokens": 3365
+          },
+          "tokenRatio": 1.0131,
+          "medianPairedRatio": 0.9924,
+          "shorter": 2
+        },
+        "medianDecodeSvgMs": 9.0972,
+        "medianMethodMs": 0.3686
+      },
+      "dot": {
+        "n": 4,
+        "ids": [
+          "D07",
+          "D08",
+          "D09",
+          "D10"
+        ],
+        "output": {
+          "base": {
+            "chars": 1727,
+            "bytes": 1736,
+            "tokens": 525
+          },
+          "proposed": {
+            "chars": 1406,
+            "bytes": 1415,
+            "tokens": 368
+          },
+          "tokenRatio": 1.4266,
+          "medianPairedRatio": 1.4624,
+          "shorter": 4
+        },
+        "warm": {
+          "base": {
+            "chars": 4627,
+            "bytes": 4645,
+            "tokens": 1255
+          },
+          "proposed": {
+            "chars": 4306,
+            "bytes": 4324,
+            "tokens": 1098
+          },
+          "tokenRatio": 1.143,
+          "medianPairedRatio": 1.1478,
+          "shorter": 4
+        },
+        "cold": {
+          "base": {
+            "chars": 5103,
+            "bytes": 5121,
+            "tokens": 1351
+          },
+          "proposed": {
+            "chars": 9214,
+            "bytes": 9232,
+            "tokens": 2458
+          },
+          "tokenRatio": 0.5496,
+          "medianPairedRatio": 0.5452,
+          "shorter": 0
+        },
+        "medianDecodeSvgMs": 24.4374,
+        "medianMethodMs": 0.2641
+      }
+    },
+    "passed": 16,
+    "facts": 311,
+    "factsMatched": 311,
+    "relations": 629,
+    "relationsPassed": 629,
+    "minPt": 12.67,
+    "minContrast": 4.7,
+    "collisions": 0,
+    "overflow": 0,
+    "medianPptxMs": 0.4026,
+    "medianFoldMs": 0.2723,
+    "once": {
+      "objects": 33679,
+      "tuples": 20755,
+      "repeat": 15473,
+      "tags": 6936,
+      "fold": 6086,
+      "bound": 5463
+    }
+  },
+  "H": {
+    "n": 12,
+    "input": {
+      "chars": 9118,
+      "bytes": 9282,
+      "tokens": 2482
+    },
+    "pairs": {
+      "objects": {
+        "n": 12,
+        "ids": [
+          "H01",
+          "H02",
+          "H03",
+          "H04",
+          "H05",
+          "H06",
+          "H07",
+          "H08",
+          "H09",
+          "H10",
+          "H11",
+          "H12"
+        ],
+        "output": {
+          "base": {
+            "chars": 70185,
+            "bytes": 70357,
+            "tokens": 28779
+          },
+          "proposed": {
+            "chars": 5065,
+            "bytes": 5225,
+            "tokens": 1769
+          },
+          "tokenRatio": 16.2685,
+          "medianPairedRatio": 20.2614,
+          "shorter": 12
+        },
+        "warm": {
+          "base": {
+            "chars": 79303,
+            "bytes": 79639,
+            "tokens": 31261
+          },
+          "proposed": {
+            "chars": 14183,
+            "bytes": 14507,
+            "tokens": 4251
+          },
+          "tokenRatio": 7.3538,
+          "medianPairedRatio": 7.2487,
+          "shorter": 12
+        },
+        "cold": {
+          "base": {
+            "chars": 82867,
+            "bytes": 83203,
+            "tokens": 32305
+          },
+          "proposed": {
+            "chars": 28907,
+            "bytes": 29231,
+            "tokens": 8331
+          },
+          "tokenRatio": 3.8777,
+          "medianPairedRatio": 3.3298,
+          "shorter": 12
+        },
+        "medianDecodeSvgMs": 0.0623,
+        "medianMethodMs": 0.2979
+      },
+      "tuples": {
+        "n": 12,
+        "ids": [
+          "H01",
+          "H02",
+          "H03",
+          "H04",
+          "H05",
+          "H06",
+          "H07",
+          "H08",
+          "H09",
+          "H10",
+          "H11",
+          "H12"
+        ],
+        "output": {
+          "base": {
+            "chars": 28617,
+            "bytes": 28789,
+            "tokens": 16484
+          },
+          "proposed": {
+            "chars": 5065,
+            "bytes": 5225,
+            "tokens": 1769
+          },
+          "tokenRatio": 9.3183,
+          "medianPairedRatio": 11.118,
+          "shorter": 12
+        },
+        "warm": {
+          "base": {
+            "chars": 37735,
+            "bytes": 38071,
+            "tokens": 18966
+          },
+          "proposed": {
+            "chars": 14183,
+            "bytes": 14507,
+            "tokens": 4251
+          },
+          "tokenRatio": 4.4615,
+          "medianPairedRatio": 4.5901,
+          "shorter": 12
+        },
+        "cold": {
+          "base": {
+            "chars": 42055,
+            "bytes": 42391,
+            "tokens": 20226
+          },
+          "proposed": {
+            "chars": 28907,
+            "bytes": 29231,
+            "tokens": 8331
+          },
+          "tokenRatio": 2.4278,
+          "medianPairedRatio": 2.2047,
+          "shorter": 12
+        },
+        "medianDecodeSvgMs": 0.0463,
+        "medianMethodMs": 0.2979
+      },
+      "repeat": {
+        "n": 12,
+        "ids": [
+          "H01",
+          "H02",
+          "H03",
+          "H04",
+          "H05",
+          "H06",
+          "H07",
+          "H08",
+          "H09",
+          "H10",
+          "H11",
+          "H12"
+        ],
+        "output": {
+          "base": {
+            "chars": 19855,
+            "bytes": 20027,
+            "tokens": 10576
+          },
+          "proposed": {
+            "chars": 5065,
+            "bytes": 5225,
+            "tokens": 1769
+          },
+          "tokenRatio": 5.9785,
+          "medianPairedRatio": 6.8807,
+          "shorter": 12
+        },
+        "warm": {
+          "base": {
+            "chars": 28973,
+            "bytes": 29309,
+            "tokens": 13058
+          },
+          "proposed": {
+            "chars": 14183,
+            "bytes": 14507,
+            "tokens": 4251
+          },
+          "tokenRatio": 3.0717,
+          "medianPairedRatio": 3.3239,
+          "shorter": 12
+        },
+        "cold": {
+          "base": {
+            "chars": 35117,
+            "bytes": 35453,
+            "tokens": 14810
+          },
+          "proposed": {
+            "chars": 28907,
+            "bytes": 29231,
+            "tokens": 8331
+          },
+          "tokenRatio": 1.7777,
+          "medianPairedRatio": 1.8139,
+          "shorter": 12
+        },
+        "medianDecodeSvgMs": 0.0542,
+        "medianMethodMs": 0.2979
+      },
+      "tags": {
+        "n": 12,
+        "ids": [
+          "H01",
+          "H02",
+          "H03",
+          "H04",
+          "H05",
+          "H06",
+          "H07",
+          "H08",
+          "H09",
+          "H10",
+          "H11",
+          "H12"
+        ],
+        "output": {
+          "base": {
+            "chars": 7009,
+            "bytes": 7169,
+            "tokens": 2330
+          },
+          "proposed": {
+            "chars": 5065,
+            "bytes": 5225,
+            "tokens": 1769
+          },
+          "tokenRatio": 1.3171,
+          "medianPairedRatio": 1.2918,
+          "shorter": 12
+        },
+        "warm": {
+          "base": {
+            "chars": 16127,
+            "bytes": 16451,
+            "tokens": 4812
+          },
+          "proposed": {
+            "chars": 14183,
+            "bytes": 14507,
+            "tokens": 4251
+          },
+          "tokenRatio": 1.132,
+          "medianPairedRatio": 1.1143,
+          "shorter": 12
+        },
+        "cold": {
+          "base": {
+            "chars": 30059,
+            "bytes": 30383,
+            "tokens": 8484
+          },
+          "proposed": {
+            "chars": 28907,
+            "bytes": 29231,
+            "tokens": 8331
+          },
+          "tokenRatio": 1.0184,
+          "medianPairedRatio": 1.0143,
+          "shorter": 7
+        },
+        "medianDecodeSvgMs": 0.3385,
+        "medianMethodMs": 0.2979
+      },
+      "template": {
+        "n": 7,
+        "ids": [
+          "H03",
+          "H04",
+          "H05",
+          "H06",
+          "H07",
+          "H10",
+          "H11"
+        ],
+        "output": {
+          "base": {
+            "chars": 2408,
+            "bytes": 2564,
+            "tokens": 823
+          },
+          "proposed": {
+            "chars": 2519,
+            "bytes": 2675,
+            "tokens": 887
+          },
+          "tokenRatio": 0.9278,
+          "medianPairedRatio": 0.9362,
+          "shorter": 0
+        },
+        "warm": {
+          "base": {
+            "chars": 7654,
+            "bytes": 7970,
+            "tokens": 2282
+          },
+          "proposed": {
+            "chars": 7765,
+            "bytes": 8081,
+            "tokens": 2346
+          },
+          "tokenRatio": 0.9727,
+          "medianPairedRatio": 0.9748,
+          "shorter": 0
+        },
+        "cold": {
+          "base": {
+            "chars": 21857,
+            "bytes": 22173,
+            "tokens": 8414
+          },
+          "proposed": {
+            "chars": 16354,
+            "bytes": 16670,
+            "tokens": 4726
+          },
+          "tokenRatio": 1.7804,
+          "medianPairedRatio": 1.7561,
+          "shorter": 7
+        },
+        "medianDecodeSvgMs": 0.3449,
+        "medianMethodMs": 0.3295
+      },
+      "bound": {
+        "n": 12,
+        "ids": [
+          "H01",
+          "H02",
+          "H03",
+          "H04",
+          "H05",
+          "H06",
+          "H07",
+          "H08",
+          "H09",
+          "H10",
+          "H11",
+          "H12"
+        ],
+        "output": {
+          "base": {
+            "chars": 3408,
+            "bytes": 3544,
+            "tokens": 1081
+          },
+          "proposed": {
+            "chars": 5065,
+            "bytes": 5225,
+            "tokens": 1769
+          },
+          "tokenRatio": 0.6111,
+          "medianPairedRatio": 0.5991,
+          "shorter": 0
+        },
+        "warm": {
+          "base": {
+            "chars": 12526,
+            "bytes": 12826,
+            "tokens": 3563
+          },
+          "proposed": {
+            "chars": 14183,
+            "bytes": 14507,
+            "tokens": 4251
+          },
+          "tokenRatio": 0.8382,
+          "medianPairedRatio": 0.8414,
+          "shorter": 0
+        },
+        "cold": {
+          "base": {
+            "chars": 28126,
+            "bytes": 28426,
+            "tokens": 7835
+          },
+          "proposed": {
+            "chars": 28907,
+            "bytes": 29231,
+            "tokens": 8331
+          },
+          "tokenRatio": 0.9405,
+          "medianPairedRatio": 0.9321,
+          "shorter": 1
+        },
+        "medianDecodeSvgMs": 0.3193,
+        "medianMethodMs": 0.2979
+      },
+      "withBindings": {
+        "n": 7,
+        "ids": [
+          "H03",
+          "H04",
+          "H05",
+          "H06",
+          "H07",
+          "H10",
+          "H11"
+        ],
+        "output": {
+          "base": {
+            "chars": 1299,
+            "bytes": 1431,
+            "tokens": 381
+          },
+          "proposed": {
+            "chars": 1472,
+            "bytes": 1604,
+            "tokens": 446
+          },
+          "tokenRatio": 0.8543,
+          "medianPairedRatio": 0.86,
+          "shorter": 0
+        },
+        "warm": {
+          "base": {
+            "chars": 6545,
+            "bytes": 6837,
+            "tokens": 1840
+          },
+          "proposed": {
+            "chars": 6718,
+            "bytes": 7010,
+            "tokens": 1905
+          },
+          "tokenRatio": 0.9659,
+          "medianPairedRatio": 0.9689,
+          "shorter": 0
+        },
+        "cold": {
+          "base": {
+            "chars": 20993,
+            "bytes": 21285,
+            "tokens": 8028
+          },
+          "proposed": {
+            "chars": 15818,
+            "bytes": 16110,
+            "tokens": 4397
+          },
+          "tokenRatio": 1.8258,
+          "medianPairedRatio": 1.8072,
+          "shorter": 7
+        },
+        "medianDecodeSvgMs": 0.3277,
+        "medianMethodMs": 0.3221
+      },
+      "vega": {
+        "n": 5,
+        "ids": [
+          "H01",
+          "H02",
+          "H03",
+          "H04",
+          "H07"
+        ],
+        "output": {
+          "base": {
+            "chars": 7113,
+            "bytes": 7118,
+            "tokens": 2378
+          },
+          "proposed": {
+            "chars": 1912,
+            "bytes": 1917,
+            "tokens": 664
+          },
+          "tokenRatio": 3.5813,
+          "medianPairedRatio": 3.3605,
+          "shorter": 5
+        },
+        "warm": {
+          "base": {
+            "chars": 11014,
+            "bytes": 11024,
+            "tokens": 3451
+          },
+          "proposed": {
+            "chars": 5813,
+            "bytes": 5823,
+            "tokens": 1737
+          },
+          "tokenRatio": 1.9868,
+          "medianPairedRatio": 1.7778,
+          "shorter": 5
+        },
+        "cold": {
+          "base": {
+            "chars": 11789,
+            "bytes": 11799,
+            "tokens": 3596
+          },
+          "proposed": {
+            "chars": 11948,
+            "bytes": 11958,
+            "tokens": 3437
+          },
+          "tokenRatio": 1.0463,
+          "medianPairedRatio": 0.912,
+          "shorter": 2
+        },
+        "medianDecodeSvgMs": 9.2193,
+        "medianMethodMs": 0.304
+      },
+      "dot": {
+        "n": 3,
+        "ids": [
+          "H05",
+          "H06",
+          "H11"
+        ],
+        "output": {
+          "base": {
+            "chars": 1367,
+            "bytes": 1370,
+            "tokens": 401
+          },
+          "proposed": {
+            "chars": 1137,
+            "bytes": 1140,
+            "tokens": 290
+          },
+          "tokenRatio": 1.3828,
+          "medianPairedRatio": 1.5507,
+          "shorter": 3
+        },
+        "warm": {
+          "base": {
+            "chars": 3646,
+            "bytes": 3652,
+            "tokens": 951
+          },
+          "proposed": {
+            "chars": 3416,
+            "bytes": 3422,
+            "tokens": 840
+          },
+          "tokenRatio": 1.1321,
+          "medianPairedRatio": 1.1674,
+          "shorter": 3
+        },
+        "cold": {
+          "base": {
+            "chars": 4003,
+            "bytes": 4009,
+            "tokens": 1023
+          },
+          "proposed": {
+            "chars": 7097,
+            "bytes": 7103,
+            "tokens": 1860
+          },
+          "tokenRatio": 0.55,
+          "medianPairedRatio": 0.5529,
+          "shorter": 0
+        },
+        "medianDecodeSvgMs": 27.2551,
+        "medianMethodMs": 0.2054
+      }
+    },
+    "passed": 12,
+    "facts": 290,
+    "factsMatched": 290,
+    "relations": 648,
+    "relationsPassed": 648,
+    "minPt": 12,
+    "minContrast": 4.74,
+    "collisions": 0,
+    "overflow": 0,
+    "medianPptxMs": 0.3764,
+    "medianFoldMs": 0.2979,
+    "once": {
+      "objects": 31348,
+      "tuples": 19071,
+      "repeat": 13204,
+      "tags": 5118,
+      "fold": 4591,
+      "bound": 3919
+    }
+  },
+  "R": {
+    "n": 3,
+    "input": {
+      "chars": 14174,
+      "bytes": 14176,
+      "tokens": 5673
+    },
+    "pairs": {
+      "synthesisVsobjects": {
+        "n": 3,
+        "ids": [
+          "R01",
+          "R02",
+          "R03"
+        ],
+        "output": {
+          "base": {
+            "chars": 14174,
+            "bytes": 14176,
+            "tokens": 5673
+          },
+          "proposed": {
+            "chars": 3029,
+            "bytes": 3031,
+            "tokens": 1321
+          },
+          "tokenRatio": 4.2945,
+          "medianPairedRatio": 1.7307,
+          "shorter": 3
+        },
+        "warm": {
+          "base": {
+            "chars": 28348,
+            "bytes": 28352,
+            "tokens": 11346
+          },
+          "proposed": {
+            "chars": 17203,
+            "bytes": 17207,
+            "tokens": 6994
+          },
+          "tokenRatio": 1.6222,
+          "medianPairedRatio": 1.2676,
+          "shorter": 3
+        },
+        "cold": {
+          "base": {
+            "chars": 29239,
+            "bytes": 29243,
+            "tokens": 11607
+          },
+          "proposed": {
+            "chars": 20884,
+            "bytes": 20888,
+            "tokens": 8014
+          },
+          "tokenRatio": 1.4483,
+          "medianPairedRatio": 1.0748,
+          "shorter": 3
+        },
+        "medianDecodeSvgMs": 0.0308,
+        "medianMethodMs": 0.2521
+      },
+      "synthesisVstuples": {
+        "n": 3,
+        "ids": [
+          "R01",
+          "R02",
+          "R03"
+        ],
+        "output": {
+          "base": {
+            "chars": 7259,
+            "bytes": 7261,
+            "tokens": 3869
+          },
+          "proposed": {
+            "chars": 3029,
+            "bytes": 3031,
+            "tokens": 1321
+          },
+          "tokenRatio": 2.9288,
+          "medianPairedRatio": 0.949,
+          "shorter": 1
+        },
+        "warm": {
+          "base": {
+            "chars": 21433,
+            "bytes": 21437,
+            "tokens": 9542
+          },
+          "proposed": {
+            "chars": 17203,
+            "bytes": 17207,
+            "tokens": 6994
+          },
+          "tokenRatio": 1.3643,
+          "medianPairedRatio": 0.9809,
+          "shorter": 1
+        },
+        "cold": {
+          "base": {
+            "chars": 22513,
+            "bytes": 22517,
+            "tokens": 9857
+          },
+          "proposed": {
+            "chars": 20884,
+            "bytes": 20888,
+            "tokens": 8014
+          },
+          "tokenRatio": 1.23,
+          "medianPairedRatio": 0.8614,
+          "shorter": 1
+        },
+        "medianDecodeSvgMs": 0.0244,
+        "medianMethodMs": 0.2521
+      },
+      "synthesisVsrepeat": {
+        "n": 3,
+        "ids": [
+          "R01",
+          "R02",
+          "R03"
+        ],
+        "output": {
+          "base": {
+            "chars": 2447,
+            "bytes": 2449,
+            "tokens": 1212
+          },
+          "proposed": {
+            "chars": 3029,
+            "bytes": 3031,
+            "tokens": 1321
+          },
+          "tokenRatio": 0.9175,
+          "medianPairedRatio": 0.9307,
+          "shorter": 1
+        },
+        "warm": {
+          "base": {
+            "chars": 16621,
+            "bytes": 16625,
+            "tokens": 6885
+          },
+          "proposed": {
+            "chars": 17203,
+            "bytes": 17207,
+            "tokens": 6994
+          },
+          "tokenRatio": 0.9844,
+          "medianPairedRatio": 0.9746,
+          "shorter": 1
+        },
+        "cold": {
+          "base": {
+            "chars": 18157,
+            "bytes": 18161,
+            "tokens": 7323
+          },
+          "proposed": {
+            "chars": 20884,
+            "bytes": 20888,
+            "tokens": 8014
+          },
+          "tokenRatio": 0.9138,
+          "medianPairedRatio": 0.8387,
+          "shorter": 0
+        },
+        "medianDecodeSvgMs": 0.0229,
+        "medianMethodMs": 0.2521
+      },
+      "literalVsobjects": {
+        "n": 3,
+        "ids": [
+          "R01",
+          "R02",
+          "R03"
+        ],
+        "output": {
+          "base": {
+            "chars": 14174,
+            "bytes": 14176,
+            "tokens": 5673
+          },
+          "proposed": {
+            "chars": 8953,
+            "bytes": 8955,
+            "tokens": 4151
+          },
+          "tokenRatio": 1.3667,
+          "medianPairedRatio": 1.6735,
+          "shorter": 3
+        },
+        "warm": {
+          "base": {
+            "chars": 28348,
+            "bytes": 28352,
+            "tokens": 11346
+          },
+          "proposed": {
+            "chars": 23127,
+            "bytes": 23131,
+            "tokens": 9824
+          },
+          "tokenRatio": 1.1549,
+          "medianPairedRatio": 1.2519,
+          "shorter": 3
+        },
+        "cold": {
+          "base": {
+            "chars": 29239,
+            "bytes": 29243,
+            "tokens": 11607
+          },
+          "proposed": {
+            "chars": 26808,
+            "bytes": 26812,
+            "tokens": 10844
+          },
+          "tokenRatio": 1.0704,
+          "medianPairedRatio": 1.0748,
+          "shorter": 3
+        },
+        "medianDecodeSvgMs": 0.0308,
+        "medianMethodMs": 0.1998
+      },
+      "literalVstuples": {
+        "n": 3,
+        "ids": [
+          "R01",
+          "R02",
+          "R03"
+        ],
+        "output": {
+          "base": {
+            "chars": 7259,
+            "bytes": 7261,
+            "tokens": 3869
+          },
+          "proposed": {
+            "chars": 8953,
+            "bytes": 8955,
+            "tokens": 4151
+          },
+          "tokenRatio": 0.9321,
+          "medianPairedRatio": 0.9307,
+          "shorter": 0
+        },
+        "warm": {
+          "base": {
+            "chars": 21433,
+            "bytes": 21437,
+            "tokens": 9542
+          },
+          "proposed": {
+            "chars": 23127,
+            "bytes": 23131,
+            "tokens": 9824
+          },
+          "tokenRatio": 0.9713,
+          "medianPairedRatio": 0.9746,
+          "shorter": 0
+        },
+        "cold": {
+          "base": {
+            "chars": 22513,
+            "bytes": 22517,
+            "tokens": 9857
+          },
+          "proposed": {
+            "chars": 26808,
+            "bytes": 26812,
+            "tokens": 10844
+          },
+          "tokenRatio": 0.909,
+          "medianPairedRatio": 0.8614,
+          "shorter": 0
+        },
+        "medianDecodeSvgMs": 0.0244,
+        "medianMethodMs": 0.1998
+      },
+      "literalVsrepeat": {
+        "n": 3,
+        "ids": [
+          "R01",
+          "R02",
+          "R03"
+        ],
+        "output": {
+          "base": {
+            "chars": 2447,
+            "bytes": 2449,
+            "tokens": 1212
+          },
+          "proposed": {
+            "chars": 8953,
+            "bytes": 8955,
+            "tokens": 4151
+          },
+          "tokenRatio": 0.292,
+          "medianPairedRatio": 0.7024,
+          "shorter": 0
+        },
+        "warm": {
+          "base": {
+            "chars": 16621,
+            "bytes": 16625,
+            "tokens": 6885
+          },
+          "proposed": {
+            "chars": 23127,
+            "bytes": 23131,
+            "tokens": 9824
+          },
+          "tokenRatio": 0.7008,
+          "medianPairedRatio": 0.8887,
+          "shorter": 0
+        },
+        "cold": {
+          "base": {
+            "chars": 18157,
+            "bytes": 18161,
+            "tokens": 7323
+          },
+          "proposed": {
+            "chars": 26808,
+            "bytes": 26812,
+            "tokens": 10844
+          },
+          "tokenRatio": 0.6753,
+          "medianPairedRatio": 0.807,
+          "shorter": 0
+        },
+        "medianDecodeSvgMs": 0.0229,
+        "medianMethodMs": 0.1998
+      }
+    }
+  },
+  "DH": {
+    "n": 28,
+    "input": {
+      "chars": 21037,
+      "bytes": 21450,
+      "tokens": 5729
+    },
+    "pairs": {
+      "objects": {
+        "n": 28,
+        "ids": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16",
+          "H01",
+          "H02",
+          "H03",
+          "H04",
+          "H05",
+          "H06",
+          "H07",
+          "H08",
+          "H09",
+          "H10",
+          "H11",
+          "H12"
+        ],
+        "output": {
+          "base": {
+            "chars": 144799,
+            "bytes": 145220,
+            "tokens": 59124
+          },
+          "proposed": {
+            "chars": 12214,
+            "bytes": 12623,
+            "tokens": 4268
+          },
+          "tokenRatio": 13.8529,
+          "medianPairedRatio": 17.6772,
+          "shorter": 28
+        },
+        "warm": {
+          "base": {
+            "chars": 165836,
+            "bytes": 166670,
+            "tokens": 64853
+          },
+          "proposed": {
+            "chars": 33251,
+            "bytes": 34073,
+            "tokens": 9997
+          },
+          "tokenRatio": 6.4872,
+          "medianPairedRatio": 6.9099,
+          "shorter": 28
+        },
+        "cold": {
+          "base": {
+            "chars": 174152,
+            "bytes": 174986,
+            "tokens": 67289
+          },
+          "proposed": {
+            "chars": 67607,
+            "bytes": 68429,
+            "tokens": 19517
+          },
+          "tokenRatio": 3.4477,
+          "medianPairedRatio": 3.1813,
+          "shorter": 28
+        },
+        "medianDecodeSvgMs": 0.0635,
+        "medianMethodMs": 0.2831
+      },
+      "tuples": {
+        "n": 28,
+        "ids": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16",
+          "H01",
+          "H02",
+          "H03",
+          "H04",
+          "H05",
+          "H06",
+          "H07",
+          "H08",
+          "H09",
+          "H10",
+          "H11",
+          "H12"
+        ],
+        "output": {
+          "base": {
+            "chars": 59364,
+            "bytes": 59785,
+            "tokens": 33887
+          },
+          "proposed": {
+            "chars": 12214,
+            "bytes": 12623,
+            "tokens": 4268
+          },
+          "tokenRatio": 7.9398,
+          "medianPairedRatio": 9.7934,
+          "shorter": 28
+        },
+        "warm": {
+          "base": {
+            "chars": 80401,
+            "bytes": 81235,
+            "tokens": 39616
+          },
+          "proposed": {
+            "chars": 33251,
+            "bytes": 34073,
+            "tokens": 9997
+          },
+          "tokenRatio": 3.9628,
+          "medianPairedRatio": 4.2152,
+          "shorter": 28
+        },
+        "cold": {
+          "base": {
+            "chars": 90481,
+            "bytes": 91315,
+            "tokens": 42556
+          },
+          "proposed": {
+            "chars": 67607,
+            "bytes": 68429,
+            "tokens": 19517
+          },
+          "tokenRatio": 2.1805,
+          "medianPairedRatio": 2.0917,
+          "shorter": 28
+        },
+        "medianDecodeSvgMs": 0.0518,
+        "medianMethodMs": 0.2831
+      },
+      "repeat": {
+        "n": 28,
+        "ids": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16",
+          "H01",
+          "H02",
+          "H03",
+          "H04",
+          "H05",
+          "H06",
+          "H07",
+          "H08",
+          "H09",
+          "H10",
+          "H11",
+          "H12"
+        ],
+        "output": {
+          "base": {
+            "chars": 42897,
+            "bytes": 43318,
+            "tokens": 22656
+          },
+          "proposed": {
+            "chars": 12214,
+            "bytes": 12623,
+            "tokens": 4268
+          },
+          "tokenRatio": 5.3083,
+          "medianPairedRatio": 6.4273,
+          "shorter": 28
+        },
+        "warm": {
+          "base": {
+            "chars": 63934,
+            "bytes": 64768,
+            "tokens": 28385
+          },
+          "proposed": {
+            "chars": 33251,
+            "bytes": 34073,
+            "tokens": 9997
+          },
+          "tokenRatio": 2.8394,
+          "medianPairedRatio": 2.9985,
+          "shorter": 28
+        },
+        "cold": {
+          "base": {
+            "chars": 78270,
+            "bytes": 79104,
+            "tokens": 32473
+          },
+          "proposed": {
+            "chars": 67607,
+            "bytes": 68429,
+            "tokens": 19517
+          },
+          "tokenRatio": 1.6638,
+          "medianPairedRatio": 1.6749,
+          "shorter": 28
+        },
+        "medianDecodeSvgMs": 0.0551,
+        "medianMethodMs": 0.2831
+      },
+      "tags": {
+        "n": 28,
+        "ids": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16",
+          "H01",
+          "H02",
+          "H03",
+          "H04",
+          "H05",
+          "H06",
+          "H07",
+          "H08",
+          "H09",
+          "H10",
+          "H11",
+          "H12"
+        ],
+        "output": {
+          "base": {
+            "chars": 17187,
+            "bytes": 17596,
+            "tokens": 5713
+          },
+          "proposed": {
+            "chars": 12214,
+            "bytes": 12623,
+            "tokens": 4268
+          },
+          "tokenRatio": 1.3386,
+          "medianPairedRatio": 1.3017,
+          "shorter": 28
+        },
+        "warm": {
+          "base": {
+            "chars": 38224,
+            "bytes": 39046,
+            "tokens": 11442
+          },
+          "proposed": {
+            "chars": 33251,
+            "bytes": 34073,
+            "tokens": 9997
+          },
+          "tokenRatio": 1.1445,
+          "medianPairedRatio": 1.1081,
+          "shorter": 28
+        },
+        "cold": {
+          "base": {
+            "chars": 70732,
+            "bytes": 71554,
+            "tokens": 20010
+          },
+          "proposed": {
+            "chars": 67607,
+            "bytes": 68429,
+            "tokens": 19517
+          },
+          "tokenRatio": 1.0253,
+          "medianPairedRatio": 1.0084,
+          "shorter": 16
+        },
+        "medianDecodeSvgMs": 0.3045,
+        "medianMethodMs": 0.2831
+      },
+      "template": {
+        "n": 21,
+        "ids": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D12",
+          "D13",
+          "D15",
+          "D16",
+          "H03",
+          "H04",
+          "H05",
+          "H06",
+          "H07",
+          "H10",
+          "H11"
+        ],
+        "output": {
+          "base": {
+            "chars": 7176,
+            "bytes": 7575,
+            "tokens": 2361
+          },
+          "proposed": {
+            "chars": 7757,
+            "bytes": 8156,
+            "tokens": 2618
+          },
+          "tokenRatio": 0.9018,
+          "medianPairedRatio": 0.9044,
+          "shorter": 0
+        },
+        "warm": {
+          "base": {
+            "chars": 23123,
+            "bytes": 23925,
+            "tokens": 6775
+          },
+          "proposed": {
+            "chars": 23704,
+            "bytes": 24506,
+            "tokens": 7032
+          },
+          "tokenRatio": 0.9635,
+          "medianPairedRatio": 0.9701,
+          "shorter": 0
+        },
+        "cold": {
+          "base": {
+            "chars": 65732,
+            "bytes": 66534,
+            "tokens": 25171
+          },
+          "proposed": {
+            "chars": 49471,
+            "bytes": 50273,
+            "tokens": 14172
+          },
+          "tokenRatio": 1.7761,
+          "medianPairedRatio": 1.7632,
+          "shorter": 21
+        },
+        "medianDecodeSvgMs": 0.2673,
+        "medianMethodMs": 0.3295
+      },
+      "bound": {
+        "n": 28,
+        "ids": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16",
+          "H01",
+          "H02",
+          "H03",
+          "H04",
+          "H05",
+          "H06",
+          "H07",
+          "H08",
+          "H09",
+          "H10",
+          "H11",
+          "H12"
+        ],
+        "output": {
+          "base": {
+            "chars": 8916,
+            "bytes": 9285,
+            "tokens": 2941
+          },
+          "proposed": {
+            "chars": 12214,
+            "bytes": 12623,
+            "tokens": 4268
+          },
+          "tokenRatio": 0.6891,
+          "medianPairedRatio": 0.6412,
+          "shorter": 0
+        },
+        "warm": {
+          "base": {
+            "chars": 29953,
+            "bytes": 30735,
+            "tokens": 8670
+          },
+          "proposed": {
+            "chars": 33251,
+            "bytes": 34073,
+            "tokens": 9997
+          },
+          "tokenRatio": 0.8673,
+          "medianPairedRatio": 0.8749,
+          "shorter": 0
+        },
+        "cold": {
+          "base": {
+            "chars": 66353,
+            "bytes": 67135,
+            "tokens": 18638
+          },
+          "proposed": {
+            "chars": 67607,
+            "bytes": 68429,
+            "tokens": 19517
+          },
+          "tokenRatio": 0.955,
+          "medianPairedRatio": 0.9591,
+          "shorter": 3
+        },
+        "medianDecodeSvgMs": 0.2783,
+        "medianMethodMs": 0.2831
+      },
+      "withBindings": {
+        "n": 21,
+        "ids": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D12",
+          "D13",
+          "D15",
+          "D16",
+          "H03",
+          "H04",
+          "H05",
+          "H06",
+          "H07",
+          "H10",
+          "H11"
+        ],
+        "output": {
+          "base": {
+            "chars": 4345,
+            "bytes": 4704,
+            "tokens": 1277
+          },
+          "proposed": {
+            "chars": 5069,
+            "bytes": 5428,
+            "tokens": 1538
+          },
+          "tokenRatio": 0.8303,
+          "medianPairedRatio": 0.86,
+          "shorter": 0
+        },
+        "warm": {
+          "base": {
+            "chars": 20292,
+            "bytes": 21054,
+            "tokens": 5691
+          },
+          "proposed": {
+            "chars": 21016,
+            "bytes": 21778,
+            "tokens": 5952
+          },
+          "tokenRatio": 0.9561,
+          "medianPairedRatio": 0.9671,
+          "shorter": 0
+        },
+        "cold": {
+          "base": {
+            "chars": 63636,
+            "bytes": 64398,
+            "tokens": 24255
+          },
+          "proposed": {
+            "chars": 48316,
+            "bytes": 49078,
+            "tokens": 13428
+          },
+          "tokenRatio": 1.8063,
+          "medianPairedRatio": 1.81,
+          "shorter": 21
+        },
+        "medianDecodeSvgMs": 0.2706,
+        "medianMethodMs": 0.3164
+      },
+      "vega": {
+        "n": 10,
+        "ids": [
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "H01",
+          "H02",
+          "H03",
+          "H04",
+          "H07"
+        ],
+        "output": {
+          "base": {
+            "chars": 13967,
+            "bytes": 13988,
+            "tokens": 4587
+          },
+          "proposed": {
+            "chars": 3682,
+            "bytes": 3703,
+            "tokens": 1274
+          },
+          "tokenRatio": 3.6005,
+          "medianPairedRatio": 3.5342,
+          "shorter": 10
+        },
+        "warm": {
+          "base": {
+            "chars": 21673,
+            "bytes": 21715,
+            "tokens": 6715
+          },
+          "proposed": {
+            "chars": 11388,
+            "bytes": 11430,
+            "tokens": 3402
+          },
+          "tokenRatio": 1.9738,
+          "medianPairedRatio": 1.8746,
+          "shorter": 10
+        },
+        "cold": {
+          "base": {
+            "chars": 23223,
+            "bytes": 23265,
+            "tokens": 7005
+          },
+          "proposed": {
+            "chars": 23658,
+            "bytes": 23700,
+            "tokens": 6802
+          },
+          "tokenRatio": 1.0298,
+          "medianPairedRatio": 0.9522,
+          "shorter": 4
+        },
+        "medianDecodeSvgMs": 9.1583,
+        "medianMethodMs": 0.3167
+      },
+      "dot": {
+        "n": 7,
+        "ids": [
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "H05",
+          "H06",
+          "H11"
+        ],
+        "output": {
+          "base": {
+            "chars": 3094,
+            "bytes": 3106,
+            "tokens": 926
+          },
+          "proposed": {
+            "chars": 2543,
+            "bytes": 2555,
+            "tokens": 658
+          },
+          "tokenRatio": 1.4073,
+          "medianPairedRatio": 1.5507,
+          "shorter": 7
+        },
+        "warm": {
+          "base": {
+            "chars": 8273,
+            "bytes": 8297,
+            "tokens": 2206
+          },
+          "proposed": {
+            "chars": 7722,
+            "bytes": 7746,
+            "tokens": 1938
+          },
+          "tokenRatio": 1.1383,
+          "medianPairedRatio": 1.1674,
+          "shorter": 7
+        },
+        "cold": {
+          "base": {
+            "chars": 9106,
+            "bytes": 9130,
+            "tokens": 2374
+          },
+          "proposed": {
+            "chars": 16311,
+            "bytes": 16335,
+            "tokens": 4318
+          },
+          "tokenRatio": 0.5498,
+          "medianPairedRatio": 0.5529,
+          "shorter": 0
+        },
+        "medianDecodeSvgMs": 25.9311,
+        "medianMethodMs": 0.258
+      }
+    },
+    "passed": 28,
+    "facts": 601,
+    "factsMatched": 601,
+    "relations": 1277,
+    "relationsPassed": 1277,
+    "minPt": 12,
+    "minContrast": 4.7,
+    "collisions": 0,
+    "overflow": 0,
+    "medianPptxMs": 0.3992,
+    "medianFoldMs": 0.2831,
+    "once": {
+      "objects": 64940,
+      "tuples": 39721,
+      "repeat": 28531,
+      "tags": 11748,
+      "fold": 10337,
+      "bound": 9026
+    }
+  }
+}

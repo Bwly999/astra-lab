@@ -1,0 +1,23 @@
+page linen "14   /   STRATA     •     SECTION A" "Three layers beneath the ridge" "Illustrative cross section  ·  Geometry and thickness are synthetic."
+  draw 1260 470
+    poly deep 94 248 638 323 820 216 820 327 638 433 94 358
+    poly #224E55 638 323 820 216 820 327 638 433
+    poly #D78149 94 158 638 233 820 126 820 216 638 323 94 248
+    poly #A8542D 638 233 820 126 820 216 638 323
+    poly #70A488 94 116 638 191 820 84 820 126 638 233 94 158
+    poly #31725E 638 191 820 84 820 126 638 233
+    poly #A5CBA0 94 116 277 9 820 84 638 191
+    wire paper 3 94 158 638 233 820 126
+    wire paper 3 94 248 638 323 820 216
+    wire paper 2 277 9 401 89 638 191
+    wire sub 2 792 118 916 118 946 87 992 87
+    wire sub 2 772 202 922 202 946 213 992 213
+    wire sub 2 773 312 923 312 946 339 992 339
+    oval 785 111 14 14 ink
+    oval 765 195 14 14 ink
+    oval 766 305 14 14 ink
+    text 1013 58 234 58 32 left ink Topsoil bold=yes
+    text 1013 184 234 58 32 left ink Sandstone bold=yes
+    text 1013 310 234 58 32 left ink Bedrock bold=yes
+    text 35 90 50 50 28 left accent A bold=yes
+    text 837 48 50 50 28 left accent B bold=yes

@@ -1,0 +1,18 @@
+canvas linen
+  draw 1440 810
+    text 75 58 1255 75.4 65 left #111D23 "A study in alternating diagonals" bold=yes font=serif
+    text 78 163 1266 23.2 20 left #142AAF "WEAVING LAB    /    16 PAIRS    /    FOUR ROWS" bold=yes
+    repeat 16 80 0
+      poly #142AAF 77 240 113 266 113 342 77 316
+      poly #111D23 113 266 149 240 149 316 113 342
+    repeat 16 80 0
+      poly #F2692A 77 356 113 382 113 458 77 432
+      poly #142AAF 113 382 149 356 149 432 113 458
+    repeat 16 80 0
+      poly #142AAF 77 472 113 498 113 574 77 548
+      poly #111D23 113 498 149 472 149 548 113 574
+    repeat 16 80 0
+      poly #F2692A 77 588 113 614 113 690 77 664
+      poly #142AAF 113 614 149 588 149 664 113 690
+    wire #111D23 2 77 731 1349 731
+    text 78 748 1246 25.52 22 left #111D23 "Each neighboring half repeats the same four vertices, translated across the sheet."

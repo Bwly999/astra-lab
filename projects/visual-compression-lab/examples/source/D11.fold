@@ -1,0 +1,14 @@
+page grove "11   /   READING ROOM     •     AFTER SUNSET" "The final hour belongs to night readers" "Fictional door count  ·  144 of 200 late visits began after 21:00." style=quiet
+  row 9:11 gap=64
+    stat 72% "arrive after nine" "Extend the staffed desk through closing time for a one-month trial."
+    draw 650 470
+      oval 198 24 244 244 accent
+      oval 251 13 209 209 paper
+      wire sub 2 64 65 64 372 593 372
+      poly soft 64 344 203 171 370 307 496 136 593 243 593 372 64 372
+      poly deep 64 295 171 256 315 359 469 221 593 293 593 372 64 372
+      wire accent 4 64 295 171 256 315 359 469 221 593 293
+      oval 55 286 18 18 accent
+      oval 584 284 18 18 accent
+      text 31 390 115 40 23 left ink 21:00
+      text 512 390 115 40 23 right ink 22:00

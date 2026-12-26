@@ -1,0 +1,444 @@
+{
+  "seed": 2699290144,
+  "freeze": "b7022ba25b2dc1489cf1553911e80543bcc263c0",
+  "first": [
+    {
+      "id": "H01",
+      "exact": true,
+      "facts": {
+        "expected": 19,
+        "matched": 19,
+        "missing": [],
+        "extra": []
+      },
+      "relations": {
+        "tests": 59,
+        "passed": 59,
+        "failures": []
+      },
+      "quality": {
+        "texts": 19,
+        "shapes": 20,
+        "minPt": 12.67,
+        "minContrast": 5.49,
+        "collisions": 0,
+        "overflow": 0,
+        "problems": []
+      },
+      "pass": true,
+      "tokens": {
+        "objects": 1763,
+        "tuples": 966,
+        "repeat": 487,
+        "fold": 127
+      }
+    },
+    {
+      "id": "H02",
+      "exact": true,
+      "facts": {
+        "expected": 17,
+        "matched": 17,
+        "missing": [],
+        "extra": []
+      },
+      "relations": {
+        "tests": 60,
+        "passed": 60,
+        "failures": []
+      },
+      "quality": {
+        "texts": 17,
+        "shapes": 25,
+        "minPt": 12.67,
+        "minContrast": 5.79,
+        "collisions": 0,
+        "overflow": 0,
+        "problems": []
+      },
+      "pass": true,
+      "tokens": {
+        "objects": 1798,
+        "tuples": 976,
+        "repeat": 744,
+        "fold": 86
+      }
+    },
+    {
+      "id": "H03",
+      "exact": true,
+      "facts": {
+        "expected": 23,
+        "matched": 23,
+        "missing": [],
+        "extra": []
+      },
+      "relations": {
+        "tests": 72,
+        "passed": 72,
+        "failures": []
+      },
+      "quality": {
+        "texts": 23,
+        "shapes": 33,
+        "minPt": 12.67,
+        "minContrast": 6.4,
+        "collisions": 0,
+        "overflow": 0,
+        "problems": []
+      },
+      "pass": true,
+      "tokens": {
+        "objects": 2359,
+        "tuples": 1341,
+        "repeat": 891,
+        "fold": 136
+      }
+    },
+    {
+      "id": "H04",
+      "exact": true,
+      "facts": {
+        "expected": 28,
+        "matched": 28,
+        "missing": [],
+        "extra": []
+      },
+      "relations": {
+        "tests": 52,
+        "passed": 52,
+        "failures": []
+      },
+      "quality": {
+        "texts": 28,
+        "shapes": 40,
+        "minPt": 12.67,
+        "minContrast": 8.6,
+        "collisions": 0,
+        "overflow": 0,
+        "problems": []
+      },
+      "pass": true,
+      "tokens": {
+        "objects": 2868,
+        "tuples": 1557,
+        "repeat": 1083,
+        "fold": 141
+      }
+    },
+    {
+      "id": "H05",
+      "exact": true,
+      "facts": {
+        "expected": 10,
+        "matched": 10,
+        "missing": [],
+        "extra": []
+      },
+      "relations": {
+        "tests": 19,
+        "passed": 19,
+        "failures": []
+      },
+      "quality": {
+        "texts": 10,
+        "shapes": 22,
+        "minPt": 12.67,
+        "minContrast": 5.7,
+        "collisions": 0,
+        "overflow": 0,
+        "problems": []
+      },
+      "pass": true,
+      "tokens": {
+        "objects": 1447,
+        "tuples": 924,
+        "repeat": 727,
+        "fold": 69
+      }
+    },
+    {
+      "id": "H06",
+      "exact": true,
+      "facts": {
+        "expected": 10,
+        "matched": 10,
+        "missing": [],
+        "extra": []
+      },
+      "relations": {
+        "tests": 21,
+        "passed": 21,
+        "failures": []
+      },
+      "quality": {
+        "texts": 10,
+        "shapes": 27,
+        "minPt": 12.67,
+        "minContrast": 8.84,
+        "collisions": 0,
+        "overflow": 0,
+        "problems": []
+      },
+      "pass": true,
+      "tokens": {
+        "objects": 1658,
+        "tuples": 1095,
+        "repeat": 956,
+        "fold": 77
+      }
+    },
+    {
+      "id": "H07",
+      "exact": true,
+      "facts": {
+        "expected": 66,
+        "matched": 66,
+        "missing": [],
+        "extra": []
+      },
+      "relations": {
+        "tests": 126,
+        "passed": 126,
+        "failures": []
+      },
+      "quality": {
+        "texts": 66,
+        "shapes": 51,
+        "minPt": 12.67,
+        "minContrast": 4.74,
+        "collisions": 0,
+        "overflow": 0,
+        "problems": []
+      },
+      "pass": true,
+      "tokens": {
+        "objects": 5509,
+        "tuples": 3152,
+        "repeat": 1345,
+        "fold": 174
+      }
+    },
+    {
+      "id": "H08",
+      "exact": true,
+      "facts": {
+        "expected": 31,
+        "matched": 31,
+        "missing": [],
+        "extra": []
+      },
+      "relations": {
+        "tests": 74,
+        "passed": 73,
+        "failures": [
+          "right statistic"
+        ]
+      },
+      "quality": {
+        "texts": 31,
+        "shapes": 50,
+        "minPt": 12.67,
+        "minContrast": 6.43,
+        "collisions": 0,
+        "overflow": 0,
+        "problems": []
+      },
+      "pass": false,
+      "tokens": {
+        "objects": 3381,
+        "tuples": 1901,
+        "repeat": 1051,
+        "fold": 165
+      }
+    },
+    {
+      "id": "H09",
+      "exact": true,
+      "facts": {
+        "expected": 6,
+        "matched": 6,
+        "missing": [],
+        "extra": []
+      },
+      "relations": {
+        "tests": 5,
+        "passed": 5,
+        "failures": []
+      },
+      "quality": {
+        "texts": 6,
+        "shapes": 10,
+        "minPt": 12.67,
+        "minContrast": 5.7,
+        "collisions": 0,
+        "overflow": 0,
+        "problems": []
+      },
+      "pass": true,
+      "tokens": {
+        "objects": 872,
+        "tuples": 623,
+        "repeat": 613,
+        "fold": 323
+      }
+    },
+    {
+      "id": "H10",
+      "exact": true,
+      "facts": {
+        "expected": 19,
+        "matched": 19,
+        "missing": [],
+        "extra": []
+      },
+      "relations": {
+        "tests": 47,
+        "passed": 47,
+        "failures": []
+      },
+      "quality": {
+        "texts": 19,
+        "shapes": 18,
+        "minPt": 12.67,
+        "minContrast": 5.49,
+        "collisions": 0,
+        "overflow": 0,
+        "problems": []
+      },
+      "pass": true,
+      "tokens": {
+        "objects": 1680,
+        "tuples": 934,
+        "repeat": 684,
+        "fold": 146
+      }
+    },
+    {
+      "id": "H11",
+      "exact": true,
+      "facts": {
+        "expected": 21,
+        "matched": 21,
+        "missing": [],
+        "extra": []
+      },
+      "relations": {
+        "tests": 23,
+        "passed": 23,
+        "failures": []
+      },
+      "quality": {
+        "texts": 21,
+        "shapes": 20,
+        "minPt": 12.67,
+        "minContrast": 6.4,
+        "collisions": 0,
+        "overflow": 0,
+        "problems": []
+      },
+      "pass": true,
+      "tokens": {
+        "objects": 1791,
+        "tuples": 989,
+        "repeat": 690,
+        "fold": 144
+      }
+    },
+    {
+      "id": "H12",
+      "exact": true,
+      "facts": {
+        "expected": 40,
+        "matched": 40,
+        "missing": [],
+        "extra": []
+      },
+      "relations": {
+        "tests": 91,
+        "passed": 91,
+        "failures": []
+      },
+      "quality": {
+        "texts": 40,
+        "shapes": 43,
+        "minPt": 12,
+        "minContrast": 4.89,
+        "collisions": 0,
+        "overflow": 0,
+        "problems": []
+      },
+      "pass": true,
+      "tokens": {
+        "objects": 3653,
+        "tuples": 2026,
+        "repeat": 1305,
+        "fold": 181
+      }
+    }
+  ],
+  "sensitivity": {
+    "H01": {
+      "total": 100,
+      "passed": 100,
+      "errors": {}
+    },
+    "H02": {
+      "total": 100,
+      "passed": 100,
+      "errors": {}
+    },
+    "H03": {
+      "total": 100,
+      "passed": 100,
+      "errors": {}
+    },
+    "H04": {
+      "total": 100,
+      "passed": 100,
+      "errors": {}
+    },
+    "H05": {
+      "total": 100,
+      "passed": 100,
+      "errors": {}
+    },
+    "H06": {
+      "total": 100,
+      "passed": 100,
+      "errors": {}
+    },
+    "H07": {
+      "total": 100,
+      "passed": 100,
+      "errors": {}
+    },
+    "H08": {
+      "total": 100,
+      "passed": 0,
+      "errors": {
+        "right statistic": 100
+      }
+    },
+    "H09": {
+      "total": 100,
+      "passed": 100,
+      "errors": {}
+    },
+    "H10": {
+      "total": 100,
+      "passed": 100,
+      "errors": {}
+    },
+    "H11": {
+      "total": 100,
+      "passed": 100,
+      "errors": {}
+    },
+    "H12": {
+      "total": 100,
+      "passed": 100,
+      "errors": {}
+    }
+  }
+}

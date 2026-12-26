@@ -1,0 +1,8 @@
+@a M 3 | Tu 2 | W 5 | Th 8 | F 6 | Sa 2
+@b M 1 | Tu 3 | W 4 | Th 9 | F 5 | Sa 3
+def dome series name
+  plot line+dot $series min=0 max=12 hot=4 caption=$name
+page dusk "13   /   OBSERVATORY     •     SIX NIGHTS" "Two domes, one patch of clear sky" "Synthetic observations  ·  Both sites use the same 0–12 hour scale. Each dot is one night."
+  row gap=72
+    use dome @a "West dome   /   clear hours"
+    use dome @b "East dome   /   clear hours"

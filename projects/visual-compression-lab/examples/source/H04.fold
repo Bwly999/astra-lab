@@ -1,0 +1,3 @@
+@a "Lot A" 19 29 52 | "Lot B" 16 25 54 | "Lot C" 27 29 58 | "Lot D" 13 14 52 | "Lot E" 19 28 61 | "Lot F" 19 27 59
+page grove "SAMPLING     /     ASYMMETRIC INTERVALS" "The upper tail is longer in every lot" "Illustrative ranges  ·  All measurements use the same unit and scale."
+  plot range+dot @a min=0 max=80 hot=6 caption="Observation window   /   minimum, estimate, maximum"

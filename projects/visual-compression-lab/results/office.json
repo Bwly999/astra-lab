@@ -1,0 +1,591 @@
+{
+  "D01": {
+    "package": {
+      "nativeText": 19,
+      "nativeGeometry": 18,
+      "images": 0,
+      "groups": 2
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 3.3854,
+      "pixelsChanged32": 0.02818
+    }
+  },
+  "D02": {
+    "package": {
+      "nativeText": 16,
+      "nativeGeometry": 23,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 2.294,
+      "pixelsChanged32": 0.01939
+    }
+  },
+  "D03": {
+    "package": {
+      "nativeText": 19,
+      "nativeGeometry": 29,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 3.6917,
+      "pixelsChanged32": 0.02487
+    }
+  },
+  "D04": {
+    "package": {
+      "nativeText": 24,
+      "nativeGeometry": 34,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 2.9925,
+      "pixelsChanged32": 0.02538
+    }
+  },
+  "D05": {
+    "package": {
+      "nativeText": 19,
+      "nativeGeometry": 29,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 2.5427,
+      "pixelsChanged32": 0.02105
+    }
+  },
+  "D06": {
+    "package": {
+      "nativeText": 45,
+      "nativeGeometry": 31,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 3.7422,
+      "pixelsChanged32": 0.03044
+    }
+  },
+  "D07": {
+    "package": {
+      "nativeText": 15,
+      "nativeGeometry": 13,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 3.314,
+      "pixelsChanged32": 0.02741
+    }
+  },
+  "D08": {
+    "package": {
+      "nativeText": 10,
+      "nativeGeometry": 26,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 1.7201,
+      "pixelsChanged32": 0.01385
+    }
+  },
+  "D09": {
+    "package": {
+      "nativeText": 9,
+      "nativeGeometry": 23,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 2.6768,
+      "pixelsChanged32": 0.01985
+    }
+  },
+  "D10": {
+    "package": {
+      "nativeText": 18,
+      "nativeGeometry": 17,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 4.1164,
+      "pixelsChanged32": 0.03064
+    }
+  },
+  "D11": {
+    "package": {
+      "nativeText": 8,
+      "nativeGeometry": 9,
+      "images": 0,
+      "groups": 2
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 5.481,
+      "pixelsChanged32": 0.03892
+    }
+  },
+  "D12": {
+    "package": {
+      "nativeText": 33,
+      "nativeGeometry": 10,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 3.7533,
+      "pixelsChanged32": 0.02688
+    }
+  },
+  "D13": {
+    "package": {
+      "nativeText": 29,
+      "nativeGeometry": 49,
+      "images": 0,
+      "groups": 2
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 2.6748,
+      "pixelsChanged32": 0.01922
+    }
+  },
+  "D14": {
+    "package": {
+      "nativeText": 8,
+      "nativeGeometry": 19,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 2.2483,
+      "pixelsChanged32": 0.01672
+    }
+  },
+  "D15": {
+    "package": {
+      "nativeText": 24,
+      "nativeGeometry": 27,
+      "images": 0,
+      "groups": 3
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 3.0451,
+      "pixelsChanged32": 0.02564
+    }
+  },
+  "D16": {
+    "package": {
+      "nativeText": 15,
+      "nativeGeometry": 13,
+      "images": 0,
+      "groups": 2
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 5.5349,
+      "pixelsChanged32": 0.04039
+    }
+  },
+  "H01": {
+    "package": {
+      "nativeText": 19,
+      "nativeGeometry": 20,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 4.1842,
+      "pixelsChanged32": 0.03516
+    }
+  },
+  "H02": {
+    "package": {
+      "nativeText": 17,
+      "nativeGeometry": 25,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 2.1263,
+      "pixelsChanged32": 0.01772
+    }
+  },
+  "H03": {
+    "package": {
+      "nativeText": 23,
+      "nativeGeometry": 33,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 2.9382,
+      "pixelsChanged32": 0.02222
+    }
+  },
+  "H04": {
+    "package": {
+      "nativeText": 28,
+      "nativeGeometry": 40,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 2.7262,
+      "pixelsChanged32": 0.0246
+    }
+  },
+  "H05": {
+    "package": {
+      "nativeText": 10,
+      "nativeGeometry": 22,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 3.3291,
+      "pixelsChanged32": 0.02317
+    }
+  },
+  "H06": {
+    "package": {
+      "nativeText": 10,
+      "nativeGeometry": 27,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 2.6481,
+      "pixelsChanged32": 0.02093
+    }
+  },
+  "H07": {
+    "package": {
+      "nativeText": 66,
+      "nativeGeometry": 51,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 3.4515,
+      "pixelsChanged32": 0.03123
+    }
+  },
+  "H08": {
+    "package": {
+      "nativeText": 31,
+      "nativeGeometry": 50,
+      "images": 0,
+      "groups": 2
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 3.0063,
+      "pixelsChanged32": 0.02342
+    }
+  },
+  "H09": {
+    "package": {
+      "nativeText": 6,
+      "nativeGeometry": 10,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 2.5241,
+      "pixelsChanged32": 0.01851
+    }
+  },
+  "H10": {
+    "package": {
+      "nativeText": 19,
+      "nativeGeometry": 18,
+      "images": 0,
+      "groups": 2
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 3.554,
+      "pixelsChanged32": 0.02895
+    }
+  },
+  "H11": {
+    "package": {
+      "nativeText": 21,
+      "nativeGeometry": 20,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 3.9511,
+      "pixelsChanged32": 0.03344
+    }
+  },
+  "H12": {
+    "package": {
+      "nativeText": 40,
+      "nativeGeometry": 43,
+      "images": 0,
+      "groups": 3
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 2.9306,
+      "pixelsChanged32": 0.02252
+    }
+  },
+  "R01": {
+    "package": {
+      "nativeText": 7,
+      "nativeGeometry": 10,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 3.4066,
+      "pixelsChanged32": 0.02233
+    }
+  },
+  "R02": {
+    "package": {
+      "nativeText": 9,
+      "nativeGeometry": 16,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 1.6072,
+      "pixelsChanged32": 0.01244
+    }
+  },
+  "R03": {
+    "package": {
+      "nativeText": 3,
+      "nativeGeometry": 129,
+      "images": 0,
+      "groups": 1
+    },
+    "browser": {
+      "widthOverflow": [],
+      "outside": [],
+      "intersections": []
+    },
+    "office": {
+      "missingRuns": [],
+      "outsideWords": [],
+      "rgbMAE255": 2.7239,
+      "pixelsChanged32": 0.01765
+    }
+  }
+}

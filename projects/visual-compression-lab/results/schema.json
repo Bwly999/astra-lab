@@ -1,0 +1,32 @@
+{
+  "sources": {
+    "part2": {
+      "archive": "OpenPackagingConventions-XMLSchema.zip",
+      "sha256": "e5a0a7c1f43ac8b8f66d850f48545c2ead09f6d632bb8539fab79962c7fd55df"
+    },
+    "part4": {
+      "archive": "OfficeOpenXML-XMLSchema-Transitional.zip",
+      "sha256": "d34187520749998af306faf1b730e568b0ca6d88ad24638a407c0a9bb4ca04fc"
+    }
+  },
+  "packages": {
+    "gallery": {
+      "opc-contentTypes": 1,
+      "opc-relationships": 35,
+      "pml": 35,
+      "links": 67
+    },
+    "research": {
+      "opc-contentTypes": 1,
+      "opc-relationships": 14,
+      "pml": 14,
+      "links": 25
+    },
+    "revisions": {
+      "opc-contentTypes": 1,
+      "opc-relationships": 13,
+      "pml": 13,
+      "links": 23
+    }
+  }
+}

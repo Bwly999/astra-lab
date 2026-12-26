@@ -1,0 +1,3 @@
+@a Order Pack | Order Invoice | Pack Release | Invoice Release | Release Courier | Release Pickup
+page dusk "09   /   OPERATIONS     •     DEPENDENCIES" "Dispatch needs both checks to clear" "Fictional order path  ·  Arrows indicate prerequisites. Both checks feed Release."
+  flow @a hot=Release

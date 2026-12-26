@@ -1,0 +1,19 @@
+import { catalogue } from './templates.mjs'
+
+// These are concise format reminders, not sufficient training curricula for a new
+// author. Their literal cost is reported, never used as a proxy for reasoning.
+const tuples='JSON [palette,...rows]. Palette is #RRGGBB strings with paper first. Zero-based colors. Each row begins with a quoted opcode then color index. r/o x y w h for rectangle/ellipse, p x y ... polygon, l width x y ... polyline, t x y w h size style string for text. Style=bold(1)+serif(2)+center(4) or right(8). Use top-left units on 1440x810. Newline breaks text.'
+const primitives='Only JSON {paper,marks:[...]}. Colors #RRGGBB. On 1440x810 each mark uses type and fields: rect or oval x y w h fill, line xy (flat points) stroke width, poly xy fill, text x y w h value font (sans/serif) size bold (bool) align (left,center,right) fill. Text uses newline breaks. Top-left origin.'
+const shared='Choose theme linen/press/rust/iris/dusk/grove. One page, one body. Style top, quiet, band or side. Colors ink,sub,paper,rule,soft,accent,warn,deep or #RRGGBB. Plot marks bar,line,range optionally +dot, or pair. Rows label then value (? missing on line), low center high, or before after. Table and matrix start with headers. Flow rows from to. Steps title body. Time date title body. hot is 1-based except flow label. Two-letter table names optional. Facts {a.1.2} or {a.max.2}, also min,sum,diff,span,imax,imin,argmax,argmin. Draw uses local units.'
+const fold='Fold: indent children by two spaces. Quote spaces with JSON double quotes. @a name 4 | "name two" 5 defines table. One line per node, options key=value. page theme section title source [style=side]. row/col [weights like 3:2], grid columns or auto [gap=N], panel deep/soft/plain [pad=N]. plot marks @a [unit=%, hot=1, min=0, max=100, caption=...]. table/matrix/flow/steps/time @a [caption=...]. stat value label [body], note title body. def name params above page binds $param, call use name args. draw w h contains rect/oval x y w h color, poly color xy..., wire color stroke xy..., text x y w h size align color value [bold=yes font=serif], repeat count dx dy with children. '+shared
+const tags='XML-like tags with quoted attributes, no JS. <data name="a" rows="A 5 | B 2"/> then <page theme="" section="" title="" source="" style="">...</page>. Self-close leaves. Attributes by element: row/col weights ("3:2"), grid columns, auto gap, panel tone pad, plot marks data="@a" unit hot min max caption, table/matrix/flow/steps/time data hot caption, stat value label body, note label body. Top-level def name params references $param, use name args. draw width height, rect/oval x y width height color, poly/wire color points stroke, text x y width height size align color value bold font, repeat count dx dy. '+shared
+const external=' Tables from the brief are already bound by name. Do not retransmit them.'
+const template='Return a JSON list: zero-based Mustache template ID, a string containing all @table lines, then slot strings p0,p1,... in order. Tables use @a label value | label value with quotes around spaces. Preserve every label and option. Installed catalogue:\n'
+export const guides={
+  objects:primitives, tuples, repeat:tuples+' Repeated segments can be ["*",count,...patternRows]. A pattern field is a literal, ["=",v0,v1,...] or ["+",initial,step] rounded to .01 each iteration.',
+  fold, tags, bound:fold+external,
+  template:template+JSON.stringify(catalogue),
+  templateBound:template.replace('a string containing all @table lines, ','')+JSON.stringify(catalogue)+external,
+  'vega-lite':'Return a self-contained Vega-Lite 6 JSON specification. Include literal data, all headings and direct numeric labels. Default visual design is acceptable.',
+  dot:'Return a Graphviz DOT directed graph with graph label, all text, nodes and edges. Default visual design is acceptable.',
+}

@@ -1,0 +1,6 @@
+@a Elm 27 70 | Fir 36 67 | Pine 39 76 | Ash 22 68
+@b W1 34 | W2 17 | W3 20 | W4 27 | W5 14 | W6 29 | W7 36
+page rust "MIGRATION     /     TWO MEASURES" "Higher survival across every plot" "Synthetic nursery records  ·  Open and solid dots show the first and second surveys. Rain is shown by week."
+  row 6:5 gap=56
+    plot pair @a unit=% min=0 max=100 caption="Survival   /   spring to fall"
+    plot line+dot @b min=0 max=45 caption="Rain   /   millimetres"

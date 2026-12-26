@@ -1,0 +1,3 @@
+@a 02:00 -19 | 06:00 -9 | 10:00 0 | 14:00 6 | 18:00 31 | 22:00 12
+page dusk "02   /   POWER BALANCE" "The evening shift runs above plan" "Synthetic shift totals in MWh. Negative values indicate spare capacity." style=side
+  plot bar+dot @a min=-24 max=36 caption="Actual minus planned demand   /   MWh"

@@ -1,0 +1,9 @@
+@a Red 47 | Blue 15 | Gold 31 | Green 45
+@b D1 5 | D2 15 | D3 6 | D4 18 | D5 16
+@c Crew A B C | Port 7 5 5 | Vale 8 4 2 | Lake 8 8 6
+page press "MOSAIC     /     CREW ASSIGNMENTS" "Three views of a field rotation" "Simulated shifts, inspection counts and station loads  ·  The three displays use independent scales."
+  row 5:6 gap=58
+    plot bar @a caption="Shifts   /   hours"
+    col 11:10 gap=26
+      plot line+dot @b caption="Daily checks" min=0 max=20
+      matrix @c caption="Station loads"

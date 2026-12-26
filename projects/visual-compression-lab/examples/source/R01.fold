@@ -1,0 +1,19 @@
+canvas press
+  draw 1440 810
+    rect 0 0 756 810 #142AAF
+    oval 71 89 599 599 #FFFFFF
+    oval 189 128 470 470 #F2692A
+    oval 245 190 377 377 #111D23
+    oval 348 201 262 262 #FFFFFF
+    rect 0 388 756 366 #142AAF
+    poly #F2692A 0 624 277 419 491 568 756 398 756 810 0 810
+    poly #111D23 0 624 277 419 371 484 0 733
+    wire #FFFFFF 8 0 745 440 500 756 630
+    text 65 32 454 27.84 24 left #FFFFFF "EXHIBITION   /   03" bold=yes
+    text 821 72 525 27.84 24 left #142AAF "PRINT SERIES" bold=yes
+    wire #111D23 2 821 138 1365 138
+    text 811 205 557 150.8 130 left #111D23 SHIFTS bold=yes
+    text 823 370 472 98.6 85 left #111D23 "in daylight" font=serif
+    text 823 547 521 51.04 44 left #142AAF "12–17 JUNE" bold=yes
+    text 823 641 507 32.48 28 left #111D23 "Open studio  /  West hall"
+    text 823 709 515 29 25 left #111D23 "Admission by timed pass"

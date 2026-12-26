@@ -1,0 +1,3 @@
+@a Zone W1 W2 W3 W4 W5 W6 W7 W8 | Cove 61 45 51 80 62 55 37 13 | Bridge 94 65 67 19 66 13 28 52 | South 76 53 18 23 10 8 49 66 | West 13 26 66 27 84 49 47 28 | Hill 56 48 51 78 91 50 30 45 | Yard 60 69 80 77 28 31 54 42
+page iris "INDEX     /     WEEKLY COVERAGE" "Weekly field coverage varies across zones" "Simulated share of sites inspected  ·  All cells use one scale." style=band
+  matrix @a unit=%

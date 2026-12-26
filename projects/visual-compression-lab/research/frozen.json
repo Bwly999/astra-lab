@@ -1,0 +1,25 @@
+{
+  "commit": "b7022ba25b2dc1489cf1553911e80543bcc263c0",
+  "files": {
+    "research/contracts.mjs": "b50100914a8b1b7b4a5db618562fcc75718804dd1c382b37d935daa8c311d719",
+    "research/tokens.mjs": "aca67e39757c77550ebd746aab98d62fd9ca7c9d6b0d5bce853d2721b33ffe92",
+    "research/first.mjs": "b940b93f17a0bf51b4e6420510f15d9704a4dedf2d798ee8d2a0dc6f5db06672",
+    "corpus/brief.mjs": "997f8cb2dff2dd1f15b968c2cba23c2328b5f70b415dd6a07bd2b72094e959e2",
+    "corpus/holdout.mjs": "bd80c8a04672b2a8dddebf79b7610c298807e99ce3427e6b7772cc0965149570",
+    "src/codec.mjs": "31b9ab380d40381e2f730cb5bb868e4413a26503cb5c0e4a72e7f55b1e0d682b",
+    "src/compiler.mjs": "c04e26814e8d8febb1fed9969753601ab62cbbcb6ebfbfcc30b013abb5bea5aa",
+    "src/diagrams.mjs": "4258b7ce3c565d9428847f645305750f372b77ee3f5aa913a097d06d426e3899",
+    "src/geometry.mjs": "249f1ec6b42df1e04b6b01ac287dcf62b4239ee27bcfd69d6e4c1708d5a5be72",
+    "src/index.mjs": "14f37023d3fb08a9f091f25d53f6b6fe657ee95134e99d6d8e84d5c2b0298497",
+    "src/literal.mjs": "26aa0a0f34222e205e5a4d99253e862eb056e4691ef9366e034fb5573b2257d0",
+    "src/plots.mjs": "dba1ad34a6cca1bf11afc2de38184c858ce96ce085ec551a2ef83946156f7ab3",
+    "src/pptx.mjs": "3a4690f4b9778bfa6701b382408f66954199ad61d20e7573eca8fb7d61ef7e8d",
+    "src/scene.mjs": "a18fd73abf25b1f241596292873c7dc2dc3ee779b6e592e4d1690bb47ddb6ee2",
+    "src/svg.mjs": "b4330388747aeb1e0f9e3d16f130738fa7a4d5dea5277c748ada38389d6e7f3c",
+    "src/syntax.mjs": "9d360b46f7915a65d4a34e892c2b32f0b6434bbdcb51affc3ae8c9774d8397cd",
+    "src/synthesize.mjs": "3ce03f12a4083d8dc9ba480679f744a22bd521cb75fd1f0c49546d7d79425206",
+    "src/type.mjs": "20e89c5e52bc918f8248b2dd3682b9b9b45030a7196f7c3d2210a05fdda1433f",
+    "src/widths.mjs": "f1a7d6c9da81427afa6e214bd90e26b83bdf31c037e43a10706d0115ab872229",
+    "src/zip.mjs": "a29f9a24c1f1aa4469a628ca9729316b8e31c5377a8b1865808d4e09ab97dc64"
+  }
+}

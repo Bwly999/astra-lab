@@ -1,0 +1,7146 @@
+{
+  "config": {
+    "tokenizer": "o200k_base",
+    "warmups": 5,
+    "runs": 21,
+    "environment": {
+      "node": "v24.24.0",
+      "platform": "linux",
+      "arch": "x64",
+      "graphviz": "dot - graphviz version 2.42.4 (0)",
+      "packages": {
+        "vega": "6.4.5",
+        "vega-lite": "6.5.0",
+        "js-tiktoken": "1.0.21",
+        "mustache": "4.2.0"
+      }
+    },
+    "templates": 13,
+    "guideSizes": {
+      "objects": {
+        "chars": 296,
+        "bytes": 296,
+        "tokens": 87
+      },
+      "tuples": {
+        "chars": 359,
+        "bytes": 359,
+        "tokens": 105
+      },
+      "repeat": {
+        "chars": 511,
+        "bytes": 511,
+        "tokens": 146
+      },
+      "fold": {
+        "chars": 1226,
+        "bytes": 1226,
+        "tokens": 340
+      },
+      "tags": {
+        "chars": 1160,
+        "bytes": 1160,
+        "tokens": 306
+      },
+      "bound": {
+        "chars": 1299,
+        "bytes": 1299,
+        "tokens": 356
+      },
+      "template": {
+        "chars": 2028,
+        "bytes": 2028,
+        "tokens": 876
+      },
+      "templateBound": {
+        "chars": 2063,
+        "bytes": 2063,
+        "tokens": 884
+      },
+      "vega-lite": {
+        "chars": 154,
+        "bytes": 154,
+        "tokens": 29
+      },
+      "dot": {
+        "chars": 118,
+        "bytes": 118,
+        "tokens": 24
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "D01",
+      "input": {
+        "chars": 786,
+        "bytes": 790,
+        "tokens": 209
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 4272,
+            "bytes": 4276,
+            "tokens": 1731
+          },
+          "coldInput": {
+            "chars": 1083,
+            "bytes": 1087,
+            "tokens": 296
+          },
+          "warmTotal": {
+            "chars": 5058,
+            "bytes": 5066,
+            "tokens": 1940
+          },
+          "coldTotal": {
+            "chars": 5355,
+            "bytes": 5363,
+            "tokens": 2027
+          },
+          "decodeSvgMs": 0.3765,
+          "encodeOnceMs": 0.1495
+        },
+        "tuples": {
+          "output": {
+            "chars": 1795,
+            "bytes": 1799,
+            "tokens": 981
+          },
+          "coldInput": {
+            "chars": 1146,
+            "bytes": 1150,
+            "tokens": 314
+          },
+          "warmTotal": {
+            "chars": 2581,
+            "bytes": 2589,
+            "tokens": 1190
+          },
+          "coldTotal": {
+            "chars": 2941,
+            "bytes": 2949,
+            "tokens": 1295
+          },
+          "decodeSvgMs": 0.4956,
+          "encodeOnceMs": 0.8082
+        },
+        "repeat": {
+          "output": {
+            "chars": 1359,
+            "bytes": 1363,
+            "tokens": 701
+          },
+          "coldInput": {
+            "chars": 1298,
+            "bytes": 1302,
+            "tokens": 355
+          },
+          "warmTotal": {
+            "chars": 2145,
+            "bytes": 2153,
+            "tokens": 910
+          },
+          "coldTotal": {
+            "chars": 2657,
+            "bytes": 2665,
+            "tokens": 1056
+          },
+          "decodeSvgMs": 0.5015,
+          "encodeOnceMs": 9.7115
+        },
+        "fold": {
+          "output": {
+            "chars": 462,
+            "bytes": 466,
+            "tokens": 152
+          },
+          "coldInput": {
+            "chars": 2013,
+            "bytes": 2017,
+            "tokens": 549
+          },
+          "warmTotal": {
+            "chars": 1248,
+            "bytes": 1256,
+            "tokens": 361
+          },
+          "coldTotal": {
+            "chars": 2475,
+            "bytes": 2483,
+            "tokens": 701
+          },
+          "decodeSvgMs": 1.8365,
+          "encodeOnceMs": 0.0672
+        },
+        "tags": {
+          "output": {
+            "chars": 629,
+            "bytes": 633,
+            "tokens": 199
+          },
+          "coldInput": {
+            "chars": 1947,
+            "bytes": 1951,
+            "tokens": 515
+          },
+          "warmTotal": {
+            "chars": 1415,
+            "bytes": 1423,
+            "tokens": 408
+          },
+          "coldTotal": {
+            "chars": 2576,
+            "bytes": 2584,
+            "tokens": 714
+          },
+          "decodeSvgMs": 1.685,
+          "encodeOnceMs": 0.7499
+        },
+        "bound": {
+          "output": {
+            "chars": 381,
+            "bytes": 385,
+            "tokens": 118
+          },
+          "coldInput": {
+            "chars": 2086,
+            "bytes": 2090,
+            "tokens": 565
+          },
+          "warmTotal": {
+            "chars": 1167,
+            "bytes": 1175,
+            "tokens": 327
+          },
+          "coldTotal": {
+            "chars": 2467,
+            "bytes": 2475,
+            "tokens": 683
+          },
+          "decodeSvgMs": 0.3965,
+          "encodeOnceMs": 0.4099
+        },
+        "template": {
+          "output": {
+            "chars": 394,
+            "bytes": 398,
+            "tokens": 125
+          },
+          "coldInput": {
+            "chars": 2815,
+            "bytes": 2819,
+            "tokens": 1085
+          },
+          "warmTotal": {
+            "chars": 1180,
+            "bytes": 1188,
+            "tokens": 334
+          },
+          "coldTotal": {
+            "chars": 3209,
+            "bytes": 3217,
+            "tokens": 1210
+          },
+          "decodeSvgMs": 0.4266,
+          "encodeOnceMs": 0.4312
+        },
+        "templateBound": {
+          "output": {
+            "chars": 307,
+            "bytes": 311,
+            "tokens": 91
+          },
+          "coldInput": {
+            "chars": 2850,
+            "bytes": 2854,
+            "tokens": 1093
+          },
+          "warmTotal": {
+            "chars": 1093,
+            "bytes": 1101,
+            "tokens": 300
+          },
+          "coldTotal": {
+            "chars": 3157,
+            "bytes": 3165,
+            "tokens": 1184
+          },
+          "decodeSvgMs": 0.3497,
+          "encodeOnceMs": 0.1934
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 19,
+          "matched": 19,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 47,
+          "passed": 47,
+          "failures": []
+        },
+        "quality": {
+          "texts": 19,
+          "shapes": 18,
+          "minPt": 12.67,
+          "minContrast": 5.07,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 34434,
+        "exportMs": 1.7354
+      }
+    },
+    {
+      "id": "D02",
+      "input": {
+        "chars": 692,
+        "bytes": 692,
+        "tokens": 192
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 3899,
+            "bytes": 3899,
+            "tokens": 1617
+          },
+          "coldInput": {
+            "chars": 989,
+            "bytes": 989,
+            "tokens": 279
+          },
+          "warmTotal": {
+            "chars": 4591,
+            "bytes": 4591,
+            "tokens": 1809
+          },
+          "coldTotal": {
+            "chars": 4888,
+            "bytes": 4888,
+            "tokens": 1896
+          },
+          "decodeSvgMs": 0.0556,
+          "encodeOnceMs": 0.0418
+        },
+        "tuples": {
+          "output": {
+            "chars": 1506,
+            "bytes": 1506,
+            "tokens": 852
+          },
+          "coldInput": {
+            "chars": 1052,
+            "bytes": 1052,
+            "tokens": 297
+          },
+          "warmTotal": {
+            "chars": 2198,
+            "bytes": 2198,
+            "tokens": 1044
+          },
+          "coldTotal": {
+            "chars": 2558,
+            "bytes": 2558,
+            "tokens": 1149
+          },
+          "decodeSvgMs": 0.0516,
+          "encodeOnceMs": 0.1086
+        },
+        "repeat": {
+          "output": {
+            "chars": 1291,
+            "bytes": 1291,
+            "tokens": 686
+          },
+          "coldInput": {
+            "chars": 1204,
+            "bytes": 1204,
+            "tokens": 338
+          },
+          "warmTotal": {
+            "chars": 1983,
+            "bytes": 1983,
+            "tokens": 878
+          },
+          "coldTotal": {
+            "chars": 2495,
+            "bytes": 2495,
+            "tokens": 1024
+          },
+          "decodeSvgMs": 0.0483,
+          "encodeOnceMs": 0.8114
+        },
+        "fold": {
+          "output": {
+            "chars": 302,
+            "bytes": 302,
+            "tokens": 106
+          },
+          "coldInput": {
+            "chars": 1919,
+            "bytes": 1919,
+            "tokens": 532
+          },
+          "warmTotal": {
+            "chars": 994,
+            "bytes": 994,
+            "tokens": 298
+          },
+          "coldTotal": {
+            "chars": 2221,
+            "bytes": 2221,
+            "tokens": 638
+          },
+          "decodeSvgMs": 0.1679,
+          "encodeOnceMs": 0.0018
+        },
+        "tags": {
+          "output": {
+            "chars": 386,
+            "bytes": 386,
+            "tokens": 129
+          },
+          "coldInput": {
+            "chars": 1853,
+            "bytes": 1853,
+            "tokens": 498
+          },
+          "warmTotal": {
+            "chars": 1078,
+            "bytes": 1078,
+            "tokens": 321
+          },
+          "coldTotal": {
+            "chars": 2239,
+            "bytes": 2239,
+            "tokens": 627
+          },
+          "decodeSvgMs": 0.1808,
+          "encodeOnceMs": 0.0859
+        },
+        "bound": {
+          "output": {
+            "chars": 236,
+            "bytes": 236,
+            "tokens": 62
+          },
+          "coldInput": {
+            "chars": 1992,
+            "bytes": 1992,
+            "tokens": 548
+          },
+          "warmTotal": {
+            "chars": 928,
+            "bytes": 928,
+            "tokens": 254
+          },
+          "coldTotal": {
+            "chars": 2228,
+            "bytes": 2228,
+            "tokens": 610
+          },
+          "decodeSvgMs": 0.145,
+          "encodeOnceMs": 0.0579
+        },
+        "template": {
+          "output": {
+            "chars": 271,
+            "bytes": 271,
+            "tokens": 95
+          },
+          "coldInput": {
+            "chars": 2721,
+            "bytes": 2721,
+            "tokens": 1068
+          },
+          "warmTotal": {
+            "chars": 963,
+            "bytes": 963,
+            "tokens": 287
+          },
+          "coldTotal": {
+            "chars": 2992,
+            "bytes": 2992,
+            "tokens": 1163
+          },
+          "decodeSvgMs": 0.2158,
+          "encodeOnceMs": 0.1415
+        },
+        "templateBound": {
+          "output": {
+            "chars": 203,
+            "bytes": 203,
+            "tokens": 51
+          },
+          "coldInput": {
+            "chars": 2756,
+            "bytes": 2756,
+            "tokens": 1076
+          },
+          "warmTotal": {
+            "chars": 895,
+            "bytes": 895,
+            "tokens": 243
+          },
+          "coldTotal": {
+            "chars": 2959,
+            "bytes": 2959,
+            "tokens": 1127
+          },
+          "decodeSvgMs": 0.173,
+          "encodeOnceMs": 0.1132
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 16,
+          "matched": 16,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 47,
+          "passed": 47,
+          "failures": []
+        },
+        "quality": {
+          "texts": 16,
+          "shapes": 23,
+          "minPt": 12.67,
+          "minContrast": 7.51,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 34346,
+        "exportMs": 0.3245
+      },
+      "different": {
+        "engine": "vega-lite",
+        "output": {
+          "chars": 942,
+          "bytes": 942,
+          "tokens": 297
+        },
+        "coldInput": {
+          "chars": 847,
+          "bytes": 847,
+          "tokens": 221
+        },
+        "warmTotal": {
+          "chars": 1634,
+          "bytes": 1634,
+          "tokens": 489
+        },
+        "coldTotal": {
+          "chars": 1789,
+          "bytes": 1789,
+          "tokens": 518
+        },
+        "decodeSvgMs": 8.6588,
+        "observer": {
+          "expected": 16,
+          "matched": 16,
+          "missing": [],
+          "additionalLabels": 0,
+          "links": {
+            "expected": 6,
+            "matched": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "D03",
+      "input": {
+        "chars": 700,
+        "bytes": 704,
+        "tokens": 208
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 4882,
+            "bytes": 4886,
+            "tokens": 2026
+          },
+          "coldInput": {
+            "chars": 997,
+            "bytes": 1001,
+            "tokens": 295
+          },
+          "warmTotal": {
+            "chars": 5582,
+            "bytes": 5590,
+            "tokens": 2234
+          },
+          "coldTotal": {
+            "chars": 5879,
+            "bytes": 5887,
+            "tokens": 2321
+          },
+          "decodeSvgMs": 0.0989,
+          "encodeOnceMs": 0.0656
+        },
+        "tuples": {
+          "output": {
+            "chars": 1867,
+            "bytes": 1871,
+            "tokens": 1098
+          },
+          "coldInput": {
+            "chars": 1060,
+            "bytes": 1064,
+            "tokens": 313
+          },
+          "warmTotal": {
+            "chars": 2567,
+            "bytes": 2575,
+            "tokens": 1306
+          },
+          "coldTotal": {
+            "chars": 2927,
+            "bytes": 2935,
+            "tokens": 1411
+          },
+          "decodeSvgMs": 0.0807,
+          "encodeOnceMs": 0.1368
+        },
+        "repeat": {
+          "output": {
+            "chars": 1309,
+            "bytes": 1313,
+            "tokens": 713
+          },
+          "coldInput": {
+            "chars": 1212,
+            "bytes": 1216,
+            "tokens": 354
+          },
+          "warmTotal": {
+            "chars": 2009,
+            "bytes": 2017,
+            "tokens": 921
+          },
+          "coldTotal": {
+            "chars": 2521,
+            "bytes": 2529,
+            "tokens": 1067
+          },
+          "decodeSvgMs": 0.0855,
+          "encodeOnceMs": 9.5609
+        },
+        "fold": {
+          "output": {
+            "chars": 316,
+            "bytes": 320,
+            "tokens": 123
+          },
+          "coldInput": {
+            "chars": 1927,
+            "bytes": 1931,
+            "tokens": 548
+          },
+          "warmTotal": {
+            "chars": 1016,
+            "bytes": 1024,
+            "tokens": 331
+          },
+          "coldTotal": {
+            "chars": 2243,
+            "bytes": 2251,
+            "tokens": 671
+          },
+          "decodeSvgMs": 0.448,
+          "encodeOnceMs": 0.0012
+        },
+        "tags": {
+          "output": {
+            "chars": 402,
+            "bytes": 406,
+            "tokens": 148
+          },
+          "coldInput": {
+            "chars": 1861,
+            "bytes": 1865,
+            "tokens": 514
+          },
+          "warmTotal": {
+            "chars": 1102,
+            "bytes": 1110,
+            "tokens": 356
+          },
+          "coldTotal": {
+            "chars": 2263,
+            "bytes": 2271,
+            "tokens": 662
+          },
+          "decodeSvgMs": 0.4233,
+          "encodeOnceMs": 0.134
+        },
+        "bound": {
+          "output": {
+            "chars": 235,
+            "bytes": 239,
+            "tokens": 73
+          },
+          "coldInput": {
+            "chars": 2000,
+            "bytes": 2004,
+            "tokens": 564
+          },
+          "warmTotal": {
+            "chars": 935,
+            "bytes": 943,
+            "tokens": 281
+          },
+          "coldTotal": {
+            "chars": 2235,
+            "bytes": 2243,
+            "tokens": 637
+          },
+          "decodeSvgMs": 0.3628,
+          "encodeOnceMs": 0.1163
+        },
+        "template": {
+          "output": {
+            "chars": 285,
+            "bytes": 289,
+            "tokens": 111
+          },
+          "coldInput": {
+            "chars": 2729,
+            "bytes": 2733,
+            "tokens": 1084
+          },
+          "warmTotal": {
+            "chars": 985,
+            "bytes": 993,
+            "tokens": 319
+          },
+          "coldTotal": {
+            "chars": 3014,
+            "bytes": 3022,
+            "tokens": 1195
+          },
+          "decodeSvgMs": 0.3839,
+          "encodeOnceMs": 0.2517
+        },
+        "templateBound": {
+          "output": {
+            "chars": 202,
+            "bytes": 206,
+            "tokens": 61
+          },
+          "coldInput": {
+            "chars": 2764,
+            "bytes": 2768,
+            "tokens": 1092
+          },
+          "warmTotal": {
+            "chars": 902,
+            "bytes": 910,
+            "tokens": 269
+          },
+          "coldTotal": {
+            "chars": 2966,
+            "bytes": 2974,
+            "tokens": 1153
+          },
+          "decodeSvgMs": 0.3534,
+          "encodeOnceMs": 0.1906
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 19,
+          "matched": 19,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 60,
+          "passed": 60,
+          "failures": []
+        },
+        "quality": {
+          "texts": 19,
+          "shapes": 29,
+          "minPt": 12.67,
+          "minContrast": 8.6,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 39223,
+        "exportMs": 0.4789
+      },
+      "different": {
+        "engine": "vega-lite",
+        "output": {
+          "chars": 1113,
+          "bytes": 1117,
+          "tokens": 365
+        },
+        "coldInput": {
+          "chars": 855,
+          "bytes": 859,
+          "tokens": 237
+        },
+        "warmTotal": {
+          "chars": 1813,
+          "bytes": 1821,
+          "tokens": 573
+        },
+        "coldTotal": {
+          "chars": 1968,
+          "bytes": 1976,
+          "tokens": 602
+        },
+        "decodeSvgMs": 9.0972,
+        "observer": {
+          "expected": 19,
+          "matched": 19,
+          "missing": [],
+          "additionalLabels": 0,
+          "links": {
+            "expected": 8,
+            "matched": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "D04",
+      "input": {
+        "chars": 791,
+        "bytes": 795,
+        "tokens": 216
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 6041,
+            "bytes": 6045,
+            "tokens": 2400
+          },
+          "coldInput": {
+            "chars": 1088,
+            "bytes": 1092,
+            "tokens": 303
+          },
+          "warmTotal": {
+            "chars": 6832,
+            "bytes": 6840,
+            "tokens": 2616
+          },
+          "coldTotal": {
+            "chars": 7129,
+            "bytes": 7137,
+            "tokens": 2703
+          },
+          "decodeSvgMs": 0.078,
+          "encodeOnceMs": 0.0567
+        },
+        "tuples": {
+          "output": {
+            "chars": 2379,
+            "bytes": 2383,
+            "tokens": 1365
+          },
+          "coldInput": {
+            "chars": 1151,
+            "bytes": 1155,
+            "tokens": 321
+          },
+          "warmTotal": {
+            "chars": 3170,
+            "bytes": 3178,
+            "tokens": 1581
+          },
+          "coldTotal": {
+            "chars": 3530,
+            "bytes": 3538,
+            "tokens": 1686
+          },
+          "decodeSvgMs": 0.1033,
+          "encodeOnceMs": 0.1288
+        },
+        "repeat": {
+          "output": {
+            "chars": 1569,
+            "bytes": 1573,
+            "tokens": 817
+          },
+          "coldInput": {
+            "chars": 1303,
+            "bytes": 1307,
+            "tokens": 362
+          },
+          "warmTotal": {
+            "chars": 2360,
+            "bytes": 2368,
+            "tokens": 1033
+          },
+          "coldTotal": {
+            "chars": 2872,
+            "bytes": 2880,
+            "tokens": 1179
+          },
+          "decodeSvgMs": 0.12,
+          "encodeOnceMs": 9.1332
+        },
+        "fold": {
+          "output": {
+            "chars": 386,
+            "bytes": 390,
+            "tokens": 128
+          },
+          "coldInput": {
+            "chars": 2018,
+            "bytes": 2022,
+            "tokens": 556
+          },
+          "warmTotal": {
+            "chars": 1177,
+            "bytes": 1185,
+            "tokens": 344
+          },
+          "coldTotal": {
+            "chars": 2404,
+            "bytes": 2412,
+            "tokens": 684
+          },
+          "decodeSvgMs": 0.3686,
+          "encodeOnceMs": 0.0011
+        },
+        "tags": {
+          "output": {
+            "chars": 472,
+            "bytes": 476,
+            "tokens": 152
+          },
+          "coldInput": {
+            "chars": 1952,
+            "bytes": 1956,
+            "tokens": 522
+          },
+          "warmTotal": {
+            "chars": 1263,
+            "bytes": 1271,
+            "tokens": 368
+          },
+          "coldTotal": {
+            "chars": 2424,
+            "bytes": 2432,
+            "tokens": 674
+          },
+          "decodeSvgMs": 0.3954,
+          "encodeOnceMs": 0.1679
+        },
+        "bound": {
+          "output": {
+            "chars": 300,
+            "bytes": 304,
+            "tokens": 86
+          },
+          "coldInput": {
+            "chars": 2091,
+            "bytes": 2095,
+            "tokens": 572
+          },
+          "warmTotal": {
+            "chars": 1091,
+            "bytes": 1099,
+            "tokens": 302
+          },
+          "coldTotal": {
+            "chars": 2391,
+            "bytes": 2399,
+            "tokens": 658
+          },
+          "decodeSvgMs": 0.3553,
+          "encodeOnceMs": 0.1051
+        },
+        "template": {
+          "output": {
+            "chars": 351,
+            "bytes": 355,
+            "tokens": 114
+          },
+          "coldInput": {
+            "chars": 2820,
+            "bytes": 2824,
+            "tokens": 1092
+          },
+          "warmTotal": {
+            "chars": 1142,
+            "bytes": 1150,
+            "tokens": 330
+          },
+          "coldTotal": {
+            "chars": 3171,
+            "bytes": 3179,
+            "tokens": 1206
+          },
+          "decodeSvgMs": 0.368,
+          "encodeOnceMs": 0.181
+        },
+        "templateBound": {
+          "output": {
+            "chars": 263,
+            "bytes": 267,
+            "tokens": 72
+          },
+          "coldInput": {
+            "chars": 2855,
+            "bytes": 2859,
+            "tokens": 1100
+          },
+          "warmTotal": {
+            "chars": 1054,
+            "bytes": 1062,
+            "tokens": 288
+          },
+          "coldTotal": {
+            "chars": 3118,
+            "bytes": 3126,
+            "tokens": 1172
+          },
+          "decodeSvgMs": 0.3429,
+          "encodeOnceMs": 0.1471
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 24,
+          "matched": 24,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 44,
+          "passed": 44,
+          "failures": []
+        },
+        "quality": {
+          "texts": 24,
+          "shapes": 34,
+          "minPt": 12.67,
+          "minContrast": 6.4,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 47673,
+        "exportMs": 0.5132
+      },
+      "different": {
+        "engine": "vega-lite",
+        "output": {
+          "chars": 1788,
+          "bytes": 1792,
+          "tokens": 565
+        },
+        "coldInput": {
+          "chars": 946,
+          "bytes": 950,
+          "tokens": 245
+        },
+        "warmTotal": {
+          "chars": 2579,
+          "bytes": 2587,
+          "tokens": 781
+        },
+        "coldTotal": {
+          "chars": 2734,
+          "bytes": 2742,
+          "tokens": 810
+        },
+        "decodeSvgMs": 11.0474,
+        "observer": {
+          "expected": 24,
+          "matched": 24,
+          "missing": [],
+          "additionalLabels": 0,
+          "links": {
+            "expected": 15,
+            "matched": 15
+          }
+        }
+      }
+    },
+    {
+      "id": "D05",
+      "input": {
+        "chars": 773,
+        "bytes": 777,
+        "tokens": 202
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 5019,
+            "bytes": 5023,
+            "tokens": 2035
+          },
+          "coldInput": {
+            "chars": 1070,
+            "bytes": 1074,
+            "tokens": 289
+          },
+          "warmTotal": {
+            "chars": 5792,
+            "bytes": 5800,
+            "tokens": 2237
+          },
+          "coldTotal": {
+            "chars": 6089,
+            "bytes": 6097,
+            "tokens": 2324
+          },
+          "decodeSvgMs": 0.0623,
+          "encodeOnceMs": 0.0716
+        },
+        "tuples": {
+          "output": {
+            "chars": 2014,
+            "bytes": 2018,
+            "tokens": 1149
+          },
+          "coldInput": {
+            "chars": 1133,
+            "bytes": 1137,
+            "tokens": 307
+          },
+          "warmTotal": {
+            "chars": 2787,
+            "bytes": 2795,
+            "tokens": 1351
+          },
+          "coldTotal": {
+            "chars": 3147,
+            "bytes": 3155,
+            "tokens": 1456
+          },
+          "decodeSvgMs": 0.0519,
+          "encodeOnceMs": 0.1781
+        },
+        "repeat": {
+          "output": {
+            "chars": 1442,
+            "bytes": 1446,
+            "tokens": 743
+          },
+          "coldInput": {
+            "chars": 1285,
+            "bytes": 1289,
+            "tokens": 348
+          },
+          "warmTotal": {
+            "chars": 2215,
+            "bytes": 2223,
+            "tokens": 945
+          },
+          "coldTotal": {
+            "chars": 2727,
+            "bytes": 2735,
+            "tokens": 1091
+          },
+          "decodeSvgMs": 0.052,
+          "encodeOnceMs": 2.8254
+        },
+        "fold": {
+          "output": {
+            "chars": 368,
+            "bytes": 372,
+            "tokens": 113
+          },
+          "coldInput": {
+            "chars": 2000,
+            "bytes": 2004,
+            "tokens": 542
+          },
+          "warmTotal": {
+            "chars": 1141,
+            "bytes": 1149,
+            "tokens": 315
+          },
+          "coldTotal": {
+            "chars": 2368,
+            "bytes": 2376,
+            "tokens": 655
+          },
+          "decodeSvgMs": 0.1356,
+          "encodeOnceMs": 0.0014
+        },
+        "tags": {
+          "output": {
+            "chars": 472,
+            "bytes": 476,
+            "tokens": 143
+          },
+          "coldInput": {
+            "chars": 1934,
+            "bytes": 1938,
+            "tokens": 508
+          },
+          "warmTotal": {
+            "chars": 1245,
+            "bytes": 1253,
+            "tokens": 345
+          },
+          "coldTotal": {
+            "chars": 2406,
+            "bytes": 2414,
+            "tokens": 651
+          },
+          "decodeSvgMs": 0.2356,
+          "encodeOnceMs": 0.1005
+        },
+        "bound": {
+          "output": {
+            "chars": 282,
+            "bytes": 286,
+            "tokens": 73
+          },
+          "coldInput": {
+            "chars": 2073,
+            "bytes": 2077,
+            "tokens": 558
+          },
+          "warmTotal": {
+            "chars": 1055,
+            "bytes": 1063,
+            "tokens": 275
+          },
+          "coldTotal": {
+            "chars": 2355,
+            "bytes": 2363,
+            "tokens": 631
+          },
+          "decodeSvgMs": 0.1567,
+          "encodeOnceMs": 0.0832
+        },
+        "template": {
+          "output": {
+            "chars": 351,
+            "bytes": 355,
+            "tokens": 106
+          },
+          "coldInput": {
+            "chars": 2802,
+            "bytes": 2806,
+            "tokens": 1078
+          },
+          "warmTotal": {
+            "chars": 1124,
+            "bytes": 1132,
+            "tokens": 308
+          },
+          "coldTotal": {
+            "chars": 3153,
+            "bytes": 3161,
+            "tokens": 1184
+          },
+          "decodeSvgMs": 0.2015,
+          "encodeOnceMs": 0.1113
+        },
+        "templateBound": {
+          "output": {
+            "chars": 259,
+            "bytes": 263,
+            "tokens": 66
+          },
+          "coldInput": {
+            "chars": 2837,
+            "bytes": 2841,
+            "tokens": 1086
+          },
+          "warmTotal": {
+            "chars": 1032,
+            "bytes": 1040,
+            "tokens": 268
+          },
+          "coldTotal": {
+            "chars": 3096,
+            "bytes": 3104,
+            "tokens": 1152
+          },
+          "decodeSvgMs": 0.1821,
+          "encodeOnceMs": 0.1398
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 19,
+          "matched": 19,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 34,
+          "passed": 34,
+          "failures": []
+        },
+        "quality": {
+          "texts": 19,
+          "shapes": 29,
+          "minPt": 12.67,
+          "minContrast": 6.43,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 39111,
+        "exportMs": 0.455
+      },
+      "different": {
+        "engine": "vega-lite",
+        "output": {
+          "chars": 1363,
+          "bytes": 1367,
+          "tokens": 419
+        },
+        "coldInput": {
+          "chars": 928,
+          "bytes": 932,
+          "tokens": 231
+        },
+        "warmTotal": {
+          "chars": 2136,
+          "bytes": 2144,
+          "tokens": 621
+        },
+        "coldTotal": {
+          "chars": 2291,
+          "bytes": 2299,
+          "tokens": 650
+        },
+        "decodeSvgMs": 8.3566,
+        "observer": {
+          "expected": 19,
+          "matched": 19,
+          "missing": [],
+          "additionalLabels": 0,
+          "links": {
+            "expected": 10,
+            "matched": 10
+          }
+        }
+      }
+    },
+    {
+      "id": "D06",
+      "input": {
+        "chars": 849,
+        "bytes": 853,
+        "tokens": 237
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 8942,
+            "bytes": 8946,
+            "tokens": 3648
+          },
+          "coldInput": {
+            "chars": 1146,
+            "bytes": 1150,
+            "tokens": 324
+          },
+          "warmTotal": {
+            "chars": 9791,
+            "bytes": 9799,
+            "tokens": 3885
+          },
+          "coldTotal": {
+            "chars": 10088,
+            "bytes": 10096,
+            "tokens": 3972
+          },
+          "decodeSvgMs": 0.0906,
+          "encodeOnceMs": 0.076
+        },
+        "tuples": {
+          "output": {
+            "chars": 3633,
+            "bytes": 3637,
+            "tokens": 2081
+          },
+          "coldInput": {
+            "chars": 1209,
+            "bytes": 1213,
+            "tokens": 342
+          },
+          "warmTotal": {
+            "chars": 4482,
+            "bytes": 4490,
+            "tokens": 2318
+          },
+          "coldTotal": {
+            "chars": 4842,
+            "bytes": 4850,
+            "tokens": 2423
+          },
+          "decodeSvgMs": 0.0666,
+          "encodeOnceMs": 0.0832
+        },
+        "repeat": {
+          "output": {
+            "chars": 2063,
+            "bytes": 2067,
+            "tokens": 1086
+          },
+          "coldInput": {
+            "chars": 1361,
+            "bytes": 1365,
+            "tokens": 383
+          },
+          "warmTotal": {
+            "chars": 2912,
+            "bytes": 2920,
+            "tokens": 1323
+          },
+          "coldTotal": {
+            "chars": 3424,
+            "bytes": 3432,
+            "tokens": 1469
+          },
+          "decodeSvgMs": 0.065,
+          "encodeOnceMs": 10.6635
+        },
+        "fold": {
+          "output": {
+            "chars": 398,
+            "bytes": 402,
+            "tokens": 140
+          },
+          "coldInput": {
+            "chars": 2076,
+            "bytes": 2080,
+            "tokens": 577
+          },
+          "warmTotal": {
+            "chars": 1247,
+            "bytes": 1255,
+            "tokens": 377
+          },
+          "coldTotal": {
+            "chars": 2474,
+            "bytes": 2482,
+            "tokens": 717
+          },
+          "decodeSvgMs": 0.4857,
+          "encodeOnceMs": 0.001
+        },
+        "tags": {
+          "output": {
+            "chars": 472,
+            "bytes": 476,
+            "tokens": 159
+          },
+          "coldInput": {
+            "chars": 2010,
+            "bytes": 2014,
+            "tokens": 543
+          },
+          "warmTotal": {
+            "chars": 1321,
+            "bytes": 1329,
+            "tokens": 396
+          },
+          "coldTotal": {
+            "chars": 2482,
+            "bytes": 2490,
+            "tokens": 702
+          },
+          "decodeSvgMs": 0.4063,
+          "encodeOnceMs": 0.0723
+        },
+        "bound": {
+          "output": {
+            "chars": 223,
+            "bytes": 227,
+            "tokens": 58
+          },
+          "coldInput": {
+            "chars": 2149,
+            "bytes": 2153,
+            "tokens": 593
+          },
+          "warmTotal": {
+            "chars": 1072,
+            "bytes": 1080,
+            "tokens": 295
+          },
+          "coldTotal": {
+            "chars": 2372,
+            "bytes": 2380,
+            "tokens": 651
+          },
+          "decodeSvgMs": 0.4014,
+          "encodeOnceMs": 0.0608
+        },
+        "template": {
+          "output": {
+            "chars": 382,
+            "bytes": 386,
+            "tokens": 134
+          },
+          "coldInput": {
+            "chars": 2878,
+            "bytes": 2882,
+            "tokens": 1113
+          },
+          "warmTotal": {
+            "chars": 1231,
+            "bytes": 1239,
+            "tokens": 371
+          },
+          "coldTotal": {
+            "chars": 3260,
+            "bytes": 3268,
+            "tokens": 1247
+          },
+          "decodeSvgMs": 0.5243,
+          "encodeOnceMs": 0.111
+        },
+        "templateBound": {
+          "output": {
+            "chars": 205,
+            "bytes": 209,
+            "tokens": 52
+          },
+          "coldInput": {
+            "chars": 2913,
+            "bytes": 2917,
+            "tokens": 1121
+          },
+          "warmTotal": {
+            "chars": 1054,
+            "bytes": 1062,
+            "tokens": 289
+          },
+          "coldTotal": {
+            "chars": 3118,
+            "bytes": 3126,
+            "tokens": 1173
+          },
+          "decodeSvgMs": 0.5822,
+          "encodeOnceMs": 0.7502
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 45,
+          "matched": 45,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 82,
+          "passed": 82,
+          "failures": []
+        },
+        "quality": {
+          "texts": 45,
+          "shapes": 31,
+          "minPt": 12.67,
+          "minContrast": 4.7,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 60025,
+        "exportMs": 0.4637
+      },
+      "different": {
+        "engine": "vega-lite",
+        "output": {
+          "chars": 1648,
+          "bytes": 1652,
+          "tokens": 563
+        },
+        "coldInput": {
+          "chars": 1004,
+          "bytes": 1008,
+          "tokens": 266
+        },
+        "warmTotal": {
+          "chars": 2497,
+          "bytes": 2505,
+          "tokens": 800
+        },
+        "coldTotal": {
+          "chars": 2652,
+          "bytes": 2660,
+          "tokens": 829
+        },
+        "decodeSvgMs": 10.0697,
+        "observer": {
+          "expected": 45,
+          "matched": 45,
+          "missing": [],
+          "additionalLabels": 0,
+          "links": {
+            "expected": 30,
+            "matched": 30
+          }
+        }
+      }
+    },
+    {
+      "id": "D07",
+      "input": {
+        "chars": 755,
+        "bytes": 758,
+        "tokens": 187
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 3277,
+            "bytes": 3280,
+            "tokens": 1231
+          },
+          "coldInput": {
+            "chars": 1052,
+            "bytes": 1055,
+            "tokens": 274
+          },
+          "warmTotal": {
+            "chars": 4032,
+            "bytes": 4038,
+            "tokens": 1418
+          },
+          "coldTotal": {
+            "chars": 4329,
+            "bytes": 4335,
+            "tokens": 1505
+          },
+          "decodeSvgMs": 0.0715,
+          "encodeOnceMs": 0.0474
+        },
+        "tuples": {
+          "output": {
+            "chars": 1393,
+            "bytes": 1396,
+            "tokens": 703
+          },
+          "coldInput": {
+            "chars": 1115,
+            "bytes": 1118,
+            "tokens": 292
+          },
+          "warmTotal": {
+            "chars": 2148,
+            "bytes": 2154,
+            "tokens": 890
+          },
+          "coldTotal": {
+            "chars": 2508,
+            "bytes": 2514,
+            "tokens": 995
+          },
+          "decodeSvgMs": 0.0813,
+          "encodeOnceMs": 0.1804
+        },
+        "repeat": {
+          "output": {
+            "chars": 1107,
+            "bytes": 1110,
+            "tokens": 511
+          },
+          "coldInput": {
+            "chars": 1267,
+            "bytes": 1270,
+            "tokens": 333
+          },
+          "warmTotal": {
+            "chars": 1862,
+            "bytes": 1868,
+            "tokens": 698
+          },
+          "coldTotal": {
+            "chars": 2374,
+            "bytes": 2380,
+            "tokens": 844
+          },
+          "decodeSvgMs": 0.0558,
+          "encodeOnceMs": 0.8082
+        },
+        "fold": {
+          "output": {
+            "chars": 407,
+            "bytes": 410,
+            "tokens": 108
+          },
+          "coldInput": {
+            "chars": 1982,
+            "bytes": 1985,
+            "tokens": 527
+          },
+          "warmTotal": {
+            "chars": 1162,
+            "bytes": 1168,
+            "tokens": 295
+          },
+          "coldTotal": {
+            "chars": 2389,
+            "bytes": 2395,
+            "tokens": 635
+          },
+          "decodeSvgMs": 0.2745,
+          "encodeOnceMs": 0.0019
+        },
+        "tags": {
+          "output": {
+            "chars": 541,
+            "bytes": 544,
+            "tokens": 150
+          },
+          "coldInput": {
+            "chars": 1916,
+            "bytes": 1919,
+            "tokens": 493
+          },
+          "warmTotal": {
+            "chars": 1296,
+            "bytes": 1302,
+            "tokens": 337
+          },
+          "coldTotal": {
+            "chars": 2457,
+            "bytes": 2463,
+            "tokens": 643
+          },
+          "decodeSvgMs": 0.2709,
+          "encodeOnceMs": 0.1467
+        },
+        "bound": {
+          "output": {
+            "chars": 209,
+            "bytes": 212,
+            "tokens": 57
+          },
+          "coldInput": {
+            "chars": 2055,
+            "bytes": 2058,
+            "tokens": 543
+          },
+          "warmTotal": {
+            "chars": 964,
+            "bytes": 970,
+            "tokens": 244
+          },
+          "coldTotal": {
+            "chars": 2264,
+            "bytes": 2270,
+            "tokens": 600
+          },
+          "decodeSvgMs": 0.2601,
+          "encodeOnceMs": 0.1059
+        },
+        "template": {
+          "output": {
+            "chars": 405,
+            "bytes": 408,
+            "tokens": 102
+          },
+          "coldInput": {
+            "chars": 2784,
+            "bytes": 2787,
+            "tokens": 1063
+          },
+          "warmTotal": {
+            "chars": 1160,
+            "bytes": 1166,
+            "tokens": 289
+          },
+          "coldTotal": {
+            "chars": 3189,
+            "bytes": 3195,
+            "tokens": 1165
+          },
+          "decodeSvgMs": 0.2759,
+          "encodeOnceMs": 0.1909
+        },
+        "templateBound": {
+          "output": {
+            "chars": 193,
+            "bytes": 196,
+            "tokens": 50
+          },
+          "coldInput": {
+            "chars": 2819,
+            "bytes": 2822,
+            "tokens": 1071
+          },
+          "warmTotal": {
+            "chars": 948,
+            "bytes": 954,
+            "tokens": 237
+          },
+          "coldTotal": {
+            "chars": 3012,
+            "bytes": 3018,
+            "tokens": 1121
+          },
+          "decodeSvgMs": 0.2706,
+          "encodeOnceMs": 0.192
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 15,
+          "matched": 15,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 16,
+          "passed": 16,
+          "failures": []
+        },
+        "quality": {
+          "texts": 15,
+          "shapes": 13,
+          "minPt": 12.67,
+          "minContrast": 6.4,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 30882,
+        "exportMs": 0.3783
+      },
+      "different": {
+        "engine": "dot",
+        "output": {
+          "chars": 501,
+          "bytes": 504,
+          "tokens": 144
+        },
+        "coldInput": {
+          "chars": 874,
+          "bytes": 877,
+          "tokens": 211
+        },
+        "warmTotal": {
+          "chars": 1256,
+          "bytes": 1262,
+          "tokens": 331
+        },
+        "coldTotal": {
+          "chars": 1375,
+          "bytes": 1381,
+          "tokens": 355
+        },
+        "decodeSvgMs": 28.3198,
+        "observer": {
+          "expected": 15,
+          "matched": 15,
+          "missing": [],
+          "additionalLabels": 0,
+          "links": {
+            "expected": 3,
+            "matched": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "D08",
+      "input": {
+        "chars": 630,
+        "bytes": 630,
+        "tokens": 169
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 3602,
+            "bytes": 3602,
+            "tokens": 1541
+          },
+          "coldInput": {
+            "chars": 927,
+            "bytes": 927,
+            "tokens": 256
+          },
+          "warmTotal": {
+            "chars": 4232,
+            "bytes": 4232,
+            "tokens": 1710
+          },
+          "coldTotal": {
+            "chars": 4529,
+            "bytes": 4529,
+            "tokens": 1797
+          },
+          "decodeSvgMs": 0.0585,
+          "encodeOnceMs": 0.0936
+        },
+        "tuples": {
+          "output": {
+            "chars": 1706,
+            "bytes": 1706,
+            "tokens": 990
+          },
+          "coldInput": {
+            "chars": 990,
+            "bytes": 990,
+            "tokens": 274
+          },
+          "warmTotal": {
+            "chars": 2336,
+            "bytes": 2336,
+            "tokens": 1159
+          },
+          "coldTotal": {
+            "chars": 2696,
+            "bytes": 2696,
+            "tokens": 1264
+          },
+          "decodeSvgMs": 0.042,
+          "encodeOnceMs": 0.0609
+        },
+        "repeat": {
+          "output": {
+            "chars": 1203,
+            "bytes": 1203,
+            "tokens": 640
+          },
+          "coldInput": {
+            "chars": 1142,
+            "bytes": 1142,
+            "tokens": 315
+          },
+          "warmTotal": {
+            "chars": 1833,
+            "bytes": 1833,
+            "tokens": 809
+          },
+          "coldTotal": {
+            "chars": 2345,
+            "bytes": 2345,
+            "tokens": 955
+          },
+          "decodeSvgMs": 0.0622,
+          "encodeOnceMs": 1.2301
+        },
+        "fold": {
+          "output": {
+            "chars": 240,
+            "bytes": 240,
+            "tokens": 65
+          },
+          "coldInput": {
+            "chars": 1857,
+            "bytes": 1857,
+            "tokens": 509
+          },
+          "warmTotal": {
+            "chars": 870,
+            "bytes": 870,
+            "tokens": 234
+          },
+          "coldTotal": {
+            "chars": 2097,
+            "bytes": 2097,
+            "tokens": 574
+          },
+          "decodeSvgMs": 0.258,
+          "encodeOnceMs": 0.0014
+        },
+        "tags": {
+          "output": {
+            "chars": 314,
+            "bytes": 314,
+            "tokens": 84
+          },
+          "coldInput": {
+            "chars": 1791,
+            "bytes": 1791,
+            "tokens": 475
+          },
+          "warmTotal": {
+            "chars": 944,
+            "bytes": 944,
+            "tokens": 253
+          },
+          "coldTotal": {
+            "chars": 2105,
+            "bytes": 2105,
+            "tokens": 559
+          },
+          "decodeSvgMs": 0.2511,
+          "encodeOnceMs": 0.0647
+        },
+        "bound": {
+          "output": {
+            "chars": 148,
+            "bytes": 148,
+            "tokens": 44
+          },
+          "coldInput": {
+            "chars": 1930,
+            "bytes": 1930,
+            "tokens": 525
+          },
+          "warmTotal": {
+            "chars": 778,
+            "bytes": 778,
+            "tokens": 213
+          },
+          "coldTotal": {
+            "chars": 2078,
+            "bytes": 2078,
+            "tokens": 569
+          },
+          "decodeSvgMs": 0.1756,
+          "encodeOnceMs": 0.159
+        },
+        "template": {
+          "output": {
+            "chars": 227,
+            "bytes": 227,
+            "tokens": 58
+          },
+          "coldInput": {
+            "chars": 2659,
+            "bytes": 2659,
+            "tokens": 1045
+          },
+          "warmTotal": {
+            "chars": 857,
+            "bytes": 857,
+            "tokens": 227
+          },
+          "coldTotal": {
+            "chars": 2886,
+            "bytes": 2886,
+            "tokens": 1103
+          },
+          "decodeSvgMs": 0.2673,
+          "encodeOnceMs": 0.0845
+        },
+        "templateBound": {
+          "output": {
+            "chars": 133,
+            "bytes": 133,
+            "tokens": 37
+          },
+          "coldInput": {
+            "chars": 2694,
+            "bytes": 2694,
+            "tokens": 1053
+          },
+          "warmTotal": {
+            "chars": 763,
+            "bytes": 763,
+            "tokens": 206
+          },
+          "coldTotal": {
+            "chars": 2827,
+            "bytes": 2827,
+            "tokens": 1090
+          },
+          "decodeSvgMs": 0.18,
+          "encodeOnceMs": 0.0911
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 10,
+          "matched": 10,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 20,
+          "passed": 20,
+          "failures": []
+        },
+        "quality": {
+          "texts": 10,
+          "shapes": 26,
+          "minPt": 12.67,
+          "minContrast": 6.13,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 32532,
+        "exportMs": 0.4
+      },
+      "different": {
+        "engine": "dot",
+        "output": {
+          "chars": 303,
+          "bytes": 303,
+          "tokens": 112
+        },
+        "coldInput": {
+          "chars": 749,
+          "bytes": 749,
+          "tokens": 193
+        },
+        "warmTotal": {
+          "chars": 933,
+          "bytes": 933,
+          "tokens": 281
+        },
+        "coldTotal": {
+          "chars": 1052,
+          "bytes": 1052,
+          "tokens": 305
+        },
+        "decodeSvgMs": 22.283,
+        "observer": {
+          "expected": 10,
+          "matched": 10,
+          "missing": [],
+          "additionalLabels": 0,
+          "links": {
+            "expected": 6,
+            "matched": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "D09",
+      "input": {
+        "chars": 691,
+        "bytes": 694,
+        "tokens": 171
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 3374,
+            "bytes": 3377,
+            "tokens": 1407
+          },
+          "coldInput": {
+            "chars": 988,
+            "bytes": 991,
+            "tokens": 258
+          },
+          "warmTotal": {
+            "chars": 4065,
+            "bytes": 4071,
+            "tokens": 1578
+          },
+          "coldTotal": {
+            "chars": 4362,
+            "bytes": 4368,
+            "tokens": 1665
+          },
+          "decodeSvgMs": 0.0679,
+          "encodeOnceMs": 0.095
+        },
+        "tuples": {
+          "output": {
+            "chars": 1673,
+            "bytes": 1676,
+            "tokens": 915
+          },
+          "coldInput": {
+            "chars": 1051,
+            "bytes": 1054,
+            "tokens": 276
+          },
+          "warmTotal": {
+            "chars": 2364,
+            "bytes": 2370,
+            "tokens": 1086
+          },
+          "coldTotal": {
+            "chars": 2724,
+            "bytes": 2730,
+            "tokens": 1191
+          },
+          "decodeSvgMs": 0.0353,
+          "encodeOnceMs": 0.0587
+        },
+        "repeat": {
+          "output": {
+            "chars": 1500,
+            "bytes": 1503,
+            "tokens": 761
+          },
+          "coldInput": {
+            "chars": 1203,
+            "bytes": 1206,
+            "tokens": 317
+          },
+          "warmTotal": {
+            "chars": 2191,
+            "bytes": 2197,
+            "tokens": 932
+          },
+          "coldTotal": {
+            "chars": 2703,
+            "bytes": 2709,
+            "tokens": 1078
+          },
+          "decodeSvgMs": 0.0418,
+          "encodeOnceMs": 1.0125
+        },
+        "fold": {
+          "output": {
+            "chars": 296,
+            "bytes": 299,
+            "tokens": 71
+          },
+          "coldInput": {
+            "chars": 1918,
+            "bytes": 1921,
+            "tokens": 511
+          },
+          "warmTotal": {
+            "chars": 987,
+            "bytes": 993,
+            "tokens": 242
+          },
+          "coldTotal": {
+            "chars": 2214,
+            "bytes": 2220,
+            "tokens": 582
+          },
+          "decodeSvgMs": 0.2701,
+          "encodeOnceMs": 0.0075
+        },
+        "tags": {
+          "output": {
+            "chars": 368,
+            "bytes": 371,
+            "tokens": 92
+          },
+          "coldInput": {
+            "chars": 1852,
+            "bytes": 1855,
+            "tokens": 477
+          },
+          "warmTotal": {
+            "chars": 1059,
+            "bytes": 1065,
+            "tokens": 263
+          },
+          "coldTotal": {
+            "chars": 2220,
+            "bytes": 2226,
+            "tokens": 569
+          },
+          "decodeSvgMs": 0.1506,
+          "encodeOnceMs": 0.1211
+        },
+        "bound": {
+          "output": {
+            "chars": 198,
+            "bytes": 201,
+            "tokens": 51
+          },
+          "coldInput": {
+            "chars": 1991,
+            "bytes": 1994,
+            "tokens": 527
+          },
+          "warmTotal": {
+            "chars": 889,
+            "bytes": 895,
+            "tokens": 222
+          },
+          "coldTotal": {
+            "chars": 2189,
+            "bytes": 2195,
+            "tokens": 578
+          },
+          "decodeSvgMs": 0.1357,
+          "encodeOnceMs": 0.0587
+        },
+        "template": {
+          "output": {
+            "chars": 293,
+            "bytes": 296,
+            "tokens": 69
+          },
+          "coldInput": {
+            "chars": 2720,
+            "bytes": 2723,
+            "tokens": 1047
+          },
+          "warmTotal": {
+            "chars": 984,
+            "bytes": 990,
+            "tokens": 240
+          },
+          "coldTotal": {
+            "chars": 3013,
+            "bytes": 3019,
+            "tokens": 1116
+          },
+          "decodeSvgMs": 0.1475,
+          "encodeOnceMs": 0.3556
+        },
+        "templateBound": {
+          "output": {
+            "chars": 193,
+            "bytes": 196,
+            "tokens": 49
+          },
+          "coldInput": {
+            "chars": 2755,
+            "bytes": 2758,
+            "tokens": 1055
+          },
+          "warmTotal": {
+            "chars": 884,
+            "bytes": 890,
+            "tokens": 220
+          },
+          "coldTotal": {
+            "chars": 2948,
+            "bytes": 2954,
+            "tokens": 1104
+          },
+          "decodeSvgMs": 0.2829,
+          "encodeOnceMs": 0.0771
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 9,
+          "matched": 9,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 18,
+          "passed": 18,
+          "failures": []
+        },
+        "quality": {
+          "texts": 9,
+          "shapes": 23,
+          "minPt": 12.67,
+          "minContrast": 8.84,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 28993,
+        "exportMs": 0.2933
+      },
+      "different": {
+        "engine": "dot",
+        "output": {
+          "chars": 371,
+          "bytes": 374,
+          "tokens": 113
+        },
+        "coldInput": {
+          "chars": 810,
+          "bytes": 813,
+          "tokens": 195
+        },
+        "warmTotal": {
+          "chars": 1062,
+          "bytes": 1068,
+          "tokens": 284
+        },
+        "coldTotal": {
+          "chars": 1181,
+          "bytes": 1187,
+          "tokens": 308
+        },
+        "decodeSvgMs": 25.9311,
+        "observer": {
+          "expected": 9,
+          "matched": 9,
+          "missing": [],
+          "additionalLabels": 0,
+          "links": {
+            "expected": 6,
+            "matched": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "D10",
+      "input": {
+        "chars": 824,
+        "bytes": 827,
+        "tokens": 203
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 4099,
+            "bytes": 4102,
+            "tokens": 1597
+          },
+          "coldInput": {
+            "chars": 1121,
+            "bytes": 1124,
+            "tokens": 290
+          },
+          "warmTotal": {
+            "chars": 4923,
+            "bytes": 4929,
+            "tokens": 1800
+          },
+          "coldTotal": {
+            "chars": 5220,
+            "bytes": 5226,
+            "tokens": 1887
+          },
+          "decodeSvgMs": 0.0476,
+          "encodeOnceMs": 0.0544
+        },
+        "tuples": {
+          "output": {
+            "chars": 1682,
+            "bytes": 1685,
+            "tokens": 899
+          },
+          "coldInput": {
+            "chars": 1184,
+            "bytes": 1187,
+            "tokens": 308
+          },
+          "warmTotal": {
+            "chars": 2506,
+            "bytes": 2512,
+            "tokens": 1102
+          },
+          "coldTotal": {
+            "chars": 2866,
+            "bytes": 2872,
+            "tokens": 1207
+          },
+          "decodeSvgMs": 0.0393,
+          "encodeOnceMs": 0.1241
+        },
+        "repeat": {
+          "output": {
+            "chars": 1324,
+            "bytes": 1327,
+            "tokens": 631
+          },
+          "coldInput": {
+            "chars": 1336,
+            "bytes": 1339,
+            "tokens": 349
+          },
+          "warmTotal": {
+            "chars": 2148,
+            "bytes": 2154,
+            "tokens": 834
+          },
+          "coldTotal": {
+            "chars": 2660,
+            "bytes": 2666,
+            "tokens": 980
+          },
+          "decodeSvgMs": 0.0631,
+          "encodeOnceMs": 1.9157
+        },
+        "fold": {
+          "output": {
+            "chars": 463,
+            "bytes": 466,
+            "tokens": 124
+          },
+          "coldInput": {
+            "chars": 2051,
+            "bytes": 2054,
+            "tokens": 543
+          },
+          "warmTotal": {
+            "chars": 1287,
+            "bytes": 1293,
+            "tokens": 327
+          },
+          "coldTotal": {
+            "chars": 2514,
+            "bytes": 2520,
+            "tokens": 667
+          },
+          "decodeSvgMs": 0.1412,
+          "encodeOnceMs": 0.0018
+        },
+        "tags": {
+          "output": {
+            "chars": 637,
+            "bytes": 640,
+            "tokens": 179
+          },
+          "coldInput": {
+            "chars": 1985,
+            "bytes": 1988,
+            "tokens": 509
+          },
+          "warmTotal": {
+            "chars": 1461,
+            "bytes": 1467,
+            "tokens": 382
+          },
+          "coldTotal": {
+            "chars": 2622,
+            "bytes": 2628,
+            "tokens": 688
+          },
+          "decodeSvgMs": 0.2633,
+          "encodeOnceMs": 0.0942
+        },
+        "bound": {
+          "output": {
+            "chars": 202,
+            "bytes": 205,
+            "tokens": 53
+          },
+          "coldInput": {
+            "chars": 2124,
+            "bytes": 2127,
+            "tokens": 559
+          },
+          "warmTotal": {
+            "chars": 1026,
+            "bytes": 1032,
+            "tokens": 256
+          },
+          "coldTotal": {
+            "chars": 2326,
+            "bytes": 2332,
+            "tokens": 612
+          },
+          "decodeSvgMs": 0.1712,
+          "encodeOnceMs": 0.0969
+        },
+        "template": {
+          "output": {
+            "chars": 470,
+            "bytes": 473,
+            "tokens": 118
+          },
+          "coldInput": {
+            "chars": 2853,
+            "bytes": 2856,
+            "tokens": 1079
+          },
+          "warmTotal": {
+            "chars": 1294,
+            "bytes": 1300,
+            "tokens": 321
+          },
+          "coldTotal": {
+            "chars": 3323,
+            "bytes": 3329,
+            "tokens": 1197
+          },
+          "decodeSvgMs": 0.1716,
+          "encodeOnceMs": 1.3146
+        },
+        "templateBound": {
+          "output": {
+            "chars": 187,
+            "bytes": 190,
+            "tokens": 46
+          },
+          "coldInput": {
+            "chars": 2888,
+            "bytes": 2891,
+            "tokens": 1087
+          },
+          "warmTotal": {
+            "chars": 1011,
+            "bytes": 1017,
+            "tokens": 249
+          },
+          "coldTotal": {
+            "chars": 3075,
+            "bytes": 3081,
+            "tokens": 1133
+          },
+          "decodeSvgMs": 0.1824,
+          "encodeOnceMs": 0.1592
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 18,
+          "matched": 18,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 20,
+          "passed": 20,
+          "failures": []
+        },
+        "quality": {
+          "texts": 18,
+          "shapes": 17,
+          "minPt": 12.67,
+          "minContrast": 6.43,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 33404,
+        "exportMs": 0.3923
+      },
+      "different": {
+        "engine": "dot",
+        "output": {
+          "chars": 552,
+          "bytes": 555,
+          "tokens": 156
+        },
+        "coldInput": {
+          "chars": 943,
+          "bytes": 946,
+          "tokens": 227
+        },
+        "warmTotal": {
+          "chars": 1376,
+          "bytes": 1382,
+          "tokens": 359
+        },
+        "coldTotal": {
+          "chars": 1495,
+          "bytes": 1501,
+          "tokens": 383
+        },
+        "decodeSvgMs": 22.9436,
+        "observer": {
+          "expected": 18,
+          "matched": 18,
+          "missing": [],
+          "additionalLabels": 0,
+          "links": {
+            "expected": 4,
+            "matched": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "D11",
+      "input": {
+        "chars": 649,
+        "bytes": 652,
+        "tokens": 159
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 2231,
+            "bytes": 2234,
+            "tokens": 941
+          },
+          "coldInput": {
+            "chars": 946,
+            "bytes": 949,
+            "tokens": 246
+          },
+          "warmTotal": {
+            "chars": 2880,
+            "bytes": 2886,
+            "tokens": 1100
+          },
+          "coldTotal": {
+            "chars": 3177,
+            "bytes": 3183,
+            "tokens": 1187
+          },
+          "decodeSvgMs": 0.0239,
+          "encodeOnceMs": 0.0348
+        },
+        "tuples": {
+          "output": {
+            "chars": 1154,
+            "bytes": 1157,
+            "tokens": 614
+          },
+          "coldInput": {
+            "chars": 1009,
+            "bytes": 1012,
+            "tokens": 264
+          },
+          "warmTotal": {
+            "chars": 1803,
+            "bytes": 1809,
+            "tokens": 773
+          },
+          "coldTotal": {
+            "chars": 2163,
+            "bytes": 2169,
+            "tokens": 878
+          },
+          "decodeSvgMs": 0.0233,
+          "encodeOnceMs": 0.04
+        },
+        "repeat": {
+          "output": {
+            "chars": 1146,
+            "bytes": 1149,
+            "tokens": 605
+          },
+          "coldInput": {
+            "chars": 1161,
+            "bytes": 1164,
+            "tokens": 305
+          },
+          "warmTotal": {
+            "chars": 1795,
+            "bytes": 1801,
+            "tokens": 764
+          },
+          "coldTotal": {
+            "chars": 2307,
+            "bytes": 2313,
+            "tokens": 910
+          },
+          "decodeSvgMs": 0.0227,
+          "encodeOnceMs": 0.1908
+        },
+        "fold": {
+          "output": {
+            "chars": 771,
+            "bytes": 774,
+            "tokens": 288
+          },
+          "coldInput": {
+            "chars": 1876,
+            "bytes": 1879,
+            "tokens": 499
+          },
+          "warmTotal": {
+            "chars": 1420,
+            "bytes": 1426,
+            "tokens": 447
+          },
+          "coldTotal": {
+            "chars": 2647,
+            "bytes": 2653,
+            "tokens": 787
+          },
+          "decodeSvgMs": 0.2413,
+          "encodeOnceMs": 0.0024
+        },
+        "tags": {
+          "output": {
+            "chars": 1248,
+            "bytes": 1251,
+            "tokens": 424
+          },
+          "coldInput": {
+            "chars": 1810,
+            "bytes": 1813,
+            "tokens": 465
+          },
+          "warmTotal": {
+            "chars": 1897,
+            "bytes": 1903,
+            "tokens": 583
+          },
+          "coldTotal": {
+            "chars": 3058,
+            "bytes": 3064,
+            "tokens": 889
+          },
+          "decodeSvgMs": 0.3082,
+          "encodeOnceMs": 1.6526
+        },
+        "bound": {
+          "output": {
+            "chars": 771,
+            "bytes": 774,
+            "tokens": 288
+          },
+          "coldInput": {
+            "chars": 1949,
+            "bytes": 1952,
+            "tokens": 515
+          },
+          "warmTotal": {
+            "chars": 1420,
+            "bytes": 1426,
+            "tokens": 447
+          },
+          "coldTotal": {
+            "chars": 2720,
+            "bytes": 2726,
+            "tokens": 803
+          },
+          "decodeSvgMs": 0.1677,
+          "encodeOnceMs": 0.4724
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 8,
+          "matched": 8,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 5,
+          "passed": 5,
+          "failures": []
+        },
+        "quality": {
+          "texts": 8,
+          "shapes": 9,
+          "minPt": 12.67,
+          "minContrast": 9.27,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 22000,
+        "exportMs": 0.4276
+      }
+    },
+    {
+      "id": "D12",
+      "input": {
+        "chars": 810,
+        "bytes": 813,
+        "tokens": 208
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 5600,
+            "bytes": 5603,
+            "tokens": 2166
+          },
+          "coldInput": {
+            "chars": 1107,
+            "bytes": 1110,
+            "tokens": 295
+          },
+          "warmTotal": {
+            "chars": 6410,
+            "bytes": 6416,
+            "tokens": 2374
+          },
+          "coldTotal": {
+            "chars": 6707,
+            "bytes": 6713,
+            "tokens": 2461
+          },
+          "decodeSvgMs": 0.0663,
+          "encodeOnceMs": 0.0549
+        },
+        "tuples": {
+          "output": {
+            "chars": 2040,
+            "bytes": 2043,
+            "tokens": 1138
+          },
+          "coldInput": {
+            "chars": 1170,
+            "bytes": 1173,
+            "tokens": 313
+          },
+          "warmTotal": {
+            "chars": 2850,
+            "bytes": 2856,
+            "tokens": 1346
+          },
+          "coldTotal": {
+            "chars": 3210,
+            "bytes": 3216,
+            "tokens": 1451
+          },
+          "decodeSvgMs": 0.0522,
+          "encodeOnceMs": 0.0782
+        },
+        "repeat": {
+          "output": {
+            "chars": 1479,
+            "bytes": 1482,
+            "tokens": 766
+          },
+          "coldInput": {
+            "chars": 1322,
+            "bytes": 1325,
+            "tokens": 354
+          },
+          "warmTotal": {
+            "chars": 2289,
+            "bytes": 2295,
+            "tokens": 974
+          },
+          "coldTotal": {
+            "chars": 2801,
+            "bytes": 2807,
+            "tokens": 1120
+          },
+          "decodeSvgMs": 0.057,
+          "encodeOnceMs": 1.9574
+        },
+        "fold": {
+          "output": {
+            "chars": 388,
+            "bytes": 391,
+            "tokens": 117
+          },
+          "coldInput": {
+            "chars": 2037,
+            "bytes": 2040,
+            "tokens": 548
+          },
+          "warmTotal": {
+            "chars": 1198,
+            "bytes": 1204,
+            "tokens": 325
+          },
+          "coldTotal": {
+            "chars": 2425,
+            "bytes": 2431,
+            "tokens": 665
+          },
+          "decodeSvgMs": 0.3783,
+          "encodeOnceMs": 0.0026
+        },
+        "tags": {
+          "output": {
+            "chars": 510,
+            "bytes": 513,
+            "tokens": 153
+          },
+          "coldInput": {
+            "chars": 1971,
+            "bytes": 1974,
+            "tokens": 514
+          },
+          "warmTotal": {
+            "chars": 1320,
+            "bytes": 1326,
+            "tokens": 361
+          },
+          "coldTotal": {
+            "chars": 2481,
+            "bytes": 2487,
+            "tokens": 667
+          },
+          "decodeSvgMs": 0.3691,
+          "encodeOnceMs": 0.1102
+        },
+        "bound": {
+          "output": {
+            "chars": 197,
+            "bytes": 200,
+            "tokens": 49
+          },
+          "coldInput": {
+            "chars": 2110,
+            "bytes": 2113,
+            "tokens": 564
+          },
+          "warmTotal": {
+            "chars": 1007,
+            "bytes": 1013,
+            "tokens": 257
+          },
+          "coldTotal": {
+            "chars": 2307,
+            "bytes": 2313,
+            "tokens": 613
+          },
+          "decodeSvgMs": 0.236,
+          "encodeOnceMs": 0.1047
+        },
+        "template": {
+          "output": {
+            "chars": 394,
+            "bytes": 397,
+            "tokens": 115
+          },
+          "coldInput": {
+            "chars": 2839,
+            "bytes": 2842,
+            "tokens": 1084
+          },
+          "warmTotal": {
+            "chars": 1204,
+            "bytes": 1210,
+            "tokens": 323
+          },
+          "coldTotal": {
+            "chars": 3233,
+            "bytes": 3239,
+            "tokens": 1199
+          },
+          "decodeSvgMs": 0.2225,
+          "encodeOnceMs": 0.1255
+        },
+        "templateBound": {
+          "output": {
+            "chars": 191,
+            "bytes": 194,
+            "tokens": 46
+          },
+          "coldInput": {
+            "chars": 2874,
+            "bytes": 2877,
+            "tokens": 1092
+          },
+          "warmTotal": {
+            "chars": 1001,
+            "bytes": 1007,
+            "tokens": 254
+          },
+          "coldTotal": {
+            "chars": 3065,
+            "bytes": 3071,
+            "tokens": 1138
+          },
+          "decodeSvgMs": 0.2133,
+          "encodeOnceMs": 0.1187
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 33,
+          "matched": 33,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 35,
+          "passed": 35,
+          "failures": []
+        },
+        "quality": {
+          "texts": 33,
+          "shapes": 10,
+          "minPt": 12.67,
+          "minContrast": 5.68,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 44503,
+        "exportMs": 0.4052
+      }
+    },
+    {
+      "id": "D13",
+      "input": {
+        "chars": 854,
+        "bytes": 859,
+        "tokens": 259
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 7695,
+            "bytes": 7700,
+            "tokens": 3123
+          },
+          "coldInput": {
+            "chars": 1151,
+            "bytes": 1156,
+            "tokens": 346
+          },
+          "warmTotal": {
+            "chars": 8549,
+            "bytes": 8559,
+            "tokens": 3382
+          },
+          "coldTotal": {
+            "chars": 8846,
+            "bytes": 8856,
+            "tokens": 3469
+          },
+          "decodeSvgMs": 0.0848,
+          "encodeOnceMs": 0.0614
+        },
+        "tuples": {
+          "output": {
+            "chars": 2880,
+            "bytes": 2885,
+            "tokens": 1716
+          },
+          "coldInput": {
+            "chars": 1214,
+            "bytes": 1219,
+            "tokens": 364
+          },
+          "warmTotal": {
+            "chars": 3734,
+            "bytes": 3744,
+            "tokens": 1975
+          },
+          "coldTotal": {
+            "chars": 4094,
+            "bytes": 4104,
+            "tokens": 2080
+          },
+          "decodeSvgMs": 0.077,
+          "encodeOnceMs": 0.0958
+        },
+        "repeat": {
+          "output": {
+            "chars": 2064,
+            "bytes": 2069,
+            "tokens": 1130
+          },
+          "coldInput": {
+            "chars": 1366,
+            "bytes": 1371,
+            "tokens": 405
+          },
+          "warmTotal": {
+            "chars": 2918,
+            "bytes": 2928,
+            "tokens": 1389
+          },
+          "coldTotal": {
+            "chars": 3430,
+            "bytes": 3440,
+            "tokens": 1535
+          },
+          "decodeSvgMs": 0.0702,
+          "encodeOnceMs": 12.6741
+        },
+        "fold": {
+          "output": {
+            "chars": 445,
+            "bytes": 450,
+            "tokens": 163
+          },
+          "coldInput": {
+            "chars": 2081,
+            "bytes": 2086,
+            "tokens": 599
+          },
+          "warmTotal": {
+            "chars": 1299,
+            "bytes": 1309,
+            "tokens": 422
+          },
+          "coldTotal": {
+            "chars": 2526,
+            "bytes": 2536,
+            "tokens": 762
+          },
+          "decodeSvgMs": 0.3537,
+          "encodeOnceMs": 0.0024
+        },
+        "tags": {
+          "output": {
+            "chars": 644,
+            "bytes": 649,
+            "tokens": 229
+          },
+          "coldInput": {
+            "chars": 2015,
+            "bytes": 2020,
+            "tokens": 565
+          },
+          "warmTotal": {
+            "chars": 1498,
+            "bytes": 1508,
+            "tokens": 488
+          },
+          "coldTotal": {
+            "chars": 2659,
+            "bytes": 2669,
+            "tokens": 794
+          },
+          "decodeSvgMs": 0.4221,
+          "encodeOnceMs": 0.1107
+        },
+        "bound": {
+          "output": {
+            "chars": 365,
+            "bytes": 370,
+            "tokens": 111
+          },
+          "coldInput": {
+            "chars": 2154,
+            "bytes": 2159,
+            "tokens": 615
+          },
+          "warmTotal": {
+            "chars": 1219,
+            "bytes": 1229,
+            "tokens": 370
+          },
+          "coldTotal": {
+            "chars": 2519,
+            "bytes": 2529,
+            "tokens": 726
+          },
+          "decodeSvgMs": 0.3538,
+          "encodeOnceMs": 0.0872
+        },
+        "template": {
+          "output": {
+            "chars": 346,
+            "bytes": 351,
+            "tokens": 129
+          },
+          "coldInput": {
+            "chars": 2883,
+            "bytes": 2888,
+            "tokens": 1135
+          },
+          "warmTotal": {
+            "chars": 1200,
+            "bytes": 1210,
+            "tokens": 388
+          },
+          "coldTotal": {
+            "chars": 3229,
+            "bytes": 3239,
+            "tokens": 1264
+          },
+          "decodeSvgMs": 0.3125,
+          "encodeOnceMs": 0.1138
+        },
+        "templateBound": {
+          "output": {
+            "chars": 263,
+            "bytes": 268,
+            "tokens": 77
+          },
+          "coldInput": {
+            "chars": 2918,
+            "bytes": 2923,
+            "tokens": 1143
+          },
+          "warmTotal": {
+            "chars": 1117,
+            "bytes": 1127,
+            "tokens": 336
+          },
+          "coldTotal": {
+            "chars": 3181,
+            "bytes": 3191,
+            "tokens": 1220
+          },
+          "decodeSvgMs": 0.526,
+          "encodeOnceMs": 0.1711
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 29,
+          "matched": 29,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 92,
+          "passed": 92,
+          "failures": []
+        },
+        "quality": {
+          "texts": 29,
+          "shapes": 49,
+          "minPt": 12.67,
+          "minContrast": 8.84,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 57988,
+        "exportMs": 0.5689
+      }
+    },
+    {
+      "id": "D14",
+      "input": {
+        "chars": 569,
+        "bytes": 572,
+        "tokens": 133
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 3067,
+            "bytes": 3070,
+            "tokens": 1334
+          },
+          "coldInput": {
+            "chars": 866,
+            "bytes": 869,
+            "tokens": 220
+          },
+          "warmTotal": {
+            "chars": 3636,
+            "bytes": 3642,
+            "tokens": 1467
+          },
+          "coldTotal": {
+            "chars": 3933,
+            "bytes": 3939,
+            "tokens": 1554
+          },
+          "decodeSvgMs": 0.0346,
+          "encodeOnceMs": 0.12
+        },
+        "tuples": {
+          "output": {
+            "chars": 1677,
+            "bytes": 1680,
+            "tokens": 945
+          },
+          "coldInput": {
+            "chars": 929,
+            "bytes": 932,
+            "tokens": 238
+          },
+          "warmTotal": {
+            "chars": 2246,
+            "bytes": 2252,
+            "tokens": 1078
+          },
+          "coldTotal": {
+            "chars": 2606,
+            "bytes": 2612,
+            "tokens": 1183
+          },
+          "decodeSvgMs": 0.0283,
+          "encodeOnceMs": 0.0613
+        },
+        "repeat": {
+          "output": {
+            "chars": 1471,
+            "bytes": 1474,
+            "tokens": 772
+          },
+          "coldInput": {
+            "chars": 1081,
+            "bytes": 1084,
+            "tokens": 279
+          },
+          "warmTotal": {
+            "chars": 2040,
+            "bytes": 2046,
+            "tokens": 905
+          },
+          "coldTotal": {
+            "chars": 2552,
+            "bytes": 2558,
+            "tokens": 1051
+          },
+          "decodeSvgMs": 0.0316,
+          "encodeOnceMs": 0.3748
+        },
+        "fold": {
+          "output": {
+            "chars": 1140,
+            "bytes": 1143,
+            "tokens": 480
+          },
+          "coldInput": {
+            "chars": 1796,
+            "bytes": 1799,
+            "tokens": 473
+          },
+          "warmTotal": {
+            "chars": 1709,
+            "bytes": 1715,
+            "tokens": 613
+          },
+          "coldTotal": {
+            "chars": 2936,
+            "bytes": 2942,
+            "tokens": 953
+          },
+          "decodeSvgMs": 0.1986,
+          "encodeOnceMs": 0.0006
+        },
+        "tags": {
+          "output": {
+            "chars": 1935,
+            "bytes": 1938,
+            "tokens": 709
+          },
+          "coldInput": {
+            "chars": 1730,
+            "bytes": 1733,
+            "tokens": 439
+          },
+          "warmTotal": {
+            "chars": 2504,
+            "bytes": 2510,
+            "tokens": 842
+          },
+          "coldTotal": {
+            "chars": 3665,
+            "bytes": 3671,
+            "tokens": 1148
+          },
+          "decodeSvgMs": 0.3008,
+          "encodeOnceMs": 0.2102
+        },
+        "bound": {
+          "output": {
+            "chars": 1140,
+            "bytes": 1143,
+            "tokens": 480
+          },
+          "coldInput": {
+            "chars": 1869,
+            "bytes": 1872,
+            "tokens": 489
+          },
+          "warmTotal": {
+            "chars": 1709,
+            "bytes": 1715,
+            "tokens": 613
+          },
+          "coldTotal": {
+            "chars": 3009,
+            "bytes": 3015,
+            "tokens": 969
+          },
+          "decodeSvgMs": 0.215,
+          "encodeOnceMs": 0.2655
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 8,
+          "matched": 8,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 6,
+          "passed": 6,
+          "failures": []
+        },
+        "quality": {
+          "texts": 8,
+          "shapes": 19,
+          "minPt": 12.67,
+          "minContrast": 5.72,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 27650,
+        "exportMs": 0.2417
+      }
+    },
+    {
+      "id": "D15",
+      "input": {
+        "chars": 940,
+        "bytes": 946,
+        "tokens": 265
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 5487,
+            "bytes": 5493,
+            "tokens": 2212
+          },
+          "coldInput": {
+            "chars": 1237,
+            "bytes": 1243,
+            "tokens": 352
+          },
+          "warmTotal": {
+            "chars": 6427,
+            "bytes": 6439,
+            "tokens": 2477
+          },
+          "coldTotal": {
+            "chars": 6724,
+            "bytes": 6736,
+            "tokens": 2564
+          },
+          "decodeSvgMs": 0.0601,
+          "encodeOnceMs": 0.0469
+        },
+        "tuples": {
+          "output": {
+            "chars": 2150,
+            "bytes": 2156,
+            "tokens": 1202
+          },
+          "coldInput": {
+            "chars": 1300,
+            "bytes": 1306,
+            "tokens": 370
+          },
+          "warmTotal": {
+            "chars": 3090,
+            "bytes": 3102,
+            "tokens": 1467
+          },
+          "coldTotal": {
+            "chars": 3450,
+            "bytes": 3462,
+            "tokens": 1572
+          },
+          "decodeSvgMs": 0.0451,
+          "encodeOnceMs": 0.0581
+        },
+        "repeat": {
+          "output": {
+            "chars": 1744,
+            "bytes": 1750,
+            "tokens": 914
+          },
+          "coldInput": {
+            "chars": 1452,
+            "bytes": 1458,
+            "tokens": 411
+          },
+          "warmTotal": {
+            "chars": 2684,
+            "bytes": 2696,
+            "tokens": 1179
+          },
+          "coldTotal": {
+            "chars": 3196,
+            "bytes": 3208,
+            "tokens": 1325
+          },
+          "decodeSvgMs": 0.0491,
+          "encodeOnceMs": 0.628
+        },
+        "fold": {
+          "output": {
+            "chars": 519,
+            "bytes": 525,
+            "tokens": 161
+          },
+          "coldInput": {
+            "chars": 2167,
+            "bytes": 2173,
+            "tokens": 605
+          },
+          "warmTotal": {
+            "chars": 1459,
+            "bytes": 1471,
+            "tokens": 426
+          },
+          "coldTotal": {
+            "chars": 2686,
+            "bytes": 2698,
+            "tokens": 766
+          },
+          "decodeSvgMs": 0.2145,
+          "encodeOnceMs": 0.0012
+        },
+        "tags": {
+          "output": {
+            "chars": 769,
+            "bytes": 775,
+            "tokens": 236
+          },
+          "coldInput": {
+            "chars": 2101,
+            "bytes": 2107,
+            "tokens": 571
+          },
+          "warmTotal": {
+            "chars": 1709,
+            "bytes": 1721,
+            "tokens": 501
+          },
+          "coldTotal": {
+            "chars": 2870,
+            "bytes": 2882,
+            "tokens": 807
+          },
+          "decodeSvgMs": 0.2722,
+          "encodeOnceMs": 0.1181
+        },
+        "bound": {
+          "output": {
+            "chars": 405,
+            "bytes": 411,
+            "tokens": 119
+          },
+          "coldInput": {
+            "chars": 2240,
+            "bytes": 2246,
+            "tokens": 621
+          },
+          "warmTotal": {
+            "chars": 1345,
+            "bytes": 1357,
+            "tokens": 384
+          },
+          "coldTotal": {
+            "chars": 2645,
+            "bytes": 2657,
+            "tokens": 740
+          },
+          "decodeSvgMs": 0.2965,
+          "encodeOnceMs": 0.069
+        },
+        "template": {
+          "output": {
+            "chars": 385,
+            "bytes": 391,
+            "tokens": 118
+          },
+          "coldInput": {
+            "chars": 2969,
+            "bytes": 2975,
+            "tokens": 1141
+          },
+          "warmTotal": {
+            "chars": 1325,
+            "bytes": 1337,
+            "tokens": 383
+          },
+          "coldTotal": {
+            "chars": 3354,
+            "bytes": 3366,
+            "tokens": 1259
+          },
+          "decodeSvgMs": 0.2299,
+          "encodeOnceMs": 0.0983
+        },
+        "templateBound": {
+          "output": {
+            "chars": 267,
+            "bytes": 273,
+            "tokens": 76
+          },
+          "coldInput": {
+            "chars": 3004,
+            "bytes": 3010,
+            "tokens": 1149
+          },
+          "warmTotal": {
+            "chars": 1207,
+            "bytes": 1219,
+            "tokens": 341
+          },
+          "coldTotal": {
+            "chars": 3271,
+            "bytes": 3283,
+            "tokens": 1225
+          },
+          "decodeSvgMs": 0.2003,
+          "encodeOnceMs": 0.0842
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 24,
+          "matched": 24,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 70,
+          "passed": 70,
+          "failures": []
+        },
+        "quality": {
+          "texts": 24,
+          "shapes": 27,
+          "minPt": 12.67,
+          "minContrast": 6.57,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 41875,
+        "exportMs": 0.3391
+      }
+    },
+    {
+      "id": "D16",
+      "input": {
+        "chars": 606,
+        "bytes": 806,
+        "tokens": 229
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 3127,
+            "bytes": 3327,
+            "tokens": 1336
+          },
+          "coldInput": {
+            "chars": 903,
+            "bytes": 1103,
+            "tokens": 316
+          },
+          "warmTotal": {
+            "chars": 3733,
+            "bytes": 4133,
+            "tokens": 1565
+          },
+          "coldTotal": {
+            "chars": 4030,
+            "bytes": 4430,
+            "tokens": 1652
+          },
+          "decodeSvgMs": 0.0338,
+          "encodeOnceMs": 0.0278
+        },
+        "tuples": {
+          "output": {
+            "chars": 1198,
+            "bytes": 1398,
+            "tokens": 755
+          },
+          "coldInput": {
+            "chars": 966,
+            "bytes": 1166,
+            "tokens": 334
+          },
+          "warmTotal": {
+            "chars": 1804,
+            "bytes": 2204,
+            "tokens": 984
+          },
+          "coldTotal": {
+            "chars": 2164,
+            "bytes": 2564,
+            "tokens": 1089
+          },
+          "decodeSvgMs": 0.0253,
+          "encodeOnceMs": 0.0419
+        },
+        "repeat": {
+          "output": {
+            "chars": 971,
+            "bytes": 1171,
+            "tokens": 604
+          },
+          "coldInput": {
+            "chars": 1118,
+            "bytes": 1318,
+            "tokens": 375
+          },
+          "warmTotal": {
+            "chars": 1577,
+            "bytes": 1977,
+            "tokens": 833
+          },
+          "coldTotal": {
+            "chars": 2089,
+            "bytes": 2489,
+            "tokens": 979
+          },
+          "decodeSvgMs": 0.0276,
+          "encodeOnceMs": 0.7093
+        },
+        "fold": {
+          "output": {
+            "chars": 248,
+            "bytes": 448,
+            "tokens": 160
+          },
+          "coldInput": {
+            "chars": 1833,
+            "bytes": 2033,
+            "tokens": 569
+          },
+          "warmTotal": {
+            "chars": 854,
+            "bytes": 1254,
+            "tokens": 389
+          },
+          "coldTotal": {
+            "chars": 2081,
+            "bytes": 2481,
+            "tokens": 729
+          },
+          "decodeSvgMs": 0.3518,
+          "encodeOnceMs": 0.0014
+        },
+        "tags": {
+          "output": {
+            "chars": 379,
+            "bytes": 579,
+            "tokens": 197
+          },
+          "coldInput": {
+            "chars": 1767,
+            "bytes": 1967,
+            "tokens": 535
+          },
+          "warmTotal": {
+            "chars": 985,
+            "bytes": 1385,
+            "tokens": 426
+          },
+          "coldTotal": {
+            "chars": 2146,
+            "bytes": 2546,
+            "tokens": 732
+          },
+          "decodeSvgMs": 0.1959,
+          "encodeOnceMs": 0.1209
+        },
+        "bound": {
+          "output": {
+            "chars": 216,
+            "bytes": 400,
+            "tokens": 138
+          },
+          "coldInput": {
+            "chars": 1906,
+            "bytes": 2106,
+            "tokens": 585
+          },
+          "warmTotal": {
+            "chars": 822,
+            "bytes": 1206,
+            "tokens": 367
+          },
+          "coldTotal": {
+            "chars": 2122,
+            "bytes": 2506,
+            "tokens": 723
+          },
+          "decodeSvgMs": 0.3323,
+          "encodeOnceMs": 0.0809
+        },
+        "template": {
+          "output": {
+            "chars": 214,
+            "bytes": 414,
+            "tokens": 144
+          },
+          "coldInput": {
+            "chars": 2635,
+            "bytes": 2835,
+            "tokens": 1105
+          },
+          "warmTotal": {
+            "chars": 820,
+            "bytes": 1220,
+            "tokens": 373
+          },
+          "coldTotal": {
+            "chars": 2849,
+            "bytes": 3249,
+            "tokens": 1249
+          },
+          "decodeSvgMs": 0.2372,
+          "encodeOnceMs": 0.1718
+        },
+        "templateBound": {
+          "output": {
+            "chars": 180,
+            "bytes": 364,
+            "tokens": 122
+          },
+          "coldInput": {
+            "chars": 2670,
+            "bytes": 2870,
+            "tokens": 1113
+          },
+          "warmTotal": {
+            "chars": 786,
+            "bytes": 1170,
+            "tokens": 351
+          },
+          "coldTotal": {
+            "chars": 2850,
+            "bytes": 3234,
+            "tokens": 1235
+          },
+          "decodeSvgMs": 0.1821,
+          "encodeOnceMs": 0.1225
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 15,
+          "matched": 15,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 33,
+          "passed": 33,
+          "failures": []
+        },
+        "quality": {
+          "texts": 15,
+          "shapes": 13,
+          "minPt": 12.67,
+          "minContrast": 5.07,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 28283,
+        "exportMs": 0.2261
+      }
+    },
+    {
+      "id": "H01",
+      "input": {
+        "chars": 881,
+        "bytes": 882,
+        "tokens": 197
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 4436,
+            "bytes": 4437,
+            "tokens": 1763
+          },
+          "coldInput": {
+            "chars": 1178,
+            "bytes": 1179,
+            "tokens": 284
+          },
+          "warmTotal": {
+            "chars": 5317,
+            "bytes": 5319,
+            "tokens": 1960
+          },
+          "coldTotal": {
+            "chars": 5614,
+            "bytes": 5616,
+            "tokens": 2047
+          },
+          "decodeSvgMs": 0.0453,
+          "encodeOnceMs": 0.0403
+        },
+        "tuples": {
+          "output": {
+            "chars": 1836,
+            "bytes": 1837,
+            "tokens": 966
+          },
+          "coldInput": {
+            "chars": 1241,
+            "bytes": 1242,
+            "tokens": 302
+          },
+          "warmTotal": {
+            "chars": 2717,
+            "bytes": 2719,
+            "tokens": 1163
+          },
+          "coldTotal": {
+            "chars": 3077,
+            "bytes": 3079,
+            "tokens": 1268
+          },
+          "decodeSvgMs": 0.0342,
+          "encodeOnceMs": 0.0436
+        },
+        "repeat": {
+          "output": {
+            "chars": 1097,
+            "bytes": 1098,
+            "tokens": 487
+          },
+          "coldInput": {
+            "chars": 1393,
+            "bytes": 1394,
+            "tokens": 343
+          },
+          "warmTotal": {
+            "chars": 1978,
+            "bytes": 1980,
+            "tokens": 684
+          },
+          "coldTotal": {
+            "chars": 2490,
+            "bytes": 2492,
+            "tokens": 830
+          },
+          "decodeSvgMs": 0.053,
+          "encodeOnceMs": 4.2963
+        },
+        "fold": {
+          "output": {
+            "chars": 518,
+            "bytes": 519,
+            "tokens": 127
+          },
+          "coldInput": {
+            "chars": 2108,
+            "bytes": 2109,
+            "tokens": 537
+          },
+          "warmTotal": {
+            "chars": 1399,
+            "bytes": 1401,
+            "tokens": 324
+          },
+          "coldTotal": {
+            "chars": 2626,
+            "bytes": 2628,
+            "tokens": 664
+          },
+          "decodeSvgMs": 0.1762,
+          "encodeOnceMs": 0.0028
+        },
+        "tags": {
+          "output": {
+            "chars": 678,
+            "bytes": 679,
+            "tokens": 173
+          },
+          "coldInput": {
+            "chars": 2042,
+            "bytes": 2043,
+            "tokens": 503
+          },
+          "warmTotal": {
+            "chars": 1559,
+            "bytes": 1561,
+            "tokens": 370
+          },
+          "coldTotal": {
+            "chars": 2720,
+            "bytes": 2722,
+            "tokens": 676
+          },
+          "decodeSvgMs": 0.1716,
+          "encodeOnceMs": 0.123
+        },
+        "bound": {
+          "output": {
+            "chars": 226,
+            "bytes": 227,
+            "tokens": 49
+          },
+          "coldInput": {
+            "chars": 2181,
+            "bytes": 2182,
+            "tokens": 553
+          },
+          "warmTotal": {
+            "chars": 1107,
+            "bytes": 1109,
+            "tokens": 246
+          },
+          "coldTotal": {
+            "chars": 2407,
+            "bytes": 2409,
+            "tokens": 602
+          },
+          "decodeSvgMs": 0.1647,
+          "encodeOnceMs": 0.0647
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 19,
+          "matched": 19,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 59,
+          "passed": 59,
+          "failures": []
+        },
+        "quality": {
+          "texts": 19,
+          "shapes": 20,
+          "minPt": 12.67,
+          "minContrast": 5.49,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 34099,
+        "exportMs": 0.3034
+      },
+      "different": {
+        "engine": "vega-lite",
+        "output": {
+          "chars": 1138,
+          "bytes": 1139,
+          "tokens": 301
+        },
+        "coldInput": {
+          "chars": 1036,
+          "bytes": 1037,
+          "tokens": 226
+        },
+        "warmTotal": {
+          "chars": 2019,
+          "bytes": 2021,
+          "tokens": 498
+        },
+        "coldTotal": {
+          "chars": 2174,
+          "bytes": 2176,
+          "tokens": 527
+        },
+        "decodeSvgMs": 6.8973,
+        "observer": {
+          "expected": 19,
+          "matched": 19,
+          "missing": [],
+          "additionalLabels": 0,
+          "links": {
+            "expected": 8,
+            "matched": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "H02",
+      "input": {
+        "chars": 653,
+        "bytes": 653,
+        "tokens": 175
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 4292,
+            "bytes": 4292,
+            "tokens": 1798
+          },
+          "coldInput": {
+            "chars": 950,
+            "bytes": 950,
+            "tokens": 262
+          },
+          "warmTotal": {
+            "chars": 4945,
+            "bytes": 4945,
+            "tokens": 1973
+          },
+          "coldTotal": {
+            "chars": 5242,
+            "bytes": 5242,
+            "tokens": 2060
+          },
+          "decodeSvgMs": 0.0493,
+          "encodeOnceMs": 0.0443
+        },
+        "tuples": {
+          "output": {
+            "chars": 1708,
+            "bytes": 1708,
+            "tokens": 976
+          },
+          "coldInput": {
+            "chars": 1013,
+            "bytes": 1013,
+            "tokens": 280
+          },
+          "warmTotal": {
+            "chars": 2361,
+            "bytes": 2361,
+            "tokens": 1151
+          },
+          "coldTotal": {
+            "chars": 2721,
+            "bytes": 2721,
+            "tokens": 1256
+          },
+          "decodeSvgMs": 0.037,
+          "encodeOnceMs": 0.1486
+        },
+        "repeat": {
+          "output": {
+            "chars": 1380,
+            "bytes": 1380,
+            "tokens": 744
+          },
+          "coldInput": {
+            "chars": 1165,
+            "bytes": 1165,
+            "tokens": 321
+          },
+          "warmTotal": {
+            "chars": 2033,
+            "bytes": 2033,
+            "tokens": 919
+          },
+          "coldTotal": {
+            "chars": 2545,
+            "bytes": 2545,
+            "tokens": 1065
+          },
+          "decodeSvgMs": 0.0428,
+          "encodeOnceMs": 2.8255
+        },
+        "fold": {
+          "output": {
+            "chars": 277,
+            "bytes": 277,
+            "tokens": 86
+          },
+          "coldInput": {
+            "chars": 1880,
+            "bytes": 1880,
+            "tokens": 515
+          },
+          "warmTotal": {
+            "chars": 930,
+            "bytes": 930,
+            "tokens": 261
+          },
+          "coldTotal": {
+            "chars": 2157,
+            "bytes": 2157,
+            "tokens": 601
+          },
+          "decodeSvgMs": 0.1814,
+          "encodeOnceMs": 0.0028
+        },
+        "tags": {
+          "output": {
+            "chars": 359,
+            "bytes": 359,
+            "tokens": 109
+          },
+          "coldInput": {
+            "chars": 1814,
+            "bytes": 1814,
+            "tokens": 481
+          },
+          "warmTotal": {
+            "chars": 1012,
+            "bytes": 1012,
+            "tokens": 284
+          },
+          "coldTotal": {
+            "chars": 2173,
+            "bytes": 2173,
+            "tokens": 590
+          },
+          "decodeSvgMs": 0.2788,
+          "encodeOnceMs": 0.1475
+        },
+        "bound": {
+          "output": {
+            "chars": 199,
+            "bytes": 199,
+            "tokens": 56
+          },
+          "coldInput": {
+            "chars": 1953,
+            "bytes": 1953,
+            "tokens": 531
+          },
+          "warmTotal": {
+            "chars": 852,
+            "bytes": 852,
+            "tokens": 231
+          },
+          "coldTotal": {
+            "chars": 2152,
+            "bytes": 2152,
+            "tokens": 587
+          },
+          "decodeSvgMs": 0.1184,
+          "encodeOnceMs": 0.0637
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 17,
+          "matched": 17,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 60,
+          "passed": 60,
+          "failures": []
+        },
+        "quality": {
+          "texts": 17,
+          "shapes": 25,
+          "minPt": 12.67,
+          "minContrast": 5.79,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 35607,
+        "exportMs": 0.2738
+      },
+      "different": {
+        "engine": "vega-lite",
+        "output": {
+          "chars": 940,
+          "bytes": 940,
+          "tokens": 289
+        },
+        "coldInput": {
+          "chars": 808,
+          "bytes": 808,
+          "tokens": 204
+        },
+        "warmTotal": {
+          "chars": 1593,
+          "bytes": 1593,
+          "tokens": 464
+        },
+        "coldTotal": {
+          "chars": 1748,
+          "bytes": 1748,
+          "tokens": 493
+        },
+        "decodeSvgMs": 11.2115,
+        "observer": {
+          "expected": 17,
+          "matched": 17,
+          "missing": [],
+          "additionalLabels": 0,
+          "links": {
+            "expected": 7,
+            "matched": 7
+          }
+        }
+      }
+    },
+    {
+      "id": "H03",
+      "input": {
+        "chars": 725,
+        "bytes": 727,
+        "tokens": 217
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 5774,
+            "bytes": 5784,
+            "tokens": 2359
+          },
+          "coldInput": {
+            "chars": 1022,
+            "bytes": 1024,
+            "tokens": 304
+          },
+          "warmTotal": {
+            "chars": 6499,
+            "bytes": 6511,
+            "tokens": 2576
+          },
+          "coldTotal": {
+            "chars": 6796,
+            "bytes": 6808,
+            "tokens": 2663
+          },
+          "decodeSvgMs": 0.0646,
+          "encodeOnceMs": 0.0493
+        },
+        "tuples": {
+          "output": {
+            "chars": 2236,
+            "bytes": 2246,
+            "tokens": 1341
+          },
+          "coldInput": {
+            "chars": 1085,
+            "bytes": 1087,
+            "tokens": 322
+          },
+          "warmTotal": {
+            "chars": 2961,
+            "bytes": 2973,
+            "tokens": 1558
+          },
+          "coldTotal": {
+            "chars": 3321,
+            "bytes": 3333,
+            "tokens": 1663
+          },
+          "decodeSvgMs": 0.0527,
+          "encodeOnceMs": 0.0716
+        },
+        "repeat": {
+          "output": {
+            "chars": 1626,
+            "bytes": 1636,
+            "tokens": 891
+          },
+          "coldInput": {
+            "chars": 1237,
+            "bytes": 1239,
+            "tokens": 363
+          },
+          "warmTotal": {
+            "chars": 2351,
+            "bytes": 2363,
+            "tokens": 1108
+          },
+          "coldTotal": {
+            "chars": 2863,
+            "bytes": 2875,
+            "tokens": 1254
+          },
+          "decodeSvgMs": 0.054,
+          "encodeOnceMs": 3.7595
+        },
+        "fold": {
+          "output": {
+            "chars": 334,
+            "bytes": 336,
+            "tokens": 136
+          },
+          "coldInput": {
+            "chars": 1952,
+            "bytes": 1954,
+            "tokens": 557
+          },
+          "warmTotal": {
+            "chars": 1059,
+            "bytes": 1063,
+            "tokens": 353
+          },
+          "coldTotal": {
+            "chars": 2286,
+            "bytes": 2290,
+            "tokens": 693
+          },
+          "decodeSvgMs": 0.304,
+          "encodeOnceMs": 0.0022
+        },
+        "tags": {
+          "output": {
+            "chars": 422,
+            "bytes": 424,
+            "tokens": 160
+          },
+          "coldInput": {
+            "chars": 1886,
+            "bytes": 1888,
+            "tokens": 523
+          },
+          "warmTotal": {
+            "chars": 1147,
+            "bytes": 1151,
+            "tokens": 377
+          },
+          "coldTotal": {
+            "chars": 2308,
+            "bytes": 2312,
+            "tokens": 683
+          },
+          "decodeSvgMs": 0.4388,
+          "encodeOnceMs": 0.0763
+        },
+        "bound": {
+          "output": {
+            "chars": 224,
+            "bytes": 226,
+            "tokens": 65
+          },
+          "coldInput": {
+            "chars": 2025,
+            "bytes": 2027,
+            "tokens": 573
+          },
+          "warmTotal": {
+            "chars": 949,
+            "bytes": 953,
+            "tokens": 282
+          },
+          "coldTotal": {
+            "chars": 2249,
+            "bytes": 2253,
+            "tokens": 638
+          },
+          "decodeSvgMs": 0.3164,
+          "encodeOnceMs": 0.0774
+        },
+        "template": {
+          "output": {
+            "chars": 305,
+            "bytes": 307,
+            "tokens": 123
+          },
+          "coldInput": {
+            "chars": 2754,
+            "bytes": 2756,
+            "tokens": 1093
+          },
+          "warmTotal": {
+            "chars": 1030,
+            "bytes": 1034,
+            "tokens": 340
+          },
+          "coldTotal": {
+            "chars": 3059,
+            "bytes": 3063,
+            "tokens": 1216
+          },
+          "decodeSvgMs": 0.2454,
+          "encodeOnceMs": 0.0759
+        },
+        "templateBound": {
+          "output": {
+            "chars": 193,
+            "bytes": 195,
+            "tokens": 52
+          },
+          "coldInput": {
+            "chars": 2789,
+            "bytes": 2791,
+            "tokens": 1101
+          },
+          "warmTotal": {
+            "chars": 918,
+            "bytes": 922,
+            "tokens": 269
+          },
+          "coldTotal": {
+            "chars": 2982,
+            "bytes": 2986,
+            "tokens": 1153
+          },
+          "decodeSvgMs": 0.2571,
+          "encodeOnceMs": 0.0567
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 23,
+          "matched": 23,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 72,
+          "passed": 72,
+          "failures": []
+        },
+        "quality": {
+          "texts": 23,
+          "shapes": 33,
+          "minPt": 12.67,
+          "minContrast": 6.4,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 44139,
+        "exportMs": 0.3544
+      },
+      "different": {
+        "engine": "vega-lite",
+        "output": {
+          "chars": 1173,
+          "bytes": 1175,
+          "tokens": 386
+        },
+        "coldInput": {
+          "chars": 880,
+          "bytes": 882,
+          "tokens": 246
+        },
+        "warmTotal": {
+          "chars": 1898,
+          "bytes": 1902,
+          "tokens": 603
+        },
+        "coldTotal": {
+          "chars": 2053,
+          "bytes": 2057,
+          "tokens": 632
+        },
+        "decodeSvgMs": 9.2193,
+        "observer": {
+          "expected": 23,
+          "matched": 23,
+          "missing": [],
+          "additionalLabels": 0,
+          "links": {
+            "expected": 10,
+            "matched": 10,
+            "gapSubpaths": 2
+          }
+        }
+      }
+    },
+    {
+      "id": "H04",
+      "input": {
+        "chars": 773,
+        "bytes": 774,
+        "tokens": 216
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 6991,
+            "bytes": 6992,
+            "tokens": 2868
+          },
+          "coldInput": {
+            "chars": 1070,
+            "bytes": 1071,
+            "tokens": 303
+          },
+          "warmTotal": {
+            "chars": 7764,
+            "bytes": 7766,
+            "tokens": 3084
+          },
+          "coldTotal": {
+            "chars": 8061,
+            "bytes": 8063,
+            "tokens": 3171
+          },
+          "decodeSvgMs": 0.1261,
+          "encodeOnceMs": 0.0678
+        },
+        "tuples": {
+          "output": {
+            "chars": 2661,
+            "bytes": 2662,
+            "tokens": 1557
+          },
+          "coldInput": {
+            "chars": 1133,
+            "bytes": 1134,
+            "tokens": 321
+          },
+          "warmTotal": {
+            "chars": 3434,
+            "bytes": 3436,
+            "tokens": 1773
+          },
+          "coldTotal": {
+            "chars": 3794,
+            "bytes": 3796,
+            "tokens": 1878
+          },
+          "decodeSvgMs": 0.1008,
+          "encodeOnceMs": 0.1084
+        },
+        "repeat": {
+          "output": {
+            "chars": 2006,
+            "bytes": 2007,
+            "tokens": 1083
+          },
+          "coldInput": {
+            "chars": 1285,
+            "bytes": 1286,
+            "tokens": 362
+          },
+          "warmTotal": {
+            "chars": 2779,
+            "bytes": 2781,
+            "tokens": 1299
+          },
+          "coldTotal": {
+            "chars": 3291,
+            "bytes": 3293,
+            "tokens": 1445
+          },
+          "decodeSvgMs": 0.1072,
+          "encodeOnceMs": 10.9132
+        },
+        "fold": {
+          "output": {
+            "chars": 380,
+            "bytes": 381,
+            "tokens": 141
+          },
+          "coldInput": {
+            "chars": 2000,
+            "bytes": 2001,
+            "tokens": 556
+          },
+          "warmTotal": {
+            "chars": 1153,
+            "bytes": 1155,
+            "tokens": 357
+          },
+          "coldTotal": {
+            "chars": 2380,
+            "bytes": 2382,
+            "tokens": 697
+          },
+          "decodeSvgMs": 0.3295,
+          "encodeOnceMs": 0.0032
+        },
+        "tags": {
+          "output": {
+            "chars": 524,
+            "bytes": 525,
+            "tokens": 185
+          },
+          "coldInput": {
+            "chars": 1934,
+            "bytes": 1935,
+            "tokens": 522
+          },
+          "warmTotal": {
+            "chars": 1297,
+            "bytes": 1299,
+            "tokens": 401
+          },
+          "coldTotal": {
+            "chars": 2458,
+            "bytes": 2460,
+            "tokens": 707
+          },
+          "decodeSvgMs": 0.3475,
+          "encodeOnceMs": 0.0968
+        },
+        "bound": {
+          "output": {
+            "chars": 265,
+            "bytes": 266,
+            "tokens": 73
+          },
+          "coldInput": {
+            "chars": 2073,
+            "bytes": 2074,
+            "tokens": 572
+          },
+          "warmTotal": {
+            "chars": 1038,
+            "bytes": 1040,
+            "tokens": 289
+          },
+          "coldTotal": {
+            "chars": 2338,
+            "bytes": 2340,
+            "tokens": 645
+          },
+          "decodeSvgMs": 0.3227,
+          "encodeOnceMs": 0.0683
+        },
+        "template": {
+          "output": {
+            "chars": 367,
+            "bytes": 368,
+            "tokens": 132
+          },
+          "coldInput": {
+            "chars": 2802,
+            "bytes": 2803,
+            "tokens": 1092
+          },
+          "warmTotal": {
+            "chars": 1140,
+            "bytes": 1142,
+            "tokens": 348
+          },
+          "coldTotal": {
+            "chars": 3169,
+            "bytes": 3171,
+            "tokens": 1224
+          },
+          "decodeSvgMs": 0.3449,
+          "encodeOnceMs": 0.0967
+        },
+        "templateBound": {
+          "output": {
+            "chars": 238,
+            "bytes": 239,
+            "tokens": 64
+          },
+          "coldInput": {
+            "chars": 2837,
+            "bytes": 2838,
+            "tokens": 1100
+          },
+          "warmTotal": {
+            "chars": 1011,
+            "bytes": 1013,
+            "tokens": 280
+          },
+          "coldTotal": {
+            "chars": 3075,
+            "bytes": 3077,
+            "tokens": 1164
+          },
+          "decodeSvgMs": 0.3543,
+          "encodeOnceMs": 0.1028
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 28,
+          "matched": 28,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 52,
+          "passed": 52,
+          "failures": []
+        },
+        "quality": {
+          "texts": 28,
+          "shapes": 40,
+          "minPt": 12.67,
+          "minContrast": 8.6,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 54583,
+        "exportMs": 0.6161
+      },
+      "different": {
+        "engine": "vega-lite",
+        "output": {
+          "chars": 1793,
+          "bytes": 1794,
+          "tokens": 580
+        },
+        "coldInput": {
+          "chars": 928,
+          "bytes": 929,
+          "tokens": 245
+        },
+        "warmTotal": {
+          "chars": 2566,
+          "bytes": 2568,
+          "tokens": 796
+        },
+        "coldTotal": {
+          "chars": 2721,
+          "bytes": 2723,
+          "tokens": 825
+        },
+        "decodeSvgMs": 13.2896,
+        "observer": {
+          "expected": 28,
+          "matched": 28,
+          "missing": [],
+          "additionalLabels": 0,
+          "links": {
+            "expected": 18,
+            "matched": 18
+          }
+        }
+      }
+    },
+    {
+      "id": "H05",
+      "input": {
+        "chars": 635,
+        "bytes": 636,
+        "tokens": 158
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 3413,
+            "bytes": 3414,
+            "tokens": 1447
+          },
+          "coldInput": {
+            "chars": 932,
+            "bytes": 933,
+            "tokens": 245
+          },
+          "warmTotal": {
+            "chars": 4048,
+            "bytes": 4050,
+            "tokens": 1605
+          },
+          "coldTotal": {
+            "chars": 4345,
+            "bytes": 4347,
+            "tokens": 1692
+          },
+          "decodeSvgMs": 0.0418,
+          "encodeOnceMs": 0.0613
+        },
+        "tuples": {
+          "output": {
+            "chars": 1647,
+            "bytes": 1648,
+            "tokens": 924
+          },
+          "coldInput": {
+            "chars": 995,
+            "bytes": 996,
+            "tokens": 263
+          },
+          "warmTotal": {
+            "chars": 2282,
+            "bytes": 2284,
+            "tokens": 1082
+          },
+          "coldTotal": {
+            "chars": 2642,
+            "bytes": 2644,
+            "tokens": 1187
+          },
+          "decodeSvgMs": 0.0338,
+          "encodeOnceMs": 0.0302
+        },
+        "repeat": {
+          "output": {
+            "chars": 1366,
+            "bytes": 1367,
+            "tokens": 727
+          },
+          "coldInput": {
+            "chars": 1147,
+            "bytes": 1148,
+            "tokens": 304
+          },
+          "warmTotal": {
+            "chars": 2001,
+            "bytes": 2003,
+            "tokens": 885
+          },
+          "coldTotal": {
+            "chars": 2513,
+            "bytes": 2515,
+            "tokens": 1031
+          },
+          "decodeSvgMs": 0.0359,
+          "encodeOnceMs": 1.2684
+        },
+        "fold": {
+          "output": {
+            "chars": 267,
+            "bytes": 268,
+            "tokens": 69
+          },
+          "coldInput": {
+            "chars": 1862,
+            "bytes": 1863,
+            "tokens": 498
+          },
+          "warmTotal": {
+            "chars": 902,
+            "bytes": 904,
+            "tokens": 227
+          },
+          "coldTotal": {
+            "chars": 2129,
+            "bytes": 2131,
+            "tokens": 567
+          },
+          "decodeSvgMs": 0.1372,
+          "encodeOnceMs": 0.0015
+        },
+        "tags": {
+          "output": {
+            "chars": 341,
+            "bytes": 342,
+            "tokens": 88
+          },
+          "coldInput": {
+            "chars": 1796,
+            "bytes": 1797,
+            "tokens": 464
+          },
+          "warmTotal": {
+            "chars": 976,
+            "bytes": 978,
+            "tokens": 246
+          },
+          "coldTotal": {
+            "chars": 2137,
+            "bytes": 2139,
+            "tokens": 552
+          },
+          "decodeSvgMs": 0.1615,
+          "encodeOnceMs": 0.0543
+        },
+        "bound": {
+          "output": {
+            "chars": 185,
+            "bytes": 186,
+            "tokens": 49
+          },
+          "coldInput": {
+            "chars": 1935,
+            "bytes": 1936,
+            "tokens": 514
+          },
+          "warmTotal": {
+            "chars": 820,
+            "bytes": 822,
+            "tokens": 207
+          },
+          "coldTotal": {
+            "chars": 2120,
+            "bytes": 2122,
+            "tokens": 563
+          },
+          "decodeSvgMs": 0.1414,
+          "encodeOnceMs": 0.0334
+        },
+        "template": {
+          "output": {
+            "chars": 254,
+            "bytes": 255,
+            "tokens": 62
+          },
+          "coldInput": {
+            "chars": 2664,
+            "bytes": 2665,
+            "tokens": 1034
+          },
+          "warmTotal": {
+            "chars": 889,
+            "bytes": 891,
+            "tokens": 220
+          },
+          "coldTotal": {
+            "chars": 2918,
+            "bytes": 2920,
+            "tokens": 1096
+          },
+          "decodeSvgMs": 0.2529,
+          "encodeOnceMs": 0.0524
+        },
+        "templateBound": {
+          "output": {
+            "chars": 170,
+            "bytes": 171,
+            "tokens": 42
+          },
+          "coldInput": {
+            "chars": 2699,
+            "bytes": 2700,
+            "tokens": 1042
+          },
+          "warmTotal": {
+            "chars": 805,
+            "bytes": 807,
+            "tokens": 200
+          },
+          "coldTotal": {
+            "chars": 2869,
+            "bytes": 2871,
+            "tokens": 1084
+          },
+          "decodeSvgMs": 0.1451,
+          "encodeOnceMs": 0.0537
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 10,
+          "matched": 10,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 19,
+          "passed": 19,
+          "failures": []
+        },
+        "quality": {
+          "texts": 10,
+          "shapes": 22,
+          "minPt": 12.67,
+          "minContrast": 5.7,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 29244,
+        "exportMs": 0.2952
+      },
+      "different": {
+        "engine": "dot",
+        "output": {
+          "chars": 330,
+          "bytes": 331,
+          "tokens": 107
+        },
+        "coldInput": {
+          "chars": 754,
+          "bytes": 755,
+          "tokens": 182
+        },
+        "warmTotal": {
+          "chars": 965,
+          "bytes": 967,
+          "tokens": 265
+        },
+        "coldTotal": {
+          "chars": 1084,
+          "bytes": 1086,
+          "tokens": 289
+        },
+        "decodeSvgMs": 41.043,
+        "observer": {
+          "expected": 10,
+          "matched": 10,
+          "missing": [],
+          "additionalLabels": 0,
+          "links": {
+            "expected": 6,
+            "matched": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "H06",
+      "input": {
+        "chars": 697,
+        "bytes": 698,
+        "tokens": 178
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 3884,
+            "bytes": 3885,
+            "tokens": 1658
+          },
+          "coldInput": {
+            "chars": 994,
+            "bytes": 995,
+            "tokens": 265
+          },
+          "warmTotal": {
+            "chars": 4581,
+            "bytes": 4583,
+            "tokens": 1836
+          },
+          "coldTotal": {
+            "chars": 4878,
+            "bytes": 4880,
+            "tokens": 1923
+          },
+          "decodeSvgMs": 0.06,
+          "encodeOnceMs": 0.0419
+        },
+        "tuples": {
+          "output": {
+            "chars": 1938,
+            "bytes": 1939,
+            "tokens": 1095
+          },
+          "coldInput": {
+            "chars": 1057,
+            "bytes": 1058,
+            "tokens": 283
+          },
+          "warmTotal": {
+            "chars": 2635,
+            "bytes": 2637,
+            "tokens": 1273
+          },
+          "coldTotal": {
+            "chars": 2995,
+            "bytes": 2997,
+            "tokens": 1378
+          },
+          "decodeSvgMs": 0.0399,
+          "encodeOnceMs": 0.0371
+        },
+        "repeat": {
+          "output": {
+            "chars": 1768,
+            "bytes": 1769,
+            "tokens": 956
+          },
+          "coldInput": {
+            "chars": 1209,
+            "bytes": 1210,
+            "tokens": 324
+          },
+          "warmTotal": {
+            "chars": 2465,
+            "bytes": 2467,
+            "tokens": 1134
+          },
+          "coldTotal": {
+            "chars": 2977,
+            "bytes": 2979,
+            "tokens": 1280
+          },
+          "decodeSvgMs": 0.0412,
+          "encodeOnceMs": 1.6813
+        },
+        "fold": {
+          "output": {
+            "chars": 291,
+            "bytes": 292,
+            "tokens": 77
+          },
+          "coldInput": {
+            "chars": 1924,
+            "bytes": 1925,
+            "tokens": 518
+          },
+          "warmTotal": {
+            "chars": 988,
+            "bytes": 990,
+            "tokens": 255
+          },
+          "coldTotal": {
+            "chars": 2215,
+            "bytes": 2217,
+            "tokens": 595
+          },
+          "decodeSvgMs": 0.2054,
+          "encodeOnceMs": 0.0016
+        },
+        "tags": {
+          "output": {
+            "chars": 363,
+            "bytes": 364,
+            "tokens": 98
+          },
+          "coldInput": {
+            "chars": 1858,
+            "bytes": 1859,
+            "tokens": 484
+          },
+          "warmTotal": {
+            "chars": 1060,
+            "bytes": 1062,
+            "tokens": 276
+          },
+          "coldTotal": {
+            "chars": 2221,
+            "bytes": 2223,
+            "tokens": 582
+          },
+          "decodeSvgMs": 0.2881,
+          "encodeOnceMs": 0.2279
+        },
+        "bound": {
+          "output": {
+            "chars": 186,
+            "bytes": 187,
+            "tokens": 49
+          },
+          "coldInput": {
+            "chars": 1997,
+            "bytes": 1998,
+            "tokens": 534
+          },
+          "warmTotal": {
+            "chars": 883,
+            "bytes": 885,
+            "tokens": 227
+          },
+          "coldTotal": {
+            "chars": 2183,
+            "bytes": 2185,
+            "tokens": 583
+          },
+          "decodeSvgMs": 0.1615,
+          "encodeOnceMs": 0.0645
+        },
+        "template": {
+          "output": {
+            "chars": 288,
+            "bytes": 289,
+            "tokens": 75
+          },
+          "coldInput": {
+            "chars": 2726,
+            "bytes": 2727,
+            "tokens": 1054
+          },
+          "warmTotal": {
+            "chars": 985,
+            "bytes": 987,
+            "tokens": 253
+          },
+          "coldTotal": {
+            "chars": 3014,
+            "bytes": 3016,
+            "tokens": 1129
+          },
+          "decodeSvgMs": 0.162,
+          "encodeOnceMs": 0.1122
+        },
+        "templateBound": {
+          "output": {
+            "chars": 181,
+            "bytes": 182,
+            "tokens": 47
+          },
+          "coldInput": {
+            "chars": 2761,
+            "bytes": 2762,
+            "tokens": 1062
+          },
+          "warmTotal": {
+            "chars": 878,
+            "bytes": 880,
+            "tokens": 225
+          },
+          "coldTotal": {
+            "chars": 2942,
+            "bytes": 2944,
+            "tokens": 1109
+          },
+          "decodeSvgMs": 0.1871,
+          "encodeOnceMs": 0.105
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 10,
+          "matched": 10,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 21,
+          "passed": 21,
+          "failures": []
+        },
+        "quality": {
+          "texts": 10,
+          "shapes": 27,
+          "minPt": 12.67,
+          "minContrast": 8.84,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 32541,
+        "exportMs": 0.7406
+      },
+      "different": {
+        "engine": "dot",
+        "output": {
+          "chars": 372,
+          "bytes": 373,
+          "tokens": 127
+        },
+        "coldInput": {
+          "chars": 816,
+          "bytes": 817,
+          "tokens": 202
+        },
+        "warmTotal": {
+          "chars": 1069,
+          "bytes": 1071,
+          "tokens": 305
+        },
+        "coldTotal": {
+          "chars": 1188,
+          "bytes": 1190,
+          "tokens": 329
+        },
+        "decodeSvgMs": 27.2551,
+        "observer": {
+          "expected": 10,
+          "matched": 10,
+          "missing": [],
+          "additionalLabels": 0,
+          "links": {
+            "expected": 8,
+            "matched": 8
+          }
+        }
+      }
+    },
+    {
+      "id": "H07",
+      "input": {
+        "chars": 869,
+        "bytes": 870,
+        "tokens": 268
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 13361,
+            "bytes": 13362,
+            "tokens": 5509
+          },
+          "coldInput": {
+            "chars": 1166,
+            "bytes": 1167,
+            "tokens": 355
+          },
+          "warmTotal": {
+            "chars": 14230,
+            "bytes": 14232,
+            "tokens": 5777
+          },
+          "coldTotal": {
+            "chars": 14527,
+            "bytes": 14529,
+            "tokens": 5864
+          },
+          "decodeSvgMs": 0.1529,
+          "encodeOnceMs": 0.0874
+        },
+        "tuples": {
+          "output": {
+            "chars": 5383,
+            "bytes": 5384,
+            "tokens": 3152
+          },
+          "coldInput": {
+            "chars": 1229,
+            "bytes": 1230,
+            "tokens": 373
+          },
+          "warmTotal": {
+            "chars": 6252,
+            "bytes": 6254,
+            "tokens": 3420
+          },
+          "coldTotal": {
+            "chars": 6612,
+            "bytes": 6614,
+            "tokens": 3525
+          },
+          "decodeSvgMs": 0.1181,
+          "encodeOnceMs": 0.0828
+        },
+        "repeat": {
+          "output": {
+            "chars": 2461,
+            "bytes": 2462,
+            "tokens": 1345
+          },
+          "coldInput": {
+            "chars": 1381,
+            "bytes": 1382,
+            "tokens": 414
+          },
+          "warmTotal": {
+            "chars": 3330,
+            "bytes": 3332,
+            "tokens": 1613
+          },
+          "coldTotal": {
+            "chars": 3842,
+            "bytes": 3844,
+            "tokens": 1759
+          },
+          "decodeSvgMs": 0.1124,
+          "encodeOnceMs": 11.9804
+        },
+        "fold": {
+          "output": {
+            "chars": 403,
+            "bytes": 404,
+            "tokens": 174
+          },
+          "coldInput": {
+            "chars": 2096,
+            "bytes": 2097,
+            "tokens": 608
+          },
+          "warmTotal": {
+            "chars": 1272,
+            "bytes": 1274,
+            "tokens": 442
+          },
+          "coldTotal": {
+            "chars": 2499,
+            "bytes": 2501,
+            "tokens": 782
+          },
+          "decodeSvgMs": 0.589,
+          "encodeOnceMs": 0.0028
+        },
+        "tags": {
+          "output": {
+            "chars": 477,
+            "bytes": 478,
+            "tokens": 193
+          },
+          "coldInput": {
+            "chars": 2030,
+            "bytes": 2031,
+            "tokens": 574
+          },
+          "warmTotal": {
+            "chars": 1346,
+            "bytes": 1348,
+            "tokens": 461
+          },
+          "coldTotal": {
+            "chars": 2507,
+            "bytes": 2509,
+            "tokens": 767
+          },
+          "decodeSvgMs": 0.5967,
+          "encodeOnceMs": 0.3712
+        },
+        "bound": {
+          "output": {
+            "chars": 183,
+            "bytes": 184,
+            "tokens": 46
+          },
+          "coldInput": {
+            "chars": 2169,
+            "bytes": 2170,
+            "tokens": 624
+          },
+          "warmTotal": {
+            "chars": 1052,
+            "bytes": 1054,
+            "tokens": 314
+          },
+          "coldTotal": {
+            "chars": 2352,
+            "bytes": 2354,
+            "tokens": 670
+          },
+          "decodeSvgMs": 0.6251,
+          "encodeOnceMs": 0.0677
+        },
+        "template": {
+          "output": {
+            "chars": 387,
+            "bytes": 388,
+            "tokens": 168
+          },
+          "coldInput": {
+            "chars": 2898,
+            "bytes": 2899,
+            "tokens": 1144
+          },
+          "warmTotal": {
+            "chars": 1256,
+            "bytes": 1258,
+            "tokens": 436
+          },
+          "coldTotal": {
+            "chars": 3285,
+            "bytes": 3287,
+            "tokens": 1312
+          },
+          "decodeSvgMs": 0.866,
+          "encodeOnceMs": 0.1439
+        },
+        "templateBound": {
+          "output": {
+            "chars": 165,
+            "bytes": 166,
+            "tokens": 40
+          },
+          "coldInput": {
+            "chars": 2933,
+            "bytes": 2934,
+            "tokens": 1152
+          },
+          "warmTotal": {
+            "chars": 1034,
+            "bytes": 1036,
+            "tokens": 308
+          },
+          "coldTotal": {
+            "chars": 3098,
+            "bytes": 3100,
+            "tokens": 1192
+          },
+          "decodeSvgMs": 0.6966,
+          "encodeOnceMs": 0.1442
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 66,
+          "matched": 66,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 126,
+          "passed": 126,
+          "failures": []
+        },
+        "quality": {
+          "texts": 66,
+          "shapes": 51,
+          "minPt": 12.67,
+          "minContrast": 4.74,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 85347,
+        "exportMs": 0.7118
+      },
+      "different": {
+        "engine": "vega-lite",
+        "output": {
+          "chars": 2069,
+          "bytes": 2070,
+          "tokens": 822
+        },
+        "coldInput": {
+          "chars": 1024,
+          "bytes": 1025,
+          "tokens": 297
+        },
+        "warmTotal": {
+          "chars": 2938,
+          "bytes": 2940,
+          "tokens": 1090
+        },
+        "coldTotal": {
+          "chars": 3093,
+          "bytes": 3095,
+          "tokens": 1119
+        },
+        "decodeSvgMs": 6.9748,
+        "observer": {
+          "expected": 66,
+          "matched": 66,
+          "missing": [],
+          "additionalLabels": 0,
+          "links": {
+            "expected": 48,
+            "matched": 48
+          }
+        }
+      }
+    },
+    {
+      "id": "H08",
+      "input": {
+        "chars": 892,
+        "bytes": 893,
+        "tokens": 262
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 8236,
+            "bytes": 8237,
+            "tokens": 3381
+          },
+          "coldInput": {
+            "chars": 1189,
+            "bytes": 1190,
+            "tokens": 349
+          },
+          "warmTotal": {
+            "chars": 9128,
+            "bytes": 9130,
+            "tokens": 3643
+          },
+          "coldTotal": {
+            "chars": 9425,
+            "bytes": 9427,
+            "tokens": 3730
+          },
+          "decodeSvgMs": 0.0939,
+          "encodeOnceMs": 0.0615
+        },
+        "tuples": {
+          "output": {
+            "chars": 3189,
+            "bytes": 3190,
+            "tokens": 1901
+          },
+          "coldInput": {
+            "chars": 1252,
+            "bytes": 1253,
+            "tokens": 367
+          },
+          "warmTotal": {
+            "chars": 4081,
+            "bytes": 4083,
+            "tokens": 2163
+          },
+          "coldTotal": {
+            "chars": 4441,
+            "bytes": 4443,
+            "tokens": 2268
+          },
+          "decodeSvgMs": 0.0722,
+          "encodeOnceMs": 0.0759
+        },
+        "repeat": {
+          "output": {
+            "chars": 1971,
+            "bytes": 1972,
+            "tokens": 1051
+          },
+          "coldInput": {
+            "chars": 1404,
+            "bytes": 1405,
+            "tokens": 408
+          },
+          "warmTotal": {
+            "chars": 2863,
+            "bytes": 2865,
+            "tokens": 1313
+          },
+          "coldTotal": {
+            "chars": 3375,
+            "bytes": 3377,
+            "tokens": 1459
+          },
+          "decodeSvgMs": 0.1327,
+          "encodeOnceMs": 21.5965
+        },
+        "fold": {
+          "output": {
+            "chars": 459,
+            "bytes": 460,
+            "tokens": 165
+          },
+          "coldInput": {
+            "chars": 2119,
+            "bytes": 2120,
+            "tokens": 602
+          },
+          "warmTotal": {
+            "chars": 1351,
+            "bytes": 1353,
+            "tokens": 427
+          },
+          "coldTotal": {
+            "chars": 2578,
+            "bytes": 2580,
+            "tokens": 767
+          },
+          "decodeSvgMs": 0.2917,
+          "encodeOnceMs": 0.0031
+        },
+        "tags": {
+          "output": {
+            "chars": 609,
+            "bytes": 610,
+            "tokens": 210
+          },
+          "coldInput": {
+            "chars": 2053,
+            "bytes": 2054,
+            "tokens": 568
+          },
+          "warmTotal": {
+            "chars": 1501,
+            "bytes": 1503,
+            "tokens": 472
+          },
+          "coldTotal": {
+            "chars": 2662,
+            "bytes": 2664,
+            "tokens": 778
+          },
+          "decodeSvgMs": 0.3514,
+          "encodeOnceMs": 0.2074
+        },
+        "bound": {
+          "output": {
+            "chars": 352,
+            "bytes": 353,
+            "tokens": 102
+          },
+          "coldInput": {
+            "chars": 2192,
+            "bytes": 2193,
+            "tokens": 618
+          },
+          "warmTotal": {
+            "chars": 1244,
+            "bytes": 1246,
+            "tokens": 364
+          },
+          "coldTotal": {
+            "chars": 2544,
+            "bytes": 2546,
+            "tokens": 720
+          },
+          "decodeSvgMs": 0.4739,
+          "encodeOnceMs": 0.1182
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 31,
+          "matched": 31,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 73,
+          "passed": 73,
+          "failures": []
+        },
+        "quality": {
+          "texts": 31,
+          "shapes": 50,
+          "minPt": 12.67,
+          "minContrast": 6.43,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 59792,
+        "exportMs": 0.5021
+      }
+    },
+    {
+      "id": "H09",
+      "input": {
+        "chars": 536,
+        "bytes": 537,
+        "tokens": 122
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 2062,
+            "bytes": 2063,
+            "tokens": 872
+          },
+          "coldInput": {
+            "chars": 833,
+            "bytes": 834,
+            "tokens": 209
+          },
+          "warmTotal": {
+            "chars": 2598,
+            "bytes": 2600,
+            "tokens": 994
+          },
+          "coldTotal": {
+            "chars": 2895,
+            "bytes": 2897,
+            "tokens": 1081
+          },
+          "decodeSvgMs": 0.022,
+          "encodeOnceMs": 0.0612
+        },
+        "tuples": {
+          "output": {
+            "chars": 1141,
+            "bytes": 1142,
+            "tokens": 623
+          },
+          "coldInput": {
+            "chars": 896,
+            "bytes": 897,
+            "tokens": 227
+          },
+          "warmTotal": {
+            "chars": 1677,
+            "bytes": 1679,
+            "tokens": 745
+          },
+          "coldTotal": {
+            "chars": 2037,
+            "bytes": 2039,
+            "tokens": 850
+          },
+          "decodeSvgMs": 0.0184,
+          "encodeOnceMs": 0.0319
+        },
+        "repeat": {
+          "output": {
+            "chars": 1139,
+            "bytes": 1140,
+            "tokens": 613
+          },
+          "coldInput": {
+            "chars": 1048,
+            "bytes": 1049,
+            "tokens": 268
+          },
+          "warmTotal": {
+            "chars": 1675,
+            "bytes": 1677,
+            "tokens": 735
+          },
+          "coldTotal": {
+            "chars": 2187,
+            "bytes": 2189,
+            "tokens": 881
+          },
+          "decodeSvgMs": 0.0322,
+          "encodeOnceMs": 0.1431
+        },
+        "fold": {
+          "output": {
+            "chars": 794,
+            "bytes": 795,
+            "tokens": 323
+          },
+          "coldInput": {
+            "chars": 1763,
+            "bytes": 1764,
+            "tokens": 462
+          },
+          "warmTotal": {
+            "chars": 1330,
+            "bytes": 1332,
+            "tokens": 445
+          },
+          "coldTotal": {
+            "chars": 2557,
+            "bytes": 2559,
+            "tokens": 785
+          },
+          "decodeSvgMs": 0.1999,
+          "encodeOnceMs": 0.0019
+        },
+        "tags": {
+          "output": {
+            "chars": 1281,
+            "bytes": 1282,
+            "tokens": 462
+          },
+          "coldInput": {
+            "chars": 1697,
+            "bytes": 1698,
+            "tokens": 428
+          },
+          "warmTotal": {
+            "chars": 1817,
+            "bytes": 1819,
+            "tokens": 584
+          },
+          "coldTotal": {
+            "chars": 2978,
+            "bytes": 2980,
+            "tokens": 890
+          },
+          "decodeSvgMs": 0.1319,
+          "encodeOnceMs": 0.151
+        },
+        "bound": {
+          "output": {
+            "chars": 794,
+            "bytes": 795,
+            "tokens": 323
+          },
+          "coldInput": {
+            "chars": 1836,
+            "bytes": 1837,
+            "tokens": 478
+          },
+          "warmTotal": {
+            "chars": 1330,
+            "bytes": 1332,
+            "tokens": 445
+          },
+          "coldTotal": {
+            "chars": 2630,
+            "bytes": 2632,
+            "tokens": 801
+          },
+          "decodeSvgMs": 0.1038,
+          "encodeOnceMs": 0.0929
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 6,
+          "matched": 6,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 5,
+          "passed": 5,
+          "failures": []
+        },
+        "quality": {
+          "texts": 6,
+          "shapes": 10,
+          "minPt": 12.67,
+          "minContrast": 5.7,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 21411,
+        "exportMs": 0.2221
+      }
+    },
+    {
+      "id": "H10",
+      "input": {
+        "chars": 600,
+        "bytes": 753,
+        "tokens": 208
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 4001,
+            "bytes": 4154,
+            "tokens": 1680
+          },
+          "coldInput": {
+            "chars": 897,
+            "bytes": 1050,
+            "tokens": 295
+          },
+          "warmTotal": {
+            "chars": 4601,
+            "bytes": 4907,
+            "tokens": 1888
+          },
+          "coldTotal": {
+            "chars": 4898,
+            "bytes": 5204,
+            "tokens": 1975
+          },
+          "decodeSvgMs": 0.0444,
+          "encodeOnceMs": 0.0485
+        },
+        "tuples": {
+          "output": {
+            "chars": 1526,
+            "bytes": 1679,
+            "tokens": 934
+          },
+          "coldInput": {
+            "chars": 960,
+            "bytes": 1113,
+            "tokens": 313
+          },
+          "warmTotal": {
+            "chars": 2126,
+            "bytes": 2432,
+            "tokens": 1142
+          },
+          "coldTotal": {
+            "chars": 2486,
+            "bytes": 2792,
+            "tokens": 1247
+          },
+          "decodeSvgMs": 0.0335,
+          "encodeOnceMs": 0.0543
+        },
+        "repeat": {
+          "output": {
+            "chars": 1140,
+            "bytes": 1293,
+            "tokens": 684
+          },
+          "coldInput": {
+            "chars": 1112,
+            "bytes": 1265,
+            "tokens": 354
+          },
+          "warmTotal": {
+            "chars": 1740,
+            "bytes": 2046,
+            "tokens": 892
+          },
+          "coldTotal": {
+            "chars": 2252,
+            "bytes": 2558,
+            "tokens": 1038
+          },
+          "decodeSvgMs": 0.0544,
+          "encodeOnceMs": 1.633
+        },
+        "fold": {
+          "output": {
+            "chars": 265,
+            "bytes": 414,
+            "tokens": 146
+          },
+          "coldInput": {
+            "chars": 1827,
+            "bytes": 1980,
+            "tokens": 548
+          },
+          "warmTotal": {
+            "chars": 865,
+            "bytes": 1167,
+            "tokens": 354
+          },
+          "coldTotal": {
+            "chars": 2092,
+            "bytes": 2394,
+            "tokens": 694
+          },
+          "decodeSvgMs": 0.359,
+          "encodeOnceMs": 0.0028
+        },
+        "tags": {
+          "output": {
+            "chars": 424,
+            "bytes": 573,
+            "tokens": 191
+          },
+          "coldInput": {
+            "chars": 1761,
+            "bytes": 1914,
+            "tokens": 514
+          },
+          "warmTotal": {
+            "chars": 1024,
+            "bytes": 1326,
+            "tokens": 399
+          },
+          "coldTotal": {
+            "chars": 2185,
+            "bytes": 2487,
+            "tokens": 705
+          },
+          "decodeSvgMs": 0.3295,
+          "encodeOnceMs": 0.1905
+        },
+        "bound": {
+          "output": {
+            "chars": 216,
+            "bytes": 341,
+            "tokens": 114
+          },
+          "coldInput": {
+            "chars": 1900,
+            "bytes": 2053,
+            "tokens": 564
+          },
+          "warmTotal": {
+            "chars": 816,
+            "bytes": 1094,
+            "tokens": 322
+          },
+          "coldTotal": {
+            "chars": 2116,
+            "bytes": 2394,
+            "tokens": 678
+          },
+          "decodeSvgMs": 0.3221,
+          "encodeOnceMs": 0.6922
+        },
+        "template": {
+          "output": {
+            "chars": 205,
+            "bytes": 354,
+            "tokens": 125
+          },
+          "coldInput": {
+            "chars": 2629,
+            "bytes": 2782,
+            "tokens": 1084
+          },
+          "warmTotal": {
+            "chars": 805,
+            "bytes": 1107,
+            "tokens": 333
+          },
+          "coldTotal": {
+            "chars": 2834,
+            "bytes": 3136,
+            "tokens": 1209
+          },
+          "decodeSvgMs": 0.4114,
+          "encodeOnceMs": 0.2266
+        },
+        "templateBound": {
+          "output": {
+            "chars": 154,
+            "bytes": 279,
+            "tokens": 93
+          },
+          "coldInput": {
+            "chars": 2664,
+            "bytes": 2817,
+            "tokens": 1092
+          },
+          "warmTotal": {
+            "chars": 754,
+            "bytes": 1032,
+            "tokens": 301
+          },
+          "coldTotal": {
+            "chars": 2818,
+            "bytes": 3096,
+            "tokens": 1185
+          },
+          "decodeSvgMs": 0.4408,
+          "encodeOnceMs": 0.1848
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 19,
+          "matched": 19,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 47,
+          "passed": 47,
+          "failures": []
+        },
+        "quality": {
+          "texts": 19,
+          "shapes": 18,
+          "minPt": 12.67,
+          "minContrast": 5.49,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 33363,
+        "exportMs": 0.2741
+      }
+    },
+    {
+      "id": "H11",
+      "input": {
+        "chars": 947,
+        "bytes": 948,
+        "tokens": 214
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 4728,
+            "bytes": 4729,
+            "tokens": 1791
+          },
+          "coldInput": {
+            "chars": 1244,
+            "bytes": 1245,
+            "tokens": 301
+          },
+          "warmTotal": {
+            "chars": 5675,
+            "bytes": 5677,
+            "tokens": 2005
+          },
+          "coldTotal": {
+            "chars": 5972,
+            "bytes": 5974,
+            "tokens": 2092
+          },
+          "decodeSvgMs": 0.0937,
+          "encodeOnceMs": 0.0568
+        },
+        "tuples": {
+          "output": {
+            "chars": 1896,
+            "bytes": 1897,
+            "tokens": 989
+          },
+          "coldInput": {
+            "chars": 1307,
+            "bytes": 1308,
+            "tokens": 319
+          },
+          "warmTotal": {
+            "chars": 2843,
+            "bytes": 2845,
+            "tokens": 1203
+          },
+          "coldTotal": {
+            "chars": 3203,
+            "bytes": 3205,
+            "tokens": 1308
+          },
+          "decodeSvgMs": 0.0737,
+          "encodeOnceMs": 0.1067
+        },
+        "repeat": {
+          "output": {
+            "chars": 1500,
+            "bytes": 1501,
+            "tokens": 690
+          },
+          "coldInput": {
+            "chars": 1459,
+            "bytes": 1460,
+            "tokens": 360
+          },
+          "warmTotal": {
+            "chars": 2447,
+            "bytes": 2449,
+            "tokens": 904
+          },
+          "coldTotal": {
+            "chars": 2959,
+            "bytes": 2961,
+            "tokens": 1050
+          },
+          "decodeSvgMs": 0.11,
+          "encodeOnceMs": 5.3597
+        },
+        "fold": {
+          "output": {
+            "chars": 579,
+            "bytes": 580,
+            "tokens": 144
+          },
+          "coldInput": {
+            "chars": 2174,
+            "bytes": 2175,
+            "tokens": 554
+          },
+          "warmTotal": {
+            "chars": 1526,
+            "bytes": 1528,
+            "tokens": 358
+          },
+          "coldTotal": {
+            "chars": 2753,
+            "bytes": 2755,
+            "tokens": 698
+          },
+          "decodeSvgMs": 0.3415,
+          "encodeOnceMs": 0.0034
+        },
+        "tags": {
+          "output": {
+            "chars": 833,
+            "bytes": 834,
+            "tokens": 224
+          },
+          "coldInput": {
+            "chars": 2108,
+            "bytes": 2109,
+            "tokens": 520
+          },
+          "warmTotal": {
+            "chars": 1780,
+            "bytes": 1782,
+            "tokens": 438
+          },
+          "coldTotal": {
+            "chars": 2941,
+            "bytes": 2943,
+            "tokens": 744
+          },
+          "decodeSvgMs": 0.375,
+          "encodeOnceMs": 0.1465
+        },
+        "bound": {
+          "output": {
+            "chars": 213,
+            "bytes": 214,
+            "tokens": 50
+          },
+          "coldInput": {
+            "chars": 2247,
+            "bytes": 2248,
+            "tokens": 570
+          },
+          "warmTotal": {
+            "chars": 1160,
+            "bytes": 1162,
+            "tokens": 264
+          },
+          "coldTotal": {
+            "chars": 2460,
+            "bytes": 2462,
+            "tokens": 620
+          },
+          "decodeSvgMs": 0.3718,
+          "encodeOnceMs": 0.0993
+        },
+        "template": {
+          "output": {
+            "chars": 602,
+            "bytes": 603,
+            "tokens": 138
+          },
+          "coldInput": {
+            "chars": 2976,
+            "bytes": 2977,
+            "tokens": 1090
+          },
+          "warmTotal": {
+            "chars": 1549,
+            "bytes": 1551,
+            "tokens": 352
+          },
+          "coldTotal": {
+            "chars": 3578,
+            "bytes": 3580,
+            "tokens": 1228
+          },
+          "decodeSvgMs": 0.3649,
+          "encodeOnceMs": 0.2015
+        },
+        "templateBound": {
+          "output": {
+            "chars": 198,
+            "bytes": 199,
+            "tokens": 43
+          },
+          "coldInput": {
+            "chars": 3011,
+            "bytes": 3012,
+            "tokens": 1098
+          },
+          "warmTotal": {
+            "chars": 1145,
+            "bytes": 1147,
+            "tokens": 257
+          },
+          "coldTotal": {
+            "chars": 3209,
+            "bytes": 3211,
+            "tokens": 1141
+          },
+          "decodeSvgMs": 0.3277,
+          "encodeOnceMs": 0.1415
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 21,
+          "matched": 21,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 23,
+          "passed": 23,
+          "failures": []
+        },
+        "quality": {
+          "texts": 21,
+          "shapes": 20,
+          "minPt": 12.67,
+          "minContrast": 6.4,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 38440,
+        "exportMs": 0.3984
+      },
+      "different": {
+        "engine": "dot",
+        "output": {
+          "chars": 665,
+          "bytes": 666,
+          "tokens": 167
+        },
+        "coldInput": {
+          "chars": 1066,
+          "bytes": 1067,
+          "tokens": 238
+        },
+        "warmTotal": {
+          "chars": 1612,
+          "bytes": 1614,
+          "tokens": 381
+        },
+        "coldTotal": {
+          "chars": 1731,
+          "bytes": 1733,
+          "tokens": 405
+        },
+        "decodeSvgMs": 24.8901,
+        "observer": {
+          "expected": 21,
+          "matched": 21,
+          "missing": [],
+          "additionalLabels": 0,
+          "links": {
+            "expected": 5,
+            "matched": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "H12",
+      "input": {
+        "chars": 910,
+        "bytes": 911,
+        "tokens": 267
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 9007,
+            "bytes": 9008,
+            "tokens": 3653
+          },
+          "coldInput": {
+            "chars": 1207,
+            "bytes": 1208,
+            "tokens": 354
+          },
+          "warmTotal": {
+            "chars": 9917,
+            "bytes": 9919,
+            "tokens": 3920
+          },
+          "coldTotal": {
+            "chars": 10214,
+            "bytes": 10216,
+            "tokens": 4007
+          },
+          "decodeSvgMs": 0.1521,
+          "encodeOnceMs": 0.0759
+        },
+        "tuples": {
+          "output": {
+            "chars": 3456,
+            "bytes": 3457,
+            "tokens": 2026
+          },
+          "coldInput": {
+            "chars": 1270,
+            "bytes": 1271,
+            "tokens": 372
+          },
+          "warmTotal": {
+            "chars": 4366,
+            "bytes": 4368,
+            "tokens": 2293
+          },
+          "coldTotal": {
+            "chars": 4726,
+            "bytes": 4728,
+            "tokens": 2398
+          },
+          "decodeSvgMs": 0.347,
+          "encodeOnceMs": 0.2562
+        },
+        "repeat": {
+          "output": {
+            "chars": 2401,
+            "bytes": 2402,
+            "tokens": 1305
+          },
+          "coldInput": {
+            "chars": 1422,
+            "bytes": 1423,
+            "tokens": 413
+          },
+          "warmTotal": {
+            "chars": 3311,
+            "bytes": 3313,
+            "tokens": 1572
+          },
+          "coldTotal": {
+            "chars": 3823,
+            "bytes": 3825,
+            "tokens": 1718
+          },
+          "decodeSvgMs": 0.1602,
+          "encodeOnceMs": 7.9899
+        },
+        "fold": {
+          "output": {
+            "chars": 498,
+            "bytes": 499,
+            "tokens": 181
+          },
+          "coldInput": {
+            "chars": 2137,
+            "bytes": 2138,
+            "tokens": 607
+          },
+          "warmTotal": {
+            "chars": 1408,
+            "bytes": 1410,
+            "tokens": 448
+          },
+          "coldTotal": {
+            "chars": 2635,
+            "bytes": 2637,
+            "tokens": 788
+          },
+          "decodeSvgMs": 0.5211,
+          "encodeOnceMs": 0.0037
+        },
+        "tags": {
+          "output": {
+            "chars": 698,
+            "bytes": 699,
+            "tokens": 237
+          },
+          "coldInput": {
+            "chars": 2071,
+            "bytes": 2072,
+            "tokens": 573
+          },
+          "warmTotal": {
+            "chars": 1608,
+            "bytes": 1610,
+            "tokens": 504
+          },
+          "coldTotal": {
+            "chars": 2769,
+            "bytes": 2771,
+            "tokens": 810
+          },
+          "decodeSvgMs": 0.5426,
+          "encodeOnceMs": 0.189
+        },
+        "bound": {
+          "output": {
+            "chars": 365,
+            "bytes": 366,
+            "tokens": 105
+          },
+          "coldInput": {
+            "chars": 2210,
+            "bytes": 2211,
+            "tokens": 623
+          },
+          "warmTotal": {
+            "chars": 1275,
+            "bytes": 1277,
+            "tokens": 372
+          },
+          "coldTotal": {
+            "chars": 2575,
+            "bytes": 2577,
+            "tokens": 728
+          },
+          "decodeSvgMs": 0.5286,
+          "encodeOnceMs": 0.1225
+        }
+      },
+      "check": {
+        "facts": {
+          "expected": 40,
+          "matched": 40,
+          "missing": [],
+          "extra": []
+        },
+        "relations": {
+          "tests": 91,
+          "passed": 91,
+          "failures": []
+        },
+        "quality": {
+          "texts": 40,
+          "shapes": 43,
+          "minPt": 12,
+          "minContrast": 4.89,
+          "collisions": 0,
+          "overflow": 0,
+          "problems": []
+        },
+        "pass": true
+      },
+      "pptx": {
+        "bytes": 63773,
+        "exportMs": 0.5237
+      }
+    },
+    {
+      "id": "R01",
+      "input": {
+        "chars": 1713,
+        "bytes": 1715,
+        "tokens": 649
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 1713,
+            "bytes": 1715,
+            "tokens": 649
+          },
+          "coldInput": {
+            "chars": 2010,
+            "bytes": 2012,
+            "tokens": 736
+          },
+          "warmTotal": {
+            "chars": 3426,
+            "bytes": 3430,
+            "tokens": 1298
+          },
+          "coldTotal": {
+            "chars": 3723,
+            "bytes": 3727,
+            "tokens": 1385
+          },
+          "decodeSvgMs": 0.0308,
+          "encodeOnceMs": 0.0298
+        },
+        "tuples": {
+          "output": {
+            "chars": 664,
+            "bytes": 666,
+            "tokens": 349
+          },
+          "coldInput": {
+            "chars": 2073,
+            "bytes": 2075,
+            "tokens": 754
+          },
+          "warmTotal": {
+            "chars": 2377,
+            "bytes": 2381,
+            "tokens": 998
+          },
+          "coldTotal": {
+            "chars": 2737,
+            "bytes": 2741,
+            "tokens": 1103
+          },
+          "decodeSvgMs": 0.0244,
+          "encodeOnceMs": 0.1283
+        },
+        "repeat": {
+          "output": {
+            "chars": 664,
+            "bytes": 666,
+            "tokens": 349
+          },
+          "coldInput": {
+            "chars": 2225,
+            "bytes": 2227,
+            "tokens": 795
+          },
+          "warmTotal": {
+            "chars": 2377,
+            "bytes": 2381,
+            "tokens": 998
+          },
+          "coldTotal": {
+            "chars": 2889,
+            "bytes": 2893,
+            "tokens": 1144
+          },
+          "decodeSvgMs": 0.0172,
+          "encodeOnceMs": 0.2057
+        },
+        "literal": {
+          "output": {
+            "chars": 868,
+            "bytes": 870,
+            "tokens": 375
+          },
+          "coldInput": {
+            "chars": 2940,
+            "bytes": 2942,
+            "tokens": 989
+          },
+          "warmTotal": {
+            "chars": 2581,
+            "bytes": 2585,
+            "tokens": 1024
+          },
+          "coldTotal": {
+            "chars": 3808,
+            "bytes": 3812,
+            "tokens": 1364
+          },
+          "decodeSvgMs": 0.1371,
+          "encodeOnceMs": 0.2976
+        },
+        "synthesis": {
+          "output": {
+            "chars": 868,
+            "bytes": 870,
+            "tokens": 375
+          },
+          "coldInput": {
+            "chars": 2940,
+            "bytes": 2942,
+            "tokens": 989
+          },
+          "warmTotal": {
+            "chars": 2581,
+            "bytes": 2585,
+            "tokens": 1024
+          },
+          "coldTotal": {
+            "chars": 3808,
+            "bytes": 3812,
+            "tokens": 1364
+          },
+          "decodeSvgMs": 0.2521,
+          "encodeOnceMs": 1.4854
+        }
+      },
+      "quality": {
+        "texts": 7,
+        "shapes": 10,
+        "minPt": 16,
+        "minContrast": 10.61,
+        "collisions": 0,
+        "overflow": 0,
+        "problems": []
+      }
+    },
+    {
+      "id": "R02",
+      "input": {
+        "chars": 2474,
+        "bytes": 2474,
+        "tokens": 984
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 2474,
+            "bytes": 2474,
+            "tokens": 984
+          },
+          "coldInput": {
+            "chars": 2771,
+            "bytes": 2771,
+            "tokens": 1071
+          },
+          "warmTotal": {
+            "chars": 4948,
+            "bytes": 4948,
+            "tokens": 1968
+          },
+          "coldTotal": {
+            "chars": 5245,
+            "bytes": 5245,
+            "tokens": 2055
+          },
+          "decodeSvgMs": 0.0268,
+          "encodeOnceMs": 0.0203
+        },
+        "tuples": {
+          "output": {
+            "chars": 1019,
+            "bytes": 1019,
+            "tokens": 558
+          },
+          "coldInput": {
+            "chars": 2834,
+            "bytes": 2834,
+            "tokens": 1089
+          },
+          "warmTotal": {
+            "chars": 3493,
+            "bytes": 3493,
+            "tokens": 1542
+          },
+          "coldTotal": {
+            "chars": 3853,
+            "bytes": 3853,
+            "tokens": 1647
+          },
+          "decodeSvgMs": 0.023,
+          "encodeOnceMs": 0.0304
+        },
+        "repeat": {
+          "output": {
+            "chars": 819,
+            "bytes": 819,
+            "tokens": 413
+          },
+          "coldInput": {
+            "chars": 2986,
+            "bytes": 2986,
+            "tokens": 1130
+          },
+          "warmTotal": {
+            "chars": 3293,
+            "bytes": 3293,
+            "tokens": 1397
+          },
+          "coldTotal": {
+            "chars": 3805,
+            "bytes": 3805,
+            "tokens": 1543
+          },
+          "decodeSvgMs": 0.0229,
+          "encodeOnceMs": 0.8375
+        },
+        "literal": {
+          "output": {
+            "chars": 1298,
+            "bytes": 1298,
+            "tokens": 588
+          },
+          "coldInput": {
+            "chars": 3701,
+            "bytes": 3701,
+            "tokens": 1324
+          },
+          "warmTotal": {
+            "chars": 3772,
+            "bytes": 3772,
+            "tokens": 1572
+          },
+          "coldTotal": {
+            "chars": 4999,
+            "bytes": 4999,
+            "tokens": 1912
+          },
+          "decodeSvgMs": 0.1998,
+          "encodeOnceMs": 0.2821
+        },
+        "synthesis": {
+          "output": {
+            "chars": 1298,
+            "bytes": 1298,
+            "tokens": 588
+          },
+          "coldInput": {
+            "chars": 3701,
+            "bytes": 3701,
+            "tokens": 1324
+          },
+          "warmTotal": {
+            "chars": 3772,
+            "bytes": 3772,
+            "tokens": 1572
+          },
+          "coldTotal": {
+            "chars": 4999,
+            "bytes": 4999,
+            "tokens": 1912
+          },
+          "decodeSvgMs": 0.1379,
+          "encodeOnceMs": 0.3427
+        }
+      },
+      "quality": {
+        "texts": 9,
+        "shapes": 16,
+        "minPt": 14.67,
+        "minContrast": 9.15,
+        "collisions": 0,
+        "overflow": 0,
+        "problems": []
+      }
+    },
+    {
+      "id": "R03",
+      "input": {
+        "chars": 9987,
+        "bytes": 9987,
+        "tokens": 4040
+      },
+      "exact": {
+        "objects": {
+          "output": {
+            "chars": 9987,
+            "bytes": 9987,
+            "tokens": 4040
+          },
+          "coldInput": {
+            "chars": 10284,
+            "bytes": 10284,
+            "tokens": 4127
+          },
+          "warmTotal": {
+            "chars": 19974,
+            "bytes": 19974,
+            "tokens": 8080
+          },
+          "coldTotal": {
+            "chars": 20271,
+            "bytes": 20271,
+            "tokens": 8167
+          },
+          "decodeSvgMs": 0.1033,
+          "encodeOnceMs": 0.0444
+        },
+        "tuples": {
+          "output": {
+            "chars": 5576,
+            "bytes": 5576,
+            "tokens": 2962
+          },
+          "coldInput": {
+            "chars": 10347,
+            "bytes": 10347,
+            "tokens": 4145
+          },
+          "warmTotal": {
+            "chars": 15563,
+            "bytes": 15563,
+            "tokens": 7002
+          },
+          "coldTotal": {
+            "chars": 15923,
+            "bytes": 15923,
+            "tokens": 7107
+          },
+          "decodeSvgMs": 0.102,
+          "encodeOnceMs": 0.0678
+        },
+        "repeat": {
+          "output": {
+            "chars": 964,
+            "bytes": 964,
+            "tokens": 450
+          },
+          "coldInput": {
+            "chars": 10499,
+            "bytes": 10499,
+            "tokens": 4186
+          },
+          "warmTotal": {
+            "chars": 10951,
+            "bytes": 10951,
+            "tokens": 4490
+          },
+          "coldTotal": {
+            "chars": 11463,
+            "bytes": 11463,
+            "tokens": 4636
+          },
+          "decodeSvgMs": 0.1651,
+          "encodeOnceMs": 1271.1368
+        },
+        "literal": {
+          "output": {
+            "chars": 6787,
+            "bytes": 6787,
+            "tokens": 3188
+          },
+          "coldInput": {
+            "chars": 11214,
+            "bytes": 11214,
+            "tokens": 4380
+          },
+          "warmTotal": {
+            "chars": 16774,
+            "bytes": 16774,
+            "tokens": 7228
+          },
+          "coldTotal": {
+            "chars": 18001,
+            "bytes": 18001,
+            "tokens": 7568
+          },
+          "decodeSvgMs": 1.3832,
+          "encodeOnceMs": 1.3725
+        },
+        "synthesis": {
+          "output": {
+            "chars": 863,
+            "bytes": 863,
+            "tokens": 358
+          },
+          "coldInput": {
+            "chars": 11214,
+            "bytes": 11214,
+            "tokens": 4380
+          },
+          "warmTotal": {
+            "chars": 10850,
+            "bytes": 10850,
+            "tokens": 4398
+          },
+          "coldTotal": {
+            "chars": 12077,
+            "bytes": 12077,
+            "tokens": 4738
+          },
+          "decodeSvgMs": 0.7366,
+          "encodeOnceMs": 5.9059
+        }
+      },
+      "quality": {
+        "texts": 3,
+        "shapes": 129,
+        "minPt": 13.33,
+        "minContrast": 9.89,
+        "collisions": 0,
+        "overflow": 0,
+        "problems": []
+      }
+    }
+  ]
+}

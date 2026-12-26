@@ -1,0 +1,3 @@
+@a "Old harbor maintenance yard" 89 | "Southwest transfer concourse" 81 | "University research precinct" 69 | "Northern wholesale market" 63 | "Stadium and convention center" 49 | "Hillside rehabilitation campus" 42 | "Uptown museum and arts district" 33 | "East river passenger terminal" 24
+page iris "REGIONAL SERVICE     /     EXTENDED LABELS" "Where longer evening queues persist after the regional service change" "Synthetic evening passenger queues  ·  Maximum observed headcount by location"
+  plot bar @a hot=1

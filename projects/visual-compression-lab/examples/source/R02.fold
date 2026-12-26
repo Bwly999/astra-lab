@@ -1,0 +1,27 @@
+canvas dusk
+  draw 1440 810
+    text 78 52 1180 66.12 57 left #FFFFFF "Listening stations on the north ridge" bold=yes
+    text 80 145 1090 25.52 22 left #B6C9D4 "SCHEMATIC   /   THE ORANGE LINK IS A DETOUR" bold=yes
+    poly #1D3651 54 567 227 383 460 421 727 266 960 354 1050 218 1375 365 1375 697 54 697
+    poly #2A4A5C 54 683 352 488 584 601 801 372 996 489 1222 347 1375 486 1375 697 54 697
+    wire #7DE7D8 7 122 579 348 442 545 494 814 314 1013 434 1297 320
+    wire #FFAC80 7 545 494 678 663 931 641 1013 434
+    oval 104 561 36 36 #F6FAFA
+    oval 113 570 18 18 #121D35
+    text 97 615 82 37.12 32 center #FFFFFF 01 bold=yes
+    oval 330 424 36 36 #F6FAFA
+    oval 339 433 18 18 #121D35
+    text 298 355 82 37.12 32 center #FFFFFF 02 bold=yes
+    oval 527 476 36 36 #F6FAFA
+    oval 536 485 18 18 #121D35
+    text 461 520 82 37.12 32 center #FFFFFF 03 bold=yes
+    oval 796 296 36 36 #F6FAFA
+    oval 805 305 18 18 #121D35
+    text 764 226 82 37.12 32 center #FFFFFF 04 bold=yes
+    oval 995 416 36 36 #F6FAFA
+    oval 1004 425 18 18 #121D35
+    text 1032 448 82 37.12 32 center #FFFFFF 05 bold=yes
+    oval 1279 302 36 36 #F6FAFA
+    oval 1288 311 18 18 #121D35
+    text 1235 230 82 37.12 32 center #FFFFFF 06 bold=yes
+    text 608 716 434 29 25 center #FFAC80 "Temporary relay" bold=yes

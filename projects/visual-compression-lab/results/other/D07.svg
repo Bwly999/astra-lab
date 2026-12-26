@@ -1,0 +1,59 @@
+<svg width="1129pt" height="114pt"
+ viewBox="0.00 0.00 1129.00 114.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 110)">
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-110 1125,-110 1125,4 -4,4"/>
+<text text-anchor="middle" x="560.5" y="-90.8" font-family="Times,serif" font-size="14.00">07 &#160;&#160;/ &#160;&#160;WORKSHOP &#160;&#160;&#160;&#160;• &#160;&#160;&#160;&#160;HANDOFFS</text>
+<text text-anchor="middle" x="560.5" y="-75.8" font-family="Times,serif" font-size="14.00">A second pair of eyes before assembly</text>
+<text text-anchor="middle" x="560.5" y="-60.8" font-family="Times,serif" font-size="14.00">Fictional assembly process &#160;· &#160;The review is the only stage that needs a second operator.</text>
+
+<g id="node1" class="node">
+<title>0</title>
+<polygon fill="none" stroke="black" points="252,-53 0,-53 0,0 252,0 252,-53"/>
+<text text-anchor="middle" x="126" y="-37.8" font-family="Times,serif" font-size="14.00">01</text>
+<text text-anchor="middle" x="126" y="-22.8" font-family="Times,serif" font-size="14.00">Prepare</text>
+<text text-anchor="middle" x="126" y="-7.8" font-family="Times,serif" font-size="14.00">Lay out the pieces in build order.</text>
+</g>
+
+<g id="node2" class="node">
+<title>1</title>
+<polygon fill="none" stroke="black" points="520,-53 288,-53 288,0 520,0 520,-53"/>
+<text text-anchor="middle" x="404" y="-37.8" font-family="Times,serif" font-size="14.00">02</text>
+<text text-anchor="middle" x="404" y="-22.8" font-family="Times,serif" font-size="14.00">Dry fit</text>
+<text text-anchor="middle" x="404" y="-7.8" font-family="Times,serif" font-size="14.00">Check that the joints sit flush.</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>0&#45;&gt;1</title>
+<path fill="none" stroke="black" d="M252.08,-26.5C260.5,-26.5 268.98,-26.5 277.4,-26.5"/>
+<polygon fill="black" stroke="black" points="277.63,-30 287.63,-26.5 277.63,-23 277.63,-30"/>
+</g>
+
+<g id="node3" class="node">
+<title>2</title>
+<polygon fill="gold" stroke="black" points="827,-53 556,-53 556,0 827,0 827,-53"/>
+<text text-anchor="middle" x="691.5" y="-37.8" font-family="Times,serif" font-size="14.00">03</text>
+<text text-anchor="middle" x="691.5" y="-22.8" font-family="Times,serif" font-size="14.00">Peer review</text>
+<text text-anchor="middle" x="691.5" y="-7.8" font-family="Times,serif" font-size="14.00">Ask a partner to inspect both faces.</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>1&#45;&gt;2</title>
+<path fill="none" stroke="black" d="M520.3,-26.5C528.55,-26.5 536.93,-26.5 545.32,-26.5"/>
+<polygon fill="black" stroke="black" points="545.55,-30 555.55,-26.5 545.55,-23 545.55,-30"/>
+</g>
+
+<g id="node4" class="node">
+<title>3</title>
+<polygon fill="none" stroke="black" points="1121,-53 863,-53 863,0 1121,0 1121,-53"/>
+<text text-anchor="middle" x="992" y="-37.8" font-family="Times,serif" font-size="14.00">04</text>
+<text text-anchor="middle" x="992" y="-22.8" font-family="Times,serif" font-size="14.00">Assemble</text>
+<text text-anchor="middle" x="992" y="-7.8" font-family="Times,serif" font-size="14.00">Fasten the parts and sign the log.</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>2&#45;&gt;3</title>
+<path fill="none" stroke="black" d="M827.34,-26.5C835.69,-26.5 844.1,-26.5 852.46,-26.5"/>
+<polygon fill="black" stroke="black" points="852.63,-30 862.63,-26.5 852.63,-23 852.63,-30"/>
+</g>
+</g>
+</svg>

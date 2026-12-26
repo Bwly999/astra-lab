@@ -1,0 +1,87 @@
+<svg width="1682pt" height="114pt"
+ viewBox="0.00 0.00 1682.00 114.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 110)">
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-110 1678,-110 1678,4 -4,4"/>
+<text text-anchor="middle" x="837" y="-90.8" font-family="Times,serif" font-size="14.00">CALENDAR &#160;&#160;&#160;&#160;/ &#160;&#160;&#160;&#160;RESIDENCY</text>
+<text text-anchor="middle" x="837" y="-75.8" font-family="Times,serif" font-size="14.00">Studio events are spaced unevenly through the year</text>
+<text text-anchor="middle" x="837" y="-60.8" font-family="Times,serif" font-size="14.00">Synthetic residency calendar &#160;· &#160;Positions encode sequence, independent of elapsed time.</text>
+
+<g id="node1" class="node">
+<title>0</title>
+<polygon fill="gold" stroke="black" points="259,-53 0,-53 0,0 259,0 259,-53"/>
+<text text-anchor="middle" x="129.5" y="-37.8" font-family="Times,serif" font-size="14.00">17 Feb</text>
+<text text-anchor="middle" x="129.5" y="-22.8" font-family="Times,serif" font-size="14.00">Team briefing</text>
+<text text-anchor="middle" x="129.5" y="-7.8" font-family="Times,serif" font-size="14.00">Explain the access arrangements.</text>
+</g>
+
+<g id="node2" class="node">
+<title>1</title>
+<polygon fill="none" stroke="black" points="573,-53 295,-53 295,0 573,0 573,-53"/>
+<text text-anchor="middle" x="434" y="-37.8" font-family="Times,serif" font-size="14.00">19 Mar</text>
+<text text-anchor="middle" x="434" y="-22.8" font-family="Times,serif" font-size="14.00">Site report</text>
+<text text-anchor="middle" x="434" y="-7.8" font-family="Times,serif" font-size="14.00">Add sketches and field observations.</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>0&#45;&gt;1</title>
+<path fill="none" stroke="black" d="M259.23,-26.5C267.57,-26.5 276.01,-26.5 284.44,-26.5"/>
+<polygon fill="black" stroke="black" points="284.71,-30 294.71,-26.5 284.71,-23 284.71,-30"/>
+</g>
+
+<g id="node3" class="node">
+<title>2</title>
+<polygon fill="none" stroke="black" points="854,-53 609,-53 609,0 854,0 854,-53"/>
+<text text-anchor="middle" x="731.5" y="-37.8" font-family="Times,serif" font-size="14.00">12 May</text>
+<text text-anchor="middle" x="731.5" y="-22.8" font-family="Times,serif" font-size="14.00">Public preview</text>
+<text text-anchor="middle" x="731.5" y="-7.8" font-family="Times,serif" font-size="14.00">Record comments from visitors.</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>1&#45;&gt;2</title>
+<path fill="none" stroke="black" d="M573.23,-26.5C581.67,-26.5 590.15,-26.5 598.56,-26.5"/>
+<polygon fill="black" stroke="black" points="598.77,-30 608.77,-26.5 598.77,-23 598.77,-30"/>
+</g>
+
+<g id="node4" class="node">
+<title>3</title>
+<polygon fill="none" stroke="black" points="1125,-53 890,-53 890,0 1125,0 1125,-53"/>
+<text text-anchor="middle" x="1007.5" y="-37.8" font-family="Times,serif" font-size="14.00">16 Aug</text>
+<text text-anchor="middle" x="1007.5" y="-22.8" font-family="Times,serif" font-size="14.00">Open studio</text>
+<text text-anchor="middle" x="1007.5" y="-7.8" font-family="Times,serif" font-size="14.00">Invite the other teams to visit.</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>2&#45;&gt;3</title>
+<path fill="none" stroke="black" d="M854.28,-26.5C862.8,-26.5 871.41,-26.5 879.96,-26.5"/>
+<polygon fill="black" stroke="black" points="879.97,-30 889.97,-26.5 879.97,-23 879.97,-30"/>
+</g>
+
+<g id="node5" class="node">
+<title>4</title>
+<polygon fill="none" stroke="black" points="1412,-53 1161,-53 1161,0 1412,0 1412,-53"/>
+<text text-anchor="middle" x="1286.5" y="-37.8" font-family="Times,serif" font-size="14.00">12 Sep</text>
+<text text-anchor="middle" x="1286.5" y="-22.8" font-family="Times,serif" font-size="14.00">Archive check</text>
+<text text-anchor="middle" x="1286.5" y="-7.8" font-family="Times,serif" font-size="14.00">Confirm names and permissions.</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>3&#45;&gt;4</title>
+<path fill="none" stroke="black" d="M1125.17,-26.5C1133.67,-26.5 1142.29,-26.5 1150.88,-26.5"/>
+<polygon fill="black" stroke="black" points="1150.95,-30 1160.95,-26.5 1150.95,-23 1150.95,-30"/>
+</g>
+
+<g id="node6" class="node">
+<title>5</title>
+<polygon fill="none" stroke="black" points="1674,-53 1448,-53 1448,0 1674,0 1674,-53"/>
+<text text-anchor="middle" x="1561" y="-37.8" font-family="Times,serif" font-size="14.00">18 Dec</text>
+<text text-anchor="middle" x="1561" y="-22.8" font-family="Times,serif" font-size="14.00">Vendor review</text>
+<text text-anchor="middle" x="1561" y="-7.8" font-family="Times,serif" font-size="14.00">Confirm the delivery window.</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>4&#45;&gt;5</title>
+<path fill="none" stroke="black" d="M1412.19,-26.5C1420.66,-26.5 1429.18,-26.5 1437.64,-26.5"/>
+<polygon fill="black" stroke="black" points="1437.91,-30 1447.91,-26.5 1437.91,-23 1437.91,-30"/>
+</g>
+</g>
+</svg>

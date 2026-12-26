@@ -1,0 +1,9 @@
+<data name="a" rows="&quot;Old Quay&quot; 18 | &quot;Hill Gate&quot; 14 | Harbor 11 | Market 8 | Foundry 6 | Orchard 4"/>
+<page theme="linen" section="01   /   TRANSIT     •     MORNING PEAK" title="The longest wait is at the quay" source="Simulated arrivals  ·  Median wait in minutes  ·  Six stops">
+  <row weights="8:5" gap="54">
+    <plot marks="bar" data="@a" hot="{a.imax.2}" unit=" min" caption="Wait by stop"/>
+    <panel tone="deep" pad="40">
+      <stat value="{a.span.2} min" label="from first to last" body="Start the next service trial at {a.argmax.2}, where riders wait the longest."/>
+    </panel>
+  </row>
+</page>

@@ -1,0 +1,685 @@
+{
+  "paper": "#F9F7F0",
+  "marks": [
+    {
+      "type": "rect",
+      "x": 72,
+      "y": 41,
+      "w": 32,
+      "h": 7,
+      "fill": "#006E67"
+    },
+    {
+      "type": "text",
+      "x": 118,
+      "y": 32.9,
+      "w": 1242,
+      "h": 23.2,
+      "value": "01   /   TRANSIT     •     MORNING PEAK",
+      "font": "sans",
+      "size": 20,
+      "bold": true,
+      "align": "left",
+      "fill": "#006E67"
+    },
+    {
+      "type": "text",
+      "x": 72,
+      "y": 76,
+      "w": 1296,
+      "h": 73.08,
+      "value": "The longest wait is at the quay",
+      "font": "serif",
+      "size": 63,
+      "bold": true,
+      "align": "left",
+      "fill": "#152C32"
+    },
+    {
+      "type": "line",
+      "xy": [
+        72,
+        176.08,
+        1368,
+        176.08
+      ],
+      "stroke": "#C2C6C2",
+      "width": 2
+    },
+    {
+      "type": "line",
+      "xy": [
+        72,
+        743,
+        1368,
+        743
+      ],
+      "stroke": "#C2C6C2",
+      "width": 1.5
+    },
+    {
+      "type": "text",
+      "x": 72,
+      "y": 760.98,
+      "w": 1296,
+      "h": 22.04,
+      "value": "Simulated arrivals  ·  Median wait in minutes  ·  Six stops",
+      "font": "sans",
+      "size": 19,
+      "bold": false,
+      "align": "left",
+      "fill": "#485D60"
+    },
+    {
+      "type": "text",
+      "x": 72,
+      "y": 213.74,
+      "w": 764.31,
+      "h": 26.68,
+      "value": "Wait by stop",
+      "font": "sans",
+      "size": 23,
+      "bold": true,
+      "align": "left",
+      "fill": "#152C32"
+    },
+    {
+      "type": "line",
+      "xy": [
+        72,
+        256.08,
+        836.31,
+        256.08
+      ],
+      "stroke": "#C2C6C2",
+      "width": 1.5
+    },
+    {
+      "type": "rect",
+      "x": 226.96,
+      "y": 287.82,
+      "w": 491.21,
+      "h": 36.01,
+      "fill": "#DFE9E2"
+    },
+    {
+      "type": "rect",
+      "x": 226.96,
+      "y": 287.82,
+      "w": 491.21,
+      "h": 36.01,
+      "fill": "#B64522"
+    },
+    {
+      "type": "text",
+      "x": 72,
+      "y": 289.58,
+      "w": 131.96,
+      "h": 32.48,
+      "value": "Old Quay",
+      "font": "sans",
+      "size": 28,
+      "bold": true,
+      "align": "left",
+      "fill": "#B64522"
+    },
+    {
+      "type": "text",
+      "x": 743.17,
+      "y": 289.58,
+      "w": 93.14,
+      "h": 32.48,
+      "value": "18 min",
+      "font": "sans",
+      "size": 28,
+      "bold": true,
+      "align": "right",
+      "fill": "#B64522"
+    },
+    {
+      "type": "rect",
+      "x": 226.96,
+      "y": 361.31,
+      "w": 491.21,
+      "h": 36.01,
+      "fill": "#DFE9E2"
+    },
+    {
+      "type": "rect",
+      "x": 226.96,
+      "y": 361.31,
+      "w": 382.05,
+      "h": 36.01,
+      "fill": "#006E67"
+    },
+    {
+      "type": "text",
+      "x": 72,
+      "y": 363.07,
+      "w": 131.96,
+      "h": 32.48,
+      "value": "Hill Gate",
+      "font": "sans",
+      "size": 28,
+      "bold": false,
+      "align": "left",
+      "fill": "#152C32"
+    },
+    {
+      "type": "text",
+      "x": 743.17,
+      "y": 363.07,
+      "w": 93.14,
+      "h": 32.48,
+      "value": "14 min",
+      "font": "sans",
+      "size": 28,
+      "bold": true,
+      "align": "right",
+      "fill": "#152C32"
+    },
+    {
+      "type": "rect",
+      "x": 226.96,
+      "y": 434.79,
+      "w": 491.21,
+      "h": 36.01,
+      "fill": "#DFE9E2"
+    },
+    {
+      "type": "rect",
+      "x": 226.96,
+      "y": 434.79,
+      "w": 300.18,
+      "h": 36.01,
+      "fill": "#006E67"
+    },
+    {
+      "type": "text",
+      "x": 72,
+      "y": 436.56,
+      "w": 131.96,
+      "h": 32.48,
+      "value": "Harbor",
+      "font": "sans",
+      "size": 28,
+      "bold": false,
+      "align": "left",
+      "fill": "#152C32"
+    },
+    {
+      "type": "text",
+      "x": 743.17,
+      "y": 436.56,
+      "w": 93.14,
+      "h": 32.48,
+      "value": "11 min",
+      "font": "sans",
+      "size": 28,
+      "bold": true,
+      "align": "right",
+      "fill": "#152C32"
+    },
+    {
+      "type": "rect",
+      "x": 226.96,
+      "y": 508.28,
+      "w": 491.21,
+      "h": 36.01,
+      "fill": "#DFE9E2"
+    },
+    {
+      "type": "rect",
+      "x": 226.96,
+      "y": 508.28,
+      "w": 218.32,
+      "h": 36.01,
+      "fill": "#006E67"
+    },
+    {
+      "type": "text",
+      "x": 72,
+      "y": 510.04,
+      "w": 131.96,
+      "h": 32.48,
+      "value": "Market",
+      "font": "sans",
+      "size": 28,
+      "bold": false,
+      "align": "left",
+      "fill": "#152C32"
+    },
+    {
+      "type": "text",
+      "x": 743.17,
+      "y": 510.04,
+      "w": 93.14,
+      "h": 32.48,
+      "value": "8 min",
+      "font": "sans",
+      "size": 28,
+      "bold": true,
+      "align": "right",
+      "fill": "#152C32"
+    },
+    {
+      "type": "rect",
+      "x": 226.96,
+      "y": 581.77,
+      "w": 491.21,
+      "h": 36.01,
+      "fill": "#DFE9E2"
+    },
+    {
+      "type": "rect",
+      "x": 226.96,
+      "y": 581.77,
+      "w": 163.74,
+      "h": 36.01,
+      "fill": "#006E67"
+    },
+    {
+      "type": "text",
+      "x": 72,
+      "y": 583.53,
+      "w": 131.96,
+      "h": 32.48,
+      "value": "Foundry",
+      "font": "sans",
+      "size": 28,
+      "bold": false,
+      "align": "left",
+      "fill": "#152C32"
+    },
+    {
+      "type": "text",
+      "x": 743.17,
+      "y": 583.53,
+      "w": 93.14,
+      "h": 32.48,
+      "value": "6 min",
+      "font": "sans",
+      "size": 28,
+      "bold": true,
+      "align": "right",
+      "fill": "#152C32"
+    },
+    {
+      "type": "rect",
+      "x": 226.96,
+      "y": 655.25,
+      "w": 491.21,
+      "h": 36.01,
+      "fill": "#DFE9E2"
+    },
+    {
+      "type": "rect",
+      "x": 226.96,
+      "y": 655.25,
+      "w": 109.16,
+      "h": 36.01,
+      "fill": "#006E67"
+    },
+    {
+      "type": "text",
+      "x": 72,
+      "y": 657.02,
+      "w": 131.96,
+      "h": 32.48,
+      "value": "Orchard",
+      "font": "sans",
+      "size": 28,
+      "bold": false,
+      "align": "left",
+      "fill": "#152C32"
+    },
+    {
+      "type": "text",
+      "x": 743.17,
+      "y": 657.02,
+      "w": 93.14,
+      "h": 32.48,
+      "value": "4 min",
+      "font": "sans",
+      "size": 28,
+      "bold": true,
+      "align": "right",
+      "fill": "#152C32"
+    },
+    {
+      "type": "line",
+      "xy": [
+        226.96,
+        269.08,
+        226.96,
+        710
+      ],
+      "stroke": "#152C32",
+      "width": 1.7
+    },
+    {
+      "type": "rect",
+      "x": 890.31,
+      "y": 211.08,
+      "w": 477.69,
+      "h": 498.92,
+      "fill": "#113F43"
+    },
+    {
+      "type": "text",
+      "x": 930.31,
+      "y": 291.82,
+      "w": 397.69,
+      "h": 151.96,
+      "value": "14 min",
+      "font": "serif",
+      "size": 131,
+      "bold": true,
+      "align": "left",
+      "fill": "#ADD1CE"
+    },
+    {
+      "type": "text",
+      "x": 930.31,
+      "y": 471.92,
+      "w": 397.69,
+      "h": 44.08,
+      "value": "from first to last",
+      "font": "sans",
+      "size": 38,
+      "bold": true,
+      "align": "left",
+      "fill": "#FFFDF8"
+    },
+    {
+      "type": "text",
+      "x": 930.31,
+      "y": 549.13,
+      "w": 397.69,
+      "h": 87,
+      "value": "Start the next service trial at Old\nQuay, where riders wait the\nlongest.",
+      "font": "sans",
+      "size": 25,
+      "bold": false,
+      "align": "left",
+      "fill": "#C6CFCD"
+    }
+  ],
+  "meta": [
+    {
+      "tag": "page",
+      "line": 2,
+      "role": "accent"
+    },
+    {
+      "tag": "page",
+      "line": 2,
+      "role": "section"
+    },
+    {
+      "tag": "page",
+      "line": 2,
+      "role": "title"
+    },
+    {
+      "tag": "page",
+      "line": 2,
+      "role": "rule"
+    },
+    {
+      "tag": "page",
+      "line": 2,
+      "role": "rule"
+    },
+    {
+      "tag": "page",
+      "line": 2,
+      "role": "footer"
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "caption"
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "divider"
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "rail",
+      "row": 0
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "bar",
+      "row": 0
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "category",
+      "row": 0
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "number",
+      "row": 0,
+      "col": 0
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "rail",
+      "row": 1
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "bar",
+      "row": 1
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "category",
+      "row": 1
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "number",
+      "row": 1,
+      "col": 0
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "rail",
+      "row": 2
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "bar",
+      "row": 2
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "category",
+      "row": 2
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "number",
+      "row": 2,
+      "col": 0
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "rail",
+      "row": 3
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "bar",
+      "row": 3
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "category",
+      "row": 3
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "number",
+      "row": 3,
+      "col": 0
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "rail",
+      "row": 4
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "bar",
+      "row": 4
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "category",
+      "row": 4
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "number",
+      "row": 4,
+      "col": 0
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "rail",
+      "row": 5
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "bar",
+      "row": 5
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "category",
+      "row": 5
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "number",
+      "row": 5,
+      "col": 0
+    },
+    {
+      "tag": "plot",
+      "line": 4,
+      "role": "baseline"
+    },
+    {
+      "tag": "panel",
+      "line": 5,
+      "role": "panel"
+    },
+    {
+      "tag": "stat",
+      "line": 6,
+      "role": "stat"
+    },
+    {
+      "tag": "stat",
+      "line": 6,
+      "role": "label"
+    },
+    {
+      "tag": "stat",
+      "line": 6,
+      "role": "note"
+    }
+  ],
+  "regions": [
+    {
+      "line": 4,
+      "tag": "plot",
+      "x": 72,
+      "y": 211.07999999999998,
+      "w": 764.3076923076923,
+      "h": 498.92,
+      "start": 6,
+      "end": 33
+    },
+    {
+      "line": 6,
+      "tag": "stat",
+      "x": 930.3076923076923,
+      "y": 251.07999999999998,
+      "w": 397.6923076923077,
+      "h": 418.92,
+      "start": 34,
+      "end": 37
+    },
+    {
+      "line": 5,
+      "tag": "panel",
+      "x": 890.3076923076923,
+      "y": 211.07999999999998,
+      "w": 477.6923076923077,
+      "h": 498.92,
+      "start": 33,
+      "end": 37
+    },
+    {
+      "line": 3,
+      "tag": "row",
+      "x": 72,
+      "y": 211.07999999999998,
+      "w": 1296,
+      "h": 498.92,
+      "start": 6,
+      "end": 37
+    }
+  ],
+  "issues": [],
+  "decisions": [
+    {
+      "line": 3,
+      "tag": "row",
+      "slack": [
+        [
+          454.31,
+          242.92
+        ],
+        [
+          197.69,
+          214.92
+        ]
+      ],
+      "deficit": 0
+    }
+  ]
+}

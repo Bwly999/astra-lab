@@ -1,0 +1,23 @@
+{
+  "pageCount": 31,
+  "nativeObjects": 1504,
+  "textChange": [
+    "Old Quay",
+    "New Quay"
+  ],
+  "polygonFill": [
+    "5436C4",
+    "DE6127"
+  ],
+  "polygonShiftPt": 4,
+  "narrativeUpdated": false,
+  "independentRender": {
+    "newLabelVisible": true,
+    "oldNarrativeVisible": true,
+    "polygonInteriorRGB": [
+      222,
+      97,
+      39
+    ]
+  }
+}

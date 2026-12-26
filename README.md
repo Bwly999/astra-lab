@@ -1,8 +1,8 @@
 # astra-lab
 
-九个可在本地运行的项目，包含三款离线游戏，以及调度优化、代码分析、区间推理、演示设计和创意作品评测实验。每个项目都提供源码、示例、测试与复现说明。
+十个可在本地运行的项目，包含三款离线游戏，以及调度优化、代码分析、区间推理、演示设计、图形编程和创意作品评测实验。每个项目都提供源码、示例、测试与复现说明。
 
-Nine local projects include three offline games and experiments in scheduling, code analysis, interval reasoning, presentation design and creative evaluation. Each project includes source, examples, tests and reproduction notes.
+Ten local projects include three offline games and experiments in scheduling, code analysis, interval reasoning, presentation design, graphics programming and creative evaluation. Each project includes source, examples, tests and reproduction notes.
 
 **[下载源码 ZIP](https://github.com/Bwly999/astra-lab/archive/refs/heads/main.zip) · [English guide](#english-guide)**
 
@@ -21,6 +21,7 @@ Nine local projects include three offline games and experiments in scheduling, c
 | [宇宙垃圾场拍卖会](projects/galactic-salvage/) | 找到旧货上的铭牌，选择修复或保留原状，在 14 天内攒够摊位费和声望。 | [经营游戏](projects/galactic-salvage/dist/Galactic-Salvage.html) |
 | [失落未来](projects/lost-tomorrow/) | 转动六件三维遗物，串起 18 个观察点的线索，重写消失九百年的城市档案。 | [考古推理](projects/lost-tomorrow/dist/Lost-Tomorrow.html) |
 | [咒语工坊](projects/spellforge/) | 试试“重力反转”，再给蓝星加上透明属性，观察碰撞规则怎样变化。 | [物理沙盒](projects/spellforge/Spellforge.html) |
+| [Fold 视觉压缩实验室](projects/visual-compression-lab/) | 把 D01 中的等候时间从 18 改为 22，观察柱形和结论一起更新，再导出可编辑的 PowerPoint。 | [离线工作台](projects/visual-compression-lab/lab.html) |
 
 ## 结果与边界
 
@@ -33,10 +34,11 @@ Nine local projects include three offline games and experiments in scheduling, c
 - **宇宙垃圾场拍卖会**　[验证记录](projects/galactic-salvage/docs/testing.md)包括 256 次经营模拟、1,460 次存档往返和 19 种视口。桌面与触屏模拟均完成 14 天经营。齿币仅在单机存档中使用，无真实交易或赌博。
 - **失落未来**　[无提示通关与布局检查](projects/lost-tomorrow/docs/TESTS.md)覆盖六道关联谜题、九种布局和禁用 WebGL 的运行方式。
 - **咒语工坊**　[33 项单元测试与 105 项浏览器检查](projects/spellforge/docs/TESTING.md)通过。12 道主线和 3 道隐藏挑战均取得金印。三款游戏的触屏测试都使用浏览器模拟，未在手机真机验证。
+- **视觉压缩**　[12 个留出任务](projects/visual-compression-lab/results/summary.json)生成相同的有序图元与 SVG。按 `o200k_base` 估算，逐图元 JSON、自动提取重复模式、JSX 风格标签和 Fold 的输出分别为 28,779、10,576、2,330 和 1,769 个 token。每次计入任务与指南后，标签和 Fold 的总数分别为 8,484 和 8,331，差距缩至 **1.8%**。[研究报告](projects/visual-compression-lab/docs/Fold-Research.pdf)只统计程序与输入文本长度。未做独立模型试写、模型内部推理测量、真人评测或 PowerPoint 实机验证。
 
 ## English guide
 
-[Download the ZIP](https://github.com/Bwly999/astra-lab/archive/refs/heads/main.zip), extract it and open the linked HTML files locally. Keep the Visual DNA project directory together. The other eight linked HTML demos are self-contained. Each project has its own build environment.
+[Download the ZIP](https://github.com/Bwly999/astra-lab/archive/refs/heads/main.zip), extract it and open the linked HTML files locally. Keep the Visual DNA project directory together. The other nine linked HTML demos are self-contained. Each project has its own build environment.
 
 | Project | Implementation and evidence | Scope |
 | --- | --- | --- |
@@ -49,12 +51,13 @@ Nine local projects include three offline games and experiments in scheduling, c
 | [Galactic Salvage](projects/galactic-salvage/) | Inspect, repair and sell salvage. [Tests](projects/galactic-salvage/docs/testing.md) cover 256 seasons, 1,460 save round trips and 19 viewports. | Both desktop and simulated touch runs completed 14 days. Currency stays in the local game. No real-money transactions or gambling. |
 | [Lost Tomorrow](projects/lost-tomorrow/) | Rotate six 3D relics and connect 18 clues across six puzzles. [Checks](projects/lost-tomorrow/docs/TESTS.md) include a hint-free run, nine layouts and a software renderer. | The story and puzzles are in Chinese. |
 | [Spellforge](projects/spellforge/) | Change gravity and collisions with Chinese or English spells. [33 unit tests and 105 browser checks](projects/spellforge/docs/TESTING.md) passed. All 15 challenges earned gold seals. | Touch checks for all three games used emulation. Physical phones remain untested. |
+| [Fold](projects/visual-compression-lab/docs/english.md) | Across 12 held-out tasks with identical SVG, estimated output lengths were 28,779 tokens for JSON, 10,576 for inferred repeats, 2,330 for JSX-style tags and 1,769 for Fold. [Adding each task and guide](projects/visual-compression-lab/REPORT.md) reduced Fold’s advantage over tags to 1.8%. | These estimates measure text length. Independent model trials, internal reasoning, human evaluation and desktop PowerPoint remain untested. |
 
 ## 本地验证 · Reproduce locally
 
-在仓库根目录运行。以下快速检查使用 Node.js 20+（咒语工坊使用 22+）和 Python 3.10+（Creative Benchmark 需要 3.11+），无需安装项目依赖。完整扫描、渲染和浏览器测试所需的依赖见各项目说明。
+在仓库根目录运行。以下快速检查使用 Node.js 20+（咒语工坊与 Fold 使用 22+）和 Python 3.10+（Creative Benchmark 需要 3.11+），无需安装项目依赖。完整扫描、渲染和浏览器测试所需的依赖见各项目说明。
 
-Run from the repository root with Node.js 20+ (22+ for Spellforge) and Python 3.10+ (3.11+ for Creative Benchmark). These quick checks require no additional packages. See the project guides for the full scanner, browser and rendering suites.
+Run from the repository root with Node.js 20+ (22+ for Spellforge and Fold) and Python 3.10+ (3.11+ for Creative Benchmark). These quick checks require no additional packages. See the project guides for the full scanner, browser and rendering suites.
 
 ```sh
 (cd projects/algorithm-evolution && npm test && npm run check:evidence)
@@ -66,12 +69,13 @@ Run from the repository root with Node.js 20+ (22+ for Spellforge) and Python 3.
 (cd projects/galactic-salvage && python3 tools/build.py --check && python3 tests/package.py && node --test tests/engine.test.js)
 (cd projects/lost-tomorrow && python3 -X utf8 tests/edition.py && node tests/proof.cjs && node tests/kinematics.cjs)
 (cd projects/spellforge && npm test)
+(cd projects/visual-compression-lab && node tools/build.mjs && npm test)
 ```
 
-[Atlas scanner setup](projects/codebase-atlas/README.md#generate-an-atlas) · [RIFT 复现](projects/rift/research/reproduce.md) · [PPT 完整构建](projects/ppt-visual-lab/README.md) · [Visual DNA browser tests](projects/visual-dna/README.md#verify-and-reproduce) · [Creative Benchmark calibration](projects/creative-benchmark/CONTRIBUTING.md#local-checks)
+[Atlas scanner setup](projects/codebase-atlas/README.md#generate-an-atlas) · [RIFT 复现](projects/rift/research/reproduce.md) · [PPT 完整构建](projects/ppt-visual-lab/README.md) · [Visual DNA browser tests](projects/visual-dna/README.md#verify-and-reproduce) · [Creative Benchmark calibration](projects/creative-benchmark/CONTRIBUTING.md#local-checks) · [Fold reproduction](projects/visual-compression-lab/docs/reproduction.md)
 
 ## 许可与来源 · Licenses and sources
 
 原创代码和合成示例使用 [MIT 许可](LICENSE)，各目录保留原有版权声明。第三方代码、字体与公开数据沿用各自条款。游戏的字体、音效和依赖来源见[失落未来](projects/lost-tomorrow/README.md)与[咒语工坊](projects/spellforge/THIRD_PARTY.md)。
 
-Original code and synthetic examples use the [MIT License](LICENSE). Preserve each project's notices. The [arena font subsets](projects/ppt-visual-lab/arena/src/OFL.txt) and [Inter](projects/visual-dna/assets/OFL.txt) use the SIL Open Font License. RIFT includes a small [NASA GISTEMP v4 data extract](projects/rift/research/transfer.md) with separate attribution. See the [Lost Tomorrow font license](projects/lost-tomorrow/assets/fonts/OFL.txt) and [Spellforge notices](projects/spellforge/THIRD_PARTY.md) for the game assets and libraries.
+Original code and synthetic examples use the [MIT License](LICENSE). Preserve each project's notices. The [arena font subsets](projects/ppt-visual-lab/arena/src/OFL.txt) and [Inter](projects/visual-dna/assets/OFL.txt) use the SIL Open Font License. RIFT includes a small [NASA GISTEMP v4 data extract](projects/rift/research/transfer.md) with separate attribution. See the [Lost Tomorrow font license](projects/lost-tomorrow/assets/fonts/OFL.txt) and [Spellforge notices](projects/spellforge/THIRD_PARTY.md) for the game assets and libraries. See [Fold’s source notes](projects/visual-compression-lab/NOTICE.md) for the synthetic corpus, PDF font subsets and comparison tools.

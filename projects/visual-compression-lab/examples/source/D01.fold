@@ -1,0 +1,6 @@
+@a "Old Quay" 18 | "Hill Gate" 14 | Harbor 11 | Market 8 | Foundry 6 | Orchard 4
+page linen "01   /   TRANSIT     •     MORNING PEAK" "The longest wait is at the quay" "Simulated arrivals  ·  Median wait in minutes  ·  Six stops"
+  row 8:5 gap=54
+    plot bar @a hot={a.imax.2} unit=" min" caption="Wait by stop"
+    panel deep pad=40
+      stat "{a.span.2} min" "from first to last" "Start the next service trial at {a.argmax.2}, where riders wait the longest."

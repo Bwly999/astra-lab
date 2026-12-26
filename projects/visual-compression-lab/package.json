@@ -1,0 +1,34 @@
+{
+  "name": "astra-visual-compression-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A reproducible experiment on expressive programs for editable slide graphics",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "pilot": "node research/pilot.mjs",
+    "build": "node tools/build.mjs",
+    "bench": "node research/measure.mjs",
+    "slides": "node bin/fold.mjs",
+    "verify": "node research/verify.mjs",
+    "replay": "node tools/replay.mjs",
+    "edits": "node research/edits.mjs",
+    "antv": "node research/antv.mjs",
+    "stress": "node research/stress.mjs",
+    "trial": "node research/trial.mjs",
+    "sensitivity": "node research/sensitivity.mjs",
+    "components": "node research/components.mjs && node research/components.mjs --refine"
+  },
+  "devDependencies": {
+    "@antv/infographic": "0.2.20",
+    "diff": "10.0.1",
+    "js-tiktoken": "1.0.21",
+    "mustache": "4.2.0",
+    "vega": "6.4.5",
+    "vega-lite": "6.5.0"
+  }
+}

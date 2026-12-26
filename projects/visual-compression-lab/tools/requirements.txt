@@ -1,0 +1,6 @@
+# Optional validation environment only. Not needed by the compiler or studio.
+python-pptx==1.0.2
+lxml==6.1.1
+numpy==2.3.5
+Pillow==13.0.0
+playwright==1.62.0
