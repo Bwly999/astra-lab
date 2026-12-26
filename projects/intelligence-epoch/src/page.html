@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090f1d">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; media-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>智能纪元 · Intelligence Epoch</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath fill='%230c1b32' d='M0 0H20V20H0Z'/%3E%3Cpath stroke='%2354e9cf' stroke-width='2' fill='none' d='M5 3H15V5H17V15H15V17H5V15H3V5H5Z'/%3E%3Cpath fill='%23c6fff1' d='M9 5H11V8H12V9H15V11H12V12H11V15H9V12H8V11H5V9H8V8H9Z'/%3E%3C/svg%3E">
+<meta name="description" content="从纸带工作台到文明灯塔。原创单机像素 AI 演进游戏，支持本地挂机、离线收益与多重未来。">
+<style>/* STYLE */</style>
+</head>
+<body>
+<noscript>这款离线游戏需要启用 JavaScript。请将整个 HTML 文件保存后用现代浏览器打开。</noscript>
+<div class="sky-wash" aria-hidden="true"></div>
+<div id="app">
+<header class="mast">
+  <button data-do="help" class="brand" aria-label="智能纪元 · 游戏指南">
+    <span id="wordmark"></span>
+    <span><b>智能纪元</b><small>INTELLIGENCE EPOCH</small></span>
+  </button>
+  <div class="tools">
+    <button class="switching" data-do="pause" id="run" title="暂停或继续"><span></span></button>
+    <button class="speed" data-do="speed" id="speed" title="切换前台速度"></button>
+    <i class="sep"></i>
+    <button class="tool" data-do="help" data-icon="help" aria-label="玩法指南" title="玩法指南"></button>
+    <button class="tool" id="sound" data-do="sound" aria-label="音效"></button>
+    <button class="tool" data-do="settings" data-icon="gear" aria-label="设置和存档" title="设置和存档"></button>
+  </div>
+</header>
+<div id="warning" hidden></div>
+<div id="resources" class="resources" role="group" aria-label="资源库存，点按查看生产明细"></div>
+<main class="layout">
+  <div class="maincol" id="maincol">
+    <section id="stage" class="stage" aria-label="演进工坊">
+      <div class="art" id="art">
+        <canvas width="480" height="266" id="room" role="img" aria-label="像素工坊和窗外的世界"></canvas>
+        <div class="shade"></div>
+        <button class="chapter" id="chapter" data-do="chapter"></button>
+        <button class="expand" id="expand" data-do="expand" aria-label="放大工坊" title="放大工坊"></button>
+        <button class="scout" data-do="scout" aria-label="和小曜打招呼" title="和小曜打招呼"></button>
+        <div class="speech" id="speech" hidden></div>
+        <button class="glassbtn motor" id="circuit" data-do="circuit"></button>
+        <button class="glassbtn order" id="order" data-do="order"></button>
+        <div id="evolve" hidden></div>
+      </div>
+      <div class="research">
+        <button class="task" data-do="study" id="task"></button>
+        <button data-do="focus" class="focus" id="focus"></button>
+      </div>
+    </section>
+    <section class="journal" id="journal" aria-label="工坊手记"></section>
+  </div>
+  <section id="desk" class="desk" aria-label="工坊管理">
+    <nav class="nav" id="nav" aria-label="管理面板"></nav>
+    <div id="panel"></div>
+  </section>
+</main>
+<footer>
+  <button id="saveinfo" data-do="settings"></button>
+  <button data-do="log" id="clock"></button>
+  <button data-do="credits">关于与史料</button>
+</footer>
+</div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="dialog" aria-labelledby="dialogTitle">
+  <div class="modal-head">
+    <button id="back" class="tool" data-do="back" data-icon="left" aria-label="返回" hidden></button>
+    <h2 id="dialogTitle"></h2>
+    <button class="tool" data-do="close" data-icon="cross" aria-label="关闭"></button>
+  </div>
+  <div id="modal" class="modal"></div>
+  <div id="sheet-msg" hidden role="status"></div>
+</dialog>
+<script>/* CODE */</script>
+</body>
+</html>
